@@ -27,6 +27,8 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
 # (nome, url, tipo, filtro)
 #   tipo   = "show" ou "exposicao"
 #   filtro = "gosto" (só eventos que citam os seus artistas) ou "todos" (até 40 mais próximos)
+PADRAO_SHOW = r"/(?:evento|eventos|show|shows|agenda|programacao|espetaculo|espetaculos|ingressos)/[^/?#]+/?$"
+
 FONTES = [
     ("Sesc SP (música)", "https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica", "show", "gosto", "json", ""),
     ("Sesc SP (exposições)", "https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=artes-visuais", "exposicao", "todos", "json", ""),
@@ -41,6 +43,15 @@ FONTES = [
     ("Itaú Cultural", "https://www.itaucultural.org.br/agenda", "exposicao", "todos", "links", r"/secoes/agenda/"),
     ("Museu da Língua Portuguesa", "https://www.museudalinguaportuguesa.org.br/programacao/", "exposicao", "todos", "links", r"museudalinguaportuguesa\.org\.br/(?:programacao|exposicoes?)/[^/?#]+/?$"),
     ("Museu do Futebol (programação)", "https://museudofutebol.org.br/programacao/", "show", "gosto", "links", r"museudofutebol\.org\.br/evento/"),
+    ("Allianz Parque", "https://www.allianzparque.com.br/agenda/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Vibra São Paulo", "https://www.vibrasaopaulo.com.br/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Casa Natura Musical", "https://www.casanaturamusical.com.br/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Cine Joia", "https://www.cinejoia.com.br/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Audio", "https://www.audiosp.com.br/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Eventim", "https://www.eventim.com.br/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Ticketmaster Brasil", "https://www.ticketmaster.com.br/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Tickets for Fun", "https://www.ticketsforfun.com.br/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Livepass", "https://www.livepass.com.br/", "show", "gosto", "links", PADRAO_SHOW),
     ("Museu do Ipiranga", "https://museudoipiranga.org.br/exposicoes/", "exposicao", "todos", "bloco", ""),
 ]
 
@@ -216,7 +227,13 @@ def pegar_preco(d):
     return ""
 
 
+EXIGE_EVENTO = False
+USO_DATAS = {}
+
+
 def como_evento(d, base):
+    if EXIGE_EVENTO and "event" not in str(d.get("@type", "")).lower():
+        return None
     titulo = pegar_texto(d, CHAVES_TITULO)
     link = pegar_texto(d, CHAVES_LINK)
     if not titulo or not link or len(titulo) > 200:
@@ -283,82 +300,221 @@ def extrair(texto, tipo_http, base):
     return saida
 
 
-MESES = {"jan": 1, "fev": 2, "mar": 3, "abr": 4, "mai": 5, "jun": 6,
-         "jul": 7, "ago": 8, "set": 9, "out": 10, "nov": 11, "dez": 12}
-_MON = "jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez"
-_ANO = r"(?:\s*(?:de\s+)?(20\d{2}|2[5-9]|3[0-2])(?![\dh:]|\s*(?:de\s+)?(?:" + _MON + r")))?"
+# ---------------------------------------------------------------------------
+# LEITOR DE DATAS: aceita todos os formatos que já vimos nos sites e alguns outros.
+# Para ensinar um formato novo, é só acrescentar uma linha em TESTES_DATA (no fim do
+# bloco) e, se falhar, ajustar as expressões abaixo. O diagnóstico roda esses testes
+# em toda execução e mostra o resultado no começo do diagnostico.txt.
+# ---------------------------------------------------------------------------
+MES3 = {"jan": 1, "fev": 2, "feb": 2, "mar": 3, "abr": 4, "apr": 4, "mai": 5, "may": 5,
+        "jun": 6, "jul": 7, "ago": 8, "aug": 8, "set": 9, "sep": 9, "out": 10, "oct": 10,
+        "nov": 11, "dez": 12, "dec": 12}
+_NOMES = ("janeiro|fevereiro|marco|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro|"
+          "january|february|march|april|june|july|august|september|october|november|december|"
+          "jan|fev|feb|mar|abr|apr|mai|may|jun|jul|ago|aug|set|sep|out|oct|nov|dez|dec")
+_M = r"(?:" + _NOMES + r")"
+_Y4 = r"20\d{2}"
+_Y2 = r"(?:2[5-9]|3[0-2])"
+_NA_FRENTE_MES = r"(?!\s*(?:de\s+)?" + _M + r"\b)"
+_ANO_OPC = r"(?:\s*(?:de\s+)?(?:" + _Y4 + r"|" + _Y2 + r"(?![\dh:])" + _NA_FRENTE_MES + r"))?"
+_LIGA = r"(?:a|à|ao|e|-|–|—|,)"
+
 RE_DATA_ANY = re.compile(
-    r"(?<!\d)(?P<d1>\d{1,2})\s*(?:a|e|-|–)\s*(?P<d2>\d{1,2})\s*(?:de\s+)?(?P<m0>" + _MON + r")[a-zç]*\.?" + _ANO.replace("(20", "(?P<y0>20", 1)
-    + r"|(?<!\d)(?P<n>\d{1,2})/(?P<nm>\d{1,2})(?:/(?P<ny>20\d{2}|2[5-9]|3[0-2]))?(?![\d/])"
-    + r"|(?<!\d)(?P<dd>\d{1,2})\.(?P<dm>\d{1,2})\.(?P<dy>20\d{2}|2[5-9]|3[0-2])(?!\d)"
-    + r"|(?<!\d)(?P<p>\d{1,2})\.(?P<pm>\d{1,2})(?=\s*(?:dom|seg|ter|qua|qui|sex|s[aá]b)\b)"
-    + r"|(?<!\d)(?P<t>\d{1,2})\s*(?:de\s+)?(?P<tm>" + _MON + r")[a-zç]*\.?" + _ANO.replace("(20", "(?P<ty>20", 1),
+    r"(?<![\d.])(?P<i_y>" + _Y4 + r")-(?P<i_m>\d{2})-(?P<i_d>\d{2})(?!\d)"                                      # 2026-12-13
+    r"|(?<![\d.])(?P<f_d>\d{1,2})[/.](?P<f_m>\d{1,2})[/.](?P<f_y>" + _Y4 + r"|" + _Y2 + r")(?![\d/.]\d)"       # 27.11.2026  13/12/26
+    r"|(?<!\d)(?P<s_d1>\d{1,2})\s*" + _LIGA + r"\s*(?P<s_d2>\d{1,2})\s*(?:de\s+)?(?P<s_m>" + _M + r")\b\.?"
+        r"(?:\s*(?:de\s+)?(?P<s_y>" + _Y4 + r"|" + _Y2 + r"(?![\dh:])" + _NA_FRENTE_MES + r"))?"                # 6 a 10 fev 2027
+    r"|(?<!\d)(?P<n_d1>\d{1,2})\s*" + _LIGA + r"\s*(?P<n_d2>\d{1,2})/(?P<n_m>\d{1,2})(?:/(?P<n_y>" + _Y4 + r"|" + _Y2 + r"))?(?![\d/])"  # 12 e 13/12
+    r"|(?P<e_m>" + _M + r")\b\.?\s+(?P<e_d>\d{1,2})(?:st|nd|rd|th)?,?\s+(?P<e_y>" + _Y4 + r")"               # December 12, 2026
+    r"|(?<!\d)(?P<t_d>\d{1,2})º?\s*(?:de\s+)?(?P<t_m>" + _M + r")\b\.?"
+        r"(?:\s*(?:de\s+)?(?P<t_y>" + _Y4 + r"|" + _Y2 + r"(?![\dh:])" + _NA_FRENTE_MES + r"))?"                # 13 dez 26 / 13 de dezembro
+    r"|(?<![\d.])(?P<k_d>\d{1,2})/(?P<k_m>\d{1,2})(?:/(?P<k_y>" + _Y4 + r"|" + _Y2 + r"))?(?![\d/])"          # 13/12
+    r"|(?<![\d.])(?P<p_d>\d{1,2})\.(?P<p_m>\d{1,2})(?=\s*(?:dom|seg|ter|qua|qui|sex|s[aá]b)\b)",             # 13.12 DOM
     re.I)
+RE_GAP_FIM = re.compile(r"[\s|/,:.]*(?:a|à|ao|até|ate|e|to|through|término|termino|fim|final|–|—|-|\|)?[\s|/,:.]*", re.I)
+RE_ANTES_ATE = re.compile(r"(?:até|ate|through|until)\s*(?:o\s+dia\s+|dia\s+)?$", re.I)
 
 
-def _ano(y, mes, dia, ref=None):
-    if y:
+def _mk(y, mes, dia):
+    try:
         y = int(y)
         y = y + 2000 if y < 100 else y
-    else:
-        y = (ref or HOJE).year
-    try:
-        d = datetime.date(y, mes, dia)
-    except ValueError:
+        if not 2024 <= y <= 2032:
+            return None
+        return datetime.date(y, int(mes), int(dia))
+    except (TypeError, ValueError):
         return None
-    return d
 
 
-def datas_do_texto(txt):
-    """Acha 'início' e 'fim' em textos como '09 OUT 26 25 JAN 27', '03/12/26 até 07/03/27',
-    '6 a 10 fev 2027', '13 de dezembro'. Devolve (inicio, fim|None) ou None."""
-    achadas = []
+def _mes(txt):
+    return MES3.get(txt.lower()[:3])
+
+
+def _tokens(txt):
+    """Lista de (inicio, fim_ou_None, tem_ano, posicao_ini, posicao_fim, mes_dia_ini, mes_dia_fim)."""
+    itens = []
     for m in RE_DATA_ANY.finditer(txt):
-        if m.group("d1"):
-            mes = MESES[m.group("m0").lower()[:3]]
-            ano = m.group("y0")
-            d1 = _ano(ano, mes, int(m.group("d1")))
-            d2 = _ano(ano, mes, int(m.group("d2")))
-            if d1 and d2:
-                achadas += [(d1, bool(ano)), (d2, bool(ano))]
-        elif m.group("dd"):
-            mes = int(m.group("dm"))
+        g = m.groupdict()
+        ano = None
+        if g["i_y"]:
+            d = _mk(g["i_y"], g["i_m"], g["i_d"])
+            itens.append(("1", d, None, True, m, None, None))
+            continue
+        if g["f_d"]:
+            ano = g["f_y"]
+            d = _mk(ano, g["f_m"], g["f_d"])
+            itens.append(("1", d, None, True, m, None, None))
+            continue
+        if g["s_d1"]:
+            mes, ano = _mes(g["s_m"]), g["s_y"]
+            d1, d2 = int(g["s_d1"]), int(g["s_d2"])
+            if mes and d1 < d2:
+                itens.append(("2", None, None, bool(ano), m, (mes, d1), (mes, d2), ano))
+            continue
+        if g["n_d1"]:
+            mes, ano = int(g["n_m"]), g["n_y"]
+            d1, d2 = int(g["n_d1"]), int(g["n_d2"])
+            if 1 <= mes <= 12 and d1 < d2:
+                itens.append(("2", None, None, bool(ano), m, (mes, d1), (mes, d2), ano))
+            continue
+        if g["e_m"]:
+            mes = _mes(g["e_m"])
+            d = _mk(g["e_y"], mes, g["e_d"]) if mes else None
+            itens.append(("1", d, None, True, m, None, None))
+            continue
+        if g["t_d"]:
+            mes, ano = _mes(g["t_m"]), g["t_y"]
+            if mes:
+                itens.append(("m", None, None, bool(ano), m, (mes, int(g["t_d"])), None, ano))
+            continue
+        if g["k_d"]:
+            mes, ano = int(g["k_m"]), g["k_y"]
             if 1 <= mes <= 12:
-                d = _ano(m.group("dy"), mes, int(m.group("dd")))
-                if d:
-                    achadas.append((d, True))
-        elif m.group("p"):
-            mes = int(m.group("pm"))
+                itens.append(("m", None, None, bool(ano), m, (mes, int(g["k_d"])), None, ano))
+            continue
+        if g["p_d"]:
+            mes = int(g["p_m"])
             if 1 <= mes <= 12:
-                d = _ano(None, mes, int(m.group("p")))
-                if d:
-                    achadas.append((d, False))
-        elif m.group("n"):
-            mes = int(m.group("nm"))
-            if 1 <= mes <= 12:
-                d = _ano(m.group("ny"), mes, int(m.group("n")))
-                if d:
-                    achadas.append((d, bool(m.group("ny"))))
-        else:
-            mes = MESES[m.group("tm").lower()[:3]]
-            d = _ano(m.group("ty"), mes, int(m.group("t")))
-            if d:
-                achadas.append((d, bool(m.group("ty"))))
-        if len(achadas) >= 2:
-            break
-    if not achadas:
+                itens.append(("m", None, None, False, m, (mes, int(g["p_d"])), None, None))
+    return itens
+
+
+def datas_do_texto(txt, hoje=None):
+    """Devolve (inicio, fim|None) a partir de um texto, ou None."""
+    hoje = hoje or HOJE
+    itens = _tokens(txt)
+    if not itens:
         return None
-    ini, ini_ano = achadas[0]
-    if not ini_ano and ini < HOJE - datetime.timedelta(days=90):
-        ini = ini.replace(year=ini.year + 1)
-    fim = None
-    if len(achadas) > 1:
-        fim, fim_ano = achadas[1]
-        if not fim_ano and fim < ini:
-            fim = fim.replace(year=fim.year + 1)
-        if fim < ini:
-            fim = None
-    return ini, fim
+
+    def resolver(it, ano_ref=None):
+        """Transforma o item em (data1, data2|None, tem_ano)."""
+        tipo = it[0]
+        if tipo == "1":
+            return (it[1], None, True) if it[1] else None
+        _, _, _, tem_ano, _, md1, md2, ano = it
+        def faz(md):
+            if ano:
+                return _mk(ano, md[0], md[1])
+            y = ano_ref if ano_ref else hoje.year
+            d = _mk(y, md[0], md[1])
+            if d and not ano_ref and d < hoje - datetime.timedelta(days=90):
+                d = _mk(y + 1, md[0], md[1])
+            return d
+        d1 = faz(md1)
+        d2 = faz(md2) if md2 else None
+        if d1 is None:
+            return None
+        if d2 and d2 < d1:
+            d2 = _mk(d1.year + 1, md2[0], md2[1]) if not ano else None
+        return d1, d2, bool(ano)
+
+    a = itens[0]
+    # data de 'fim' só ("até 7 de março")
+    antes = txt[max(0, a[4].start() - 25): a[4].start()]
+    if RE_ANTES_ATE.search(antes) and (len(itens) == 1 or itens[1][4].start() - a[4].end() > 20):
+        r = resolver(a)
+        if r:
+            d = r[1] or r[0]
+            return (hoje, d) if d >= hoje else (d, None)
+
+    # se o 1º item é um ano-faltante e o 2º tem ano, usa o ano do 2º como referência
+    b = itens[1] if len(itens) > 1 else None
+    ra = resolver(a)
+    if ra is None:
+        return None
+    ini, fim, tem_ano = ra
+    if fim:
+        return ini, fim
+    if b is not None:
+        gap = txt[a[4].end(): b[4].start()]
+        if len(gap) <= 22 and RE_GAP_FIM.fullmatch(gap):
+            if not tem_ano and b[0] != "1" and b[3]:
+                ref = _mk(b[7], b[5][0], b[5][1])
+                if ref:
+                    ra2 = resolver(a, ano_ref=ref.year)
+                    if ra2 and ra2[0] > ref:
+                        ra2 = resolver(a, ano_ref=ref.year - 1)
+                    if ra2:
+                        ini = ra2[0]
+            rb = resolver(b, ano_ref=ini.year)
+            if rb:
+                f = rb[0]
+                if f < ini and not rb[2]:
+                    f = _mk(ini.year + 1, b[5][0], b[5][1]) if b[0] != "1" else None
+                if f and f >= ini:
+                    return ini, f
+    return ini, None
+
+
+def hora_do_texto(txt):
+    m = re.search(r"(?<![\d.])([01]?\d|2[0-3])\s*(?:h|:)\s*([0-5]\d)?(?![\d])", txt, re.I)
+    if not m:
+        return ""
+    return f"{int(m.group(1)):02d}:{m.group(2) or '00'}"
+
+
+# (texto, início esperado, fim esperado) com hoje = 13/12/2026
+TESTES_DATA = [
+    ("09 OUT 26 25 JAN 27 MARÍLIA MENDONÇA", "2026-10-09", "2027-01-25"),
+    ("11 JAN 03 FEV 19h Enquadramento", "2027-01-11", "2027-02-03"),
+    ("03/12/26 até 07/03/27 Com 27 obras", "2026-12-03", "2027-03-07"),
+    ("22 a 23 mai 2027 Curitiba", "2027-05-22", "2027-05-23"),
+    ("6 a 10 fev 2027", "2027-02-06", "2027-02-10"),
+    ("13 de dezembro / 11:00 - 12:30", "2026-12-13", None),
+    ("Dom, 17 jan 2027 · 16h Salvador", "2027-01-17", None),
+    ("13.12 DOM 10H", "2026-12-13", None),
+    ("27.11.2026 — 4.4.2027 COMPRAR INGRESSOS", "2026-11-27", "2027-04-04"),
+    ("De 13.08.2026 a 05.03.2027 Funcionamento", "2026-08-13", "2027-03-05"),
+    ("início | 28 nov 26 término | 18 abr 27 Data", "2026-11-28", "2027-04-18"),
+    ("Em cartaz: de 5 de setembro de 2026 até 7 de março de 2027", "2026-09-05", "2027-03-07"),
+    ("07/07/2026 a 31/01/2027 Terça a domingo", "2026-07-07", "2027-01-31"),
+    ("de 15 de julho a 10 de agosto de 2027", "2027-07-15", "2027-08-10"),
+    ("de 20 de dezembro a 10 de janeiro", "2026-12-20", "2027-01-10"),
+    ("até 7 de março de 2027", "2026-12-13", "2027-03-07"),
+    ("Em cartaz até 31/01", "2026-12-13", "2027-01-31"),
+    ("2027-03-19T20:00:00-03:00", "2027-03-19", None),
+    ("December 12, 2026", "2026-12-12", None),
+    ("nos dias 12 e 13/12", "2026-12-12", "2026-12-13"),
+    ("19 a 21 de março de 2027", "2027-03-19", "2027-03-21"),
+    ("Sex 29/01 · 21h", "2027-01-29", None),
+    ("sábado, 30 de janeiro de 2027", "2027-01-30", None),
+    ("1º de maio de 2027", "2027-05-01", None),
+    ("sem nada de data aqui, só a versão 1.5 e 10 marcas", None, None),
+]
+
+
+def rodar_testes_data():
+    """Roda TESTES_DATA com hoje = 13/12/2026. Devolve (acertos, total, falhas)."""
+    ref = datetime.date(2026, 12, 13)
+    falhas, ok = [], 0
+    for txt, ei, ef in TESTES_DATA:
+        r = datas_do_texto(txt, hoje=ref)
+        got = (r[0].isoformat() if r else None, r[1].isoformat() if r and r[1] else None)
+        if got == (ei, ef):
+            ok += 1
+        else:
+            falhas.append(f"  FALHOU: {txt!r} -> {got}, esperado {(ei, ef)}")
+    return ok, len(TESTES_DATA), falhas
 
 
 RE_LISTAGEM = re.compile(r"/(?:em-cartaz|futuras|passadas|panoramas)/?$|exposicoes-passadas", re.I)
@@ -409,6 +565,68 @@ def texto_corpo(texto):
     return limpar_html(corpo)
 
 
+def achar_datas_pagina(texto_card, pag, tipo, link):
+    """Procura as datas de uma página de evento/exposição, do jeito mais confiável ao menos.
+    Devolve ((inicio, fim|None), como_achou) ou (None, '')."""
+    global EXIGE_EVENTO
+    def bom(d):
+        return bool(d) and (tipo != "exposicao" or bool(d[1]))
+    h1 = texto_apos_h1(pag)
+    d = datas_do_texto(texto_card)
+    if bom(d):
+        return d, "card"
+    d = datas_do_texto(h1)
+    if bom(d):
+        return d, "h1"
+    i = re.search(r"<h1", pag, re.I)
+    trecho = pag[i.start(): i.start() + 8000] if i else pag[:8000]
+    tempos = re.findall(r'<time[^>]+datetime="([^"]+)"', trecho, re.I)
+    if tempos:
+        a = parse_data(tempos[0])
+        b = parse_data(tempos[1]) if len(tempos) > 1 else None
+        if a:
+            d = (a[0], b[0] if b and b[0] >= a[0] else None)
+            if bom(d):
+                return d, "time"
+    EXIGE_EVENTO = True
+    try:
+        evs = extrair(pag, "text/html", link)
+    finally:
+        EXIGE_EVENTO = False
+    for e in evs:
+        d = (e["data"], e["fim"])
+        if bom(d):
+            return d, "json-ld"
+    corpo = texto_corpo(pag)
+    for km in re.finditer(r"em cartaz|data\b|per[ií]odo|quando", corpo, re.I):
+        d = datas_do_texto(corpo[km.end(): km.end() + 180])
+        if bom(d):
+            return d, "palavra-chave"
+    d = datas_do_texto(corpo[:6000])
+    if bom(d):
+        return d, "corpo"
+    return None, ""
+
+
+def titulo_por_slug(pag, link):
+    """Quando a página não tem título útil, acha no texto o nome que bate com o endereço."""
+    slug = [w for w in link.rstrip("/").rsplit("/", 1)[-1].split("-") if w]
+    corpo = texto_corpo(pag)
+    toks = corpo.split()
+    nt = [norm(t) for t in toks]
+    sw = [norm(w) for w in slug]
+    n = len(sw)
+    for i in range(len(toks) - n + 1):
+        if n and nt[i:i + n] == sw:
+            fim = i + n
+            while fim < len(toks) and fim - i < 14 and not re.search(r"\d", toks[fim]) \
+                    and toks[fim].upper() not in ("COMPRAR", "COMPARTILHE", "INGRESSOS"):
+                fim += 1
+            t = " ".join(toks[i:fim]).strip(" :–—-")
+            return t.title() if t.isupper() else t
+    return " ".join(slug).capitalize()
+
+
 def coletar_links(url, padrao, listagem, maximo, tipo="show"):
     """Pega links da página-lista e abre cada um para ler título e datas."""
     host = urllib.parse.urlparse(url).netloc.replace("www.", "")
@@ -440,34 +658,22 @@ def coletar_links(url, padrao, listagem, maximo, tipo="show"):
         if ev is None:
             titulo = titulo_da_pagina(pag)
             if not titulo:
-                slug = link.rstrip("/").rsplit("/", 1)[-1].replace("-", " ")
-                titulo = slug.capitalize()
+                titulo = titulo_por_slug(pag, link)
             if RE_EXCLUI.search(titulo):
                 continue
-            d = datas_do_texto(texto_card) or datas_do_texto(texto_apos_h1(pag))
-            if not d or (tipo == "exposicao" and not d[1]):
-                corpo = texto_corpo(pag)
-                alt = None
-                for km in re.finditer(r"em cartaz|data\b|per[ií]odo", corpo, re.I):
-                    alt = datas_do_texto(corpo[km.end(): km.end() + 160])
-                    if alt and alt[1]:
-                        break
-                if not (alt and alt[1]):
-                    alt = datas_do_texto(corpo[:6000])
-                if alt and alt[1]:
-                    d = alt
-            if not d or (tipo == "exposicao" and not d[1]):
-                sem_data.append((link, titulo + " :: " + trechos_data(limpar_html(re.sub(r"<(script|style)[^>]*>.*?</\\1>", " ", pag, flags=re.S | re.I)))))
+            d, como = achar_datas_pagina(texto_card, pag, tipo, link)
+            if not d:
+                sem_data.append((link, titulo + " :: " + trechos_data(limpar_html(re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", pag, flags=re.S | re.I)))))
                 continue
+            USO_DATAS[como] = USO_DATAS.get(como, 0) + 1
             ini, fim = d
             if tipo == "exposicao" and fim and (fim - ini).days < 6:
                 continue
             ref = fim or ini
             if ref < HOJE or ini > LIMITE:
                 continue
-            m = re.search(r"(\d{1,2})[h:](\d{2})?", texto_card)
             ev = {"titulo": titulo, "link": link, "data": ini, "fim": fim,
-                  "hora": "", "desc": "", "local": "", "preco": ""}
+                  "hora": hora_do_texto(texto_card) if tipo == "show" else "", "desc": "", "local": "", "preco": ""}
         if RE_EXCLUI.search(ev["titulo"]):
             continue
         if "sympla" in host:
@@ -590,7 +796,11 @@ def main():
     eventos = eventos[:MAX_TOTAL]
 
     with open("diagnostico.txt", "w", encoding="utf-8") as f:
-        f.write(f"Rodou em {AGORA:%d/%m/%Y %H:%M} (Brasília)\n\n" + "\n\n".join(diag) + "\n")
+        ok_t, tot_t, falhas_t = rodar_testes_data()
+        cab = f"Rodou em {AGORA:%d/%m/%Y %H:%M} (Brasília)\n"
+        cab += f"Teste do leitor de datas: {ok_t}/{tot_t} formatos ok\n" + "\n".join(falhas_t) + "\n"
+        cab += "Como as datas foram achadas: " + (", ".join(f"{k}={v}" for k, v in sorted(USO_DATAS.items())) or "nenhuma") + "\n\n"
+        f.write(cab + "\n\n".join(diag) + "\n")
 
     if not eventos and os.path.exists("auto.js"):
         print("Nenhum evento novo achado. Mantendo o auto.js anterior.")
@@ -605,4 +815,9 @@ def main():
 
 
 if __name__ == "__main__":
+    if "--testar" in sys.argv:
+        ok_t, tot_t, falhas_t = rodar_testes_data()
+        print(f"Leitor de datas: {ok_t}/{tot_t} ok")
+        print("\n".join(falhas_t))
+        sys.exit(0 if ok_t == tot_t else 1)
     sys.exit(main())
