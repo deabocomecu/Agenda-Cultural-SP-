@@ -1,0 +1,223 @@
+Rodou em 13/12/2026 07:13 (Brasília)
+
+## Sesc SP (música)
+URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
+Erro HTTP 403
+Guardados depois do filtro: 0
+
+## Sesc SP (exposições)
+URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=artes-visuais
+Erro HTTP 403
+Guardados depois do filtro: 0
+
+## Sympla (shows)
+URL: https://www.sympla.com.br/eventos/sao-paulo-sp/show-musica
+Erro HTTP 404
+Guardados depois do filtro: 0
+
+## Sympla (shows 2)
+URL: https://www.sympla.com.br/eventos/sao-paulo-sp/shows
+Erro HTTP 404
+Guardados depois do filtro: 0
+
+## MASP
+URL: https://masp.org.br/exposicoes
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 89920 caracteres
+Eventos achados na página: 0
+Amostra do começo:
+<!doctype html>
+<html lang="pt">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport"
+		  content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+	<meta name="csrf-token" content="WyAUDXtLpXrEkydm4WoCrLx6OUUbxUmG4lb83gg4">
+	<meta name="fragment" content="!">
+	<!-- Twitter Card data -->
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:site" content="https://masp.org.br">
+	<meta name="twitter:title" content="MASP">
+	<meta name="twitter:description" content="Museu de Arte de São Paulo">
+	<meta name="twitter:creator" content="MASP">
+	<meta name="twitter:image" content="https://nyc3.digitaloceanspaces.com/masp/images/img_01_masp_preto_branco.jpg">
+	<!-- Open Graph data -->
+	<meta property="og:title" content="MASP" />
+	<meta property="og:type" content="article" />
+	<meta property="og:url" content="https://masp.org.br" />
+	<m
+Guardados depois do filtro: 0
+
+## Pinacoteca
+URL: https://pinacoteca.org.br/programacao/
+Erro HTTP 404
+Guardados depois do filtro: 0
+
+## MIS
+URL: https://mis-sp.org.br/
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 192929 caracteres
+Eventos achados na página: 0
+Amostra do começo:
+<!doctype html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+	<script>
+	window._mio = window._mio ? window._mio : {};
+	window._mio.base_url = 'https://mis-sp.org.br/';
+	window._mio.placeholder_image_url = 'https://mis-sp.org.br/wp-content/themes/museuio/assets/img/mio-placeholder-small.jpg';
+	document.documentElement.style.setProperty('--vh', `${window.innerHeight * 0.01}px`);
+	window.addEventListener('resize', () => {
+		document.documentElement.style.setProperty('--vh', `${window.innerHeight * 0.01}px`);
+	});
+	</script>
+
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+Guardados depois do filtro: 0
+
+## MAM
+URL: https://mam.org.br/exposicoes/
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 90503 caracteres
+Eventos achados na página: 0
+Amostra do começo:
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>exposições - MAM</title>
+	<meta name="description" content="Exposições de arte em São Paulo. Museu de Arte Moderna de São Paulo, localizado embaixo da marquise do Parque Ibirapuera. Agenda cultural." />
+	<link rel="canonical" href="https://mam.org.br/exposicoes/" />
+	<meta property="og:locale" content="pt_BR" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="exposições - MAM" />
+	<meta property="og:description" content="Exposições de arte em São Paulo. Museu de Arte Mode
+Guardados depois do filtro: 0
+
+## Museu Afro Brasil
+URL: https://museuafrobrasil.org.br/programacao
+Erro HTTP 404
+Guardados depois do filtro: 0
+
+## Itaú Cultural
+URL: https://www.itaucultural.org.br/agenda
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 226217 caracteres
+Eventos achados na página: 0
+Amostra do começo:
+<!DOCTYPE html><html lang="pt"><head><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="index, follow"/><meta charSet="utf-8" http-equiv="Content-Type" content="text/html;charset=UTF-8"/><meta name="language" content="pt-br"/><meta http-equiv="content-language" content="pt-br"/><meta name="theme-color" content="#ffffff"/><link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png"/><link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png"/><link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png"/><link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png"/><link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png"/><link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png"/><link rel="apple-touch-icon" sizes="
+Guardados depois do filtro: 0
+
+## Museu da Língua Portuguesa
+URL: https://www.museudalinguaportuguesa.org.br/programacao/
+Erro HTTP 429
+Guardados depois do filtro: 0
+
+## Museu do Futebol
+URL: https://museudofutebol.org.br/
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 212960 caracteres
+Eventos achados na página: 3
+Amostra do começo:
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js" itemscope itemtype="https://schema.org/WebPage">
+
+<head>
+
+<meta charset="UTF-8" />
+<title>Museu do Futebol</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel="alternate" href="https://museudofutebol.org.br/" hreflang="pt" />
+<link rel="alternate" href="https://museudofutebol.org.br/en/pagina-inicial-en/" hreflang="en" />
+<link rel="alternate" href="https://museudofutebol.org.br/es/pagina-inicial-es-2/" hreflang="es" />
+<meta name="description" content="Just another WordPress site"/>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7P3DEZPMX4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7P3DEZPMX4');
+</script><meta name="format-detection" content="telep
+Guardados depois do filtro: 2
+
+## Catavento
+URL: https://cataventocultural.org.br/
+Status: 200
+Tipo: text/html
+Tamanho: 2446 caracteres
+Eventos achados na página: 0
+Amostra do começo:
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catavento OS - Manutenção</title>
+    <style>
+        body {
+            background: #f5f6fa;
+            color: #222;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: #fff;
+            padding: 2rem 3rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        h1 {
+            color: #2d8cff;
+            margin-bottom: 0.5em;
+        }
+        p {
+            font-size: 1.2em;
+       
+Guardados depois do filtro: 0
+
+## Museu do Ipiranga
+URL: https://museudoipiranga.org.br/
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 162646 caracteres
+Eventos achados na página: 0
+Amostra do começo:
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="profile" href="https://gmpg.org/xfn/11" />
+	<link rel="pingback" href="https://museudoipiranga.org.br/xmlrpc.php" />
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Início &#8211; Museu do Ipiranga - Conheça o Museu</title>
+	<meta name="description" content="Descubra o Museu do Ipiranga, a sede do Museu Paulista em São Paulo. Um marco da história brasileira, o edifício, construído entre 1885 e 1890, celebra a Proclamação da Independência e abriga exposições e atividades culturais, integrando a USP." />
+	<link rel="canonical" href="https://museudoipiranga.
+Guardados depois do filtro: 0
