@@ -291,6 +291,7 @@ _ANO = r"(?:\s*(?:de\s+)?(20\d{2}|2[5-9]|3[0-2])(?![\dh:]|\s*(?:de\s+)?(?:" + _M
 RE_DATA_ANY = re.compile(
     r"(?<!\d)(?P<d1>\d{1,2})\s*(?:a|e|-|–)\s*(?P<d2>\d{1,2})\s*(?:de\s+)?(?P<m0>" + _MON + r")[a-zç]*\.?" + _ANO.replace("(20", "(?P<y0>20", 1)
     + r"|(?<!\d)(?P<n>\d{1,2})/(?P<nm>\d{1,2})(?:/(?P<ny>20\d{2}|2[5-9]|3[0-2]))?(?![\d/])"
+    + r"|(?<!\d)(?P<p>\d{1,2})\.(?P<pm>\d{1,2})(?=\s*(?:dom|seg|ter|qua|qui|sex|s[aá]b)\b)"
     + r"|(?<!\d)(?P<t>\d{1,2})\s*(?:de\s+)?(?P<tm>" + _MON + r")[a-zç]*\.?" + _ANO.replace("(20", "(?P<ty>20", 1),
     re.I)
 
@@ -320,6 +321,12 @@ def datas_do_texto(txt):
             d2 = _ano(ano, mes, int(m.group("d2")))
             if d1 and d2:
                 achadas += [(d1, bool(ano)), (d2, bool(ano))]
+        elif m.group("p"):
+            mes = int(m.group("pm"))
+            if 1 <= mes <= 12:
+                d = _ano(None, mes, int(m.group("p")))
+                if d:
+                    achadas.append((d, False))
         elif m.group("n"):
             mes = int(m.group("nm"))
             if 1 <= mes <= 12:
@@ -366,6 +373,7 @@ def titulo_da_pagina(texto):
         candidatos.append(limpar_html(m2.group(1)))
     for t in candidatos:
         t = re.split(r"\s[|–—]\s|\s-\s", t)[0].strip()
+        t = re.sub(r"^Exposi[çc][õoãa]e?s?:\s*", "", t)
         if len(t) > 5 and norm(t) not in ("masp", "mam", "mis", "exposicoes", "programacao", "agenda"):
             return t
     return ""
@@ -376,6 +384,18 @@ def texto_apos_h1(texto):
     i = re.search(r"<h1", corpo, re.I)
     corpo = corpo[i.start():] if i else corpo
     return limpar_html(corpo)[:900]
+
+
+RE_PISTA_DATA = re.compile(r"\d{1,2}[./]\d{1,2}[./]\d{2,4}|\d{1,2}\s*(?:de\s+)?[a-zç]{3,9}\.?\s*(?:de\s+)?20\d{2}|20(?:26|27)", re.I)
+
+
+def trechos_data(corpo, n=3):
+    out = []
+    for m in RE_PISTA_DATA.finditer(corpo):
+        out.append("..." + corpo[max(0, m.start() - 80): m.end() + 60] + "...")
+        if len(out) >= n:
+            break
+    return " || ".join(out) or "(nenhuma data no texto)"
 
 
 def texto_corpo(texto):
@@ -424,9 +444,11 @@ def coletar_links(url, padrao, listagem, maximo, tipo="show"):
                 if alt and alt[1]:
                     d = alt
             if not d or (tipo == "exposicao" and not d[1]):
-                sem_data.append((link, titulo + " :: " + texto_apos_h1(pag)[:220]))
+                sem_data.append((link, titulo + " :: " + trechos_data(limpar_html(re.sub(r"<(script|style)[^>]*>.*?</\\1>", " ", pag, flags=re.S | re.I)))))
                 continue
             ini, fim = d
+            if tipo == "exposicao" and fim and (fim - ini).days < 6:
+                continue
             ref = fim or ini
             if ref < HOJE or ini > LIMITE:
                 continue
