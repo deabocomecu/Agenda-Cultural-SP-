@@ -33,6 +33,21 @@ window.AUTO = {
    "fim": "2027-01-31"
   },
   {
+   "id": "auto-f78de4bcc8",
+   "titulo": "Uma Obra: Pintura sem fim",
+   "artistas": [],
+   "data": "2026-07-04",
+   "local": "Pinacoteca",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Pinacoteca.",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/uma-obra-pintura-sem-fim/",
+   "fonte": "Pinacoteca",
+   "auto": true,
+   "fim": "2028-01-31"
+  },
+  {
    "id": "auto-bf8b32724c",
    "titulo": "Liberdade: bairro plural",
    "artistas": [],
@@ -44,6 +59,36 @@ window.AUTO = {
    "destaque": "Achado automaticamente em Museu do Ipiranga.",
    "link": "https://museudoipiranga.org.br/exposicoes/",
    "fonte": "Museu do Ipiranga",
+   "auto": true,
+   "fim": "2027-01-31"
+  },
+  {
+   "id": "auto-b77dc52a00",
+   "titulo": "Historias latino americanas",
+   "artistas": [],
+   "data": "2026-09-04",
+   "local": "MASP",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em MASP.",
+   "link": "https://masp.org.br/exposicoes/historias-latino-americanas",
+   "fonte": "MASP",
+   "auto": true,
+   "fim": "2027-01-31"
+  },
+  {
+   "id": "auto-37139cb9f3",
+   "titulo": "Vídeos do acervo",
+   "artistas": [],
+   "data": "2026-09-05",
+   "local": "Pinacoteca",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Pinacoteca.",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/",
+   "fonte": "Pinacoteca",
    "auto": true,
    "fim": "2027-01-31"
   },
@@ -63,8 +108,8 @@ window.AUTO = {
    "fim": "2027-01-31"
   },
   {
-   "id": "auto-37139cb9f3",
-   "titulo": "Vídeos do acervo",
+   "id": "auto-73073d6e77",
+   "titulo": "Luana Vitra: Bandeira Branca",
    "artistas": [],
    "data": "2026-09-05",
    "local": "Pinacoteca",
@@ -72,10 +117,10 @@ window.AUTO = {
    "cat": "exposicao",
    "preco": "",
    "destaque": "Achado automaticamente em Pinacoteca.",
-   "link": "https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/luana-vitra-bandeira-branca/",
    "fonte": "Pinacoteca",
    "auto": true,
-   "fim": "2027-01-31"
+   "fim": "2027-03-07"
   },
   {
    "id": "auto-631af1feaa",
@@ -108,6 +153,21 @@ window.AUTO = {
    "fim": "2027-02-28"
   },
   {
+   "id": "auto-5eb9998be1",
+   "titulo": "Nós, Jovens",
+   "artistas": [],
+   "data": "2026-10-07",
+   "local": "Pinacoteca",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Pinacoteca.",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/nos-jovens/",
+   "fonte": "Pinacoteca",
+   "auto": true,
+   "fim": "2027-06-01"
+  },
+  {
    "id": "auto-520becffa4",
    "titulo": "Marília Mendonça",
    "artistas": [],
@@ -138,6 +198,21 @@ window.AUTO = {
    "fim": "2026-12-13"
   },
   {
+   "id": "auto-824cdfb7c2",
+   "titulo": "Hyundai Translocal Series: Via Satélite",
+   "artistas": [],
+   "data": "2026-10-17",
+   "local": "Pinacoteca",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Pinacoteca.",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/",
+   "fonte": "Pinacoteca",
+   "auto": true,
+   "fim": "2027-04-18"
+  },
+  {
    "id": "auto-a16dbfbf94",
    "titulo": "Caleidoscópio Xapiri Yanomami",
    "artistas": [],
@@ -151,6 +226,51 @@ window.AUTO = {
    "fonte": "MIS (exposições)",
    "auto": true,
    "fim": "2027-01-04"
+  },
+  {
+   "id": "auto-6a1304cb7b",
+   "titulo": "Rosa elena curruchich cronicas de comalapa",
+   "artistas": [],
+   "data": "2026-10-30",
+   "local": "MASP",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em MASP.",
+   "link": "https://masp.org.br/exposicoes/rosa-elena-curruchich-cronicas-de-comalapa",
+   "fonte": "MASP",
+   "auto": true,
+   "fim": "2027-04-04"
+  },
+  {
+   "id": "auto-d4b195b78d",
+   "titulo": "Pablo delano museu da antiga colonia",
+   "artistas": [],
+   "data": "2026-10-30",
+   "local": "MASP",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em MASP.",
+   "link": "https://masp.org.br/exposicoes/pablo-delano-museu-da-antiga-colonia",
+   "fonte": "MASP",
+   "auto": true,
+   "fim": "2027-01-31"
+  },
+  {
+   "id": "auto-0bc8f74066",
+   "titulo": "Sala de video edgar calel",
+   "artistas": [],
+   "data": "2026-10-30",
+   "local": "MASP",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em MASP.",
+   "link": "https://masp.org.br/exposicoes/sala-de-video-edgar-calel",
+   "fonte": "MASP",
+   "auto": true,
+   "fim": "2027-01-31"
   },
   {
    "id": "auto-eafb1e05e0",
@@ -213,6 +333,51 @@ window.AUTO = {
    "fim": "2027-02-21"
   },
   {
+   "id": "auto-aa50802e83",
+   "titulo": "Jesus soto",
+   "artistas": [],
+   "data": "2026-11-27",
+   "local": "MASP",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em MASP.",
+   "link": "https://masp.org.br/exposicoes/jesus-soto",
+   "fonte": "MASP",
+   "auto": true,
+   "fim": "2027-04-04"
+  },
+  {
+   "id": "auto-a75db88b57",
+   "titulo": "Manuel herreros mateo manaure mi nombre es venezuela",
+   "artistas": [],
+   "data": "2026-11-27",
+   "local": "MASP",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em MASP.",
+   "link": "https://masp.org.br/exposicoes/manuel-herreros-mateo-manaure-mi-nombre-es-venezuela",
+   "fonte": "MASP",
+   "auto": true,
+   "fim": "2027-04-04"
+  },
+  {
+   "id": "auto-ad826a1a31",
+   "titulo": "Hyundai Translocal Series: Via Satélite",
+   "artistas": [],
+   "data": "2026-11-28",
+   "local": "Pinacoteca",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Pinacoteca.",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/",
+   "fonte": "Pinacoteca",
+   "auto": true,
+   "fim": "2027-04-18"
+  },
+  {
    "id": "auto-6fa3b7aac3",
    "titulo": "Tudo que paira",
    "artistas": [],
@@ -256,51 +421,6 @@ window.AUTO = {
    "fonte": "Museu Afro Brasil",
    "auto": true,
    "fim": "2027-05-13"
-  },
-  {
-   "id": "auto-fea867e699",
-   "titulo": "Brincar de Futebol: fotografias",
-   "artistas": [],
-   "data": "2026-12-13",
-   "local": "Museu do Futebol (exposições)",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Museu do Futebol (exposições).",
-   "link": "https://museudofutebol.org.br/exposicoes/brincar-de-futebol-fotografias/",
-   "fonte": "Museu do Futebol (exposições)",
-   "auto": true,
-   "fim": "2027-10-05"
-  },
-  {
-   "id": "auto-9c156b6613",
-   "titulo": "Rainhas de Copas",
-   "artistas": [],
-   "data": "2026-12-13",
-   "local": "Museu do Futebol (exposições)",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Museu do Futebol (exposições).",
-   "link": "https://museudofutebol.org.br/exposicoes/rainhas-de-copas/",
-   "fonte": "Museu do Futebol (exposições)",
-   "auto": true,
-   "fim": "2027-04-28"
-  },
-  {
-   "id": "auto-3457261fdf",
-   "titulo": "Tempo de Reação",
-   "artistas": [],
-   "data": "2026-12-13",
-   "local": "Museu do Futebol (exposições)",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Museu do Futebol (exposições).",
-   "link": "https://museudofutebol.org.br/exposicoes/tempo-de-reacao-100-anos-goleiro-barbosa/",
-   "fonte": "Museu do Futebol (exposições)",
-   "auto": true,
-   "fim": "2027-06-19"
   }
  ]
 };
