@@ -43,15 +43,10 @@ FONTES = [
     ("Itaú Cultural", "https://www.itaucultural.org.br/agenda", "exposicao", "todos", "links", r"/secoes/agenda/"),
     ("Museu da Língua Portuguesa", "https://www.museudalinguaportuguesa.org.br/programacao/", "exposicao", "todos", "links", r"museudalinguaportuguesa\.org\.br/(?:programacao|exposicoes?)/[^/?#]+/?$"),
     ("Museu do Futebol (programação)", "https://museudofutebol.org.br/programacao/", "show", "gosto", "links", r"museudofutebol\.org\.br/evento/"),
-    ("Allianz Parque", "https://www.allianzparque.com.br/agenda/", "show", "gosto", "links", PADRAO_SHOW),
-    ("Vibra São Paulo", "https://www.vibrasaopaulo.com.br/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Allianz Parque", "https://allianzparque.com.br/agenda/", "show", "gosto", "links", PADRAO_SHOW),
     ("Casa Natura Musical", "https://www.casanaturamusical.com.br/", "show", "gosto", "links", PADRAO_SHOW),
-    ("Cine Joia", "https://www.cinejoia.com.br/", "show", "gosto", "links", PADRAO_SHOW),
-    ("Audio", "https://www.audiosp.com.br/", "show", "gosto", "links", PADRAO_SHOW),
-    ("Eventim", "https://www.eventim.com.br/", "show", "gosto", "links", PADRAO_SHOW),
-    ("Ticketmaster Brasil", "https://www.ticketmaster.com.br/", "show", "gosto", "links", PADRAO_SHOW),
-    ("Tickets for Fun", "https://www.ticketsforfun.com.br/", "show", "gosto", "links", PADRAO_SHOW),
-    ("Livepass", "https://www.livepass.com.br/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Audio", "https://www.audiosp.com.br/", "show", "gosto", "bloco_shows", ""),
+    ("Tickets for Fun", "https://www.ticketsforfun.com.br/", "show", "gosto", "json", ""),
     ("Museu do Ipiranga", "https://museudoipiranga.org.br/exposicoes/", "exposicao", "todos", "bloco", ""),
 ]
 
@@ -499,6 +494,8 @@ TESTES_DATA = [
     ("Sex 29/01 · 21h", "2027-01-29", None),
     ("sábado, 30 de janeiro de 2027", "2027-01-30", None),
     ("1º de maio de 2027", "2027-05-01", None),
+    ("A partir de 20/11/2026 Abertura", "2026-11-20", None),
+    ("19 Dezembro 2026 Sábado Chico Chico", "2026-12-19", None),
     ("sem nada de data aqui, só a versão 1.5 e 10 marcas", None, None),
 ]
 
@@ -569,14 +566,24 @@ def achar_datas_pagina(texto_card, pag, tipo, link):
     """Procura as datas de uma página de evento/exposição, do jeito mais confiável ao menos.
     Devolve ((inicio, fim|None), como_achou) ou (None, '')."""
     global EXIGE_EVENTO
-    def bom(d):
-        return bool(d) and (tipo != "exposicao" or bool(d[1]))
+    parcial = [None]
+
+    def bom(d, como=""):
+        if not d:
+            return False
+        if tipo == "exposicao" and not d[1]:
+            return False
+        if d[1] and d[0] == HOJE and d[1] > HOJE:  # só achou "até dd/mm": tenta algo melhor antes
+            if parcial[0] is None:
+                parcial[0] = (d, como + "(só fim)")
+            return False
+        return True
     h1 = texto_apos_h1(pag)
     d = datas_do_texto(texto_card)
-    if bom(d):
+    if bom(d, "card"):
         return d, "card"
     d = datas_do_texto(h1)
-    if bom(d):
+    if bom(d, "h1"):
         return d, "h1"
     i = re.search(r"<h1", pag, re.I)
     trecho = pag[i.start(): i.start() + 8000] if i else pag[:8000]
@@ -586,7 +593,7 @@ def achar_datas_pagina(texto_card, pag, tipo, link):
         b = parse_data(tempos[1]) if len(tempos) > 1 else None
         if a:
             d = (a[0], b[0] if b and b[0] >= a[0] else None)
-            if bom(d):
+            if bom(d, "time"):
                 return d, "time"
     EXIGE_EVENTO = True
     try:
@@ -595,36 +602,50 @@ def achar_datas_pagina(texto_card, pag, tipo, link):
         EXIGE_EVENTO = False
     for e in evs:
         d = (e["data"], e["fim"])
-        if bom(d):
+        if bom(d, "json-ld"):
             return d, "json-ld"
     corpo = texto_corpo(pag)
     for km in re.finditer(r"em cartaz|data\b|per[ií]odo|quando", corpo, re.I):
         d = datas_do_texto(corpo[km.end(): km.end() + 180])
-        if bom(d):
+        if bom(d, "palavra-chave"):
             return d, "palavra-chave"
     d = datas_do_texto(corpo[:6000])
-    if bom(d):
+    if bom(d, "corpo"):
         return d, "corpo"
+    if parcial[0]:
+        return parcial[0]
+    if tipo == "exposicao":  # "A partir de 20/11/2026": exposição em curso, sem data de fim
+        for km in re.finditer(r"a partir d[eo](?:\s+dia)?|abertura:?\s*(?:dia)?", corpo, re.I):
+            d = datas_do_texto(corpo[km.end(): km.end() + 40])
+            if d and d[0] >= HOJE - datetime.timedelta(days=120):
+                return (d[0], None), "a-partir-de"
     return None, ""
 
 
 def titulo_por_slug(pag, link):
-    """Quando a página não tem título útil, acha no texto o nome que bate com o endereço."""
-    slug = [w for w in link.rstrip("/").rsplit("/", 1)[-1].split("-") if w]
+    """Quando a página não tem título útil, acha no texto o nome que bate com o endereço
+    (mantém acentos; ignora 'o', 'de', 'e'... e hífens)."""
+    lig = {"o", "a", "os", "as", "de", "da", "do", "das", "dos", "e", "em", "no", "na", "um", "uma"}
+    slug = [norm(w) for w in link.rstrip("/").rsplit("/", 1)[-1].split("-") if w]
+    sw = [w for w in slug if w not in lig]
     corpo = texto_corpo(pag)
     toks = corpo.split()
-    nt = [norm(t) for t in toks]
-    sw = [norm(w) for w in slug]
+    subs = []  # (subtoken normalizado, índice do token original)
+    for i, t in enumerate(toks):
+        for p in re.split(r"[-–—/]", t):
+            p = norm(p)
+            if p and p not in lig:
+                subs.append((p, i))
     n = len(sw)
-    for i in range(len(toks) - n + 1):
-        if n and nt[i:i + n] == sw:
-            fim = i + n
-            while fim < len(toks) and fim - i < 14 and not re.search(r"\d", toks[fim]) \
+    for k in range(len(subs) - n + 1):
+        if n and [x[0] for x in subs[k:k + n]] == sw:
+            i0, fim = subs[k][1], subs[k + n - 1][1] + 1
+            while fim < len(toks) and fim - i0 < 14 and not re.search(r"\d", toks[fim]) \
                     and toks[fim].upper() not in ("COMPRAR", "COMPARTILHE", "INGRESSOS"):
                 fim += 1
-            t = " ".join(toks[i:fim]).strip(" :–—-")
+            t = " ".join(toks[i0:fim]).strip(" :–—-")
             return t.title() if t.isupper() else t
-    return " ".join(slug).capitalize()
+    return " ".join(link.rstrip("/").rsplit("/", 1)[-1].split("-")).capitalize()
 
 
 def coletar_links(url, padrao, listagem, maximo, tipo="show"):
@@ -663,9 +684,11 @@ def coletar_links(url, padrao, listagem, maximo, tipo="show"):
                 continue
             d, como = achar_datas_pagina(texto_card, pag, tipo, link)
             if not d:
-                sem_data.append((link, titulo + " :: " + trechos_data(limpar_html(re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", pag, flags=re.S | re.I)))))
+                sem_data.append((link, titulo + " :: " + trechos_data(limpar_html(re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", pag, flags=re.S | re.I))) + " || DEPOIS DO TÍTULO: " + texto_apos_h1(pag)[:200]))
                 continue
             USO_DATAS[como] = USO_DATAS.get(como, 0) + 1
+            if como == "a-partir-de":
+                d = (d[0], None)
             ini, fim = d
             if tipo == "exposicao" and fim and (fim - ini).days < 6:
                 continue
@@ -682,6 +705,30 @@ def coletar_links(url, padrao, listagem, maximo, tipo="show"):
                 continue
         achados.append(ev)
     return achados, len(candidatos), sem_data, erros
+
+
+RE_BLOCO_SHOW = re.compile(
+    r"(?<!\d)(\d{1,2})\s+(janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)"
+    r"(?:\s+(?:de\s+)?(20\d{2}))?\s+(domingo|segunda(?:-feira)?|ter[çc]a(?:-feira)?|quarta(?:-feira)?|quinta(?:-feira)?|sexta(?:-feira)?|s[áa]bado)\b",
+    re.I)
+
+
+def shows_em_bloco(corpo, url):
+    """Agendas escritas assim: '19 Dezembro Sábado Chico Chico 31 Dezembro Quinta Réveillon...'."""
+    achados = []
+    ms = list(RE_BLOCO_SHOW.finditer(corpo))
+    for i, m in enumerate(ms):
+        fim_txt = ms[i + 1].start() if i + 1 < len(ms) else m.end() + 70
+        titulo = corpo[m.end(): min(fim_txt, m.end() + 70)]
+        titulo = re.split(r"\s(?:Programa[çc][ãa]o|Ingressos?|Comprar|Saiba|Eventos?|Mais|Fale|Siga)\b|--|<!", titulo)[0].strip(" -–—|:")
+        if len(titulo) < 3:
+            continue
+        d = datas_do_texto(f"{m.group(1)} {m.group(2)} {m.group(3) or ''}")
+        if not d or d[0] < HOJE or d[0] > LIMITE:
+            continue
+        achados.append({"titulo": titulo, "link": url, "data": d[0], "fim": None,
+                        "hora": "", "desc": "", "local": "", "preco": ""})
+    return achados
 
 
 def ler_gosto():
@@ -726,6 +773,11 @@ def main():
                     linha.append(f"  (sem data) {l} | {t[:300]}")
                 if ncand == 0 and not nome.startswith("Sympla busca"):
                     linha.append(pistas(texto, url))
+            elif modo == "bloco_shows":
+                achados = shows_em_bloco(texto_corpo(texto), url)
+                linha.append(f"Shows achados no texto da agenda: {len(achados)}")
+                if not achados:
+                    linha.append(pistas(texto, url))
             elif modo == "bloco":
                 achados = []
                 corpo = texto_corpo(texto)
@@ -747,6 +799,9 @@ def main():
         except Exception as e:  # noqa: BLE001
             linha.append(f"Erro: {type(e).__name__}: {e}")
 
+        if filtro == "gosto":
+            for ev in achados[:6]:
+                linha.append(f"  [lido] {ev['data']:%d/%m/%Y} {ev.get('hora') or ''} | {ev['titulo'][:60]}")
         guardados = []
         for ev in achados:
             casados = casar(ev["titulo"] + " " + ev["desc"], gosto)
