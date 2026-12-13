@@ -124,7 +124,7 @@ window.AUTO = {
   },
   {
    "id": "auto-6c0f40940b",
-   "titulo": "Nzo memorias afro brasileiras 2",
+   "titulo": "NZO",
    "artistas": [],
    "data": "2026-09-26",
    "local": "Museu Afro Brasil",
