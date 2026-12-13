@@ -40,7 +40,6 @@ FONTES = [
     ("Museu Afro Brasil", "https://museuafrobrasil.org.br/", "exposicao", "todos", "links", r"museuafrobrasil\.org\.br/[^?#]*exposi[^?#]*/[^/?#]+/?$"),
     ("Itaú Cultural", "https://www.itaucultural.org.br/agenda", "exposicao", "todos", "links", r"/secoes/agenda/"),
     ("Museu da Língua Portuguesa", "https://www.museudalinguaportuguesa.org.br/programacao/", "exposicao", "todos", "links", r"museudalinguaportuguesa\.org\.br/(?:programacao|exposicoes?)/[^/?#]+/?$"),
-    ("Museu do Futebol (exposições)", "https://museudofutebol.org.br/exposicoes/", "exposicao", "todos", "links", r"museudofutebol\.org\.br/exposicoes/[^/?#]+/?$"),
     ("Museu do Futebol (programação)", "https://museudofutebol.org.br/programacao/", "show", "gosto", "links", r"museudofutebol\.org\.br/evento/"),
     ("Museu do Ipiranga", "https://museudoipiranga.org.br/exposicoes/", "exposicao", "todos", "bloco", ""),
 ]
@@ -291,6 +290,7 @@ _ANO = r"(?:\s*(?:de\s+)?(20\d{2}|2[5-9]|3[0-2])(?![\dh:]|\s*(?:de\s+)?(?:" + _M
 RE_DATA_ANY = re.compile(
     r"(?<!\d)(?P<d1>\d{1,2})\s*(?:a|e|-|–)\s*(?P<d2>\d{1,2})\s*(?:de\s+)?(?P<m0>" + _MON + r")[a-zç]*\.?" + _ANO.replace("(20", "(?P<y0>20", 1)
     + r"|(?<!\d)(?P<n>\d{1,2})/(?P<nm>\d{1,2})(?:/(?P<ny>20\d{2}|2[5-9]|3[0-2]))?(?![\d/])"
+    + r"|(?<!\d)(?P<dd>\d{1,2})\.(?P<dm>\d{1,2})\.(?P<dy>20\d{2}|2[5-9]|3[0-2])(?!\d)"
     + r"|(?<!\d)(?P<p>\d{1,2})\.(?P<pm>\d{1,2})(?=\s*(?:dom|seg|ter|qua|qui|sex|s[aá]b)\b)"
     + r"|(?<!\d)(?P<t>\d{1,2})\s*(?:de\s+)?(?P<tm>" + _MON + r")[a-zç]*\.?" + _ANO.replace("(20", "(?P<ty>20", 1),
     re.I)
@@ -321,6 +321,12 @@ def datas_do_texto(txt):
             d2 = _ano(ano, mes, int(m.group("d2")))
             if d1 and d2:
                 achadas += [(d1, bool(ano)), (d2, bool(ano))]
+        elif m.group("dd"):
+            mes = int(m.group("dm"))
+            if 1 <= mes <= 12:
+                d = _ano(m.group("dy"), mes, int(m.group("dd")))
+                if d:
+                    achadas.append((d, True))
         elif m.group("p"):
             mes = int(m.group("pm"))
             if 1 <= mes <= 12:
@@ -440,7 +446,14 @@ def coletar_links(url, padrao, listagem, maximo, tipo="show"):
                 continue
             d = datas_do_texto(texto_card) or datas_do_texto(texto_apos_h1(pag))
             if not d or (tipo == "exposicao" and not d[1]):
-                alt = datas_do_texto(texto_corpo(pag)[:5000])
+                corpo = texto_corpo(pag)
+                alt = None
+                for km in re.finditer(r"em cartaz|data\b|per[ií]odo", corpo, re.I):
+                    alt = datas_do_texto(corpo[km.end(): km.end() + 160])
+                    if alt and alt[1]:
+                        break
+                if not (alt and alt[1]):
+                    alt = datas_do_texto(corpo[:6000])
                 if alt and alt[1]:
                     d = alt
             if not d or (tipo == "exposicao" and not d[1]):
