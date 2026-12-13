@@ -4,7 +4,7 @@ window.AUTO = {
  "eventos": [
   {
    "id": "auto-02fe9aa6fc",
-   "titulo": "Exposições: Beatriz Milhazes: gravuras do acervo da Pinacoteca de São Paulo",
+   "titulo": "Beatriz Milhazes: gravuras do acervo da Pinacoteca de São Paulo",
    "artistas": [],
    "data": "2026-05-16",
    "local": "Pinacoteca",
@@ -49,7 +49,7 @@ window.AUTO = {
   },
   {
    "id": "auto-53466210f8",
-   "titulo": "Exposições: Ismael Nery: armadilha moderna",
+   "titulo": "Ismael Nery: armadilha moderna",
    "artistas": [],
    "data": "2026-09-05",
    "local": "Pinacoteca",
@@ -64,7 +64,7 @@ window.AUTO = {
   },
   {
    "id": "auto-37139cb9f3",
-   "titulo": "Exposições: Vídeos do acervo",
+   "titulo": "Vídeos do acervo",
    "artistas": [],
    "data": "2026-09-05",
    "local": "Pinacoteca",
@@ -169,7 +169,7 @@ window.AUTO = {
   },
   {
    "id": "auto-3020448d73",
-   "titulo": "Exposições: Sara Ramo: a fúria dos restos vivos",
+   "titulo": "Sara Ramo: a fúria dos restos vivos",
    "artistas": [],
    "data": "2026-11-07",
    "local": "Pinacoteca",

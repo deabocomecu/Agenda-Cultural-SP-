@@ -1,4 +1,4 @@
-Rodou em 13/12/2026 13:09 (Brasília)
+Rodou em 13/12/2026 13:22 (Brasília)
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -32,10 +32,10 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 89920 caracteres
 Links candidatos: 8 | páginas sem data: 8 | falhas ao abrir: 0 | eventos achados: 0
-  (sem data) https://masp.org.br/exposicoes/jesus-soto | Jesus soto :: MASP EXPOSIÇÃO Ingressos Loja Apoie Agenda Busca PT/EN Meus dados Sair VISITE AGENDA PROGRAMA DE GRATUIDADE PARA GRUPOS Agendamento de escolas particulares COMO CHEGAR HORÁRIOS INGRESSOS MASP LOJA MASP restaurante A Baia
-  (sem data) https://masp.org.br/exposicoes/manuel-herreros-mateo-manaure-mi-nombre-es-venezuela | Manuel herreros mateo manaure mi nombre es venezuela :: MASP EXPOSIÇÃO Ingressos Loja Apoie Agenda Busca PT/EN Meus dados Sair VISITE AGENDA PROGRAMA DE GRATUIDADE PARA GRUPOS Agendamento de escolas particulares COMO CHEGAR HORÁRIOS INGRESSOS MASP LOJA MASP restaurante A Baia
-  (sem data) https://masp.org.br/exposicoes/rosa-elena-curruchich-cronicas-de-comalapa | Rosa elena curruchich cronicas de comalapa :: MASP EXPOSIÇÃO Ingressos Loja Apoie Agenda Busca PT/EN Meus dados Sair VISITE AGENDA PROGRAMA DE GRATUIDADE PARA GRUPOS Agendamento de escolas particulares COMO CHEGAR HORÁRIOS INGRESSOS MASP LOJA MASP restaurante A Baia
-  (sem data) https://masp.org.br/exposicoes/pablo-delano-museu-da-antiga-colonia | Pablo delano museu da antiga colonia :: MASP EXPOSIÇÃO Ingressos Loja Apoie Agenda Busca PT/EN Meus dados Sair VISITE AGENDA PROGRAMA DE GRATUIDADE PARA GRUPOS Agendamento de escolas particulares COMO CHEGAR HORÁRIOS INGRESSOS MASP LOJA MASP restaurante A Baia
+  (sem data) https://masp.org.br/exposicoes/jesus-soto | Jesus soto :: ...e A Baianeira MASP CAFÉ EXPOSIÇÕES EM CARTAZ FUTURAS PASSADAS PROGRAMAÇÃO ANUAL 2026 VÃO LIVRE ESPETÁCULOS E EVENTOS MASP Escola BOLSAS PARA PRO... || ...bmit-search-header'); if (button) button.disabled = false; }); })(); Jesús Soto 27.11.2026 — 4.4.2027 COMPRAR INGRESSOS COMPARTIL
+  (sem data) https://masp.org.br/exposicoes/manuel-herreros-mateo-manaure-mi-nombre-es-venezuela | Manuel herreros mateo manaure mi nombre es venezuela :: ...e A Baianeira MASP CAFÉ EXPOSIÇÕES EM CARTAZ FUTURAS PASSADAS PROGRAMAÇÃO ANUAL 2026 VÃO LIVRE ESPETÁCULOS E EVENTOS MASP Escola BOLSAS PARA PRO... || ...bled = false; }); })(); Manuel Herreros & Mateo Manaure: mi nombre es Venezuela 27.11.2
+  (sem data) https://masp.org.br/exposicoes/rosa-elena-curruchich-cronicas-de-comalapa | Rosa elena curruchich cronicas de comalapa :: ...e A Baianeira MASP CAFÉ EXPOSIÇÕES EM CARTAZ FUTURAS PASSADAS PROGRAMAÇÃO ANUAL 2026 VÃO LIVRE ESPETÁCULOS E EVENTOS MASP Escola BOLSAS PARA PRO... || ... button.disabled = false; }); })(); Rosa Elena Curruchich: crônicas de Comalapa 30.10.2026 — 4.4.
+  (sem data) https://masp.org.br/exposicoes/pablo-delano-museu-da-antiga-colonia | Pablo delano museu da antiga colonia :: ...e A Baianeira MASP CAFÉ EXPOSIÇÕES EM CARTAZ FUTURAS PASSADAS PROGRAMAÇÃO ANUAL 2026 VÃO LIVRE ESPETÁCULOS E EVENTOS MASP Escola BOLSAS PARA PRO... || ...ton) button.disabled = false; }); })(); Pablo Delano: O museu da antiga colônia 30.10.2026 — 31.01.2027
 Guardados depois do filtro: 0
 
 ## Pinacoteca
@@ -44,15 +44,15 @@ Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 209826 caracteres
 Links candidatos: 9 | páginas sem data: 5 | falhas ao abrir: 0 | eventos achados: 4
-  (sem data) https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/ | Exposições: Hyundai Translocal Series: Via Satélite :: Exposições: Hyundai Translocal Series: Via Satélite – Diálogos com Nam June Paik – biarritzzz, Christine Sun Kim, Jane Jin Kaisen e Vivian Caccuri reservar ingresso Sobre a exposição Eventos Relacionados “Hyundai Translo
-  (sem data) https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/ | Exposições: Hyundai Translocal Series: Via Satélite :: Exposições: Hyundai Translocal Series: Via Satélite – Diálogos com Nam June Paik – Charlotte Moorman e Vivian Caccuri comprar ingresso Sobre a exposição Fotos Eventos Relacionados “Hyundai Translocal Series: Via Satélite
-  (sem data) https://pinacoteca.org.br/programacao/exposicoes/nos-jovens/ | Exposições: Nós, Jovens :: Exposições: Nós, Jovens Sobre a exposição “Nós, Jovens” reúne reproduções de vinte obras criadas por adolescentes que cumprem medida socioeducativa em São Paulo e por jovens em uma instituição de custódia em West Yorkshi
-  (sem data) https://pinacoteca.org.br/programacao/exposicoes/luana-vitra-bandeira-branca/ | Exposições: Luana Vitra: Bandeira Branca :: Exposições: Luana Vitra: Bandeira Branca comprar ingresso Sobre a exposição Fotos Materiais O Octógono recebe a instalação inédita Bandeira Branca , de Luana Vitra, desenvolvido especialmente para o espaço central do edi
+  (sem data) https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/ | Hyundai Translocal Series: Via Satélite :: ... Coreia do Sul, 1980) parte da obra de Paik sobre a Lua em Old Moon – New Moon (2026): a Lua foi filmada com câmeras de alta resolução a partir ... || ...de baixa frequência, acessíveis às duas. Já em Três nascentes da palavra samba (2026), vídeo do proj
+  (sem data) https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/ | Hyundai Translocal Series: Via Satélite :: ...ccuri cria uma obra inédita para a exposição da Pinacoteca, Medusa e Clepsidra (2026), uma instalação sonora que transforma em matéria e em som ... || ...ade na Pinacoteca . SERVIÇO Autoclassificação indicativa: 12 anos Em cartaz: de 17 de outubro de 202
+  (sem data) https://pinacoteca.org.br/programacao/exposicoes/nos-jovens/ | Nós, Jovens :: ..., durante oficinas de experimentação plástica realizadas entre abril e julho de 2026. Ao todo, foram doze oficinas realizadas simultaneamente em... || ...ceria entre o projeto e a University of Warwick, no Reino Unido. E até o fim de 2026, o projeto lança uma publicação digital bil
+  (sem data) https://pinacoteca.org.br/programacao/exposicoes/luana-vitra-bandeira-branca/ | Luana Vitra: Bandeira Branca :: ... ampliada e em áudio. SERVIÇO Autoclassificação indicativa: Livre Em cartaz: de 5 de setembro de 2026 até 7 de março de 2027 Local: edifício Pina Luz (1º andar, ... || ...IÇO Autoclassificação indicativa: Livre Em cartaz: de 5 de setembro de 2026 até 7 de março de 
 Guardados depois do filtro: 4
-  - 2026-05-16 | Exposições: Beatriz Milhazes: gravuras do acervo da Pinacoteca de São  | https://pinacoteca.org.br/programacao/exposicoes/beatriz-milhazes/
-  - 2026-09-05 | Exposições: Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
-  - 2026-09-05 | Exposições: Vídeos do acervo | https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/
-  - 2026-11-07 | Exposições: Sara Ramo: a fúria dos restos vivos | https://pinacoteca.org.br/programacao/exposicoes/sara-ramo/
+  - 2026-05-16 | Beatriz Milhazes: gravuras do acervo da Pinacoteca de São Paulo | https://pinacoteca.org.br/programacao/exposicoes/beatriz-milhazes/
+  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
+  - 2026-09-05 | Vídeos do acervo | https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/
+  - 2026-11-07 | Sara Ramo: a fúria dos restos vivos | https://pinacoteca.org.br/programacao/exposicoes/sara-ramo/
 
 ## MIS (exposições)
 URL: https://mis-sp.org.br/exposicoes/
@@ -60,7 +60,7 @@ Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 185442 caracteres
 Links candidatos: 4 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 3
-  (sem data) https://mis-sp.org.br/exposicao/linha-do-tempo-da-fotografia-acervo-mis/ | Linha do tempo da fotografia :: Linha do tempo da fotografia – Acervo MIS - MIS --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp MIS Museu da Imagem e do Som Acessibilidade Menu Principal MIS Museu da Imagem e do Som Fechar men
+  (sem data) https://mis-sp.org.br/exposicao/linha-do-tempo-da-fotografia-acervo-mis/ | Linha do tempo da fotografia :: ...6nTjt8F90BBVT.jpeg","datePublished":"2023-02-10T18:04:57+00:00","dateModified":"2026-07-02T14:20:17+00:00","breadcrumb":{"@id":"https:\/\/mis-sp... || ...dget_script_31131034-js-before {"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUr
 Guardados depois do filtro: 3
   - 2026-10-09 | Marília Mendonça | https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/
   - 2026-10-28 | Caleidoscópio Xapiri Yanomami | https://mis-sp.org.br/exposicao/caleidoscopio-xapiri-yanomam/
@@ -71,11 +71,8 @@ URL: https://mis-sp.org.br/agenda/
 Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 174466 caracteres
-Links candidatos: 8 | páginas sem data: 7 | falhas ao abrir: 0 | eventos achados: 1
-  (sem data) https://mis-sp.org.br/evento/maratona-infantil-era-uma-vez/ | Maratona Infantil :: Maratona Infantil | Era uma vez… --> --> Era uma vez… Maratona Infantil 13.12 DOM 10H Adicione ao calendário Google Agenda iCalendar Outlook 365 Outlook Live Data 13.12 Horário Das 10h às 17h Ingresso Gratuito Para as at
-  (sem data) https://mis-sp.org.br/evento/lancamento-do-documentario-dancando-com-o-tempo-e-do-livro-quando-a-morte-chegar-que-ela-te-encontre-vivo/ | Lançamento do documentário “Dançando com o tempo” e do livro “Quando a morte chegar, que ela te encontre vivo” :: Lançamento do documentário “Dançando com o tempo” e do livro “Quando a morte chegar, que ela te encontre vivo” --> --> Lançamento do documentário “Dançando com o tempo” e do livro “Quand
-  (sem data) https://mis-sp.org.br/evento/vozes-em-cena-fulvio-stefanini/ | Vozes em Cena :: Vozes em Cena | Fulvio Stefanini --> --> Fulvio Stefanini Vozes em Cena 16.12 QUA 19H Adicione ao calendário Google Agenda iCalendar Outlook 365 Outlook Live Data 16.12 Horário 19h Ingresso Gratuito (retirada com uma hor
-  (sem data) https://mis-sp.org.br/evento/clube-do-filme-do-livro-a-filha-perdida/ | Clube do Filme do Livro :: Clube do Filme do Livro | A filha perdida --> --> A filha perdida Clube do Filme do Livro 17.12 QUI 19H Adicione ao calendário Google Agenda iCalendar Outlook 365 Outlook Live Data 17.12 Horário 19h Ingresso Gratuito (re
+Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 7
+  (sem data) https://mis-sp.org.br/evento/feira-das-ideias-9/ | Feira das Ideias :: ...\/#primaryimage"},"thumbnailUrl":"https:\/\/mis-sp.org.br\/wp-content\/uploads\/2026\/12\/feira8-Gabrielle-Mattos-MIS-scaled.jpg","datePublished... || ...nt\/uploads\/2026\/12\/feira8-Gabrielle-Mattos-MIS-scaled.jpg","datePublished":"2026-12-11T18:58:20+00:00","dateModified":"
 Guardados depois do filtro: 0
 
 ## MAM
@@ -91,9 +88,9 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 554827 caracteres
+Tamanho: 553627 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 6
-  (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av
+  (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: ...\/img_apoie_01.jpg","datePublished":"2023-11-17T04:20:20+00:00","dateModified":"2026-09-04T23:46:04+00:00","breadcrumb":{"@id":"https:\/\/museua... || ...a\/logo\/image\/","url":"https:\/\/museuafrobrasil.org.br\/wp-content\/uploads\/2026\/06\/cropped-mab-preto.png",
 Guardados depois do filtro: 6
   - 2026-06-26 | Afríquia: o artista como colecionador | https://museuafrobrasil.org.br/exposicao/afriquia-o-artista-como-colecionador/
   - 2026-09-26 | Nzo memorias afro brasileiras 2 | https://museuafrobrasil.org.br/exposicao/nzo-memorias-afro-brasileiras-2/
@@ -106,7 +103,7 @@ Guardados depois do filtro: 6
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 226217 caracteres
+Tamanho: 226921 caracteres
 Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
 Guardados depois do filtro: 2
   - 2026-11-16 | “Ocupação Itaú Cultural” homenageia o cineasta Hector Babenco | https://www.itaucultural.org.br/secoes/agenda/ocupacao-itau-cultural-homenageia-o-cineasta-hector-babenco
@@ -123,10 +120,10 @@ Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 284801 caracteres
 Links candidatos: 40 | páginas sem data: 16 | falhas ao abrir: 0 | eventos achados: 3
-  (sem data) https://museudofutebol.org.br/exposicoes/reinvencoes-do-jogo/ | Reinvenções do Jogo :: Reinvenções do Jogo – Museu do Futebol SP + Digital /governosp SP + Digital /governosp ATENÇÃO! Devido aos shows de Djavan, nos dias 12 e 13/12, o Museu fechará às 17h (bilheteria até 16h). Explore Exposições Programação
-  (sem data) https://museudofutebol.org.br/exposicoes/trilhos-da-bola/ | Trilhos da Bola :: Trilhos da Bola – Museu do Futebol SP + Digital /governosp SP + Digital /governosp ATENÇÃO! Devido aos shows de Djavan, nos dias 12 e 13/12, o Museu fechará às 17h (bilheteria até 16h). Explore Exposições Programação Cur
-  (sem data) https://museudofutebol.org.br/exposicoes/amarelinha/ | Amarelinha :: Amarelinha – Museu do Futebol SP + Digital /governosp SP + Digital /governosp ATENÇÃO! Devido aos shows de Djavan, nos dias 12 e 13/12, o Museu fechará às 17h (bilheteria até 16h). Explore Exposições Programação Cursos a
-  (sem data) https://museudofutebol.org.br/exposicoes/principal/ | Exposição principal :: Exposição principal – Museu do Futebol SP + Digital /governosp SP + Digital /governosp ATENÇÃO! Devido aos shows de Djavan, nos dias 12 e 13/12, o Museu fechará às 17h (bilheteria até 16h). Explore Exposições Programação
+  (sem data) https://museudofutebol.org.br/exposicoes/reinvencoes-do-jogo/ | Reinvenções do Jogo :: ...body{--mfn-featured-image: url(https://museudofutebol.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-10.38.08-1.jpeg);} /*# sour... || ...ge: url(https://museudofutebol.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-10.38.08-1.jpeg);} /*# sou
+  (sem data) https://museudofutebol.org.br/exposicoes/trilhos-da-bola/ | Trilhos da Bola :: ...mória do esporte no interior paulista. EM CARTAZ: São José do Rio Preto Data De 13.08.2026 a 05.03.2027 Funcionamento Segunda a sexta, das 8h30 às 16h... || ...rte no interior paulista. EM CARTAZ: São José do Rio Preto Data De 13.08.2026 a 05.03.2027 Funcionamento Segunda a sex
+  (sem data) https://museudofutebol.org.br/exposicoes/amarelinha/ | Amarelinha :: ...body{--mfn-featured-image: url(https://museudofutebol.org.br/wp-content/uploads/2026/05/DESTACAO-1-e1780335240857.png);} /*# sourceURL=mfn-dynam... || ...62052786{background-image: url(https://museudofutebol.org.br/wp-content/uploads/2026/05/DESTACAO.png?id=21014) !important;backgro
+  (sem data) https://museudofutebol.org.br/exposicoes/principal/ | Exposição principal :: ...bilidade, itens raros e curiosos, vídeos, fotos e atrações inéditas. Data Desde 12.07.2024 Funcionamento Terça a domingo 9h às 18h (entrada permitida ... || ...dy-authorization-ajax-js-extra {"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":
 Guardados depois do filtro: 3
   - 2026-12-13 | Brincar de Futebol: fotografias | https://museudofutebol.org.br/exposicoes/brincar-de-futebol-fotografias/
   - 2026-12-13 | Rainhas de Copas | https://museudofutebol.org.br/exposicoes/rainhas-de-copas/
