@@ -33,21 +33,6 @@ window.AUTO = {
    "fim": "2027-01-31"
   },
   {
-   "id": "auto-f78de4bcc8",
-   "titulo": "Uma Obra: Pintura sem fim",
-   "artistas": [],
-   "data": "2026-07-04",
-   "local": "Pinacoteca",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Pinacoteca.",
-   "link": "https://pinacoteca.org.br/programacao/exposicoes/uma-obra-pintura-sem-fim/",
-   "fonte": "Pinacoteca",
-   "auto": true,
-   "fim": "2028-01-31"
-  },
-  {
    "id": "auto-bf8b32724c",
    "titulo": "Liberdade: bairro plural",
    "artistas": [],
@@ -74,21 +59,6 @@ window.AUTO = {
    "destaque": "Achado automaticamente em MASP.",
    "link": "https://masp.org.br/exposicoes/historias-latino-americanas",
    "fonte": "MASP",
-   "auto": true,
-   "fim": "2027-01-31"
-  },
-  {
-   "id": "auto-37139cb9f3",
-   "titulo": "Vídeos do acervo",
-   "artistas": [],
-   "data": "2026-09-05",
-   "local": "Pinacoteca",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Pinacoteca.",
-   "link": "https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/",
-   "fonte": "Pinacoteca",
    "auto": true,
    "fim": "2027-01-31"
   },
@@ -123,6 +93,21 @@ window.AUTO = {
    "fim": "2027-03-07"
   },
   {
+   "id": "auto-37139cb9f3",
+   "titulo": "Vídeos do acervo",
+   "artistas": [],
+   "data": "2026-09-05",
+   "local": "Pinacoteca",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Pinacoteca.",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/",
+   "fonte": "Pinacoteca",
+   "auto": true,
+   "fim": "2027-01-31"
+  },
+  {
    "id": "auto-631af1feaa",
    "titulo": "39º Panorama da Arte Brasileira: Depois que tudo foi dito",
    "artistas": [],
@@ -151,36 +136,6 @@ window.AUTO = {
    "fonte": "Museu Afro Brasil",
    "auto": true,
    "fim": "2027-02-28"
-  },
-  {
-   "id": "auto-5eb9998be1",
-   "titulo": "Nós, Jovens",
-   "artistas": [],
-   "data": "2026-10-07",
-   "local": "Pinacoteca",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Pinacoteca.",
-   "link": "https://pinacoteca.org.br/programacao/exposicoes/nos-jovens/",
-   "fonte": "Pinacoteca",
-   "auto": true,
-   "fim": "2027-06-01"
-  },
-  {
-   "id": "auto-520becffa4",
-   "titulo": "Marília Mendonça",
-   "artistas": [],
-   "data": "2026-10-09",
-   "local": "MIS (exposições)",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em MIS (exposições).",
-   "link": "https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/",
-   "fonte": "MIS (exposições)",
-   "auto": true,
-   "fim": "2027-01-25"
   },
   {
    "id": "auto-fb5684fb42",
@@ -229,7 +184,7 @@ window.AUTO = {
   },
   {
    "id": "auto-6a1304cb7b",
-   "titulo": "Rosa elena curruchich cronicas de comalapa",
+   "titulo": "Rosa Elena Curruchich: crônicas de Comalapa",
    "artistas": [],
    "data": "2026-10-30",
    "local": "MASP",
@@ -259,7 +214,7 @@ window.AUTO = {
   },
   {
    "id": "auto-0bc8f74066",
-   "titulo": "Sala de video edgar calel",
+   "titulo": "Sala de vídeo: Edgar Calel",
    "artistas": [],
    "data": "2026-10-30",
    "local": "MASP",
@@ -334,7 +289,7 @@ window.AUTO = {
   },
   {
    "id": "auto-aa50802e83",
-   "titulo": "Jesus soto",
+   "titulo": "Jesús Soto",
    "artistas": [],
    "data": "2026-11-27",
    "local": "MASP",
@@ -421,6 +376,21 @@ window.AUTO = {
    "fonte": "Museu Afro Brasil",
    "auto": true,
    "fim": "2027-05-13"
+  },
+  {
+   "id": "auto-1ae89d2a64",
+   "titulo": "Marília Mendonça",
+   "artistas": [],
+   "data": "2026-12-13",
+   "local": "MIS (exposições)",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em MIS (exposições).",
+   "link": "https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/",
+   "fonte": "MIS (exposições)",
+   "auto": true,
+   "fim": "2027-01-25"
   }
  ]
 };
