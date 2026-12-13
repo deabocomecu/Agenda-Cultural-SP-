@@ -95,6 +95,18 @@
     <div id="listaCinema"></div>
   </section>
 
+  <section id="comer" class="hidden">
+    <input type="search" id="buscaComer" placeholder="Buscar restaurante, bairro ou tipo...">
+    <div class="row" id="filtrosComer"></div>
+    <div id="listaComer"></div>
+    <details id="novoRest">
+      <summary>Adicionar restaurante</summary>
+      <div class="add"><input type="text" id="restNome" placeholder="Nome do restaurante"><input type="text" id="restBairro" placeholder="Bairro (opcional)"><button class="chip on" id="btnRest">Adicionar</button></div>
+      <p class="hint">Os que você adicionar ficam salvos só neste navegador. Para entrar de vez na lista, me mande o nome.</p>
+    </details>
+    <p class="note">Sem horários nem notas de propósito, porque mudam toda hora. Use "Ver no Maps" para conferir o endereço e se está aberto. Os marcados como "Dica" são sugestões para você conferir.</p>
+  </section>
+
   <section id="sobre" class="hidden">
     <div class="flat">
       <h3>Sobre</h3>
@@ -107,6 +119,7 @@
 
 <script src="dados.js"></script>
 <script src="auto.js"></script>
+<script src="restaurantes.js"></script>
 <script>
 const D = window.DADOS || { shows:[], gosto:[], radar:[], museus:[], cinemas:[] };
 const AUTO = window.AUTO || { atualizado:"", eventos:[] };
@@ -184,7 +197,7 @@ function baixarIcs(s) {
 }
 
 // ---------- abas ----------
-const ABAS = [["shows","Shows"], ["museus","Museus"], ["cinema","Cinema"], ["sobre","Sobre"]];
+const ABAS = [["shows","Shows"], ["museus","Museus"], ["cinema","Cinema"], ["comer","Comer"], ["sobre","Sobre"]];
 ABAS.forEach(([id, nome], i) => {
   const b = document.createElement("button");
   b.className = "chip" + (i === 0 ? " on" : ""); b.textContent = nome;
@@ -315,11 +328,61 @@ $("buscaMuseu").addEventListener("input", renderMuseus);
 $("listaCinema").innerHTML = D.cinemas.map(c =>
   `<div class="flat"><h3>${esc(c.n)}</h3><p class="meta">${esc(c.d)}</p><div class="actions"><a class="main" href="${esc(c.u)}" target="_blank" rel="noopener">Abrir site</a></div></div>`).join("");
 
+// ---------- comer ----------
+const COMER = window.COMER || { itens: [] };
+let extrasRest = load("acsp-comer-extras", []);
+let filtroComer = "todos";
+const ROT_TAG = { africano: "Africano", vegano: "Vegano", japones: "Japonês", brasileiro: "Brasileiro" };
+function todosRest() {
+  return COMER.itens.concat(extrasRest.map((r, i) => ({ id: "extra-" + i, nome: r.nome, bairro: r.bairro || "", cozinha: "", tags: [], origem: "sua", extra: true })));
+}
+function renderComer() {
+  const q = norm($("buscaComer").value);
+  chips($("filtrosComer"), [["todos","Todos"], ["lista","Minha lista"], ["africano","Africanos"], ["vegano","Veganos"], ["dica","Dicas"], ["quero","Quero ir"], ["fui","Já fui"]], filtroComer, v => { filtroComer = v; renderComer(); });
+  const el = $("listaComer"); el.innerHTML = "";
+  todosRest().filter(r => norm([r.nome, r.bairro, r.cozinha, (r.tags || []).join(" ")].join(" ")).includes(q))
+    .filter(r => {
+      if (filtroComer === "todos") return true;
+      if (filtroComer === "lista") return r.origem === "lista" || r.origem === "sua";
+      if (filtroComer === "dica") return r.origem === "dica";
+      if (filtroComer === "quero" || filtroComer === "fui") return marcas["comer:" + r.id] === filtroComer;
+      return (r.tags || []).includes(filtroComer);
+    })
+    .forEach(r => {
+      const c = document.createElement("div"); c.className = "flat";
+      const sub = [r.cozinha, r.bairro].filter(Boolean).join(" · ") || "Confira no Maps";
+      const tags = (r.tags || []).filter(t => ROT_TAG[t] && t !== "brasileiro" && t !== "japones").map(t => ROT_TAG[t]);
+      if (r.origem === "dica") tags.push("Dica");
+      c.innerHTML = `<h3>${esc(r.nome)}</h3><p class="meta">${esc(sub)}${tags.length ? " · " + esc(tags.join(", ")) : ""}</p>${r.obs ? `<p class="meta">${esc(r.obs)}</p>` : ""}<div class="actions"></div>`;
+      const ac = c.querySelector(".actions");
+      const l = document.createElement("a"); l.className = "main"; l.target = "_blank"; l.rel = "noopener"; l.textContent = "Ver no Maps";
+      l.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(r.nome + " " + (r.bairro || "") + " São Paulo");
+      ac.append(l);
+      [["quero","Quero ir"], ["fui","Já fui"]].forEach(([k, nome]) => {
+        const b = document.createElement("button"); b.textContent = nome; if (marcas["comer:" + r.id] === k) b.className = "on";
+        b.onclick = () => { marcas["comer:" + r.id] = marcas["comer:" + r.id] === k ? null : k; save("acsp-marcas", marcas); renderComer(); };
+        ac.append(b);
+      });
+      if (r.extra) {
+        const x = document.createElement("button"); x.textContent = "Remover";
+        x.onclick = () => { extrasRest.splice(Number(r.id.split("-")[1]), 1); save("acsp-comer-extras", extrasRest); renderComer(); };
+        ac.append(x);
+      }
+      el.appendChild(c);
+    });
+  if (!el.children.length) el.innerHTML = '<p class="hint">Nada encontrado.</p>';
+}
+$("buscaComer").addEventListener("input", renderComer);
+$("btnRest").onclick = () => {
+  const n = $("restNome").value.trim(); if (!n) return;
+  extrasRest.push({ nome: n, bairro: $("restBairro").value.trim() });
+  save("acsp-comer-extras", extrasRest); $("restNome").value = ""; $("restBairro").value = ""; renderComer();
+};
+
 // ---------- início ----------
-if (D.atualizado) { const [y, m, d] = D.atualizado.split("-"); $("atualizado").textContent = `Shows, museus e cinema em São Paulo. Atualizado em ${d}/${m}/${y}.`; }
+if (D.atualizado) { const [y, m, d] = D.atualizado.split("-"); $("atualizado").textContent = `Shows, museus, cinema e restaurantes em São Paulo. Atualizado em ${d}/${m}/${y}.`; }
 if (AUTO.atualizado) { const [y2, m2, d2] = AUTO.atualizado.split("-"); $("atualizado").textContent += ` Busca automática em ${d2}/${m2}/${y2}.`; }
-renderGosto(); renderRadar(); renderShows(); renderMuseus();
+renderGosto(); renderRadar(); renderShows(); renderMuseus(); renderComer();
 </script>
-<script src="comer.js"></script>
 </body>
 </html>
