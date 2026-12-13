@@ -33,7 +33,7 @@ FONTES = [
     ("Sympla (festas e shows)", "https://www.sympla.com.br/eventos?cl=musica-e-balada", "show", "gosto", "links", r"/evento/"),
     ("Sympla (home)", "https://www.sympla.com.br/", "show", "gosto", "links", r"/evento/"),
     ("MASP", "https://masp.org.br/exposicoes", "exposicao", "todos", "links", r"masp\.org\.br/exposicoes/[^/?#]+/?$"),
-    ("Pinacoteca", "https://pinacoteca.org.br/", "exposicao", "todos", "links", r"pinacoteca\.org\.br/(?:programe-se/)?exposic[^?#]*/[^/?#]+/?$"),
+    ("Pinacoteca", "https://pinacoteca.org.br/programacao/tipo/exposicoes/", "exposicao", "todos", "links", r"pinacoteca\.org\.br/programacao/exposicoes/[^/?#]+/?$"),
     ("MIS (exposições)", "https://mis-sp.org.br/exposicoes/", "exposicao", "todos", "links", r"mis-sp\.org\.br/exposicao/[^/?#]+/?$"),
     ("MIS (programação)", "https://mis-sp.org.br/agenda/", "show", "gosto", "links", r"mis-sp\.org\.br/evento/[^/?#]+/?$"),
     ("MAM", "https://mam.org.br/exposicoes/", "exposicao", "todos", "links", r"mam\.org\.br/exposic[^?#]*/[^/?#]+/?$"),
@@ -42,7 +42,7 @@ FONTES = [
     ("Museu da Língua Portuguesa", "https://www.museudalinguaportuguesa.org.br/programacao/", "exposicao", "todos", "links", r"museudalinguaportuguesa\.org\.br/(?:programacao|exposicoes?)/[^/?#]+/?$"),
     ("Museu do Futebol (exposições)", "https://museudofutebol.org.br/exposicoes/", "exposicao", "todos", "links", r"museudofutebol\.org\.br/exposicoes/[^/?#]+/?$"),
     ("Museu do Futebol (programação)", "https://museudofutebol.org.br/programacao/", "show", "gosto", "links", r"museudofutebol\.org\.br/evento/"),
-    ("Museu do Ipiranga", "https://museudoipiranga.org.br/exposicoes/", "exposicao", "todos", "links", r"museudoipiranga\.org\.br/exposic[^?#]*/[^/?#]+/?$"),
+    ("Museu do Ipiranga", "https://museudoipiranga.org.br/exposicoes/", "exposicao", "todos", "bloco", ""),
 ]
 
 MAX_POR_FONTE_TODOS = 40
@@ -348,6 +348,7 @@ def datas_do_texto(txt):
     return ini, fim
 
 
+RE_LISTAGEM = re.compile(r"/(?:em-cartaz|futuras|passadas|panoramas)/?$|exposicoes-passadas", re.I)
 RE_EXCLUI = re.compile(r"confira a (?:agenda|programa)|evento finalizado|cancelad|oficinas? de |visitas? educativ|"
                        r"visita (?:acompanhada|mediada)|agendamento", re.I)
 
@@ -355,12 +356,19 @@ RE_EXCLUI = re.compile(r"confira a (?:agenda|programa)|evento finalizado|cancela
 def titulo_da_pagina(texto):
     m = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]+)"', texto, re.I) or \
         re.search(r'<meta[^>]+content="([^"]+)"[^>]+property="og:title"', texto, re.I)
-    h = re.search(r"<h1[^>]*>(.*?)</h1>", texto, re.S | re.I)
-    t = limpar_html(h.group(1)) if h and limpar_html(h.group(1)) else (limpar_html(m.group(1)) if m else "")
-    if not t:
-        m2 = re.search(r"<title[^>]*>(.*?)</title>", texto, re.S | re.I)
-        t = limpar_html(m2.group(1)) if m2 else ""
-    return re.split(r"\s[|–—]\s|\s-\s", t)[0].strip()
+    candidatos = []
+    if m:
+        candidatos.append(limpar_html(m.group(1)))
+    for h in re.findall(r"<h1[^>]*>(.*?)</h1>", texto, re.S | re.I):
+        candidatos.append(limpar_html(h))
+    m2 = re.search(r"<title[^>]*>(.*?)</title>", texto, re.S | re.I)
+    if m2:
+        candidatos.append(limpar_html(m2.group(1)))
+    for t in candidatos:
+        t = re.split(r"\s[|–—]\s|\s-\s", t)[0].strip()
+        if len(t) > 5 and norm(t) not in ("masp", "mam", "mis", "exposicoes", "programacao", "agenda"):
+            return t
+    return ""
 
 
 def texto_apos_h1(texto):
@@ -370,7 +378,12 @@ def texto_apos_h1(texto):
     return limpar_html(corpo)[:900]
 
 
-def coletar_links(url, padrao, listagem, maximo):
+def texto_corpo(texto):
+    corpo = re.sub(r"<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", texto, flags=re.S | re.I)
+    return limpar_html(corpo)
+
+
+def coletar_links(url, padrao, listagem, maximo, tipo="show"):
     """Pega links da página-lista e abre cada um para ler título e datas."""
     host = urllib.parse.urlparse(url).netloc.replace("www.", "")
     rx = re.compile(padrao)
@@ -384,7 +397,7 @@ def coletar_links(url, padrao, listagem, maximo):
         candidatos.append((h, limpar_html(t)))
     achados, sem_data, erros = [], [], 0
     for link, texto_card in candidatos[:maximo]:
-        if RE_EXCLUI.search(texto_card):
+        if RE_EXCLUI.search(texto_card) or RE_LISTAGEM.search(link):
             continue
         time.sleep(1)
         try:
@@ -394,16 +407,24 @@ def coletar_links(url, padrao, listagem, maximo):
             continue
         # 1) dados estruturados (JSON-LD) da página do evento
         ev = None
-        for e in extrair(pag, "text/html", link):
-            ev = e
-            break
+        if "sympla" in host:  # só o Sympla tem JSON-LD de evento confiável
+            for e in extrair(pag, "text/html", link):
+                ev = e
+                break
         if ev is None:
             titulo = titulo_da_pagina(pag)
-            if not titulo or RE_EXCLUI.search(titulo):
+            if not titulo:
+                slug = link.rstrip("/").rsplit("/", 1)[-1].replace("-", " ")
+                titulo = slug.capitalize()
+            if RE_EXCLUI.search(titulo):
                 continue
             d = datas_do_texto(texto_card) or datas_do_texto(texto_apos_h1(pag))
-            if not d:
-                sem_data.append((link, titulo))
+            if not d or (tipo == "exposicao" and not d[1]):
+                alt = datas_do_texto(texto_corpo(pag)[:5000])
+                if alt and alt[1]:
+                    d = alt
+            if not d or (tipo == "exposicao" and not d[1]):
+                sem_data.append((link, titulo + " :: " + texto_apos_h1(pag)[:220]))
                 continue
             ini, fim = d
             ref = fim or ini
@@ -458,11 +479,22 @@ def main():
             status, tipo_http, texto = baixar(url)
             linha += [f"Status: {status}", f"Tipo: {tipo_http}", f"Tamanho: {len(texto)} caracteres"]
             if modo == "links":
-                achados, ncand, sem_data, nerr = coletar_links(url, padrao, texto, 8 if nome.startswith("Sympla busca") else 25)
+                achados, ncand, sem_data, nerr = coletar_links(url, padrao, texto, 8 if nome.startswith("Sympla busca") else 25, tipo)
                 linha.append(f"Links candidatos: {ncand} | páginas sem data: {len(sem_data)} | falhas ao abrir: {nerr} | eventos achados: {len(achados)}")
-                for l, t in sem_data[:3]:
-                    linha.append(f"  (sem data) {t[:60]} | {l}")
+                for l, t in sem_data[:4]:
+                    linha.append(f"  (sem data) {l} | {t[:300]}")
                 if ncand == 0 and not nome.startswith("Sympla busca"):
+                    linha.append(pistas(texto, url))
+            elif modo == "bloco":
+                achados = []
+                corpo = texto_corpo(texto)
+                for m in re.finditer(r"exposi[çc][ãa]o\s+\w+\s+(.{3,90}?)\s+(\d{2}/\d{2}/\d{4})\s*a\s*(\d{2}/\d{2}/\d{4})", corpo, re.I):
+                    d = datas_do_texto(m.group(2) + " a " + m.group(3))
+                    if d and d[1] and d[1] >= HOJE:
+                        achados.append({"titulo": m.group(1).strip(), "link": url, "data": d[0], "fim": d[1],
+                                        "hora": "", "desc": "", "local": "", "preco": ""})
+                linha.append(f"Eventos achados no bloco de texto: {len(achados)}")
+                if not achados:
                     linha.append(pistas(texto, url))
             else:
                 achados = extrair(texto, tipo_http, url)
