@@ -43,10 +43,9 @@ FONTES = [
     ("Itaú Cultural", "https://www.itaucultural.org.br/agenda", "exposicao", "todos", "links", r"/secoes/agenda/"),
     ("Museu da Língua Portuguesa", "https://www.museudalinguaportuguesa.org.br/programacao/", "exposicao", "todos", "links", r"museudalinguaportuguesa\.org\.br/(?:programacao|exposicoes?)/[^/?#]+/?$"),
     ("Museu do Futebol (programação)", "https://museudofutebol.org.br/programacao/", "show", "gosto", "links", r"museudofutebol\.org\.br/evento/"),
-    ("Allianz Parque", "https://allianzparque.com.br/agenda/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Allianz Parque", "https://allianzparque.com.br/", "show", "gosto", "links", PADRAO_SHOW),
     ("Casa Natura Musical", "https://www.casanaturamusical.com.br/", "show", "gosto", "links", PADRAO_SHOW),
     ("Audio", "https://www.audiosp.com.br/", "show", "gosto", "bloco_shows", ""),
-    ("Tickets for Fun", "https://www.ticketsforfun.com.br/", "show", "gosto", "json", ""),
     ("Museu do Ipiranga", "https://museudoipiranga.org.br/exposicoes/", "exposicao", "todos", "bloco", ""),
 ]
 
@@ -533,7 +532,8 @@ def titulo_da_pagina(texto):
     for t in candidatos:
         t = re.split(r"\s[|–—]\s|\s-\s", t)[0].strip()
         t = re.sub(r"^Exposi[çc][õoãa]e?s?:\s*", "", t)
-        if len(t) > 5 and norm(t) not in ("masp", "mam", "mis", "exposicoes", "programacao", "agenda"):
+        t = re.sub(r"\s*(?:Ir|Pular) para o conte[úu]do.*$", "", t, flags=re.I).strip()
+        if len(t) >= 3 and norm(t) not in ("masp", "mam", "mis", "exposicoes", "programacao", "agenda"):
             return t
     return ""
 
@@ -684,7 +684,7 @@ def coletar_links(url, padrao, listagem, maximo, tipo="show"):
                 continue
             d, como = achar_datas_pagina(texto_card, pag, tipo, link)
             if not d:
-                sem_data.append((link, titulo + " :: " + trechos_data(limpar_html(re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", pag, flags=re.S | re.I))) + " || DEPOIS DO TÍTULO: " + texto_apos_h1(pag)[:200]))
+                sem_data.append((link, titulo + " :: DEPOIS DO TÍTULO: " + texto_apos_h1(pag)[:260] + " || DATAS NO TEXTO: " + trechos_data(limpar_html(re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", pag, flags=re.S | re.I)))))
                 continue
             USO_DATAS[como] = USO_DATAS.get(como, 0) + 1
             if como == "a-partir-de":
@@ -720,7 +720,7 @@ def shows_em_bloco(corpo, url):
     for i, m in enumerate(ms):
         fim_txt = ms[i + 1].start() if i + 1 < len(ms) else m.end() + 70
         titulo = corpo[m.end(): min(fim_txt, m.end() + 70)]
-        titulo = re.split(r"\s(?:Programa[çc][ãa]o|Ingressos?|Comprar|Saiba|Eventos?|Mais|Fale|Siga)\b|--|<!", titulo)[0].strip(" -–—|:")
+        titulo = re.split(r"\s(?:Programa[çc][ãa]o|Ingressos?|Comprar|Saiba|Eventos?|Mais|Fale|Siga|Ver todos|Confira)\b|--|<!", titulo)[0].strip(" -–—|:")
         if len(titulo) < 3:
             continue
         d = datas_do_texto(f"{m.group(1)} {m.group(2)} {m.group(3) or ''}")
@@ -770,7 +770,7 @@ def main():
                 achados, ncand, sem_data, nerr = coletar_links(url, padrao, texto, 8 if nome.startswith("Sympla busca") else 25, tipo)
                 linha.append(f"Links candidatos: {ncand} | páginas sem data: {len(sem_data)} | falhas ao abrir: {nerr} | eventos achados: {len(achados)}")
                 for l, t in sem_data[:4]:
-                    linha.append(f"  (sem data) {l} | {t[:300]}")
+                    linha.append(f"  (sem data) {l} | {t[:700]}")
                 if ncand == 0 and not nome.startswith("Sympla busca"):
                     linha.append(pistas(texto, url))
             elif modo == "bloco_shows":
