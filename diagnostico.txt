@@ -1,4 +1,4 @@
-Rodou em 13/12/2026 12:50 (Brasília)
+Rodou em 13/12/2026 12:57 (Brasília)
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -10,14 +10,12 @@ URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=artes-v
 Erro HTTP 403
 Guardados depois do filtro: 0
 
-## Sympla (shows)
-URL: https://www.sympla.com.br/eventos/sao-paulo-sp/show-musica
-Erro HTTP 404
-Guardados depois do filtro: 0
-
-## Sympla (busca)
-URL: https://www.sympla.com.br/eventos?s=show&cl=1&c=sao-paulo
-Erro HTTP 404
+## Sympla (festas e shows)
+URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 134393 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
 Guardados depois do filtro: 0
 
 ## Sympla (home)
@@ -25,29 +23,7 @@ URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 180974 caracteres
-Eventos achados na página: 0
-Título da página: Sympla - Ingressos para eventos, shows, teatro e mais
-Blocos JSON-LD: 0 | __NEXT_DATA__: não | wp-json: não
-Links que parecem agenda/exposição:
-  https://www.sympla.com.br/auth/v2?returnUrl=https%3A%2F%2Forganizador.sympla.com.br%2Fcriar-evento%3Fpresencial%3D1  [Criar evento]
-  https://www.sympla.com.br/evento/festival-coolritiba-2027/3435103  []
-  https://www.sympla.com.br/evento/carvalheira-na-ladeira-2027/3314458  []
-  https://www.sympla.com.br/evento/festival-sensacional-2027/3650940  []
-  https://www.sympla.com.br/evento/nomade-festival-2027-com-anitta-equilibrivm-baianasystem-convida-gilberto-gil-e-muito-mais/3656406  []
-  https://www.sympla.com.br/evento/axe-brasil-festival-2027/3629822  []
-  https://www.sympla.com.br/evento/reveillon-do-raro-2027-full-open-food-e-full-open-bar-premium/3659492  []
-  https://www.sympla.com.br/evento/parador-maresias-reveillon-2027-pacote-28-29-30-e-31-12/3486774  []
-  https://www.sympla.com.br/evento/isla-parador-ilhabela-pacote-reveillon-2027-28-30-e-31-dez/3522722  []
-  https://www.sympla.com.br/evento/rock-the-mountain-2027-1o-final-de-semana/3620243  []
-  https://www.sympla.com.br/eventos?cl=teatro  [Teatros e Espetáculos]
-  https://www.sympla.com.br/eventos?cl=musica-e-balada  [Festas e Shows]
-Trechos com datas no texto:
-  ...iar evento Meus ingressos Festival Coolritiba 2027 Curitiba • PR 22 a 23 mai 2027 Encontre experiências por categoria Fil...
-  ...Mais vendidos nas últimas 24h Ver todos Festival Coolritiba 2027 22 a 23 mai 2027 Curitiba · PR A partir de R$ 747,50 TOV...
-  ...PR A partir de R$ 747,50 TOVE LO EM SÃO PAULO - ESTRUS TOUR 2027 20 a 21 mai 2027 São Paulo · SP A partir de R$ 200,00 En...
-  ...lo · SP A partir de R$ 200,00 Ensaios da Timbalada no Guetho Square | 17/01 Dom, 17 jan 2027 · 16h Salvador · BA A ...
-  ...artir de R$ 200,00 Ensaios da Timbalada no Guetho Square | 17/01 Dom, 17 jan 2027 · 16h Salvador · BA A partir de R$ 160,...
-  ...h Salvador · BA A partir de R$ 160,00 CARVALHEIRA NA LADEIRA 2027 6 a 10 fev 2027 Olinda · PE A partir de R$ 1.430,00 BLO...
+Links candidatos: 17 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
 Guardados depois do filtro: 0
 
 ## MASP
@@ -55,162 +31,277 @@ URL: https://masp.org.br/exposicoes
 Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 89920 caracteres
-Eventos achados na página: 0
-Título da página: MASP
-Blocos JSON-LD: 0 | __NEXT_DATA__: não | wp-json: não
-Links que parecem agenda/exposição:
-  https://masp.org.br/agenda  [Agenda]
-  https://masp.org.br/exposicoes  [EXPOSIÇÕES]
-  https://masp.org.br/programacao-anual-2026  [PROGRAMAÇÃO ANUAL 2026]
-  https://masp.org.br/vao_livre_programacao_2026  [VÃO LIVRE]
-  https://masp.org.br/espetaculos-eventos  [ESPETÁCULOS E EVENTOS]
-  https://masp.org.br/masp-escola/trilha-praticas-expositivas-online  [TRILHA PRÁTICAS EXPOSITIVAS — ONLINE]
-  https://masp.org.br/seueventonomasp  [SEU EVENTO NO MASP]
-  https://masp.org.br/exposicoes/jesus-soto  [Jesús Soto, Materia y vibración [Matter and Vibrat]
-  https://masp.org.br/exposicoes/manuel-herreros-mateo-manaure-mi-nombre-es-venezuela  []
-  https://masp.org.br/exposicoes/rosa-elena-curruchich-cronicas-de-comalapa  [Rosa Elena Curruchich, Rosa Elena van a tejer río ]
-  https://masp.org.br/exposicoes/pablo-delano-museu-da-antiga-colonia  [Pablo Delano, vista da instalação Museu da Antiga ]
-  https://masp.org.br/exposicoes/sala-de-video-edgar-calel  [Edgar Calel. Ab’ej taj ch’ab’el – Palabras de pied]
-Trechos com datas no texto:
-  ...ulista, 1578 01310-200 São Paulo-Brasil +55 11 3149 5959 CNPJ 60.664.745/0001-87 Sobre o Masp Imprensa Fale conosco...
+Links candidatos: 8 | páginas sem data: 8 | falhas ao abrir: 0 | eventos achados: 0
+  (sem data) MASP | https://masp.org.br/exposicoes/jesus-soto
+  (sem data) MASP | https://masp.org.br/exposicoes/manuel-herreros-mateo-manaure-mi-nombre-es-venezuela
+  (sem data) MASP | https://masp.org.br/exposicoes/rosa-elena-curruchich-cronicas-de-comalapa
 Guardados depois do filtro: 0
 
 ## Pinacoteca
-URL: https://pinacoteca.org.br/programacao/
-Erro HTTP 404
-Guardados depois do filtro: 0
-
-## MIS
-URL: https://mis-sp.org.br/
+URL: https://pinacoteca.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 192929 caracteres
-Eventos achados na página: 0
-Título da página: Página inicial - MIS
-Blocos JSON-LD: 1 | __NEXT_DATA__: não | wp-json: sim
+Tamanho: 288910 caracteres
+Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Título da página: Pinacoteca
+Blocos JSON-LD: 0 | __NEXT_DATA__: não | wp-json: sim
 Links que parecem agenda/exposição:
-  https://mis-sp.org.br/exposicoes/  [Exposições]
-  https://mis-sp.org.br/agenda/  [Programação]
-  https://mis-sp.org.br/faca-seu-evento/  [Faça seu evento]
-  https://mis-sp.org.br/exposicao/linha-do-tempo-da-fotografia-acervo-mis/  [EXPOSIÇÃO PERMANENTE LINHA DO TEMPO DA FOTOGRAFIA ]
-  https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/  [09 OUT 26 25 JAN 27 MARÍLIA MENDONÇA – SENTIMENTO ]
-  https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/  [01 DEZ 26 31 JAN 27 TUDO QUE PAIRA | NOVA FOTOGRAF]
-  https://mis-sp.org.br/exposicao/caleidoscopio-xapiri-yanomam/  [28 OUT 26 04 JAN 27 CALEIDOSCÓPIO XAPIRI YANOMAM I]
-  https://mis-sp.org.br/evento/selecionados-sao-paulo-em-curtas-2026/  [Selecionados | São Paulo em Curtas 2026 Confira a ]
-  https://mis-sp.org.br/evento/declaracao-de-interesse-pontos-mis-2027/  [Declaração de Interesse Pontos MIS 2027 Município,]
-  https://mis-sp.org.br/programacao  [Mais eventos]
-  https://mis-sp.org.br/evento/enquadramento-e-composicao-fotografica-4/  [11 JAN 03 FEV 19h Enquadramento e composição fotog]
-  https://mis-sp.org.br/evento/cineciencia-o-monstro-do-artico/  [11 DEZ SEX 19H O monstro do Ártico | CineCiência A]
+  https://pinacoteca.org.br/programacao/tipo/exposicoes/  [Exposições]
+  https://pinacoteca.org.br/programacao/tipo/atividades/  [Atividades]
+  https://pinacoteca.org.br/programacao/tipo/cursos/  [Cursos]
+  https://pinacoteca.org.br/programacao/tipo/calendario-completo/  [Calendário completo]
+  https://pinacoteca.org.br/pina/educacao/programas/  [Educação]
+  https://pinacoteca.org.br/servicos/faca-seu-evento/  [Faça seu evento]
+  https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/  [Exposição: Hyundai Translocal Series: Via Satélite]
+  https://pinacoteca.org.br/programacao/local/pina-contemporanea/  [Local: Edifício Pina Contemporânea]
+  https://pinacoteca.org.br/programacao/exposicoes/sara-ramo/  [Exposição: Sara Ramo: a fúria dos restos vivos]
+  https://pinacoteca.org.br/programacao/local/edificio-pina-estacao/  [Local: Edifício Pina Estação]
+  https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/  [Exposição: Hyundai Translocal Series: Via Satélite]
+  https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/  [Exposição: Ismael Nery: armadilha moderna]
 Trechos com datas no texto:
-  ...ÇÃO PERMANENTE LINHA DO TEMPO DA FOTOGRAFIA EXPOSIÇÃO MAIS EXPOSIÇÕES 09 OUT 26 25 JAN 27 MARÍLIA MENDONÇA – SENTIME...
-  ...ENTE LINHA DO TEMPO DA FOTOGRAFIA EXPOSIÇÃO MAIS EXPOSIÇÕES 09 OUT 26 25 JAN 27 MARÍLIA MENDONÇA – SENTIMENTO LOUCO ...
-  ...NHA DO TEMPO DA FOTOGRAFIA EXPOSIÇÃO MAIS EXPOSIÇÕES 09 OUT 26 25 JAN 27 MARÍLIA MENDONÇA – SENTIMENTO LOUCO Uma exp...
-  ...ditos e instalações audiovisuais para revisitar a história da artista 01 DEZ 26 31 JAN 27 TUDO QUE PAIRA | NOVA FOTO...
-  ...stalações audiovisuais para revisitar a história da artista 01 DEZ 26 31 JAN 27 TUDO QUE PAIRA | NOVA FOTOGRAFIA 202...
-  ...ta uma seleção de fotografias produzidas entre 2010 e os dias de hoje 28 OUT 26 04 JAN 27 CALEIDOSCÓPIO XAPIRI YANOM...
+  ...eoarte. Tipo: Exposição | Local: Edifício Pina Contemporânea início | 28 nov 26 término | 18 abr 27 Data Início Expo...
+  ...ção | Local: Edifício Pina Contemporânea início | 28 nov 26 término | 18 abr 27 Data Início Exposição 28 de novembro...
+  ...mporânea início | 28 nov 26 término | 18 abr 27 Data Início Exposição 28 de novembro de 2026 - Data Término Exposição 18 de abril de...
+  ...Data Início Exposição 28 de novembro de 2026 - Data Término Exposição 18 de abril de 2027 Exposição: Sara Ramo: a fúria dos resto...
+  ...co à imersão. Tipo: Exposição | Local: Edifício Pina Estação início | 07 nov 26 término | 09 maio 27 Data Início Exp...
+  ...Exposição | Local: Edifício Pina Estação início | 07 nov 26 término | 09 maio 27 Data Início Exposição 07 de novembro...
+Guardados depois do filtro: 0
+
+## MIS (exposições)
+URL: https://mis-sp.org.br/exposicoes/
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 185442 caracteres
+Links candidatos: 4 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 3
+  (sem data) Linha do tempo da fotografia | https://mis-sp.org.br/exposicao/linha-do-tempo-da-fotografia-acervo-mis/
+Guardados depois do filtro: 3
+  - 2026-10-28 | Caleidoscópio Xapiri Yanomami | https://mis-sp.org.br/exposicao/caleidoscopio-xapiri-yanomam/
+  - 2026-12-01 | Tudo que paira | https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/
+  - 2027-01-25 | Marília Mendonça | https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/
+
+## MIS (programação)
+URL: https://mis-sp.org.br/agenda/
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 174466 caracteres
+Links candidatos: 8 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 8
 Guardados depois do filtro: 0
 
 ## MAM
 URL: https://mam.org.br/exposicoes/
-Erro: URLError: <urlopen error timed out>
-Guardados depois do filtro: 0
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 90503 caracteres
+Links candidatos: 5 | páginas sem data: 2 | falhas ao abrir: 0 | eventos achados: 2
+  (sem data) panoramas i | https://mam.org.br/exposicoes/panoramas/
+  (sem data) exposições | https://mam.org.br/exposicoes/futuras/
+Guardados depois do filtro: 2
+  - 2026-09-12 | exposições | https://mam.org.br/exposicoes/em-cartaz/
+  - 2026-09-12 | 39º Panorama da Arte Brasileira: Depois que tudo foi dito | https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/
 
 ## Museu Afro Brasil
-URL: https://museuafrobrasil.org.br/programacao
-Erro HTTP 404
-Guardados depois do filtro: 0
+URL: https://museuafrobrasil.org.br/
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 551027 caracteres
+Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
+  (sem data) Exposição de Longa duração | https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/
+Guardados depois do filtro: 5
+  - 2026-06-26 | Afríquia: o artista como colecionador | https://museuafrobrasil.org.br/exposicao/afriquia-o-artista-como-colecionador/
+  - 2026-09-26 | NZO | https://museuafrobrasil.org.br/exposicao/nzo-memorias-afro-brasileiras-2/
+  - 2026-10-10 | Afropindorama | https://museuafrobrasil.org.br/exposicao/afropindorama/
+  - 2026-10-31 | Encantário Ibeji | https://museuafrobrasil.org.br/exposicao/encantario-ibeji-salve-as-criancas/
+  - 2026-12-12 | Exposição Revista Raça Brasil | https://museuafrobrasil.org.br/exposicao/exposicao-revista-raca-brasil-30-anos/
 
 ## Itaú Cultural
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 226217 caracteres
-Eventos achados na página: 0
-Título da página: Agenda cultural | Itaú Cultural
-Blocos JSON-LD: 0 | __NEXT_DATA__: sim | wp-json: não
-Links que parecem agenda/exposição:
-  https://www.itaucultural.org.br/agenda  []
-  https://www.itaucultural.org.br/mostras-e-exposicoes/exposicoes  [Exposições]
-  https://www.itaucultural.org.br/mostras-e-exposicoes/exposicoes-virtuais  [Exposições virtuais]
-  https://www.itaucultural.org.br/mostras-e-exposicoes/ocupacao  [Ocupação]
-  https://www.itaucultural.org.br/secoes/agenda/entrecodigos-coloca-arte-e-inteligencia-artificial-em-dialogo-no-itau-cultural  [Imagem: Itaú Cultural “Entrecódigos” coloca arte e]
-  https://www.itaucultural.org.br/secoes/agenda/ocupacao-itau-cultural-homenageia-o-cineasta-hector-babenco  [Imagem: Acervo Hector Babenco “Ocupação Itaú Cultu]
-  https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural  [Imagem: Itaú Cultural Confira a agenda de dezembro]
-  https://www.itaucultural.org.br/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica  [Imagem: divulgação evento finalizado CANCELADO | “]
-  https://www.itaucultural.org.br/secoes/agenda/confira-a-programacao-das-oficinas-de-novembro-no-itau-cultural  [Imagem: Divulgação evento finalizado Confira a pro]
-  https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-novembro-no-itau-cultural  [Imagem: Itaú Cultural evento finalizado Confira a ]
-  https://www.itaucultural.org.br/secoes/agenda/confira-a-programacao-do-itau-cultural-na-virada-inclusiva-2026  [Imagem: André Seiti evento finalizado Confira a pr]
-  https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural  [Imagem: Ayeola Moore “A dança das cores” une tradi]
-Trechos com datas no texto:
-  ...squisadores e produtores, e reinventando-se a cada edição. O ano de 2013 marcou uma mudança estrutural no conceito do R...
-  ...os” coloca arte e inteligência artificial em diálogo no Itaú Cultural 03/12/26 até 07/03/27 Com 27 obras de 30 artista...
-  ...te e inteligência artificial em diálogo no Itaú Cultural 03/12/26 até 07/03/27 Com 27 obras de 30 artistas e um coleti...
-  ...Babenco “Ocupação Itaú Cultural” homenageia o cineasta Hector Babenco 16/11/26 até 14/02/27 Diretor, roteirista e prod...
-  ...ação Itaú Cultural” homenageia o cineasta Hector Babenco 16/11/26 até 14/02/27 Diretor, roteirista e produtor argentin...
-  ...e Imagem: Itaú Cultural Confira a agenda de dezembro no Itaú Cultural 01/12/26 até 31/12/26 Reserve a agenda que a nos...
-Guardados depois do filtro: 0
+Tamanho: 226601 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Guardados depois do filtro: 2
+  - 2026-11-16 | “Ocupação Itaú Cultural” homenageia o cineasta Hector Babenco | https://www.itaucultural.org.br/secoes/agenda/ocupacao-itau-cultural-homenageia-o-cineasta-hector-babenco
+  - 2026-12-03 | “Entrecódigos” coloca arte e inteligência artificial em diálogo no Ita | https://www.itaucultural.org.br/secoes/agenda/entrecodigos-coloca-arte-e-inteligencia-artificial-em-dialogo-no-itau-cultural
 
 ## Museu da Língua Portuguesa
 URL: https://www.museudalinguaportuguesa.org.br/programacao/
 Erro HTTP 429
 Guardados depois do filtro: 0
 
-## Museu do Futebol
-URL: https://museudofutebol.org.br/
+## Museu do Futebol (exposições)
+URL: https://museudofutebol.org.br/exposicoes/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 212960 caracteres
-Eventos achados na página: 3
-Título da página: Museu do Futebol
-Blocos JSON-LD: 1 | __NEXT_DATA__: não | wp-json: sim
-Links que parecem agenda/exposição:
-  https://museudofutebol.org.br/exposicoes/  [Explore]
-  https://museudofutebol.org.br/programacao/  [Programação]
-  https://museudofutebol.org.br/seu-evento-aqui/  [Faça seu evento]
-  https://museudofutebol.org.br/exposicoes/reinvencoes-do-jogo/  [Reinvenções do Jogo]
-  https://museudofutebol.org.br/exposicoes/principal/  [Exposição principal]
-  https://museudofutebol.org.br/exposicoes/trilhos-da-bola/  [Exposição Trilhos da Bola Em cartaz em São José do]
-  https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-365/  [Visitas educativas para público espontâneo]
-  https://museudofutebol.org.br/evento/atividade-educativa-fut-ao-alvo-23/  [Atividade Educativa | Fut ao Alvo]
-  https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-366/  [Visitas educativas para público espontâneo]
-  https://museudofutebol.org.br/programa-educativo-2/  [Programa educativo Saiba mais sobre o programa que]
-Trechos com datas no texto:
-  ...Digital /governosp ATENÇÃO! Devido aos shows de Djavan, nos dias 12 e 13/12, o Museu fechará às 17h (bilheteria até...
-  ...useu do Futebol oferece visitas acompanhadas pelo time educativo, ... 13 de dezembro / 11:00 - 12:30 Atividade Educativa | F...
-  ...treinar a sua coordenação motora em um desafio que testa a precisã... 13 de dezembro / 11:00 - 12:00 Visitas educativas para...
-  ...useu do Futebol oferece visitas acompanhadas pelo time educativo, ... 13 de dezembro / 14:00 - 15:30 Educativo Programa educ...
-Guardados depois do filtro: 2
-  - 2026-12-13 | Visitas educativas para público espontâneo | https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-365/
-  - 2026-12-13 | Atividade Educativa | Fut ao Alvo | https://museudofutebol.org.br/evento/atividade-educativa-fut-ao-alvo-23/
-  - 2026-12-13 | Visitas educativas para público espontâneo | https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-366/
+Tamanho: 284801 caracteres
+Links candidatos: 40 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 25
+Guardados depois do filtro: 24
+  - 2026-12-13 | Reinvenções do Jogo | https://museudofutebol.org.br/exposicoes/reinvencoes-do-jogo/
+  - 2026-12-13 | Trilhos da Bola | https://museudofutebol.org.br/exposicoes/trilhos-da-bola/
+  - 2026-12-13 | Amarelinha | https://museudofutebol.org.br/exposicoes/amarelinha/
+  - 2026-12-13 | Exposição principal | https://museudofutebol.org.br/exposicoes/principal/
+  - 2026-12-13 | “Os Reis do Futebol” | https://museudofutebol.org.br/exposicoes/os-reis-do-futebol-o-club-athletico-paulistano-na-europa-em-1925/
+  - 2026-12-13 | ¡Cancha Brava! Futebol sudamericano en disputa | https://museudofutebol.org.br/exposicoes/cancha-brava-futebol-sudamericano-en-disputa/
+  - 2026-12-13 | Entre camisas, lemas e causas | https://museudofutebol.org.br/exposicoes/entre-camisas-lemas-e-causas/
+  - 2026-12-13 | Jaraguá Kunhangue Ouga’a | https://museudofutebol.org.br/exposicoes/jaragua-kunhangue-ougaa-o-jogo-das-mulheres-do-jaragua/
 
-## Catavento
-URL: https://cataventocultural.org.br/
+## Museu do Futebol (programação)
+URL: https://museudofutebol.org.br/programacao/
 Status: 200
-Tipo: text/html
-Tamanho: 2446 caracteres
-Eventos achados na página: 0
-Título da página: Catavento OS - Manutenção
-Blocos JSON-LD: 0 | __NEXT_DATA__: não | wp-json: não
-Links que parecem agenda/exposição:
-  (nenhum)
-Trechos com datas no texto:
-  (nenhum)
+Tipo: text/html; charset=UTF-8
+Tamanho: 268696 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
 Guardados depois do filtro: 0
 
 ## Museu do Ipiranga
-URL: https://museudoipiranga.org.br/
+URL: https://museudoipiranga.org.br/exposicoes/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 162646 caracteres
-Eventos achados na página: 0
-Título da página: Início – Museu do Ipiranga - Conheça o Museu
+Tamanho: 179752 caracteres
+Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Título da página: Exposições – Museu do Ipiranga
 Blocos JSON-LD: 1 | __NEXT_DATA__: não | wp-json: sim
 Links que parecem agenda/exposição:
   https://museudoipiranga.org.br/exposicoes/  [Exposições]
   https://museudoipiranga.org.br/programacao/  [Programação]
-  https://agendamento.mp.usp.br:44301/agendar-visita/museu-do-ipiranga  [AGENDAMENTO DE GRUPOS]
+  https://museudoipiranga.org.br/exposicoes-passadas  [Clique aqui para conferir]
 Trechos com datas no texto:
-  ...NTO | FIM DE ANO O Museu do Ipiranga estará fechado nos dias 24, 25 e 31/12/2026 e 01/01/2027. TRANSFORME SEU AFETO EM A...
-  ...ANO O Museu do Ipiranga estará fechado nos dias 24, 25 e 31/12/2026 e 01/01/2027. TRANSFORME SEU AFETO EM APOIO Doe seu ...
+  ...useu Contato Exposições EXPOSIÇÃO temporária Liberdade: bairro plural 07/07/2026 a 31/01/2027 Terça a domingo 10h às 17h...
+  ...Exposições EXPOSIÇÃO temporária Liberdade: bairro plural 07/07/2026 a 31/01/2027 Terça a domingo 10h às 17h (com permanê...
+  ...e nessas perguntas basilares, o Museu do Ipiranga abre ao público, em 7 de julho, “Liberdade: bairro plural”, exposição ...
+Guardados depois do filtro: 0
+
+## Sympla busca: BK'
+URL: https://www.sympla.com.br/eventos?s=BK%27
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72750 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Guardados depois do filtro: 0
+
+## Sympla busca: Racionais MC's
+URL: https://www.sympla.com.br/eventos?s=Racionais%20MC%27s
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70033 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Djonga
+URL: https://www.sympla.com.br/eventos?s=Djonga
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70021 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Queens of the Stone Age
+URL: https://www.sympla.com.br/eventos?s=Queens%20of%20the%20Stone%20Age
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 132995 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Guardados depois do filtro: 0
+
+## Sympla busca: Linkin Park
+URL: https://www.sympla.com.br/eventos?s=Linkin%20Park
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 78343 caracteres
+Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: System of a Down
+URL: https://www.sympla.com.br/eventos?s=System%20of%20a%20Down
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 75826 caracteres
+Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Tame Impala
+URL: https://www.sympla.com.br/eventos?s=Tame%20Impala
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 132911 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Guardados depois do filtro: 0
+
+## Sympla busca: Marcelo D2
+URL: https://www.sympla.com.br/eventos?s=Marcelo%20D2
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 132904 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Guardados depois do filtro: 0
+
+## Sympla busca: Kendrick Lamar
+URL: https://www.sympla.com.br/eventos?s=Kendrick%20Lamar
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 132932 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Guardados depois do filtro: 0
+
+## Sympla busca: Kanye West
+URL: https://www.sympla.com.br/eventos?s=Kanye%20West
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 132904 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Guardados depois do filtro: 0
+
+## Sympla busca: Tyler, The Creator
+URL: https://www.sympla.com.br/eventos?s=Tyler%2C%20The%20Creator
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70139 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Sade
+URL: https://www.sympla.com.br/eventos?s=Sade
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 133070 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Guardados depois do filtro: 0
+
+## Sympla busca: ROSALÍA
+URL: https://www.sympla.com.br/eventos?s=ROSAL%C3%8DA
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 132883 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Guardados depois do filtro: 0
+
+## Sympla busca: Frank Ocean
+URL: https://www.sympla.com.br/eventos?s=Frank%20Ocean
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 132911 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Guardados depois do filtro: 0
+
+## Sympla busca: Childish Gambino
+URL: https://www.sympla.com.br/eventos?s=Childish%20Gambino
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 132946 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Guardados depois do filtro: 0
+
+## Sympla busca: Pantera
+URL: https://www.sympla.com.br/eventos?s=Pantera
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 78926 caracteres
+Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Black Sabbath
+URL: https://www.sympla.com.br/eventos?s=Black%20Sabbath
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72715 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
