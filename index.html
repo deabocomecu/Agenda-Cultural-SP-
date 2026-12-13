@@ -53,6 +53,9 @@
   .add { display:flex; gap:8px; margin-top:8px; }
   .add input { flex:1; }
   .hidden { display:none !important; }
+  h2.sec { font-size:1.1rem; margin:18px 0 6px; }
+  .tag { display:inline-block; font-size:.78rem; padding:2px 9px; border-radius:99px; border:1px solid var(--line); color:var(--muted); margin-right:6px; }
+  .tag.on { border-color:var(--accent); color:var(--accent); }
   .note { font-size:.85rem; color:var(--muted); margin-top:22px; }
   p { margin:.5em 0; }
 </style>
@@ -91,8 +94,27 @@
   </section>
 
   <section id="cinema" class="hidden">
-    <p class="hint">Em breve: filmes em cartaz com base nos seus filmes do Letterboxd. Por enquanto, onde ver a programação:</p>
+    <h2 class="sec">Em cartaz e estreias</h2>
+    <p class="hint" id="fontesCinema"></p>
+    <div class="row" id="filtrosCinema"></div>
+    <div id="listaEstreias"></div>
+
+    <details id="perfilBox" open>
+      <summary>Seu gosto de cinema</summary>
+      <p class="hint" id="resumoPerfil"></p>
+      <ul class="radar" id="padroes"></ul>
+      <p class="hint">Suas notas 5 estrelas:</p>
+      <div class="row" id="favoritos"></div>
+    </details>
+
+    <details id="wlBox">
+      <summary>Quero ver (sua watchlist)</summary>
+      <div id="watchlist"></div>
+    </details>
+
+    <h2 class="sec">Onde ver a programação</h2>
     <div id="listaCinema"></div>
+    <p class="note">Estreias e datas vêm de listas públicas e podem mudar. Os horários das sessões ficam nos sites dos cinemas.</p>
   </section>
 
   <section id="comer" class="hidden">
@@ -120,6 +142,7 @@
 <script src="dados.js"></script>
 <script src="auto.js"></script>
 <script src="restaurantes.js"></script>
+<script src="cinema.js"></script>
 <script>
 const D = window.DADOS || { shows:[], gosto:[], radar:[], museus:[], cinemas:[] };
 const AUTO = window.AUTO || { atualizado:"", eventos:[] };
@@ -379,10 +402,46 @@ $("btnRest").onclick = () => {
   save("acsp-comer-extras", extrasRest); $("restNome").value = ""; $("restBairro").value = ""; renderComer();
 };
 
+// ---------- cinema ----------
+const CIN = window.CINEMA || { estreias: [], perfil: { padroes: [], favoritos: [] }, watchlist: [] };
+let filtroCinema = "todos";
+function dataBR(iso) { const [y, m, d] = iso.split("-"); return `${d}/${m}/${y}`; }
+function renderCinema() {
+  $("fontesCinema").textContent = CIN.fontes || "";
+  chips($("filtrosCinema"), [["todos","Todos"], ["combina","Combina com você"], ["breve","Em breve (2027)"], ["quero","Quero ver"]], filtroCinema, v => { filtroCinema = v; renderCinema(); });
+  const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  const el = $("listaEstreias"); el.innerHTML = "";
+  (CIN.estreias || []).slice().sort((a, b) => a.d.localeCompare(b.d)).filter(f => {
+    if (filtroCinema === "combina") return f.tag === "Combina com você";
+    if (filtroCinema === "breve") return f.tag === "Em breve";
+    if (filtroCinema === "quero") return marcas["filme:" + f.id] === "quero";
+    return true;
+  }).forEach(f => {
+    const c = document.createElement("div"); c.className = "flat";
+    const passou = parse(f.d) < hoje;
+    c.innerHTML = `<h3>${esc(f.t)}</h3><p class="meta"><span class="tag ${f.tag === "Combina com você" ? "on" : ""}">${esc(f.tag)}</span>${passou ? "Estreou em " : "Estreia em "}${dataBR(f.d)}</p><p class="meta">${esc(f.motivo)}</p><div class="actions"></div>`;
+    const ac = c.querySelector(".actions");
+    const l = document.createElement("a"); l.className = "main"; l.href = f.u; l.target = "_blank"; l.rel = "noopener"; l.textContent = "Fonte da data";
+    ac.append(l);
+    const b = document.createElement("button"); b.textContent = "Quero ver"; if (marcas["filme:" + f.id] === "quero") b.className = "on";
+    b.onclick = () => { marcas["filme:" + f.id] = marcas["filme:" + f.id] === "quero" ? null : "quero"; save("acsp-marcas", marcas); renderCinema(); };
+    ac.append(b);
+    el.appendChild(c);
+  });
+  if (!el.children.length) el.innerHTML = '<p class="hint">Nada com esse filtro.</p>';
+}
+(function perfilCinema() {
+  const p = CIN.perfil || {};
+  if (p.avaliados) $("resumoPerfil").textContent = `${p.assistidos} filmes assistidos, ${p.avaliados} com nota. Média ${String(p.media).replace(".", ",")} e ${p.cinco} notas 5 estrelas. Isso vem da sua exportação do Letterboxd.`;
+  $("padroes").innerHTML = (p.padroes || []).map(t => `<li>${esc(t)}</li>`).join("");
+  $("favoritos").innerHTML = (p.favoritos || []).map(f => `<a class="chip" href="${esc(f.u)}" target="_blank" rel="noopener" style="text-decoration:none">${esc(f.n)} (${f.a})</a>`).join("");
+  $("watchlist").innerHTML = (CIN.watchlist || []).map(f => `<div class="flat"><h3>${esc(f.n)}</h3><p class="meta">${f.a}</p><div class="actions"><a class="main" href="${esc(f.u)}" target="_blank" rel="noopener">Ver no Letterboxd</a></div></div>`).join("") || '<p class="hint">Sua lista está vazia.</p>';
+})();
+
 // ---------- início ----------
 if (D.atualizado) { const [y, m, d] = D.atualizado.split("-"); $("atualizado").textContent = `Shows, museus, cinema e restaurantes em São Paulo. Atualizado em ${d}/${m}/${y}.`; }
 if (AUTO.atualizado) { const [y2, m2, d2] = AUTO.atualizado.split("-"); $("atualizado").textContent += ` Busca automática em ${d2}/${m2}/${y2}.`; }
-renderGosto(); renderRadar(); renderShows(); renderMuseus(); renderComer();
+renderGosto(); renderRadar(); renderShows(); renderMuseus(); renderComer(); renderCinema();
 </script>
 </body>
 </html>
