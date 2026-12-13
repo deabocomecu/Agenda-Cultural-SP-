@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -27,21 +28,21 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
 #   tipo   = "show" ou "exposicao"
 #   filtro = "gosto" (só eventos que citam os seus artistas) ou "todos" (até 40 mais próximos)
 FONTES = [
-    ("Sesc SP (música)", "https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica", "show", "gosto"),
-    ("Sesc SP (exposições)", "https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=artes-visuais", "exposicao", "todos"),
-    ("Sympla (shows)", "https://www.sympla.com.br/eventos/sao-paulo-sp/show-musica", "show", "gosto"),
-    ("Sympla (busca)", "https://www.sympla.com.br/eventos?s=show&cl=1&c=sao-paulo", "show", "gosto"),
-    ("Sympla (home)", "https://www.sympla.com.br/", "show", "gosto"),
-    ("MASP", "https://masp.org.br/exposicoes", "exposicao", "todos"),
-    ("Pinacoteca", "https://pinacoteca.org.br/programacao/", "exposicao", "todos"),
-    ("MIS", "https://mis-sp.org.br/", "exposicao", "todos"),
-    ("MAM", "https://mam.org.br/exposicoes/", "exposicao", "todos"),
-    ("Museu Afro Brasil", "https://museuafrobrasil.org.br/programacao", "exposicao", "todos"),
-    ("Itaú Cultural", "https://www.itaucultural.org.br/agenda", "exposicao", "todos"),
-    ("Museu da Língua Portuguesa", "https://www.museudalinguaportuguesa.org.br/programacao/", "exposicao", "todos"),
-    ("Museu do Futebol", "https://museudofutebol.org.br/", "exposicao", "todos"),
-    ("Catavento", "https://cataventocultural.org.br/", "exposicao", "todos"),
-    ("Museu do Ipiranga", "https://museudoipiranga.org.br/", "exposicao", "todos"),
+    ("Sesc SP (música)", "https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica", "show", "gosto", "json", ""),
+    ("Sesc SP (exposições)", "https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=artes-visuais", "exposicao", "todos", "json", ""),
+    ("Sympla (festas e shows)", "https://www.sympla.com.br/eventos?cl=musica-e-balada", "show", "gosto", "links", r"/evento/"),
+    ("Sympla (home)", "https://www.sympla.com.br/", "show", "gosto", "links", r"/evento/"),
+    ("MASP", "https://masp.org.br/exposicoes", "exposicao", "todos", "links", r"masp\.org\.br/exposicoes/[^/?#]+/?$"),
+    ("Pinacoteca", "https://pinacoteca.org.br/", "exposicao", "todos", "links", r"pinacoteca\.org\.br/(?:programe-se/)?exposic[^?#]*/[^/?#]+/?$"),
+    ("MIS (exposições)", "https://mis-sp.org.br/exposicoes/", "exposicao", "todos", "links", r"mis-sp\.org\.br/exposicao/[^/?#]+/?$"),
+    ("MIS (programação)", "https://mis-sp.org.br/agenda/", "show", "gosto", "links", r"mis-sp\.org\.br/evento/[^/?#]+/?$"),
+    ("MAM", "https://mam.org.br/exposicoes/", "exposicao", "todos", "links", r"mam\.org\.br/exposic[^?#]*/[^/?#]+/?$"),
+    ("Museu Afro Brasil", "https://museuafrobrasil.org.br/", "exposicao", "todos", "links", r"museuafrobrasil\.org\.br/[^?#]*exposi[^?#]*/[^/?#]+/?$"),
+    ("Itaú Cultural", "https://www.itaucultural.org.br/agenda", "exposicao", "todos", "links", r"/secoes/agenda/"),
+    ("Museu da Língua Portuguesa", "https://www.museudalinguaportuguesa.org.br/programacao/", "exposicao", "todos", "links", r"museudalinguaportuguesa\.org\.br/(?:programacao|exposicoes?)/[^/?#]+/?$"),
+    ("Museu do Futebol (exposições)", "https://museudofutebol.org.br/exposicoes/", "exposicao", "todos", "links", r"museudofutebol\.org\.br/exposicoes/[^/?#]+/?$"),
+    ("Museu do Futebol (programação)", "https://museudofutebol.org.br/programacao/", "show", "gosto", "links", r"museudofutebol\.org\.br/evento/"),
+    ("Museu do Ipiranga", "https://museudoipiranga.org.br/exposicoes/", "exposicao", "todos", "links", r"museudoipiranga\.org\.br/exposic[^?#]*/[^/?#]+/?$"),
 ]
 
 MAX_POR_FONTE_TODOS = 40
@@ -70,16 +71,29 @@ def limpar_html(s):
     return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", str(s)))).strip()
 
 
-def baixar(url):
-    req = urllib.request.Request(url, headers={
-        "User-Agent": UA,
-        "Accept": "application/json,text/html;q=0.9,*/*;q=0.8",
-        "Accept-Language": "pt-BR,pt;q=0.9",
-    })
-    with urllib.request.urlopen(req, timeout=40) as r:
-        corpo = r.read(4_000_000)
-        tipo = r.headers.get("Content-Type", "")
-        return r.status, tipo, corpo.decode("utf-8", errors="replace")
+def baixar(url, tentativas=2):
+    ultimo = None
+    for i in range(tentativas):
+        req = urllib.request.Request(url, headers={
+            "User-Agent": UA,
+            "Accept": "application/json,text/html;q=0.9,*/*;q=0.8",
+            "Accept-Language": "pt-BR,pt;q=0.9",
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=45) as r:
+                corpo = r.read(4_000_000)
+                tipo = r.headers.get("Content-Type", "")
+                return r.status, tipo, corpo.decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as e:
+            ultimo = e
+            if e.code not in (429, 500, 502, 503, 504) or i == tentativas - 1:
+                raise
+        except Exception as e:  # noqa: BLE001
+            ultimo = e
+            if i == tentativas - 1:
+                raise
+        time.sleep(15)
+    raise ultimo
 
 
 RE_DATA_TEXTO = re.compile(
@@ -270,6 +284,144 @@ def extrair(texto, tipo_http, base):
     return saida
 
 
+MESES = {"jan": 1, "fev": 2, "mar": 3, "abr": 4, "mai": 5, "jun": 6,
+         "jul": 7, "ago": 8, "set": 9, "out": 10, "nov": 11, "dez": 12}
+_MON = "jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez"
+_ANO = r"(?:\s*(?:de\s+)?(20\d{2}|2[5-9]|3[0-2])(?![\dh:]|\s*(?:de\s+)?(?:" + _MON + r")))?"
+RE_DATA_ANY = re.compile(
+    r"(?<!\d)(?P<d1>\d{1,2})\s*(?:a|e|-|–)\s*(?P<d2>\d{1,2})\s*(?:de\s+)?(?P<m0>" + _MON + r")[a-zç]*\.?" + _ANO.replace("(20", "(?P<y0>20", 1)
+    + r"|(?<!\d)(?P<n>\d{1,2})/(?P<nm>\d{1,2})(?:/(?P<ny>20\d{2}|2[5-9]|3[0-2]))?(?![\d/])"
+    + r"|(?<!\d)(?P<t>\d{1,2})\s*(?:de\s+)?(?P<tm>" + _MON + r")[a-zç]*\.?" + _ANO.replace("(20", "(?P<ty>20", 1),
+    re.I)
+
+
+def _ano(y, mes, dia, ref=None):
+    if y:
+        y = int(y)
+        y = y + 2000 if y < 100 else y
+    else:
+        y = (ref or HOJE).year
+    try:
+        d = datetime.date(y, mes, dia)
+    except ValueError:
+        return None
+    return d
+
+
+def datas_do_texto(txt):
+    """Acha 'início' e 'fim' em textos como '09 OUT 26 25 JAN 27', '03/12/26 até 07/03/27',
+    '6 a 10 fev 2027', '13 de dezembro'. Devolve (inicio, fim|None) ou None."""
+    achadas = []
+    for m in RE_DATA_ANY.finditer(txt):
+        if m.group("d1"):
+            mes = MESES[m.group("m0").lower()[:3]]
+            ano = m.group("y0")
+            d1 = _ano(ano, mes, int(m.group("d1")))
+            d2 = _ano(ano, mes, int(m.group("d2")))
+            if d1 and d2:
+                achadas += [(d1, bool(ano)), (d2, bool(ano))]
+        elif m.group("n"):
+            mes = int(m.group("nm"))
+            if 1 <= mes <= 12:
+                d = _ano(m.group("ny"), mes, int(m.group("n")))
+                if d:
+                    achadas.append((d, bool(m.group("ny"))))
+        else:
+            mes = MESES[m.group("tm").lower()[:3]]
+            d = _ano(m.group("ty"), mes, int(m.group("t")))
+            if d:
+                achadas.append((d, bool(m.group("ty"))))
+        if len(achadas) >= 2:
+            break
+    if not achadas:
+        return None
+    ini, ini_ano = achadas[0]
+    if not ini_ano and ini < HOJE - datetime.timedelta(days=90):
+        ini = ini.replace(year=ini.year + 1)
+    fim = None
+    if len(achadas) > 1:
+        fim, fim_ano = achadas[1]
+        if not fim_ano and fim < ini:
+            fim = fim.replace(year=fim.year + 1)
+        if fim < ini:
+            fim = None
+    return ini, fim
+
+
+RE_EXCLUI = re.compile(r"confira a (?:agenda|programa)|evento finalizado|cancelad|oficinas? de |visitas? educativ|"
+                       r"visita (?:acompanhada|mediada)|agendamento", re.I)
+
+
+def titulo_da_pagina(texto):
+    m = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]+)"', texto, re.I) or \
+        re.search(r'<meta[^>]+content="([^"]+)"[^>]+property="og:title"', texto, re.I)
+    h = re.search(r"<h1[^>]*>(.*?)</h1>", texto, re.S | re.I)
+    t = limpar_html(h.group(1)) if h and limpar_html(h.group(1)) else (limpar_html(m.group(1)) if m else "")
+    if not t:
+        m2 = re.search(r"<title[^>]*>(.*?)</title>", texto, re.S | re.I)
+        t = limpar_html(m2.group(1)) if m2 else ""
+    return re.split(r"\s[|–—]\s|\s-\s", t)[0].strip()
+
+
+def texto_apos_h1(texto):
+    corpo = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", texto, flags=re.S | re.I)
+    i = re.search(r"<h1", corpo, re.I)
+    corpo = corpo[i.start():] if i else corpo
+    return limpar_html(corpo)[:900]
+
+
+def coletar_links(url, padrao, listagem, maximo):
+    """Pega links da página-lista e abre cada um para ler título e datas."""
+    host = urllib.parse.urlparse(url).netloc.replace("www.", "")
+    rx = re.compile(padrao)
+    candidatos, vistos = [], set()
+    for h, t in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', listagem, re.S | re.I):
+        h = urllib.parse.urljoin(url, unescape(h)).split("?")[0] if "sympla" not in host else \
+            urllib.parse.urljoin(url, unescape(h)).split("?")[0]
+        if h in vistos or not rx.search(h) or host not in h.replace("www.", ""):
+            continue
+        vistos.add(h)
+        candidatos.append((h, limpar_html(t)))
+    achados, sem_data, erros = [], [], 0
+    for link, texto_card in candidatos[:maximo]:
+        if RE_EXCLUI.search(texto_card):
+            continue
+        time.sleep(1)
+        try:
+            _, _, pag = baixar(link, tentativas=1)
+        except Exception:  # noqa: BLE001
+            erros += 1
+            continue
+        # 1) dados estruturados (JSON-LD) da página do evento
+        ev = None
+        for e in extrair(pag, "text/html", link):
+            ev = e
+            break
+        if ev is None:
+            titulo = titulo_da_pagina(pag)
+            if not titulo or RE_EXCLUI.search(titulo):
+                continue
+            d = datas_do_texto(texto_card) or datas_do_texto(texto_apos_h1(pag))
+            if not d:
+                sem_data.append((link, titulo))
+                continue
+            ini, fim = d
+            ref = fim or ini
+            if ref < HOJE or ini > LIMITE:
+                continue
+            m = re.search(r"(\d{1,2})[h:](\d{2})?", texto_card)
+            ev = {"titulo": titulo, "link": link, "data": ini, "fim": fim,
+                  "hora": "", "desc": "", "local": "", "preco": ""}
+        if RE_EXCLUI.search(ev["titulo"]):
+            continue
+        if "sympla" in host:
+            if "sao paulo" not in norm(pag[:200000]) or not re.search(r"são paulo\s*[·\-,|•]\s*sp|sao paulo\s*[·\-,|•]\s*sp",
+                                                                       pag[:200000], re.I):
+                continue
+        achados.append(ev)
+    return achados, len(candidatos), sem_data, erros
+
+
 def ler_gosto():
     try:
         with open("dados.js", encoding="utf-8") as f:
@@ -296,15 +448,27 @@ def main():
     print(f"Artistas do gosto: {len(gosto)}")
     eventos, diag, vistos = [], [], set()
 
-    for nome, url, tipo, filtro in FONTES:
+    fontes = list(FONTES)
+    for art in gosto:
+        fontes.append(("Sympla busca: " + art, "https://www.sympla.com.br/eventos?s=" + urllib.parse.quote(art), "show", "gosto", "links", r"/evento/"))
+    for nome, url, tipo, filtro, modo, padrao in fontes:
         linha = [f"## {nome}", f"URL: {url}"]
         achados = []
         try:
             status, tipo_http, texto = baixar(url)
             linha += [f"Status: {status}", f"Tipo: {tipo_http}", f"Tamanho: {len(texto)} caracteres"]
-            achados = extrair(texto, tipo_http, url)
-            linha.append(f"Eventos achados na página: {len(achados)}")
-            linha.append(pistas(texto, url) if "json" not in tipo_http.lower() else "Amostra JSON:\n" + texto[:600])
+            if modo == "links":
+                achados, ncand, sem_data, nerr = coletar_links(url, padrao, texto, 8 if nome.startswith("Sympla busca") else 25)
+                linha.append(f"Links candidatos: {ncand} | páginas sem data: {len(sem_data)} | falhas ao abrir: {nerr} | eventos achados: {len(achados)}")
+                for l, t in sem_data[:3]:
+                    linha.append(f"  (sem data) {t[:60]} | {l}")
+                if ncand == 0 and not nome.startswith("Sympla busca"):
+                    linha.append(pistas(texto, url))
+            else:
+                achados = extrair(texto, tipo_http, url)
+                linha.append(f"Eventos achados na página: {len(achados)}")
+            if modo == "json":
+                linha.append("Amostra:\n" + texto[:600])
         except urllib.error.HTTPError as e:
             linha.append(f"Erro HTTP {e.code}")
         except Exception as e:  # noqa: BLE001
