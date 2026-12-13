@@ -252,7 +252,7 @@ function renderShows() {
     if (filtro === "festival") return s.cat === "festival";
     if (filtro === "exposicao") return s.cat === "exposicao";
     if (filtro === "quero") return marcas[s.id] === "quero";
-    return true;
+    return s.cat !== "exposicao";
   });
 
   const el = $("lista"); el.innerHTML = "";
