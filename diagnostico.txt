@@ -1,7 +1,7 @@
-Rodou em 13/12/2026 14:52 (Brasília)
-Teste do leitor de datas: 25/25 formatos ok
+Rodou em 13/12/2026 17:59 (Brasília)
+Teste do leitor de datas: 27/27 formatos ok
 
-Como as datas foram achadas: card=8, corpo=7, h1=143, json-ld=1, palavra-chave=16
+Como as datas foram achadas: a-partir-de=1, card=7, corpo=7, h1=145, json-ld=1, palavra-chave=16
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -17,16 +17,18 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 133299 caracteres
+Tamanho: 134393 caracteres
 Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## Sympla (home)
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 180969 caracteres
+Tamanho: 182098 caracteres
 Links candidatos: 17 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## MASP
@@ -36,14 +38,14 @@ Tipo: text/html; charset=utf-8
 Tamanho: 89920 caracteres
 Links candidatos: 8 | páginas sem data: 2 | falhas ao abrir: 0 | eventos achados: 6
   (sem data) https://masp.org.br/exposicoes/sol-calero | Sol Calero: Casa María Lionza :: ...e A Baianeira MASP CAFÉ EXPOSIÇÕES EM CARTAZ FUTURAS PASSADAS PROGRAMAÇÃO ANUAL 2026 VÃO LIVRE ESPETÁCULOS E EVENTOS MASP Escola BOLSAS PARA PRO... || ...ENTABILIDADE Trabalhe conosco Mapa do museu PT/EN SOL CALERO: CASA MARÍA LIONZA 3.7.2026 COMPRAR INGRESSOS COM
-  (sem data) https://masp.org.br/exposicoes/acervo-em-transformacao-2020 | Acervo em transformacao 2020 :: ...e A Baianeira MASP CAFÉ EXPOSIÇÕES EM CARTAZ FUTURAS PASSADAS PROGRAMAÇÃO ANUAL 2026 VÃO LIVRE ESPETÁCULOS E EVENTOS MASP Escola BOLSAS PARA PRO...
+  (sem data) https://masp.org.br/exposicoes/acervo-em-transformacao-2020 | Acervo em transformacao 2020 :: ...e A Baianeira MASP CAFÉ EXPOSIÇÕES EM CARTAZ FUTURAS PASSADAS PROGRAMAÇÃO ANUAL 2026 VÃO LIVRE ESPETÁCULOS E EVENTOS MASP Escola BOLSAS PARA PRO... || DEPOIS DO TÍTULO: MASP EXPOSIÇÃO Ingressos Loja Apoie Agenda Busca PT/EN Meus dados Sair VISITE AGENDA PROGRAMA DE
 Guardados depois do filtro: 6
-  - 2026-09-04 | Historias latino americanas | https://masp.org.br/exposicoes/historias-latino-americanas
+  - 2026-09-04 | Histórias latino-americanas | https://masp.org.br/exposicoes/historias-latino-americanas
   - 2026-10-30 | Rosa Elena Curruchich: crônicas de Comalapa | https://masp.org.br/exposicoes/rosa-elena-curruchich-cronicas-de-comalapa
-  - 2026-10-30 | Pablo delano museu da antiga colonia | https://masp.org.br/exposicoes/pablo-delano-museu-da-antiga-colonia
+  - 2026-10-30 | Pablo Delano: O museu da antiga colônia | https://masp.org.br/exposicoes/pablo-delano-museu-da-antiga-colonia
   - 2026-10-30 | Sala de vídeo: Edgar Calel | https://masp.org.br/exposicoes/sala-de-video-edgar-calel
   - 2026-11-27 | Jesús Soto | https://masp.org.br/exposicoes/jesus-soto
-  - 2026-11-27 | Manuel herreros mateo manaure mi nombre es venezuela | https://masp.org.br/exposicoes/manuel-herreros-mateo-manaure-mi-nombre-es-venezuela
+  - 2026-11-27 | Manuel Herreros & Mateo Manaure: mi nombre es Venezuela | https://masp.org.br/exposicoes/manuel-herreros-mateo-manaure-mi-nombre-es-venezuela
 
 ## Pinacoteca
 URL: https://pinacoteca.org.br/programacao/tipo/exposicoes/
@@ -54,9 +56,9 @@ Links candidatos: 9 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achado
   (sem data) https://pinacoteca.org.br/programacao/exposicoes/nos-jovens/ | Nós, Jovens :: ..., durante oficinas de experimentação plástica realizadas entre abril e julho de 2026. Ao todo, foram doze oficinas realizadas simultaneamente em... || ...ceria entre o projeto e a University of Warwick, no Reino Unido. E até o fim de 2026, o projeto lança uma publicação digital bil
 Guardados depois do filtro: 7
   - 2026-05-16 | Beatriz Milhazes: gravuras do acervo da Pinacoteca de São Paulo | https://pinacoteca.org.br/programacao/exposicoes/beatriz-milhazes/
+  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
   - 2026-09-05 | Luana Vitra: Bandeira Branca | https://pinacoteca.org.br/programacao/exposicoes/luana-vitra-bandeira-branca/
   - 2026-09-05 | Vídeos do acervo | https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/
-  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
   - 2026-10-17 | Hyundai Translocal Series: Via Satélite | https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/
   - 2026-11-07 | Sara Ramo: a fúria dos restos vivos | https://pinacoteca.org.br/programacao/exposicoes/sara-ramo/
   - 2026-11-28 | Hyundai Translocal Series: Via Satélite | https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/
@@ -67,11 +69,11 @@ Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 185442 caracteres
 Links candidatos: 4 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 3
-  (sem data) https://mis-sp.org.br/exposicao/linha-do-tempo-da-fotografia-acervo-mis/ | Linha do tempo da fotografia :: (nenhuma data no texto)
+  (sem data) https://mis-sp.org.br/exposicao/linha-do-tempo-da-fotografia-acervo-mis/ | Linha do tempo da fotografia :: (nenhuma data no texto) || DEPOIS DO TÍTULO: Linha do tempo da fotografia – Acervo MIS - MIS --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp MIS Museu da Imagem e do Som Acessibilidade Menu Principal MIS Museu da Imagem
 Guardados depois do filtro: 3
+  - 2026-10-09 | Marília Mendonça | https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/
   - 2026-10-28 | Caleidoscópio Xapiri Yanomami | https://mis-sp.org.br/exposicao/caleidoscopio-xapiri-yanomam/
   - 2026-12-01 | Tudo que paira | https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/
-  - 2026-12-13 | Marília Mendonça | https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/
 
 ## MIS (programação)
 URL: https://mis-sp.org.br/agenda/
@@ -79,6 +81,12 @@ Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 174466 caracteres
 Links candidatos: 8 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 8
+  [lido] 30/11/2026  | Declaração de Interesse Pontos MIS 2027
+  [lido] 13/12/2026  | Maratona Infantil
+  [lido] 15/12/2026  | Lançamento do documentário “Dançando com o tempo” e do livro
+  [lido] 16/12/2026  | Vozes em Cena
+  [lido] 17/12/2026  | Clube do Filme do Livro
+  [lido] 19/12/2026  | Feira das Ideias
 Guardados depois do filtro: 0
 
 ## MAM
@@ -94,10 +102,9 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 550475 caracteres
-Links candidatos: 8 | páginas sem data: 2 | falhas ao abrir: 0 | eventos achados: 6
-  (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-futuros-pretos-vivo/ | Exposição Futuros Pretos :: ...a Fale conosco Exposição temporária Exposição Futuros Pretos – VIVO A partir de 20/11/2026 Abertura : dia 20 de novembro às 10h Visitação: de terça a ...
-  (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: (nenhuma data no texto)
+Tamanho: 551185 caracteres
+Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 6
+  (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: (nenhuma data no texto) || DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro B
 Guardados depois do filtro: 6
   - 2026-06-26 | Afríquia: o artista como colecionador | https://museuafrobrasil.org.br/exposicao/afriquia-o-artista-como-colecionador/
   - 2026-09-26 | Nzo memorias afro brasileiras 2 | https://museuafrobrasil.org.br/exposicao/nzo-memorias-afro-brasileiras-2/
@@ -128,42 +135,32 @@ Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 268696 caracteres
 Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
+  [lido] 13/12/2026  | Atividade Educativa
+  [lido] 13/12/2026  | Atividade Educativa
+  [lido] 19/12/2026  | Encontro de Colecionadores de Figurinhas
 Guardados depois do filtro: 0
 
 ## Allianz Parque
-URL: https://www.allianzparque.com.br/agenda/
-Erro: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.allianzparque.com.br'. (_ssl.c:1011)>
-Guardados depois do filtro: 0
-
-## Vibra São Paulo
-URL: https://www.vibrasaopaulo.com.br/
-Erro: URLError: <urlopen error [Errno -2] Name or service not known>
+URL: https://allianzparque.com.br/agenda/
+Erro HTTP 404
 Guardados depois do filtro: 0
 
 ## Casa Natura Musical
 URL: https://www.casanaturamusical.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 253195 caracteres
+Tamanho: 253285 caracteres
 Links candidatos: 20 | páginas sem data: 4 | falhas ao abrir: 0 | eventos achados: 16
   (sem data) https://casanaturamusical.com.br/eventos/vanessa-moreno-visita-djavan-2/ | Vanessa Moreno Visita Djavan :: ... MC Tha 22.01 ingressos Explode Coração Festa de lançamento do tema do Carnaval 2027 a casa informações eventos apoie blog assine a newsletter N... || ...n Headphones Naming Rights Cerveja oficial Ingressos Sustentabilidade Alvará nº 2026/09442-00 Assine a nossa ne
   (sem data) https://casanaturamusical.com.br/eventos/confraria-do-pasmado-2/ | Confraria do Pasmado :: ... MC Tha 22.01 ingressos Explode Coração Festa de lançamento do tema do Carnaval 2027 a casa informações eventos apoie blog assine a newsletter N... || ...n Headphones Naming Rights Cerveja oficial Ingressos Sustentabilidade Alvará nº 2026/09442-00 Assine a nossa newsletter
   (sem data) https://casanaturamusical.com.br/eventos/rodrigo-alarcon-apresenta-bloco-do-desamor/ | Rodrigo Alarcon apresenta Bloco do Desamor :: ... MC Tha 22.01 ingressos Explode Coração Festa de lançamento do tema do Carnaval 2027 a casa informações eventos apoie blog assine a newsletter N... || ...n Headphones Naming Rights Cerveja oficial Ingressos Sustentabilidade Alvará nº 2026/09442-00 Ass
   (sem data) https://casanaturamusical.com.br/eventos/frequencias-jambu-bad-luv/ | Frequências: Jambu + Bad Luv :: ...palco, eles apresentam o segundo álbum de estúdio da banda O MEDO NÃO ME PAROU (2026), composto por nove faixas que transitam entre o post-hardc... || ... MC Tha 22.01 ingressos Explode Coração Festa de lançamento do tema do Carnaval 2027 a casa informações eventos
-Guardados depois do filtro: 0
-
-## Cine Joia
-URL: https://www.cinejoia.com.br/
-Status: 200
-Tipo: text/html
-Tamanho: 1127 caracteres
-Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
-Título da página: Verifying your browser. Please wait a few seconds...
-Blocos JSON-LD: 0 | __NEXT_DATA__: não | wp-json: não
-Links que parecem agenda/exposição:
-  (nenhum)
-Trechos com datas no texto:
-  (nenhum)
+  [lido] 16/01/2027  | Gaby Amarantos
+  [lido] 17/01/2027  | Ilú Obá de Min part. MC Tha
+  [lido] 22/01/2027  | Explode Coração
+  [lido] 24/01/2027  | Ritaleena
+  [lido] 28/01/2027  | Majis - Casa Natura Musical Ir para o conteúdo Majis MAJ’IS’
+  [lido] 29/01/2027  | Bloco Pagu
 Guardados depois do filtro: 0
 
 ## Audio
@@ -171,30 +168,13 @@ URL: https://www.audiosp.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 40067 caracteres
-Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
-Título da página: Audio | Shows e Eventos
-Blocos JSON-LD: 0 | __NEXT_DATA__: não | wp-json: não
-Links que parecem agenda/exposição:
-  https://www.audiosp.com.br/programacao  [Programação]
-  https://www.audiosp.com.br/eventos  [Corporativos]
-  https://www.audiosp.com.br/faca-seu-evento  [Faça Seu Evento]
-Trechos com datas no texto:
-  ... 11 3675-1991 --> Eventos Corporativos 11 3862-8279 Robson Adriano--> 19 Dezembro Sábado Chico Chico 31 Dezembro Quinta R...
-  ...rativos 11 3862-8279 Robson Adriano--> 19 Dezembro Sábado Chico Chico 31 Dezembro Quinta Réveillon Agrada Gregos 07 Janei...
-  ...ezembro Sábado Chico Chico 31 Dezembro Quinta Réveillon Agrada Gregos 07 Janeiro Quinta Pagode do Pericão 08 Janeiro Sex...
-  ...ro Quinta Réveillon Agrada Gregos 07 Janeiro Quinta Pagode do Pericão 08 Janeiro Sexta Mariroots 14 Janeiro Quinta Pagod...
-  ...Gregos 07 Janeiro Quinta Pagode do Pericão 08 Janeiro Sexta Mariroots 14 Janeiro Quinta Pagode do Pericão Programação --...
-  ...roots 14 Janeiro Quinta Pagode do Pericão Programação --> Chico Chico 19 Dezembro 2026 Sábado --> Réveillon Agrada Gregos 31 D...
-Guardados depois do filtro: 0
-
-## Eventim
-URL: https://www.eventim.com.br/
-Erro: TimeoutError: The read operation timed out
-Guardados depois do filtro: 0
-
-## Ticketmaster Brasil
-URL: https://www.ticketmaster.com.br/
-Erro HTTP 403
+Shows achados no texto da agenda: 6
+  [lido] 19/12/2026  | Chico Chico
+  [lido] 31/12/2026  | Réveillon Agrada Gregos
+  [lido] 07/01/2027  | Pagode do Pericão
+  [lido] 08/01/2027  | Mariroots
+  [lido] 14/01/2027  | Pagode do Pericão
+  [lido] 31/01/2027  | Ver todos Shows Confira mais informações e fotos
 Guardados depois do filtro: 0
 
 ## Tickets for Fun
@@ -202,18 +182,9 @@ URL: https://www.ticketsforfun.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 12782 caracteres
-Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
-Título da página: ?
-Blocos JSON-LD: 0 | __NEXT_DATA__: sim | wp-json: não
-Links que parecem agenda/exposição:
-  (nenhum)
-Trechos com datas no texto:
-  (nenhum)
-Guardados depois do filtro: 0
-
-## Livepass
-URL: https://www.livepass.com.br/
-Erro: TimeoutError: The read operation timed out
+Eventos achados na página: 0
+Amostra:
+<!DOCTYPE html><html lang="pt-BR"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="next-head-count" content="2"/><link rel="preload" href="/_next/static/css/9ed64fe5c030c4bc7aa6.css" as="style"/><link rel="stylesheet" href="/_next/static/css/9ed64fe5c030c4bc7aa6.css" data-n-g=""/><noscript data-n-css=""></noscript><link rel="preload" href="/_next/static/chunks/main-5441ec9d0728f429fd7e.js" as="script"/><link rel="preload" href="/_next/static/chunks/webpack-b08f834d6df0f9d6ed78.js" as="script"/><link rel="preload" href="/_next/static/chunks/framework.
 Guardados depois do filtro: 0
 
 ## Museu do Ipiranga
@@ -231,6 +202,7 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 72750 caracteres
 Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 17/12/2026  | AUDIÇÃO 2026
 Guardados depois do filtro: 0
 
 ## Sympla busca: Racionais MC's
@@ -255,6 +227,7 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 132995 caracteres
 Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## Sympla busca: Linkin Park
@@ -279,6 +252,7 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 132911 caracteres
 Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## Sympla busca: Marcelo D2
@@ -287,6 +261,7 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 132904 caracteres
 Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## Sympla busca: Kendrick Lamar
@@ -295,6 +270,7 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 132932 caracteres
 Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## Sympla busca: Kanye West
@@ -303,6 +279,7 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 132904 caracteres
 Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## Sympla busca: Tyler, The Creator
@@ -317,8 +294,9 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Sade
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 133070 caracteres
-Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 133049 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 13/12/2026  | Procure Saber
 Guardados depois do filtro: 0
 
 ## Sympla busca: ROSALÍA
@@ -327,6 +305,7 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 132883 caracteres
 Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## Sympla busca: Frank Ocean
@@ -335,6 +314,7 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 132911 caracteres
 Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## Sympla busca: Childish Gambino
@@ -343,14 +323,15 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 132946 caracteres
 Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## Sympla busca: Pantera
 URL: https://www.sympla.com.br/eventos?s=Pantera
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 78926 caracteres
-Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Tamanho: 81435 caracteres
+Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Black Sabbath

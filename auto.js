@@ -49,7 +49,7 @@ window.AUTO = {
   },
   {
    "id": "auto-b77dc52a00",
-   "titulo": "Historias latino americanas",
+   "titulo": "Histórias latino-americanas",
    "artistas": [],
    "data": "2026-09-04",
    "local": "MASP",
@@ -59,6 +59,21 @@ window.AUTO = {
    "destaque": "Achado automaticamente em MASP.",
    "link": "https://masp.org.br/exposicoes/historias-latino-americanas",
    "fonte": "MASP",
+   "auto": true,
+   "fim": "2027-01-31"
+  },
+  {
+   "id": "auto-53466210f8",
+   "titulo": "Ismael Nery: armadilha moderna",
+   "artistas": [],
+   "data": "2026-09-05",
+   "local": "Pinacoteca",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Pinacoteca.",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/",
+   "fonte": "Pinacoteca",
    "auto": true,
    "fim": "2027-01-31"
   },
@@ -93,21 +108,6 @@ window.AUTO = {
    "fim": "2027-01-31"
   },
   {
-   "id": "auto-53466210f8",
-   "titulo": "Ismael Nery: armadilha moderna",
-   "artistas": [],
-   "data": "2026-09-05",
-   "local": "Pinacoteca",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Pinacoteca.",
-   "link": "https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/",
-   "fonte": "Pinacoteca",
-   "auto": true,
-   "fim": "2027-01-31"
-  },
-  {
    "id": "auto-631af1feaa",
    "titulo": "39º Panorama da Arte Brasileira: Depois que tudo foi dito",
    "artistas": [],
@@ -136,6 +136,21 @@ window.AUTO = {
    "fonte": "Museu Afro Brasil",
    "auto": true,
    "fim": "2027-02-28"
+  },
+  {
+   "id": "auto-520becffa4",
+   "titulo": "Marília Mendonça",
+   "artistas": [],
+   "data": "2026-10-09",
+   "local": "MIS (exposições)",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em MIS (exposições).",
+   "link": "https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/",
+   "fonte": "MIS (exposições)",
+   "auto": true,
+   "fim": "2027-01-25"
   },
   {
    "id": "auto-fb5684fb42",
@@ -199,7 +214,7 @@ window.AUTO = {
   },
   {
    "id": "auto-d4b195b78d",
-   "titulo": "Pablo delano museu da antiga colonia",
+   "titulo": "Pablo Delano: O museu da antiga colônia",
    "artistas": [],
    "data": "2026-10-30",
    "local": "MASP",
@@ -304,7 +319,7 @@ window.AUTO = {
   },
   {
    "id": "auto-a75db88b57",
-   "titulo": "Manuel herreros mateo manaure mi nombre es venezuela",
+   "titulo": "Manuel Herreros & Mateo Manaure: mi nombre es Venezuela",
    "artistas": [],
    "data": "2026-11-27",
    "local": "MASP",
@@ -376,21 +391,6 @@ window.AUTO = {
    "fonte": "Museu Afro Brasil",
    "auto": true,
    "fim": "2027-05-13"
-  },
-  {
-   "id": "auto-1ae89d2a64",
-   "titulo": "Marília Mendonça",
-   "artistas": [],
-   "data": "2026-12-13",
-   "local": "MIS (exposições)",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em MIS (exposições).",
-   "link": "https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/",
-   "fonte": "MIS (exposições)",
-   "auto": true,
-   "fim": "2027-01-25"
   }
  ]
 };
