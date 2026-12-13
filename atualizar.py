@@ -30,7 +30,8 @@ FONTES = [
     ("Sesc SP (música)", "https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica", "show", "gosto"),
     ("Sesc SP (exposições)", "https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=artes-visuais", "exposicao", "todos"),
     ("Sympla (shows)", "https://www.sympla.com.br/eventos/sao-paulo-sp/show-musica", "show", "gosto"),
-    ("Sympla (shows 2)", "https://www.sympla.com.br/eventos/sao-paulo-sp/shows", "show", "gosto"),
+    ("Sympla (busca)", "https://www.sympla.com.br/eventos?s=show&cl=1&c=sao-paulo", "show", "gosto"),
+    ("Sympla (home)", "https://www.sympla.com.br/", "show", "gosto"),
     ("MASP", "https://masp.org.br/exposicoes", "exposicao", "todos"),
     ("Pinacoteca", "https://pinacoteca.org.br/programacao/", "exposicao", "todos"),
     ("MIS", "https://mis-sp.org.br/", "exposicao", "todos"),
@@ -79,6 +80,42 @@ def baixar(url):
         corpo = r.read(4_000_000)
         tipo = r.headers.get("Content-Type", "")
         return r.status, tipo, corpo.decode("utf-8", errors="replace")
+
+
+RE_DATA_TEXTO = re.compile(
+    r"(\d{1,2}\s*(?:de\s+)?(?:jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-zç]*\.?(?:\s+(?:de\s+)?\d{4})?"
+    r"|\d{1,2}/\d{1,2}(?:/\d{2,4})?)", re.I)
+RE_LINK_UTIL = re.compile(r"exposi|agenda|programa|calend|evento|mostra|cartaz|em-cartaz|atividade", re.I)
+
+
+def pistas(texto, base):
+    """Resumo curto de uma página, para eu ajustar o robô depois."""
+    out = []
+    m = re.search(r"<title[^>]*>(.*?)</title>", texto, re.S | re.I)
+    out.append("Título da página: " + (limpar_html(m.group(1))[:100] if m else "?"))
+    out.append("Blocos JSON-LD: %d | __NEXT_DATA__: %s | wp-json: %s" % (
+        len(re.findall(r"application/ld\+json", texto)),
+        "sim" if "__NEXT_DATA__" in texto else "não",
+        "sim" if "wp-json" in texto else "não"))
+    links, vistos = [], set()
+    for h, t in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', texto, re.S | re.I):
+        h = urllib.parse.urljoin(base, unescape(h))
+        if h in vistos or not RE_LINK_UTIL.search(h):
+            continue
+        vistos.add(h)
+        links.append(f"  {h}  [{limpar_html(t)[:50]}]")
+        if len(links) >= 12:
+            break
+    out.append("Links que parecem agenda/exposição:\n" + ("\n".join(links) or "  (nenhum)"))
+    corpo = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", texto, flags=re.S | re.I)
+    corpo = limpar_html(corpo)
+    trechos = []
+    for m in RE_DATA_TEXTO.finditer(corpo):
+        trechos.append("  ..." + corpo[max(0, m.start() - 70): m.end() + 40] + "...")
+        if len(trechos) >= 6:
+            break
+    out.append("Trechos com datas no texto:\n" + ("\n".join(trechos) or "  (nenhum)"))
+    return "\n".join(out)
 
 
 def parse_data(v):
@@ -267,7 +304,7 @@ def main():
             linha += [f"Status: {status}", f"Tipo: {tipo_http}", f"Tamanho: {len(texto)} caracteres"]
             achados = extrair(texto, tipo_http, url)
             linha.append(f"Eventos achados na página: {len(achados)}")
-            linha.append("Amostra do começo:\n" + texto[:900].replace("\r", ""))
+            linha.append(pistas(texto, url) if "json" not in tipo_http.lower() else "Amostra JSON:\n" + texto[:600])
         except urllib.error.HTTPError as e:
             linha.append(f"Erro HTTP {e.code}")
         except Exception as e:  # noqa: BLE001
@@ -313,6 +350,8 @@ def main():
                 item["hora"] = ev["hora"]
             eventos.append(item)
         linha.append(f"Guardados depois do filtro: {novos}")
+        for ev, _ in guardados[:8]:
+            linha.append(f"  - {ev['data']} | {ev['titulo'][:70]} | {ev['link']}")
         diag.append("\n".join(linha))
         print(f"{nome}: {len(achados)} na página, {novos} guardados")
 
