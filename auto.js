@@ -63,21 +63,6 @@ window.AUTO = {
    "fim": "2027-01-31"
   },
   {
-   "id": "auto-53466210f8",
-   "titulo": "Ismael Nery: armadilha moderna",
-   "artistas": [],
-   "data": "2026-09-05",
-   "local": "Pinacoteca",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Pinacoteca.",
-   "link": "https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/",
-   "fonte": "Pinacoteca",
-   "auto": true,
-   "fim": "2027-01-31"
-  },
-  {
    "id": "auto-73073d6e77",
    "titulo": "Luana Vitra: Bandeira Branca",
    "artistas": [],
@@ -103,6 +88,21 @@ window.AUTO = {
    "preco": "",
    "destaque": "Achado automaticamente em Pinacoteca.",
    "link": "https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/",
+   "fonte": "Pinacoteca",
+   "auto": true,
+   "fim": "2027-01-31"
+  },
+  {
+   "id": "auto-53466210f8",
+   "titulo": "Ismael Nery: armadilha moderna",
+   "artistas": [],
+   "data": "2026-09-05",
+   "local": "Pinacoteca",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Pinacoteca.",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/",
    "fonte": "Pinacoteca",
    "auto": true,
    "fim": "2027-01-31"

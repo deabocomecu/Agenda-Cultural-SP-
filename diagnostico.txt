@@ -1,4 +1,4 @@
-Rodou em 13/12/2026 13:53 (Brasília)
+Rodou em 13/12/2026 14:52 (Brasília)
 Teste do leitor de datas: 25/25 formatos ok
 
 Como as datas foram achadas: card=8, corpo=7, h1=143, json-ld=1, palavra-chave=16
@@ -17,7 +17,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 134393 caracteres
+Tamanho: 133299 caracteres
 Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
 Guardados depois do filtro: 0
 
@@ -25,7 +25,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 180974 caracteres
+Tamanho: 180969 caracteres
 Links candidatos: 17 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
 Guardados depois do filtro: 0
 
@@ -54,9 +54,9 @@ Links candidatos: 9 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achado
   (sem data) https://pinacoteca.org.br/programacao/exposicoes/nos-jovens/ | Nós, Jovens :: ..., durante oficinas de experimentação plástica realizadas entre abril e julho de 2026. Ao todo, foram doze oficinas realizadas simultaneamente em... || ...ceria entre o projeto e a University of Warwick, no Reino Unido. E até o fim de 2026, o projeto lança uma publicação digital bil
 Guardados depois do filtro: 7
   - 2026-05-16 | Beatriz Milhazes: gravuras do acervo da Pinacoteca de São Paulo | https://pinacoteca.org.br/programacao/exposicoes/beatriz-milhazes/
-  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
   - 2026-09-05 | Luana Vitra: Bandeira Branca | https://pinacoteca.org.br/programacao/exposicoes/luana-vitra-bandeira-branca/
   - 2026-09-05 | Vídeos do acervo | https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/
+  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
   - 2026-10-17 | Hyundai Translocal Series: Via Satélite | https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/
   - 2026-11-07 | Sara Ramo: a fúria dos restos vivos | https://pinacoteca.org.br/programacao/exposicoes/sara-ramo/
   - 2026-11-28 | Hyundai Translocal Series: Via Satélite | https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/
@@ -94,7 +94,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 549039 caracteres
+Tamanho: 550475 caracteres
 Links candidatos: 8 | páginas sem data: 2 | falhas ao abrir: 0 | eventos achados: 6
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-futuros-pretos-vivo/ | Exposição Futuros Pretos :: ...a Fale conosco Exposição temporária Exposição Futuros Pretos – VIVO A partir de 20/11/2026 Abertura : dia 20 de novembro às 10h Visitação: de terça a ...
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: (nenhuma data no texto)
@@ -156,7 +156,7 @@ Guardados depois do filtro: 0
 URL: https://www.cinejoia.com.br/
 Status: 200
 Tipo: text/html
-Tamanho: 1119 caracteres
+Tamanho: 1127 caracteres
 Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Título da página: Verifying your browser. Please wait a few seconds...
 Blocos JSON-LD: 0 | __NEXT_DATA__: não | wp-json: não
