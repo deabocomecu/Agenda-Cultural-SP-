@@ -1,4 +1,4 @@
-Rodou em 13/12/2026 07:13 (Brasília)
+Rodou em 13/12/2026 12:50 (Brasília)
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -15,9 +15,39 @@ URL: https://www.sympla.com.br/eventos/sao-paulo-sp/show-musica
 Erro HTTP 404
 Guardados depois do filtro: 0
 
-## Sympla (shows 2)
-URL: https://www.sympla.com.br/eventos/sao-paulo-sp/shows
+## Sympla (busca)
+URL: https://www.sympla.com.br/eventos?s=show&cl=1&c=sao-paulo
 Erro HTTP 404
+Guardados depois do filtro: 0
+
+## Sympla (home)
+URL: https://www.sympla.com.br/
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 180974 caracteres
+Eventos achados na página: 0
+Título da página: Sympla - Ingressos para eventos, shows, teatro e mais
+Blocos JSON-LD: 0 | __NEXT_DATA__: não | wp-json: não
+Links que parecem agenda/exposição:
+  https://www.sympla.com.br/auth/v2?returnUrl=https%3A%2F%2Forganizador.sympla.com.br%2Fcriar-evento%3Fpresencial%3D1  [Criar evento]
+  https://www.sympla.com.br/evento/festival-coolritiba-2027/3435103  []
+  https://www.sympla.com.br/evento/carvalheira-na-ladeira-2027/3314458  []
+  https://www.sympla.com.br/evento/festival-sensacional-2027/3650940  []
+  https://www.sympla.com.br/evento/nomade-festival-2027-com-anitta-equilibrivm-baianasystem-convida-gilberto-gil-e-muito-mais/3656406  []
+  https://www.sympla.com.br/evento/axe-brasil-festival-2027/3629822  []
+  https://www.sympla.com.br/evento/reveillon-do-raro-2027-full-open-food-e-full-open-bar-premium/3659492  []
+  https://www.sympla.com.br/evento/parador-maresias-reveillon-2027-pacote-28-29-30-e-31-12/3486774  []
+  https://www.sympla.com.br/evento/isla-parador-ilhabela-pacote-reveillon-2027-28-30-e-31-dez/3522722  []
+  https://www.sympla.com.br/evento/rock-the-mountain-2027-1o-final-de-semana/3620243  []
+  https://www.sympla.com.br/eventos?cl=teatro  [Teatros e Espetáculos]
+  https://www.sympla.com.br/eventos?cl=musica-e-balada  [Festas e Shows]
+Trechos com datas no texto:
+  ...iar evento Meus ingressos Festival Coolritiba 2027 Curitiba • PR 22 a 23 mai 2027 Encontre experiências por categoria Fil...
+  ...Mais vendidos nas últimas 24h Ver todos Festival Coolritiba 2027 22 a 23 mai 2027 Curitiba · PR A partir de R$ 747,50 TOV...
+  ...PR A partir de R$ 747,50 TOVE LO EM SÃO PAULO - ESTRUS TOUR 2027 20 a 21 mai 2027 São Paulo · SP A partir de R$ 200,00 En...
+  ...lo · SP A partir de R$ 200,00 Ensaios da Timbalada no Guetho Square | 17/01 Dom, 17 jan 2027 · 16h Salvador · BA A ...
+  ...artir de R$ 200,00 Ensaios da Timbalada no Guetho Square | 17/01 Dom, 17 jan 2027 · 16h Salvador · BA A partir de R$ 160,...
+  ...h Salvador · BA A partir de R$ 160,00 CARVALHEIRA NA LADEIRA 2027 6 a 10 fev 2027 Olinda · PE A partir de R$ 1.430,00 BLO...
 Guardados depois do filtro: 0
 
 ## MASP
@@ -26,27 +56,23 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 89920 caracteres
 Eventos achados na página: 0
-Amostra do começo:
-<!doctype html>
-<html lang="pt">
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport"
-		  content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
-	<meta name="csrf-token" content="WyAUDXtLpXrEkydm4WoCrLx6OUUbxUmG4lb83gg4">
-	<meta name="fragment" content="!">
-	<!-- Twitter Card data -->
-	<meta name="twitter:card" content="summary">
-	<meta name="twitter:site" content="https://masp.org.br">
-	<meta name="twitter:title" content="MASP">
-	<meta name="twitter:description" content="Museu de Arte de São Paulo">
-	<meta name="twitter:creator" content="MASP">
-	<meta name="twitter:image" content="https://nyc3.digitaloceanspaces.com/masp/images/img_01_masp_preto_branco.jpg">
-	<!-- Open Graph data -->
-	<meta property="og:title" content="MASP" />
-	<meta property="og:type" content="article" />
-	<meta property="og:url" content="https://masp.org.br" />
-	<m
+Título da página: MASP
+Blocos JSON-LD: 0 | __NEXT_DATA__: não | wp-json: não
+Links que parecem agenda/exposição:
+  https://masp.org.br/agenda  [Agenda]
+  https://masp.org.br/exposicoes  [EXPOSIÇÕES]
+  https://masp.org.br/programacao-anual-2026  [PROGRAMAÇÃO ANUAL 2026]
+  https://masp.org.br/vao_livre_programacao_2026  [VÃO LIVRE]
+  https://masp.org.br/espetaculos-eventos  [ESPETÁCULOS E EVENTOS]
+  https://masp.org.br/masp-escola/trilha-praticas-expositivas-online  [TRILHA PRÁTICAS EXPOSITIVAS — ONLINE]
+  https://masp.org.br/seueventonomasp  [SEU EVENTO NO MASP]
+  https://masp.org.br/exposicoes/jesus-soto  [Jesús Soto, Materia y vibración [Matter and Vibrat]
+  https://masp.org.br/exposicoes/manuel-herreros-mateo-manaure-mi-nombre-es-venezuela  []
+  https://masp.org.br/exposicoes/rosa-elena-curruchich-cronicas-de-comalapa  [Rosa Elena Curruchich, Rosa Elena van a tejer río ]
+  https://masp.org.br/exposicoes/pablo-delano-museu-da-antiga-colonia  [Pablo Delano, vista da instalação Museu da Antiga ]
+  https://masp.org.br/exposicoes/sala-de-video-edgar-calel  [Edgar Calel. Ab’ej taj ch’ab’el – Palabras de pied]
+Trechos com datas no texto:
+  ...ulista, 1578 01310-200 São Paulo-Brasil +55 11 3149 5959 CNPJ 60.664.745/0001-87 Sobre o Masp Imprensa Fale conosco...
 Guardados depois do filtro: 0
 
 ## Pinacoteca
@@ -60,53 +86,33 @@ Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 192929 caracteres
 Eventos achados na página: 0
-Amostra do começo:
-<!doctype html>
-<html lang="pt-BR">
-<head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="profile" href="https://gmpg.org/xfn/11">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-	<script>
-	window._mio = window._mio ? window._mio : {};
-	window._mio.base_url = 'https://mis-sp.org.br/';
-	window._mio.placeholder_image_url = 'https://mis-sp.org.br/wp-content/themes/museuio/assets/img/mio-placeholder-small.jpg';
-	document.documentElement.style.setProperty('--vh', `${window.innerHeight * 0.01}px`);
-	window.addEventListener('resize', () => {
-		document.documentElement.style.setProperty('--vh', `${window.innerHeight * 0.01}px`);
-	});
-	</script>
-
-	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
-
+Título da página: Página inicial - MIS
+Blocos JSON-LD: 1 | __NEXT_DATA__: não | wp-json: sim
+Links que parecem agenda/exposição:
+  https://mis-sp.org.br/exposicoes/  [Exposições]
+  https://mis-sp.org.br/agenda/  [Programação]
+  https://mis-sp.org.br/faca-seu-evento/  [Faça seu evento]
+  https://mis-sp.org.br/exposicao/linha-do-tempo-da-fotografia-acervo-mis/  [EXPOSIÇÃO PERMANENTE LINHA DO TEMPO DA FOTOGRAFIA ]
+  https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/  [09 OUT 26 25 JAN 27 MARÍLIA MENDONÇA – SENTIMENTO ]
+  https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/  [01 DEZ 26 31 JAN 27 TUDO QUE PAIRA | NOVA FOTOGRAF]
+  https://mis-sp.org.br/exposicao/caleidoscopio-xapiri-yanomam/  [28 OUT 26 04 JAN 27 CALEIDOSCÓPIO XAPIRI YANOMAM I]
+  https://mis-sp.org.br/evento/selecionados-sao-paulo-em-curtas-2026/  [Selecionados | São Paulo em Curtas 2026 Confira a ]
+  https://mis-sp.org.br/evento/declaracao-de-interesse-pontos-mis-2027/  [Declaração de Interesse Pontos MIS 2027 Município,]
+  https://mis-sp.org.br/programacao  [Mais eventos]
+  https://mis-sp.org.br/evento/enquadramento-e-composicao-fotografica-4/  [11 JAN 03 FEV 19h Enquadramento e composição fotog]
+  https://mis-sp.org.br/evento/cineciencia-o-monstro-do-artico/  [11 DEZ SEX 19H O monstro do Ártico | CineCiência A]
+Trechos com datas no texto:
+  ...ÇÃO PERMANENTE LINHA DO TEMPO DA FOTOGRAFIA EXPOSIÇÃO MAIS EXPOSIÇÕES 09 OUT 26 25 JAN 27 MARÍLIA MENDONÇA – SENTIME...
+  ...ENTE LINHA DO TEMPO DA FOTOGRAFIA EXPOSIÇÃO MAIS EXPOSIÇÕES 09 OUT 26 25 JAN 27 MARÍLIA MENDONÇA – SENTIMENTO LOUCO ...
+  ...NHA DO TEMPO DA FOTOGRAFIA EXPOSIÇÃO MAIS EXPOSIÇÕES 09 OUT 26 25 JAN 27 MARÍLIA MENDONÇA – SENTIMENTO LOUCO Uma exp...
+  ...ditos e instalações audiovisuais para revisitar a história da artista 01 DEZ 26 31 JAN 27 TUDO QUE PAIRA | NOVA FOTO...
+  ...stalações audiovisuais para revisitar a história da artista 01 DEZ 26 31 JAN 27 TUDO QUE PAIRA | NOVA FOTOGRAFIA 202...
+  ...ta uma seleção de fotografias produzidas entre 2010 e os dias de hoje 28 OUT 26 04 JAN 27 CALEIDOSCÓPIO XAPIRI YANOM...
 Guardados depois do filtro: 0
 
 ## MAM
 URL: https://mam.org.br/exposicoes/
-Status: 200
-Tipo: text/html; charset=UTF-8
-Tamanho: 90503 caracteres
-Eventos achados na página: 0
-Amostra do começo:
-<!DOCTYPE html>
-<html lang="pt-BR">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
-
-	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
-	<title>exposições - MAM</title>
-	<meta name="description" content="Exposições de arte em São Paulo. Museu de Arte Moderna de São Paulo, localizado embaixo da marquise do Parque Ibirapuera. Agenda cultural." />
-	<link rel="canonical" href="https://mam.org.br/exposicoes/" />
-	<meta property="og:locale" content="pt_BR" />
-	<meta property="og:type" content="article" />
-	<meta property="og:title" content="exposições - MAM" />
-	<meta property="og:description" content="Exposições de arte em São Paulo. Museu de Arte Mode
+Erro: URLError: <urlopen error timed out>
 Guardados depois do filtro: 0
 
 ## Museu Afro Brasil
@@ -120,8 +126,28 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 226217 caracteres
 Eventos achados na página: 0
-Amostra do começo:
-<!DOCTYPE html><html lang="pt"><head><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="index, follow"/><meta charSet="utf-8" http-equiv="Content-Type" content="text/html;charset=UTF-8"/><meta name="language" content="pt-br"/><meta http-equiv="content-language" content="pt-br"/><meta name="theme-color" content="#ffffff"/><link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png"/><link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png"/><link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png"/><link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png"/><link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png"/><link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png"/><link rel="apple-touch-icon" sizes="
+Título da página: Agenda cultural | Itaú Cultural
+Blocos JSON-LD: 0 | __NEXT_DATA__: sim | wp-json: não
+Links que parecem agenda/exposição:
+  https://www.itaucultural.org.br/agenda  []
+  https://www.itaucultural.org.br/mostras-e-exposicoes/exposicoes  [Exposições]
+  https://www.itaucultural.org.br/mostras-e-exposicoes/exposicoes-virtuais  [Exposições virtuais]
+  https://www.itaucultural.org.br/mostras-e-exposicoes/ocupacao  [Ocupação]
+  https://www.itaucultural.org.br/secoes/agenda/entrecodigos-coloca-arte-e-inteligencia-artificial-em-dialogo-no-itau-cultural  [Imagem: Itaú Cultural “Entrecódigos” coloca arte e]
+  https://www.itaucultural.org.br/secoes/agenda/ocupacao-itau-cultural-homenageia-o-cineasta-hector-babenco  [Imagem: Acervo Hector Babenco “Ocupação Itaú Cultu]
+  https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural  [Imagem: Itaú Cultural Confira a agenda de dezembro]
+  https://www.itaucultural.org.br/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica  [Imagem: divulgação evento finalizado CANCELADO | “]
+  https://www.itaucultural.org.br/secoes/agenda/confira-a-programacao-das-oficinas-de-novembro-no-itau-cultural  [Imagem: Divulgação evento finalizado Confira a pro]
+  https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-novembro-no-itau-cultural  [Imagem: Itaú Cultural evento finalizado Confira a ]
+  https://www.itaucultural.org.br/secoes/agenda/confira-a-programacao-do-itau-cultural-na-virada-inclusiva-2026  [Imagem: André Seiti evento finalizado Confira a pr]
+  https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural  [Imagem: Ayeola Moore “A dança das cores” une tradi]
+Trechos com datas no texto:
+  ...squisadores e produtores, e reinventando-se a cada edição. O ano de 2013 marcou uma mudança estrutural no conceito do R...
+  ...os” coloca arte e inteligência artificial em diálogo no Itaú Cultural 03/12/26 até 07/03/27 Com 27 obras de 30 artista...
+  ...te e inteligência artificial em diálogo no Itaú Cultural 03/12/26 até 07/03/27 Com 27 obras de 30 artistas e um coleti...
+  ...Babenco “Ocupação Itaú Cultural” homenageia o cineasta Hector Babenco 16/11/26 até 14/02/27 Diretor, roteirista e prod...
+  ...ação Itaú Cultural” homenageia o cineasta Hector Babenco 16/11/26 até 14/02/27 Diretor, roteirista e produtor argentin...
+  ...e Imagem: Itaú Cultural Confira a agenda de dezembro no Itaú Cultural 01/12/26 até 31/12/26 Reserve a agenda que a nos...
 Guardados depois do filtro: 0
 
 ## Museu da Língua Portuguesa
@@ -135,29 +161,28 @@ Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 212960 caracteres
 Eventos achados na página: 3
-Amostra do começo:
-<!DOCTYPE html>
-<html lang="pt-BR" class="no-js" itemscope itemtype="https://schema.org/WebPage">
-
-<head>
-
-<meta charset="UTF-8" />
-<title>Museu do Futebol</title>
-<meta name='robots' content='max-image-preview:large' />
-<link rel="alternate" href="https://museudofutebol.org.br/" hreflang="pt" />
-<link rel="alternate" href="https://museudofutebol.org.br/en/pagina-inicial-en/" hreflang="en" />
-<link rel="alternate" href="https://museudofutebol.org.br/es/pagina-inicial-es-2/" hreflang="es" />
-<meta name="description" content="Just another WordPress site"/>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-7P3DEZPMX4"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-7P3DEZPMX4');
-</script><meta name="format-detection" content="telep
+Título da página: Museu do Futebol
+Blocos JSON-LD: 1 | __NEXT_DATA__: não | wp-json: sim
+Links que parecem agenda/exposição:
+  https://museudofutebol.org.br/exposicoes/  [Explore]
+  https://museudofutebol.org.br/programacao/  [Programação]
+  https://museudofutebol.org.br/seu-evento-aqui/  [Faça seu evento]
+  https://museudofutebol.org.br/exposicoes/reinvencoes-do-jogo/  [Reinvenções do Jogo]
+  https://museudofutebol.org.br/exposicoes/principal/  [Exposição principal]
+  https://museudofutebol.org.br/exposicoes/trilhos-da-bola/  [Exposição Trilhos da Bola Em cartaz em São José do]
+  https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-365/  [Visitas educativas para público espontâneo]
+  https://museudofutebol.org.br/evento/atividade-educativa-fut-ao-alvo-23/  [Atividade Educativa | Fut ao Alvo]
+  https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-366/  [Visitas educativas para público espontâneo]
+  https://museudofutebol.org.br/programa-educativo-2/  [Programa educativo Saiba mais sobre o programa que]
+Trechos com datas no texto:
+  ...Digital /governosp ATENÇÃO! Devido aos shows de Djavan, nos dias 12 e 13/12, o Museu fechará às 17h (bilheteria até...
+  ...useu do Futebol oferece visitas acompanhadas pelo time educativo, ... 13 de dezembro / 11:00 - 12:30 Atividade Educativa | F...
+  ...treinar a sua coordenação motora em um desafio que testa a precisã... 13 de dezembro / 11:00 - 12:00 Visitas educativas para...
+  ...useu do Futebol oferece visitas acompanhadas pelo time educativo, ... 13 de dezembro / 14:00 - 15:30 Educativo Programa educ...
 Guardados depois do filtro: 2
+  - 2026-12-13 | Visitas educativas para público espontâneo | https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-365/
+  - 2026-12-13 | Atividade Educativa | Fut ao Alvo | https://museudofutebol.org.br/evento/atividade-educativa-fut-ao-alvo-23/
+  - 2026-12-13 | Visitas educativas para público espontâneo | https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-366/
 
 ## Catavento
 URL: https://cataventocultural.org.br/
@@ -165,39 +190,12 @@ Status: 200
 Tipo: text/html
 Tamanho: 2446 caracteres
 Eventos achados na página: 0
-Amostra do começo:
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catavento OS - Manutenção</title>
-    <style>
-        body {
-            background: #f5f6fa;
-            color: #222;
-            font-family: 'Segoe UI', Arial, sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            margin: 0;
-        }
-        .container {
-            background: #fff;
-            padding: 2rem 3rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
-            text-align: center;
-        }
-        h1 {
-            color: #2d8cff;
-            margin-bottom: 0.5em;
-        }
-        p {
-            font-size: 1.2em;
-       
+Título da página: Catavento OS - Manutenção
+Blocos JSON-LD: 0 | __NEXT_DATA__: não | wp-json: não
+Links que parecem agenda/exposição:
+  (nenhum)
+Trechos com datas no texto:
+  (nenhum)
 Guardados depois do filtro: 0
 
 ## Museu do Ipiranga
@@ -206,18 +204,13 @@ Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 162646 caracteres
 Eventos achados na página: 0
-Amostra do começo:
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-	<meta charset="UTF-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<link rel="profile" href="https://gmpg.org/xfn/11" />
-	<link rel="pingback" href="https://museudoipiranga.org.br/xmlrpc.php" />
-	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
-
-	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
-	<title>Início &#8211; Museu do Ipiranga - Conheça o Museu</title>
-	<meta name="description" content="Descubra o Museu do Ipiranga, a sede do Museu Paulista em São Paulo. Um marco da história brasileira, o edifício, construído entre 1885 e 1890, celebra a Proclamação da Independência e abriga exposições e atividades culturais, integrando a USP." />
-	<link rel="canonical" href="https://museudoipiranga.
+Título da página: Início – Museu do Ipiranga - Conheça o Museu
+Blocos JSON-LD: 1 | __NEXT_DATA__: não | wp-json: sim
+Links que parecem agenda/exposição:
+  https://museudoipiranga.org.br/exposicoes/  [Exposições]
+  https://museudoipiranga.org.br/programacao/  [Programação]
+  https://agendamento.mp.usp.br:44301/agendar-visita/museu-do-ipiranga  [AGENDAMENTO DE GRUPOS]
+Trechos com datas no texto:
+  ...NTO | FIM DE ANO O Museu do Ipiranga estará fechado nos dias 24, 25 e 31/12/2026 e 01/01/2027. TRANSFORME SEU AFETO EM A...
+  ...ANO O Museu do Ipiranga estará fechado nos dias 24, 25 e 31/12/2026 e 01/01/2027. TRANSFORME SEU AFETO EM APOIO Doe seu ...
 Guardados depois do filtro: 0
