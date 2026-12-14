@@ -784,9 +784,13 @@ NOTICIAS_TEMAS = [
     ("cinema", "Cinema", 'cinema (estreia OR estreias OR "festival de cinema" OR "Mostra Internacional de Cinema" OR "Cinemateca")'),
     ("shows", "Shows", 'show "São Paulo" (turnê OR "festival" OR ingressos OR "venda de ingressos")'),
     ("teatro", "Teatro", 'teatro "São Paulo" (peça OR estreia OR temporada)'),
-    ("popular", "Imprensa popular", 'cultura "São Paulo" (site:brasildefato.com.br OR site:vermelho.org.br OR site:mst.org.br OR site:averdade.org.br OR site:jacobin.com.br)'),
+    ("popular", "Imprensa popular", 'cultura (site:brasildefato.com.br OR site:vermelho.org.br OR site:mst.org.br OR site:averdade.org.br OR site:jacobin.com.br OR site:opoderpopular.org.br OR site:opiniaosocialista.com.br OR site:anovademocracia.com.br)'),
+    ("popular", "Imprensa popular (geral)", '(site:brasildefato.com.br OR site:mst.org.br OR site:averdade.org.br OR site:opoderpopular.org.br OR site:opiniaosocialista.com.br OR site:anovademocracia.com.br OR site:vermelho.org.br OR site:jacobin.com.br) "São Paulo"'),
+    ("revistas", "Revistas culturais", '(site:quatrocincoum.folha.uol.com.br OR site:revistacult.uol.com.br OR site:revistazum.com.br OR site:piseagrama.org OR site:select.art.br OR site:dasartes.com.br OR site:continente.com.br OR site:revistapiaui.folha.uol.com.br OR Serrote IMS OR "Revista Bravo")'),
 ]
 MAX_NOTICIAS_TEMA = 12
+JANELA_NOTICIAS = {"revistas": "120d"}  # revistas saem devagar: olhar mais para trás
+MAX_POR_TEMA = {"popular": 10, "revistas": 15}  # por busca
 
 
 def _limpa_html(t):
@@ -831,7 +835,7 @@ def coletar_noticias(gosto):
         temas.append(("artistas", "Seus artistas", "(" + ou + ") (show OR turnê OR Brasil)"))
     todos, linhas, vistos = [], [], set()
     for tema, nome, q in temas:
-        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:30d")
+        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:" + JANELA_NOTICIAS.get(tema, "30d"))
                + "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
         linha = f"## Notícias: {nome}"
         try:
@@ -845,7 +849,7 @@ def coletar_noticias(gosto):
                     continue
                 vistos.add(ch)
                 novos.append(x)
-                if len(novos) >= MAX_NOTICIAS_TEMA:
+                if len(novos) >= MAX_POR_TEMA.get(tema, MAX_NOTICIAS_TEMA):
                     break
             todos += novos
             linha += f"\nLidas: {len(itens)} | guardadas: {len(novos)}"
