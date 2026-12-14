@@ -801,6 +801,7 @@ NOTICIAS_TEMAS = [
     ("popular", "Imprensa popular", 'cultura (site:brasildefato.com.br OR site:vermelho.org.br OR site:mst.org.br OR site:averdade.org.br OR site:jacobin.com.br OR site:opoderpopular.org.br OR site:opiniaosocialista.com.br OR site:anovademocracia.com.br)'),
     ("popular", "Imprensa popular (geral)", '(site:brasildefato.com.br OR site:mst.org.br OR site:averdade.org.br OR site:opoderpopular.org.br OR site:opiniaosocialista.com.br OR site:anovademocracia.com.br OR site:vermelho.org.br OR site:jacobin.com.br) "São Paulo"'),
     ("comer", "Restaurantes (crítica)", 'restaurante "São Paulo" (crítica OR "onde comer" OR inaugura OR "novo restaurante" OR "melhores") (africano OR africana OR vegano OR vegana OR brasileira OR amazônica OR nordestina OR "comida de rua" OR japonesa)'),
+    ("comer", "Restaurantes (jornais especializados)", '(site:guia.folha.uol.com.br OR site:vejasp.abril.com.br OR site:paladar.estadao.com.br OR site:timeout.com OR site:guide.michelin.com OR site:revistamenu.com.br OR site:vogue.globo.com) restaurante "São Paulo"'),
     ("revistas", "Revistas culturais", '(site:quatrocincoum.folha.uol.com.br OR site:revistacult.uol.com.br OR site:revistazum.com.br OR site:piseagrama.org OR site:select.art.br OR site:dasartes.com.br OR site:continente.com.br OR site:revistapiaui.folha.uol.com.br OR Serrote IMS OR "Revista Bravo")'),
 ]
 MAX_NOTICIAS_TEMA = 12
@@ -923,7 +924,8 @@ def pesos_de_genero(avaliados, achar_generos):
         for g in info["generos"]:
             soma[g] = soma.get(g, 0) + w
             cont[g] = cont.get(g, 0) + 1
-    return {g: soma[g] / (cont[g] + 2) for g in soma}, vistos
+    # gênero com poucos filmes nas suas notas não conta (evita exagero por 1 ou 2 filmes)
+    return {g: soma[g] / (cont[g] + 3) for g in soma if cont[g] >= 3}, vistos
 
 
 def pontuar_filme(f, pesos, nomes_genero):
@@ -985,7 +987,7 @@ def coletar_tmdb():
             tag, motivo = "Já visto", "Está nas suas notas do Letterboxd."
         elif f["id"] in quer:
             tag, motivo = "Na sua watchlist", "Você marcou no Letterboxd para ver."
-        elif sc >= 0.12:
+        elif sc >= 0.10 and (not f.get("vote_average") or f["vote_average"] >= 6.0):
             tag = "Combina com você"
         elif sc >= -0.05:
             tag = "Talvez"
