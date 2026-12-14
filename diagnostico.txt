@@ -1,4 +1,4 @@
-Rodou em 13/12/2026 23:26 (Brasília)
+Rodou em 13/12/2026 23:41 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
 Como as datas foram achadas: a-partir-de=1, card=7, corpo=7, h1=156, json-ld=1, palavra-chave=8
@@ -102,7 +102,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 547867 caracteres
+Tamanho: 552135 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 6
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 6
@@ -117,7 +117,7 @@ Guardados depois do filtro: 6
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 226217 caracteres
+Tamanho: 226921 caracteres
 Links candidatos: 12 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 2
   (sem data) https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural | “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural :: DEPOIS DO TÍTULO: “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (quinta-feira), o espetáculo A dança das cores , que celebra  || DATAS NO TEXTO: ...” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural ... || ...isuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (qu.
 Guardados depois do filtro: 2
@@ -351,20 +351,32 @@ Lidas: 100 | guardadas: 12
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
   - 2026-12-13 | Guia Folha | NFL leva Super Bowl Experience à Vila Leopoldina em São Paulo; veja ingressos
-  - 2026-12-13 | topingressos.com.br | Festival Villa Country com Luan Pereira, Ayala & Julio Cesar em São Paulo
+  - 2026-12-13 | GZH | Sandy e Junior: pré-venda de ingressos começa nesta terça; veja preços e como co
   - 2026-12-13 | 89 A Rádio Rock | Liberation Festival 2026: como foi
 
 ## Notícias: Teatro
-Lidas: 94 | guardadas: 12
+Lidas: 93 | guardadas: 12
   - 2026-12-13 | VEJA SÃO PAULO | Documentário sobre o Teatro de Contêiner estreia com sessões grátis
   - 2026-12-13 | A Crítica de Campo Grande | Coro e orquestra dos Arautos do Evangelho abrem temporada de Natal nesta segunda
   - 2026-12-13 | Cartão de Visita News | Forever Young celebra 10 anos com nova temporada no Teatro Sabesp Frei Caneca em
 
 ## Notícias: Imprensa popular
-Lidas: 100 | guardadas: 12
+Lidas: 100 | guardadas: 10
+  - 2026-12-13 | Brasil de Fato | Apenas dois pontos do Guaíba estão próprios para banho em Porto Alegre, aponta r
+  - 2026-12-13 | Brasil de Fato | ‘Estamos construindo uma metodologia para o povo deixar de depender de caridade’
   - 2026-12-13 | Brasil de Fato | Ato na Avenida Paulista critica privatizações de Tarcísio e defende setor públic
-  - 2026-12-13 | Vermelho | Governo bloqueia 126 mil sites e remove 383 aplicativos de apostas em 2026
-  - 2026-12-13 | Vermelho | Após vitória nas urnas, PCdoB define prioridades para o novo ciclo político
+
+## Notícias: Imprensa popular (geral)
+Lidas: 100 | guardadas: 10
+  - 2026-12-12 | Brasil de Fato | José Sarney é internado em São Luís para tratar infecção urinária
+  - 2026-12-12 | Brasil de Fato | Como a Longa Marcha saiu vitoriosa na China e levou a revolução socialista ‘mais
+  - 2026-12-11 | Brasil de Fato | Ações policiais na Rua da Feira atualiza histórico de repressão da cultura popul
+
+## Notícias: Revistas culturais
+Lidas: 100 | guardadas: 15
+  - 2026-12-11 | Dasartes | Rebeca Carapiá: entre a resistência do ferro e a fluidez da água
+  - 2026-12-11 | Dasartes | Afonso Tostes | Paço Imperial
+  - 2026-12-10 | Dasartes | Posts com a tag Nancy Grace Roman
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
