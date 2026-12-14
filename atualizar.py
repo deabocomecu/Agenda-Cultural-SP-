@@ -805,6 +805,8 @@ NOTICIAS_TEMAS = [
     ("revistas", "Revistas culturais", '(site:quatrocincoum.folha.uol.com.br OR site:revistacult.uol.com.br OR site:revistazum.com.br OR site:piseagrama.org OR site:select.art.br OR site:dasartes.com.br OR site:continente.com.br OR site:revistapiaui.folha.uol.com.br OR Serrote IMS OR "Revista Bravo")'),
 ]
 MAX_NOTICIAS_TEMA = 12
+# matérias do tema "comer" precisam falar de comida (o Google traz de tudo dos jornais de guia)
+FILTRO_TEMA = {"comer": re.compile(r"restaurante|\bbar(es)?\b|boteco|cozinha|culin|gastronom|chef|card[aá]pio|rod[ií]zio|l[aá]men|ramen|sushi|japon|pizza|padaria|caf[eé]|rotisseria|a[cç]ougue|emp[oó]rio|prato|menu|degusta|comida|vegan|feijoada|hamb[uú]rguer|bistr[oô]|brasserie|trattoria|churrasc", re.I)}
 JANELA_NOTICIAS = {"revistas": "120d"}  # revistas saem devagar: olhar mais para trás
 MAX_POR_FONTE = {"popular": 3, "revistas": 3, "comer": 3, "exposicoes": 4, "cinema": 4, "shows": 4, "teatro": 4}
 MAX_POR_TEMA = {"popular": 10, "revistas": 15, "comer": 10}  # por busca
@@ -863,6 +865,8 @@ def coletar_noticias(gosto):
             for x in itens:
                 ch = norm(x["t"])[:60]
                 if ch in vistos or x["t"].lower().startswith("posts com a tag"):
+                    continue
+                if tema in FILTRO_TEMA and not FILTRO_TEMA[tema].search(x["t"] + " " + x["r"]):
                     continue
                 if sum(1 for y in novos if y["f"] == x["f"]) >= MAX_POR_FONTE.get(tema, 99):
                     continue  # varia as fontes: não deixa um jornal ocupar a lista toda
