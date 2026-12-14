@@ -1,7 +1,7 @@
-Rodou em 14/12/2026 07:42 (Brasília)
+Rodou em 14/12/2026 10:08 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=6, corpo=7, h1=156, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=6, corpo=7, h1=155, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -17,7 +17,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 130523 caracteres
+Tamanho: 131768 caracteres
 Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -26,8 +26,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 181730 caracteres
-Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
+Tamanho: 182800 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
   [lido] 19/12/2026  | Samba da Rosa
@@ -104,7 +104,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 551421 caracteres
+Tamanho: 554811 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 5
@@ -118,7 +118,7 @@ Guardados depois do filtro: 5
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 226217 caracteres
+Tamanho: 226921 caracteres
 Links candidatos: 12 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 2
   (sem data) https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural | “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural :: DEPOIS DO TÍTULO: “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (quinta-feira), o espetáculo A dança das cores , que celebra  || DATAS NO TEXTO: ...” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural ... || ...isuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (qu.
 Guardados depois do filtro: 2
@@ -218,8 +218,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Queens%20of%20the%20Stone%20Age
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132829 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Tamanho: 132989 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
@@ -244,8 +244,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Tame%20Impala
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132745 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Tamanho: 132905 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
@@ -254,8 +254,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Marcelo%20D2
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132738 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Tamanho: 132898 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
@@ -264,8 +264,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kendrick%20Lamar
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132766 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Tamanho: 132926 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
@@ -274,8 +274,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kanye%20West
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132738 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Tamanho: 132898 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
@@ -300,8 +300,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=ROSAL%C3%8DA
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132717 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Tamanho: 132877 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
@@ -310,8 +310,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Frank%20Ocean
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132745 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Tamanho: 132905 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
@@ -320,8 +320,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Childish%20Gambino
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132780 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Tamanho: 132940 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
@@ -361,25 +361,25 @@ Lidas: 100 | guardadas: 12
 Lidas: 100 | guardadas: 12
   - 2026-12-14 | Gshow | Jade Picon fala de sua estreia no cinema e como lida com críticas: 'Aprendi a nã
   - 2026-12-14 | Agite Manaus | Protagonizado por Tainá Müller, animação infantil Malu Tatu estreia no cinema no
-  - 2026-12-13 | Folha de S.Paulo | Ailton Krenak estreia como diretor de cinema em filme baseado em mitos indígenas
+  - 2026-12-14 | Brasil Fora da Caverna | "Talismã", de Thais Fujinaga, estreia em 24 salas e leva debate sobre maternidad
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
+  - 2026-12-14 | Rato de Show | Magistry lança Under the Spell – Live in São Paulo, registro da turnê com Anette
   - 2026-12-13 | Guia Folha | NFL leva Super Bowl Experience à Vila Leopoldina em São Paulo; veja ingressos
-  - 2026-12-13 | GZH | Sandy e Junior: pré-venda de ingressos começa nesta terça; veja preços e como co
-  - 2026-12-11 | Guia Folha | Zeca Pagodinho, Alcione e Jorge Aragão encerram turnê com Martinho da Vila em Sã
+  - 2026-12-13 | topingressos.com.br | Festival Villa Country com Luan Pereira, Ayala & Julio Cesar em São Paulo
 
 ## Notícias: Teatro
-Lidas: 89 | guardadas: 12
+Lidas: 88 | guardadas: 12
   - 2026-12-13 | VEJA SÃO PAULO | Documentário sobre o Teatro de Contêiner estreia com sessões grátis
   - 2026-12-13 | A Crítica de Campo Grande | Coro e orquestra dos Arautos do Evangelho abrem temporada de Natal nesta segunda
   - 2026-12-13 | Cartão de Visita News | Forever Young celebra 10 anos com nova temporada no Teatro Sabesp Frei Caneca em
 
 ## Notícias: Imprensa popular
 Lidas: 100 | guardadas: 10
-  - 2026-12-13 | Brasil de Fato | Apenas dois pontos do Guaíba estão próprios para banho em Porto Alegre, aponta r
-  - 2026-12-13 | Brasil de Fato | ‘Estamos construindo uma metodologia para o povo deixar de depender de caridade’
-  - 2026-12-13 | Brasil de Fato | Ato na Avenida Paulista critica privatizações de Tarcísio e defende setor públic
+  - 2026-12-14 | Brasil de Fato | Decisão histórica anistia coletivamente os camponeses de Encruzilhada Natalino (
+  - 2026-12-14 | Brasil de Fato | Em episódio de estreia sobre equidade racial, Radinho BdF explora brincadeiras a
+  - 2026-12-14 | vermelho.org.br | No G20, Lula articula ampliação do comércio com China, México e Canadá
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
@@ -394,19 +394,19 @@ Lidas: 100 | guardadas: 10
   - 2026-11-24 | Revista Menu | Seis restaurantes brasileiros entram em ranking dos melhores da América Latina
 
 ## Notícias: Restaurantes (jornais especializados)
-Lidas: 100 | guardadas: 10
-  - 2026-12-14 | Guia Folha | Zoológico de São Paulo volta a vender passaporte anual que permite visitas ilimi
-  - 2026-12-13 | VEJA SÃO PAULO | 9 rotisserias em São Paulo com caprichadas refeições para levar para casa
+Lidas: 100 | guardadas: 9
+  - 2026-12-14 | VEJA SÃO PAULO | 9 rotisserias em São Paulo com caprichadas refeições para levar para casa
   - 2026-12-13 | VEJA SÃO PAULO | Central Dinho’s, nova casa do Paraíso, reúne açougue, empório e rotisseria
+  - 2026-12-12 | VEJA SÃO PAULO | Casa Monteiro Delicatessen é misto de empório e restaurante em Pinheiros
 
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 13
+  - 2026-12-11 | Dasartes | Afonso Tostes | Paço Imperial
   - 2026-12-10 | Dasartes | Coletivo anônimo instala bola de neve com Trump e Epstein de mãos dadas na Times
   - 2026-12-10 | Dasartes | NASA revela primeiras imagens do telescópio Nancy Grace Roman
-  - 2026-12-08 | Dasartes | Maior exposição de Gordon Parks na América Latina chega ao CCBB Rio de Janeiro
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
-  - 2026-12-13 | G1 | Grupo Racionais MC's reúne Seu Jorge, Max de Castro, Rashid e Luccas Carlos nos 
-  - 2026-12-13 | Rolling Stone Brasil | Racionais MC’s anunciam tracklist e participações em novo EP; confira
-  - 2026-12-13 | Academia Brasileira de Marketing | Racionais MC's apostam em game para lançar EP inédito
+  - 2026-12-14 | Billboard Brasil | Racionais MC’s anunciam o EP ‘Terradeninguém.com’; saiba detalhes
+  - 2026-12-14 | Rede Atlântida | BK': conheça cinco curiosidades sobre a trajetória do rapper
+  - 2026-12-14 | Culturaliza BH | Candlelight traz tributos a Adele, Linkin Park, Michael Jackson e clássicos de N

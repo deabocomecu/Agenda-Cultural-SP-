@@ -402,7 +402,7 @@ window.TMDB = {
     "Crime",
     "Thriller"
    ],
-   "n": 6.7,
+   "n": 6.6,
    "sc": 0.06,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -782,7 +782,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.7,
+   "n": 7.6,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
