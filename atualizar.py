@@ -786,12 +786,13 @@ NOTICIAS_TEMAS = [
     ("teatro", "Teatro", 'teatro "São Paulo" (peça OR estreia OR temporada)'),
     ("popular", "Imprensa popular", 'cultura (site:brasildefato.com.br OR site:vermelho.org.br OR site:mst.org.br OR site:averdade.org.br OR site:jacobin.com.br OR site:opoderpopular.org.br OR site:opiniaosocialista.com.br OR site:anovademocracia.com.br)'),
     ("popular", "Imprensa popular (geral)", '(site:brasildefato.com.br OR site:mst.org.br OR site:averdade.org.br OR site:opoderpopular.org.br OR site:opiniaosocialista.com.br OR site:anovademocracia.com.br OR site:vermelho.org.br OR site:jacobin.com.br) "São Paulo"'),
+    ("comer", "Restaurantes (crítica)", 'restaurante "São Paulo" (crítica OR "onde comer" OR inaugura OR "novo restaurante" OR "melhores") (africano OR africana OR vegano OR vegana OR brasileira OR amazônica OR nordestina OR "comida de rua" OR japonesa)'),
     ("revistas", "Revistas culturais", '(site:quatrocincoum.folha.uol.com.br OR site:revistacult.uol.com.br OR site:revistazum.com.br OR site:piseagrama.org OR site:select.art.br OR site:dasartes.com.br OR site:continente.com.br OR site:revistapiaui.folha.uol.com.br OR Serrote IMS OR "Revista Bravo")'),
 ]
 MAX_NOTICIAS_TEMA = 12
 JANELA_NOTICIAS = {"revistas": "120d"}  # revistas saem devagar: olhar mais para trás
-MAX_POR_FONTE = {"popular": 3, "revistas": 3, "exposicoes": 4, "cinema": 4, "shows": 4, "teatro": 4}
-MAX_POR_TEMA = {"popular": 10, "revistas": 15}  # por busca
+MAX_POR_FONTE = {"popular": 3, "revistas": 3, "comer": 3, "exposicoes": 4, "cinema": 4, "shows": 4, "teatro": 4}
+MAX_POR_TEMA = {"popular": 10, "revistas": 15, "comer": 10}  # por busca
 
 
 def _limpa_html(t):
