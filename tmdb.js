@@ -147,7 +147,7 @@ window.TMDB = {
     "Crime",
     "Thriller"
    ],
-   "n": 6.6,
+   "n": 6.7,
    "sc": 0.51,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Thriller, Ação, Crime.",
@@ -615,7 +615,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 8.1,
+   "n": 7.7,
    "sc": 0.58,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Drama, Thriller.",
@@ -650,7 +650,7 @@ window.TMDB = {
     "Música",
     "Drama"
    ],
-   "n": 7.1,
+   "n": 7.0,
    "sc": 0.41,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Drama, Música.",
@@ -791,7 +791,7 @@ window.TMDB = {
     "Ação",
     "Aventura"
    ],
-   "n": 8.0,
+   "n": 7.9,
    "sc": 0.48,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Ação, Aventura, Ficção científica.",

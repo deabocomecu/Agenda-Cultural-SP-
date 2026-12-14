@@ -1,4 +1,4 @@
-Rodou em 14/12/2026 00:33 (Brasília)
+Rodou em 14/12/2026 06:31 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
 Como as datas foram achadas: a-partir-de=1, card=6, corpo=7, h1=156, json-ld=1, palavra-chave=8
@@ -17,7 +17,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 134393 caracteres
+Tamanho: 130523 caracteres
 Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -104,7 +104,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 548423 caracteres
+Tamanho: 551897 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 5
@@ -118,7 +118,7 @@ Guardados depois do filtro: 5
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 226921 caracteres
+Tamanho: 226933 caracteres
 Links candidatos: 12 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 2
   (sem data) https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural | “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural :: DEPOIS DO TÍTULO: “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (quinta-feira), o espetáculo A dança das cores , que celebra  || DATAS NO TEXTO: ...” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural ... || ...isuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (qu.
 Guardados depois do filtro: 2
@@ -292,7 +292,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Sade
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132198 caracteres
+Tamanho: 133371 caracteres
 Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -359,18 +359,18 @@ Lidas: 100 | guardadas: 12
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
+  - 2026-12-14 | Gshow | Jade Picon fala de sua estreia no cinema e como lida com críticas: 'Aprendi a nã
   - 2026-12-14 | Agite Manaus | Protagonizado por Tainá Müller, animação infantil Malu Tatu estreia no cinema no
   - 2026-12-13 | Folha de S.Paulo | Ailton Krenak estreia como diretor de cinema em filme baseado em mitos indígenas
-  - 2026-12-13 | Amazônia Vox | Cinema amplia vozes e saberes indígenas com estreia de documentário sobre Davi K
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
   - 2026-12-13 | Guia Folha | NFL leva Super Bowl Experience à Vila Leopoldina em São Paulo; veja ingressos
-  - 2026-12-13 | topingressos.com.br | Festival Villa Country com Luan Pereira, Ayala & Julio Cesar em São Paulo
+  - 2026-12-13 | GZH | Sandy e Junior: pré-venda de ingressos começa nesta terça; veja preços e como co
   - 2026-12-13 | 89 A Rádio Rock | Liberation Festival 2026: como foi
 
 ## Notícias: Teatro
-Lidas: 94 | guardadas: 12
+Lidas: 89 | guardadas: 12
   - 2026-12-13 | VEJA SÃO PAULO | Documentário sobre o Teatro de Contêiner estreia com sessões grátis
   - 2026-12-13 | A Crítica de Campo Grande | Coro e orquestra dos Arautos do Evangelho abrem temporada de Natal nesta segunda
   - 2026-12-13 | Cartão de Visita News | Forever Young celebra 10 anos com nova temporada no Teatro Sabesp Frei Caneca em
@@ -389,15 +389,15 @@ Lidas: 100 | guardadas: 10
 
 ## Notícias: Restaurantes (crítica)
 Lidas: 100 | guardadas: 10
-  - 2026-12-03 | O GLOBO | Lumio: novo restaurante do Copacabana Palace inaugura e substitui Cipriani com p
   - 2026-11-27 | Viagem e Turismo | Farol 360: Como é o novo restaurante panorâmico do centro de São Paulo
   - 2026-11-25 | Só Notícia Boa | Sai ranking dos melhores restaurantes do mundo: 17 são brasileiros; veja a lista
+  - 2026-11-24 | Revista Menu | Seis restaurantes brasileiros entram em ranking dos melhores da América Latina
 
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 13
-  - 2026-12-11 | Dasartes | Rebeca Carapiá: entre a resistência do ferro e a fluidez da água
-  - 2026-12-11 | Dasartes | Afonso Tostes | Paço Imperial
   - 2026-12-10 | Dasartes | Coletivo anônimo instala bola de neve com Trump e Epstein de mãos dadas na Times
+  - 2026-12-10 | Dasartes | NASA revela primeiras imagens do telescópio Nancy Grace Roman
+  - 2026-12-08 | Dasartes | Maior exposição de Gordon Parks na América Latina chega ao CCBB Rio de Janeiro
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
