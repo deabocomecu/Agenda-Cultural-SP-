@@ -53,6 +53,11 @@
   .add { display:flex; gap:8px; margin-top:8px; }
   .add input { flex:1; }
   .hidden { display:none !important; }
+  .thumb { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; margin-bottom:8px; background:var(--line); }
+  .filme { display:flex; gap:12px; }
+  .filme img { width:92px; flex:0 0 92px; border-radius:8px; align-self:flex-start; background:var(--line); }
+  .filme .corpo { min-width:0; flex:1; }
+  h3.subsec { font-size:.95rem; margin:18px 0 2px; color:var(--accent); }
   .estrelas { margin-top:8px; }
   .estrelas button.est { background:none; border:0; color:var(--muted); font-size:1.5rem; padding:0 3px; cursor:pointer; }
   .estrelas button.est.on { color:var(--accent); }
@@ -97,7 +102,13 @@
   </section>
 
   <section id="cinema" class="hidden">
-    <h2 class="sec">Em cartaz e estreias</h2>
+    <h2 class="sec">Em cartaz e em breve</h2>
+    <p class="hint" id="infoTmdb"></p>
+    <div class="row" id="filtrosTmdb"></div>
+    <div id="listaTmdb"></div>
+    <p class="note" id="notaTmdb"></p>
+
+    <h2 class="sec">Calendário curado</h2>
     <p class="hint" id="fontesCinema"></p>
     <div class="row" id="filtrosCinema"></div>
     <div id="listaEstreias"></div>
@@ -157,6 +168,7 @@
 <script src="restaurantes.js"></script>
 <script src="cinema.js"></script>
 <script src="noticias.js"></script>
+<script src="tmdb.js"></script>
 <script>
 const D = window.DADOS || { shows:[], gosto:[], radar:[], museus:[], cinemas:[] };
 const AUTO = window.AUTO || { atualizado:"", eventos:[] };
@@ -319,6 +331,7 @@ function renderShows() {
     c.innerHTML = `
       <div class="cover" style="background:linear-gradient(160deg,${cores[0]},${cores[1]})"><span class="dia">${d.getDate()}</span><span class="mes">${MESES[d.getMonth()].toUpperCase()}</span>${ate}</div>
       <div class="body">
+        ${s.img ? `<img class="thumb" src="${esc(s.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
         <div class="tags"><span class="tag">${esc(CATS[s.cat] || "Show")}</span>${gosto ? '<span class="tag gosto">Do seu gosto</span>' : ""}${s.auto ? '<span class="tag">Automático</span>' : ""}</div>
         <h3>${esc(s.titulo)}</h3>
         <p class="meta">${esc(dataTexto(s))}${s.hora ? " · " + esc(s.hora.replace(":", "h")) : ""}</p>
@@ -409,6 +422,18 @@ function cardRest(r) {
   if (nota) { const t = document.createElement("span"); t.className = "meta"; t.textContent = " Sua nota: " + nota + " de 5"; est.append(t); }
   return c;
 }
+const GRUPOS_DICA = [
+  ["africano", "Cozinha africana", "Porque na sua lista já estão Congolinária, Manden Baobá, Biyou'Z e Mama Africa."],
+  ["vegano", "Vegano e vegetariano", "Porque você tem a lista vegana do seu amigo e a Congolinária, que é vegana."],
+  ["brasileiro", "Brasileira e regional", "Porque na sua lista está o Bar da Dona Onça, e a crítica daqui destaca a cozinha brasileira."],
+  ["outros", "Outras", ""]];
+function grupoDica(r) {
+  const t = r.tags || [];
+  if (t.includes("africano")) return "africano";
+  if (t.includes("vegano") || t.includes("vegetariano")) return "vegano";
+  if (t.includes("brasileiro")) return "brasileiro";
+  return "outros";
+}
 function renderComer() {
   const q = norm($("buscaComer").value);
   const todos = todosRest();
@@ -430,7 +455,14 @@ function renderComer() {
     const itens = todos.filter(r => f(r) && ok(r));
     if (!itens.length) return;
     const h = document.createElement("h2"); h.className = "sec"; h.textContent = titulo + " (" + itens.length + ")"; el.appendChild(h);
-    itens.forEach(r => el.appendChild(cardRest(r)));
+    if (titulo !== "Sugestões para você") { itens.forEach(r => el.appendChild(cardRest(r))); return; }
+    GRUPOS_DICA.forEach(([chave, nome, porque]) => {
+      const sub = itens.filter(r => grupoDica(r) === chave);
+      if (!sub.length) return;
+      const h3 = document.createElement("h3"); h3.className = "subsec"; h3.textContent = nome + " (" + sub.length + ")"; el.appendChild(h3);
+      if (porque) { const p = document.createElement("p"); p.className = "hint"; p.textContent = porque; el.appendChild(p); }
+      sub.forEach(r => el.appendChild(cardRest(r)));
+    });
   });
   if (!el.children.length) el.innerHTML = '<p class="hint">Nada encontrado.</p>';
   const crit = (window.NOTICIAS && window.NOTICIAS.itens || []).filter(n => n.tema === "comer");
@@ -446,6 +478,33 @@ $("btnRest").onclick = () => {
   extrasRest.push({ nome: n, bairro: $("restBairro").value.trim() });
   save("acsp-comer-extras", extrasRest); $("restNome").value = ""; $("restBairro").value = ""; renderComer();
 };
+
+// ---------- cinema (TMDB) ----------
+const TM = window.TMDB || { filmes: [] };
+let filtroTm = "todos";
+function renderTmdb() {
+  const fs = TM.filmes || [];
+  $("infoTmdb").textContent = fs.length ? `Atualizado em ${dataBR(TM.atualizado)}. Ordenado pelo seu gosto do Letterboxd.` : "A lista automática aparece depois que a chave do TMDB for configurada e o robô rodar.";
+  $("notaTmdb").textContent = fs.length ? "Dados e pôsteres: TMDB. Este site usa a API do TMDB, mas não é endossado nem certificado por ela." : "";
+  if (!fs.length) { $("filtrosTmdb").innerHTML = ""; $("listaTmdb").innerHTML = ""; return; }
+  chips($("filtrosTmdb"), [["todos","Todos"], ["combina","Combina com você"], ["cartaz","Em cartaz"], ["breve","Em breve"], ["quero","Quero ver"]], filtroTm, v => { filtroTm = v; renderTmdb(); }, true);
+  const el = $("listaTmdb"); el.innerHTML = "";
+  fs.filter(f => {
+    if (filtroTm === "combina") return f.tag === "Combina com você";
+    if (filtroTm === "cartaz" || filtroTm === "breve") return f.grupo === filtroTm;
+    if (filtroTm === "quero") return marcas["tmdb:" + f.id] === "quero";
+    return true;
+  }).forEach(f => {
+    const c = document.createElement("div"); c.className = "flat filme";
+    c.innerHTML = `<img src="https://image.tmdb.org/t/p/w185${esc(f.p)}" alt="Pôster de ${esc(f.t)}" loading="lazy"><div class="corpo"><h3>${esc(f.t)}</h3><p class="meta"><span class="tag ${f.tag === "Combina com você" ? "on" : ""}">${esc(f.tag)}</span>${dataBR(f.d)}${f.n ? " · nota " + String(f.n).replace(".", ",") : ""}</p><p class="meta">${esc((f.g || []).filter(Boolean).join(", "))}</p>${f.motivo ? `<p class="meta">${esc(f.motivo)}</p>` : ""}<p class="meta">${esc(f.s)}</p><div class="actions"></div></div>`;
+    const ac = c.querySelector(".actions");
+    const l = document.createElement("a"); l.className = "main"; l.href = f.u; l.target = "_blank"; l.rel = "noopener"; l.textContent = "Mais no TMDB";
+    const b = document.createElement("button"); b.textContent = "Quero ver"; if (marcas["tmdb:" + f.id] === "quero") b.className = "on";
+    b.onclick = () => { marcas["tmdb:" + f.id] = marcas["tmdb:" + f.id] === "quero" ? null : "quero"; save("acsp-marcas", marcas); renderTmdb(); };
+    ac.append(l, b); el.appendChild(c);
+  });
+  if (!el.children.length) el.innerHTML = '<p class="hint">Nada com esse filtro.</p>';
+}
 
 // ---------- cinema ----------
 const CIN = window.CINEMA || { estreias: [], perfil: { padroes: [], favoritos: [] }, watchlist: [] };
@@ -502,7 +561,7 @@ function renderNoticias() {
 // ---------- início ----------
 if (D.atualizado) { const [y, m, d] = D.atualizado.split("-"); $("atualizado").textContent = `Shows, museus, cinema e restaurantes em São Paulo. Atualizado em ${d}/${m}/${y}.`; }
 if (AUTO.atualizado) { const [y2, m2, d2] = AUTO.atualizado.split("-"); $("atualizado").textContent += ` Busca automática em ${d2}/${m2}/${y2}.`; }
-renderGosto(); renderRadar(); renderShows(); renderMuseus(); renderComer(); renderCinema(); renderNoticias();
+renderGosto(); renderRadar(); renderShows(); renderMuseus(); renderComer(); renderCinema(); renderTmdb(); renderNoticias();
 </script>
 </body>
 </html>
