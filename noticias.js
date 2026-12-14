@@ -387,86 +387,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Apenas dois pontos do Guaíba estão próprios para banho em Porto Alegre, aponta relatório",
-   "f": "Brasil de Fato",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmdSd0VsektZMUF6Sl9ZR3VhRXExMFlfdnh3OGVuelNUdndkSWZEY1JCQlZhZ0ZXMUE0X25DcXI4THRWemJfbE04TG04V05tcTI5akUxUVpwdU5hakpXVmp1U2U4Rk9VTlZBTVRRNlVpanJZdUhjOWtXY2RtbnB1MHZyYkZLUFhZalBCQnUtX1Y4enpyWEI1R0xoMmNtMUFBYkx6el9pajBTbmpSdXcwOUk2bUc3aU84N1ZEb2dmYUZrSHM5U212R0NsZw?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "‘Estamos construindo uma metodologia para o povo deixar de depender de caridade’, diz Stédile sobre cozinhas populares",
-   "f": "Brasil de Fato",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR0gyQmd2c2d2TV8ydUpGMTRGN2FvdHRYQnZfNmFYT2g2Q21SM2F6TjcwV1E5ZE55WDlnckFSRGZnaXM3Si0tZ3VORm5hS3dSdmFQekJPZENYeW1xc2ZYOWNRSWt6WE96MGVtRS12TFlwQm5WZTJXWTlfLWVFTzE2U1Y3ZjlyWTZFUjI2b0VlUHBBeUcwTDFuX3BLM21NYWVIOGpZajZYWGFDRVhkY3h6a2xQT1B4dzNua1A4RlJOVjhma0J6emVWQ1NVOHFoTWdIbXFJLUs1SVhZRzRGYjZKTklORWRQWHdhOHJIMmVFN0I?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Ato na Avenida Paulista critica privatizações de Tarcísio e defende setor público",
-   "f": "Brasil de Fato",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFJDQmc5b1RHS3FMTm9iV1BucEkwRnhNdlhOU2sycEU4VDY5c0QtQmJCQ3lGNUZ1aTN1akRqXzFfSG45dDMxc0ZDUC1DeHRDMHJ2RzNnQWdiOU9BdFB2YTMzaFVhaDdIMUoxU0RtUzU1TFZLSmZ0dlRETUdEZ3lCNFgyTnBfS2JyMFRvNUNBc1VKRHZDeVl0MWJBRkxKb0VycDJVRkNoWUxJVVBFYjBPN3lTVjRoQThXQ2lyaUdaaW5CRk0?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Taxar big techs pode colocar Brasil em novo ciclo de desenvolvimento tecnológico",
-   "f": "Vermelho",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOWxEWERqclhEMGVUYzdROXd4TThVX3RoSzVDUHhqNEhkRjgySEpGaGxjaEhuYm96UlEyWUV6UkpvbGZpa003ZndPZS03YzBkbGFZYTFWQUtPaEhibXhidW5mc1EyYk8xaFdiWm5vamZqZk9fN0JXSDU3ZWJwV2NmVlFiaHh4UGdlaEVya3N4dkFUWU92dm9wOVZVRzdEWGptektOR0VHTFROWUFfY0xUOUZ4QVpOZ1E?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Baile do Menino Deus ocupa praça histórica de Goiana (PE) com música e cultura popular",
-   "f": "Brasil de Fato",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTFhFSVNmeE1pYnFUQkk1cHRrZlNUU3NXclkwS0dsTHZfTWFFeUpVMVhoa1NjdFpjOEdSVF80aXNiLWZBMlViUDlCU0hnR3h4Y3g4S1RMa0M5UXdoNFNpSHMyZjhDRThJR3dnZlJMMEY3ejRYQW5OTS1nNkdObkdOSmlsTWpsTjhRemxDNE55SUI4TndjaEFMcHI5bEhCVnlMelZDRExhZXlxMEZ2cE93S0hWRGhKRGlhYk5zckJFMmZ0M0R6M1h3?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Sessão Sulanca reúne curtas premiados do Agreste em exibição gratuita no Cinema São Luiz",
-   "f": "Brasil de Fato",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcW5CRjhRemZNbHFabkY0QzhPRmxUcVFfWU1FSHR0NEdrOWR5YThMOUFuQm00bzlQVVhYcEF3ZGxWYTg0eHJmWnluU1dxWVlyVE0zOGw5YnlkdFJjblN3aVhwZWNaQW9wT25RQTNBVmhBQm4zUE5TdnV6REgwa21XOWlMVGo0aE1qWV94Y1BsaVdxQ0xnV0Q4dEw2d0hUOGh1MmprejF4bHVpT05IVUJFcUxNNUEzOUdwX2Z0VXVNbzYzTzVwa3RuajNLZlU?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia",
-   "f": "Brasil de Fato",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFVzQTYzaW9Wa1djaExWUFVBUVA0R3RVdzF6c2tJUWo2eWZjaVY3ek41YmZEclNWR21OVTBUUzhIU2VGVVpsWkthTkZrMUJvcU5CbDdESDducG5TMWl4YXowN0FnRklnSzNxZGw1MnRmeHB4MV9pUGdmSDMta1psVk1kbFNzRUNmd3c3UFE2N2poY3BOV1Vtd0FEbXhZU2Y4THc?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Performance de dança percorre Ilha de Santa Terezinha, no Recife, e resgata memórias da comunidade",
-   "f": "Brasil de Fato",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWFF3Zko5a2ZfRFZBWjZJUmFDWUYzOXIxMFM0Y2NyMXZya1VPcl9rNUlMVDNzbk9KWXp5aDdteGt2N0dUakpEUng2czJtVFNhMXpqMkxWSVVvUURZM01SRTRRaFNpakQ0RVY1NC1UU1Z2MUtxVkZ0M2xLMm1kdmpWSjA0TEY0NFN2enRubzlhSkdRUGVpQnVxbmJvV0lBVThSUDd5RU5zZTJ0THBwX21VeHk4S0o2VDFTS0hvbjV6RWEtTGo0NURZd1RmYXpwWlZIanY1Rmlhcw?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Ministério da Saúde entrega 20 ambulâncias a municípios do Rio Grande do Sul",
-   "f": "Brasil de Fato",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0Q5YVpta3U3cTk4aHZZeGdyYjUybjVra2F6RllINHFBQjFlNEFsUkZLQXE4aGJ6MUZZQng3aExpTVRNa0swdnZhT0FSTXF2ZUFwc3dwYkxESkNXZnN4TnoyV3pVLUlqRnVPWWZqZ1FYT2VEUVdaMWFNdmVxeGg3N0w1cnRGOG5ZRDVpcnhqd21ONE1SdTUxVndCYmxOOTVFZlVhVk8ySVdRZmwxTWxUNUpFQXJjdHhYc0NWTw?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Futuro chefe do IAT assinou lei reivindicada pelo agro enquanto caíam inspeções ambientais em SP",
-   "f": "Brasil de Fato",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGQtNDM5WnV5OG9rbVVJZTFPeVhuSE9mckdlZkVGc0NoNVlPaFdRVnFiaGlqYVUySmpkcFNNOTh5enpwM0NmV0t2WHloZkQ0WmhXVDRFZDduOUdON25rMUR1bGFRNWlWUDFYWGZxUHE5QTVocHg0Zk9QTjNWY0Zlczd4elV1ZzhLWHk4MDNwdVJhRDVuZVowSzlCcElreVh1elgxdENIeFY2UUVqTEZOLVJCMVZjMm1vMG9wYkV4azAzSGMxcUxwaXl1MkNLYzRpMl9xNDZ3Zw?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
    "t": "José Sarney é internado em São Luís para tratar infecção urinária",
    "f": "Brasil de Fato",
    "d": "2026-12-12",
@@ -491,38 +411,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Votação simbólica na madrugada reduz transparência e exclui sociedade civil do debate fiscal, critica cientista política",
-   "f": "Brasil de Fato",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVDRMV3Rsa25FM2g0OWFTVzkxbWNIMGhBSVRZQnROY3YwQmJWUHdoaWFNaVVWNElGdFEwTTlsM2x4Vk1lLUx2UTBYYW9WZzhINEFLU3NvbEtXU1NwVHJub011QTRicjBFN2I0N1I0ZjZiWG9BeE9feW9JdlFvcFROYlIyNHE3a1dia3JFWnd1cno2M1k4ZzNYQjFhUWFFUWxZOU16djdoR0NEbFMzanFGbXR5OEpPREc3WE52QkYzZnExNDFpTERHZnprLVhKQzZ0aXh2ekV3TUlpOGhqVmpRa3g1VTRhZkw3eXVLWnFBRHJNUWo5bXc?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Privatizações de Nunes e Tarcísio estão acabando com SP, denuncia Luna Zarattini ao convocar ato para o próximo domingo",
-   "f": "Brasil de Fato",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQUNWamg3dDZsMlZDdzlMYUtiaFRwQ19ORldWOFJiVV9NLVdjWUZ3SkJRVU85NnlSWmU3NVljWWxfX1o3eFptNHI4QkRnN0MyWnU4RHFlQWtaTFRXNjlOb3FDX0dqdXJxOG9KZFA4ZzdhZ3NQSWNIRGljSWh0TWluOWVfUm1lWlZrV2tNY1ducFpxZ05IQXJBak9IZE13Rm1uZWhrNlBDS0NuU3BLSEZmWU1QWmN2SmRHb1hnQXFuRk1LRHhTNkFYY3ZVTFFyUkVYOWtiSEY1dTRWRXBMS0RGajJHWDB0R0N3RXZPZVFBOG5SeHJ2?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "‘Não foi vendida, foi doada’, lembra ex-técnico da Corsan em meio à crise no serviço de água no RS",
-   "f": "Brasil de Fato",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY1JpOFpSU0VUTG9Lc0xPUE0wR3NtN1ZWYUdqbDc1N013azRaSXFxUVZWV0Vna1lpYkRSWmxQdmxhMEtzbTRuVWlTOEMxVXVlTElGUFFiWjRvWGx6ZU9iQmttRzI3aXFKR3VxV0Q0SGw0aUVsRDRrRGV6MGJVTDdScTNGUV9yektUUkxFY29uSEJRSkp4LUpPUFdzb01yTWkzcFdBc1JUeUVXalU1N1RlUGstbXl3UTR4X0hwdkZNdjdkdFFjZEJUbXkyMkpxNWhOX19pcQ?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Governo Eisenkot nasce frágil mas abre caminho para investigar crimes de guerra, avalia analista",
-   "f": "Brasil de Fato",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR2FHb2Vwem9YVklOODJ2Q3dqcGowS2szWFJBWG1xakoxOFZzc2dKa3MzZndKWmxEODdfR0lvN0pkWmxTSnVIQVVNZU81aHBId1ZHdzNsOU1LMFJHdTdCYkN5SjFVY1padkNVSlp2RWNKeUVqdzdKWVlVZ0htSFJhd2lkNG5UajhkQXB3bzFlMHpIU0JYMmx4aXJ6RExLajZLLTBWRTR6UHVlNzRMUG0tV2NVcmtLclFSTm1FWFhyMDJnc21LNGxDcGFJLVZ1bmRaSVpIalRn?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
    "t": "Mulheres já são maioria na pós-graduação, mas desigualdade persiste na docência",
    "f": "Vermelho",
    "d": "2026-12-11",
@@ -531,18 +419,50 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Ajuste fiscal aprovado pelo Congresso reflete lobby das emendas e tentativa de acalmar mercado, avalia economista",
-   "f": "Brasil de Fato",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaUMweXY1UDFPTUZtdksxVEF0MTdnYWJfZUNzUVlURU9VN0g1TXRNeFJNU0ZYU3laX291NEdYVzQ2bjJ4TG45bHhneFZ2eU1XOWZ4aWdaeW9wM0NmRjVVY052UXFRTzg0dmh3ci1IR3BrQzhaekYycTdfa05BV3R5RTZuU0lsTHZDd0JRSVJNeFdkUThkZUxtRE03X2ZRVzFKaDNsYVVjbm85a1hrb0k0cjRMN2doSU9GX1pxYnZXN1g0Mkt2cldkOHpycVhITjFSNEJLQjBMc3U3a2RPc0s5M1MwaHBPcWs1UnV4MQ?oc=5",
+   "t": "Globo de Ouro 2027: indicações destacam disputas políticas, autoritarismo e conflitos sociais",
+   "f": "Vermelho",
+   "d": "2026-12-07",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFdVSzlGNWl0cFVBSllKdTFfRUNUcnROOERLOERUN21udU5uN1hUU0xGbTlHUlNqaWx6UWplSVFrLXF4d3BpMHprNVF0OXoxUWFpcko2ckZiQ2Q4dzZ0UnVHVDkzT0phLWZzc0Q3cVdvMUc4ZGgxa1lqS2pxejh6RDhmMTF5endicnZiQU0wZEZBRkl5THB1QWc3dFNXbjdtY29IVkduMTQweElIRW9FMjRlLVlsR0dvam9nSDctV0VPS2Zncnc?oc=5",
    "tema": "popular",
    "r": ""
   },
   {
-   "t": "Incêndios na Amazônia: ‘É preciso embargar as terras queimadas’",
-   "f": "Brasil de Fato",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTGdmemlqTGlaNFFjYThoN0JiaGZ4V0taV1R2N25xdEotcThGZmw3bTd3a1BEQ3A2aW1YbERCNWhiYmM3ZHJ6MUc3UW9WMEttNzNGYWdqc0xqODVCa2dmYk5wTHJ5eFdqYm1yMTRhaHNoYXlENXkxQmV5ZVdjR3ZyeHRIQVVRMFhLNmFoelR1UlRqa1pqUkhVNV9xb3g2aDFnYURqY2NGcGpSNkIzSFAwZGlSRzJLQ0psLXp1RDZKV2YyVXVldkd4cWQ2cVVzcUJDY2NMMQ?oc=5",
+   "t": "Piloto que violou espaço aéreo cubano é liberado nos EUA",
+   "f": "vermelho.org.br",
+   "d": "2026-12-05",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3llM0I0VlJQOTBjRWtBRnpUeDkwd0dfcHprQ0sxVnBBVmRTYjR5aU85N1pwUGctYV9paUJnNVNyM3dUeTcxSnpXOGJkR0dvOHV1bkt5RjJJNmVZV3ZVR3RxTDNrTXlLWmhBdGp3OHhoM2wxVlFmd2tHU3M0UEpPX1hVRmF6VkpmRWJXaHNIbmxlTzhra3g4?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
+   "t": "Com Lula, Brasil triplica áreas de biomas em restauração e amplia políticas ambientais",
+   "f": "Vermelho",
+   "d": "2026-11-26",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnYzOVd3Vng4SEFCeTRQXzlhT1AyamUxZlFFU3VBQmVVU3J0bHNoanloQ0IybmFzU1dzX28wbDZhV1FreFZ4Zi1JZmRiRndkem11VC1pblVUcFlCNGZCOWhobzIxem1OUjdSWmk5WFI5YXl5ZFVrSmJra1NvZkl3WWZaVFdab1ZXUGRPNVQwUGZOOXBPMXBsODNNRUlMbXRCWEp0RWZSVFRacnhibFQtLQ?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
+   "t": "Ciberbullying, jogos de controle, poder e lucro",
+   "f": "vermelho.org.br",
+   "d": "2024-06-05",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOempTR0g1RlhBdTJ1WmpTSExiTkZlUkloRzVZYy1nRlNzcFp1dXVCcVROa1AteFZMbGVHamZQR2dMamQ2Q1lZUmFsZTdqS2NnUTdLOGh2TllQZFJVSW05QUNKSHJmbzI0TTRwNXdVV1J5bU1EdW41Yl9ITWl2UHREY2pWbw?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
+   "t": "40 years of the MST Call for Artists",
+   "f": "mst.org.br",
+   "d": "2023-10-24",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aX2RLdlZZdWJ4SDl4UnhIM21yWG85NW82czlNclkwaFk1VS1ZaTlsY3ZzNUJIWml5TGRXcG1EUC1lcVZIZ1g2TllCRUJvWmVfNXRJOG0yR1FmbFZtTkxQOHVWSS1xcE42aEJOOWlpVUlZWWRQMnc?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
+   "t": "Bolsonaro’s campaign uses presidential e-mail to receive electoral donations",
+   "f": "mst.org.br",
+   "d": "2022-09-23",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEJ0X0JEZ3VTX3o0bkwwYUtnbWxOLXVTaGpoc3E3QmQtZHNQZlpHN1hKXzZTQUpWUG5oRVdpNFRsMUhhd0lfSEdvcDJUOU1OQ3B1eENMZktlQ2duV1VtRHAySlF6cmZuMjNqXzhlVzBPMGpfc2VvSnhNelc5Zm5leHE0dWhNbVlRRWYxY0ZmbWN2VjA5V2VBVzJEaXZZYU9DVjlaeldSUFJ2Zw?oc=5",
    "tema": "popular",
    "r": ""
   },
@@ -563,50 +483,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Posts com a tag Nancy Grace Roman",
-   "f": "Dasartes",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Obk92WHZhVWtaVnhTSEZNVGpkNnUydU91dHlmTTdrVmtDcFhqRjNFcTZrR3JRT3A0X2RJbE9PTlRiUDAzZWhHQ3Y0cElpWW95SEZtdWpHc2Vadw?oc=5",
-   "tema": "revistas",
-   "r": ""
-  },
-  {
    "t": "Coletivo anônimo instala bola de neve com Trump e Epstein de mãos dadas na Times Square",
    "f": "Dasartes",
    "d": "2026-12-10",
    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUzFCNm1KOHJZY0tIUllDZGNFR3VBbWwtSEJ4d2lUVzZmVm14emQyNk1vemdhYW5DNDJWSUlIN29FWkV5TkZ1Si1nNy1XYTNFSmVFVXpXaHI3elN2bmt0Q0VCdEF0cVZLeUNWUklzdURDeEhLYzI2VEd5MXhuMERkQjl0MDIzSnB0Y0pZR0dlS2JRZy1Zd2VLSGxyc1lJT2hTT2UtRVVETmE5aDByLWtWejk2ejVNM0VLUmlmQ2FoU0w3QQ?oc=5",
-   "tema": "revistas",
-   "r": ""
-  },
-  {
-   "t": "NASA revela primeiras imagens do telescópio Nancy Grace Roman",
-   "f": "Dasartes",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPck9JeWpLM2lSNTBBYlNsSjdXYXVhWlVhQ2pobVhIOXNEdUJ0N1I4SUJEUUJJeGZQamw1X254aGQ0NnVKYmNBeWxqZW1sTjUwZGhvMnJBT2s2VFZfazVtczYyaU1DQ0p2bHZQNGZzSnYtejA4eEJXbEVqNXFGNy11ZXhWc0tMSXJvaXFERHdlR0E2WFdnQlk1YjVYQmNrNXM?oc=5",
-   "tema": "revistas",
-   "r": ""
-  },
-  {
-   "t": "Maior exposição de Gordon Parks na América Latina chega ao CCBB Rio de Janeiro",
-   "f": "Dasartes",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNmVMWV9qT3VkMEJRNy1xU1BfUjNnRnEwcER4UG9PYXNUSHZ1Tkp2c0ZyR3gtWThuSHh2WG1GTFVCNjY4NjFKNGJ0UDJNTnBpNWFEUmxieUEteS1xTUxjRjUtcEtyVHZMaE91amR6S2ZYNEtBNFRlcWhxNGlvc2tidzZrWFNMUEk5NUl2SnZOekg4LXVRQXh5S2p0Zkx5aWFSemxIaTZPclJnU0kwYjAzb2plZ3JfUQ?oc=5",
-   "tema": "revistas",
-   "r": ""
-  },
-  {
-   "t": "Pintura de Joan Miró é vendida por US$ 6 milhões na Art Basel Miami Beach",
-   "f": "Dasartes",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUEpzUTZHR0hMdmtFVmhsS0pLSFo5czR5U3hGU3NqNmc2UjREZHpwMGxNSDZNUXhfX05kYU9MU2FuWjRwdGc2U09SS0lfdXdMZGxwQ1BYVkExb1pjY19EWFk5cTgxbDhIeHk1bGF1R0hKbnJUWGtpV05yOFRYQjd0NTZ5ZTFncjlCRGhQZ2hRV0hUbS1jZDlzdG90MmZtTm9oWVBlSFBfU2NIQnd4Rnc?oc=5",
-   "tema": "revistas",
-   "r": ""
-  },
-  {
-   "t": "IMPRESSÕES SOBRE A PAISAGEM | PAÇO IMPERIAL",
-   "f": "Dasartes",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WWm5ZaVBhb0pDeGhaUWxXb2c0eWdDQi05cWd0QjJPMThWeWlZVkNudmpWdkF2dXJXSVBNMEJncHpERVdGR0J2X2xTM3hpWUN3SWRHSFQ3NnlSQUNfcFNDc3ZuZUZ1M3AxclNQcU92QUZTV1J4MTVVVjZWY0Zadw?oc=5",
    "tema": "revistas",
    "r": ""
   },
@@ -619,38 +499,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Tito Bertolucci",
-   "f": "Dasartes",
-   "d": "2026-12-02",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlWUUwZnRfc0tNYWhZZ2pGYS04SkJjc0dPcmRQSWxsWTlOMnJDaDg0LUZyV2thaGdYODExUklXV2dHLW5lbWJuWGdxZ3hmSlFrbU9JLWFCZUxNME1heURrUm1YQWYtUQ?oc=5",
-   "tema": "revistas",
-   "r": ""
-  },
-  {
-   "t": "37ª Bienal de São Paulo anuncia título e conceito curatorial",
-   "f": "Dasartes",
-   "d": "2026-12-02",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNk12ZVhzTkhPT3JsZGk1RzJMa0RrMnIwS3BIMzZlbWhvcXhDMEpWYzNST0RjRmFsVjdES0NBaWtoNHNaeVJHOW8yQVZjeHhhdmRac084WWtsekxwU2x5dl9LeS1oOHRzSFB6T0p6eGQ1U210aDF4Q2RrNHhORXMxdVl2ZGZGNkZFOXV3Y2hYMzNqV3BhMENzUGJncnBKZw?oc=5",
-   "tema": "revistas",
-   "r": ""
-  },
-  {
-   "t": "Auguste Rodin | Museu Nacional de Belas Artes",
-   "f": "Dasartes",
-   "d": "2026-11-24",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdDd2T1pmYmlraHRqRDRpWnlERXl1dE1JNjVkczNwSm1IMHhRcTRGbm82RFdmZUpuU041Q0ZudFpBSkJ6OXhWVFNXUHQzT2VtMl9vSzU2RmE0d3FQc2tmdFh4NjJ1ajRpc1NjWGtWOXVBV1dEUG5veEx1bWh1MkNITg?oc=5",
-   "tema": "revistas",
-   "r": ""
-  },
-  {
-   "t": "Espelho d’água – Papelaria | Casa-ateliê Tomie Ohtake",
-   "f": "Dasartes",
-   "d": "2026-11-23",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbVhVWjdtSXE5VVRuXzY3Q2JLVkNGUHg4RXlVT3JBRThPNEU3cWJOX0xpQm5lc1YwMWtiWm14NTJEb2MtX0hXcHJFUjFuZDF0SWU4QzNDenFpSW4zOXNmdVhySW1DLTdqWXlhVkFfdXNUdXRheDU0QUk2Zy1SMTZhSWdMdVZ3cjg?oc=5",
-   "tema": "revistas",
-   "r": ""
-  },
-  {
    "t": "Azeviche: a nova antropofagia musical",
    "f": "Revista CULT",
    "d": "2026-11-21",
@@ -659,10 +507,66 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Posts com a tag Guilhermina Augusti e Thaís Basílio.",
-   "f": "Dasartes",
-   "d": "2026-11-19",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TRjBETzR5dm9KS1JDbk41ZEtLaVNBMDEtZjVLNUhrcFJ5eWt1MlZIbmVqRWRxMWZQajNLbGZwc2ZkMHN1WUFZUEdDSnRTaXhsTWFFd0o2OHk2SjU3TUtyUHlnQWpHeWJKUGRwMDdxaEU4dw?oc=5",
+   "t": "Convocatória de Fotolivros ZUM/IMS 2026",
+   "f": "ZUM - revista de fotografia",
+   "d": "2026-07-28",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOemVCXzA2elNRUk80dGdISENidngyLWpoTDdTbF9RZ2dlZU8tbFp3ZkFPbDhUMlRKd1lGVDNyYVY0UnJDSUF2M1dUWkdKRFotRTdOUUh5VlBzSVBRcHFCQ1lJRWdtRnVaMmFxMlVIemRYc2xvZGFKWWFLZUM1dw?oc=5",
+   "tema": "revistas",
+   "r": ""
+  },
+  {
+   "t": "Código de Defesa do “Consumido”",
+   "f": "Revista CULT",
+   "d": "2026-07-06",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXaUNHQ2lSM0tYSzNmTF95YkhtaDM3aEEzblBHY1pHN0NEMmpmOU52XzhqYmRkZWpmM2gzXzVWLUZZVjIwdmdaMmRkSkxNX3d1cWlWSENja1Z1RkRxLXhNQTNSOXo2OU04dm1PN0lYLUFEYnpv?oc=5",
+   "tema": "revistas",
+   "r": ""
+  },
+  {
+   "t": "Bruno Moreschi, Autor em ZUM",
+   "f": "ZUM - revista de fotografia",
+   "d": "2026-05-06",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IRms2VnROVGhfUFU2bDRlcGxRMXF0R010TTVGVXJfNnRMaEh4ZDBfQWhybEZRMV9zQmlOU2kzdmRQbXRoQ19OV1d0LThpOUFrWWhWck5NMkk0WURteThNcw?oc=5",
+   "tema": "revistas",
+   "r": ""
+  },
+  {
+   "t": "Arquivos Revista ZUM 28",
+   "f": "ZUM - revista de fotografia",
+   "d": "2025-09-11",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFX2xYTTFEcFM1eWlWdmI2YXJmTFNTdmZGY204dFdfYVkxeWg0MzVaT3dOV1Y4TXNNX0hvYVRaRDRPbE9odkQ5dlZXcjYtNTBwLTJQRVdFUFFKcExkaE1CSU1WY2J6SjQ?oc=5",
+   "tema": "revistas",
+   "r": ""
+  },
+  {
+   "t": "AMAZÔNIA ANTROPIZADA",
+   "f": "Piseagrama",
+   "d": "2023-03-21",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtaXU1MFdSdlJRZGpFZ3d2bDJ4clBvdmRGZEk0cDlQbEJCeDY1ZHBta0hxc2dHNW9uSEMzQXhiNlVac0ZNcllaQWlRNTE5YmpsX3VXMDN1cHhiQ0MwRkxFT0p3?oc=5",
+   "tema": "revistas",
+   "r": ""
+  },
+  {
+   "t": "PODER ILUSTRADO",
+   "f": "Piseagrama",
+   "d": "2023-03-21",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PTTEtb1UxbDNDR3RmLUZSLTdfQ0lkaU1NU1VOMjUzUWF2R2U2V2o4X21YaTVKcUt0cDhSZ0tTbDNHREV0cWxUeXc0bFEtNVc3aDdtRDBHSDNRa2c?oc=5",
+   "tema": "revistas",
+   "r": ""
+  },
+  {
+   "t": "IMPLODIR HIDRELÉTRICAS",
+   "f": "Piseagrama",
+   "d": "2023-03-15",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45QW9hUFU4aVZ5dVBXaXBVZmZkT0JmcEpVZ2pJX0RlR1NGUm5Xa2FLR3NoYzJsT2VXclp0S1h6YWFnOHNtUnYwc2piZXFWOFl3aUpBRGo5SC1kN3piZTNEYkxGUmU?oc=5",
+   "tema": "revistas",
+   "r": ""
+  },
+  {
+   "t": "The jaguar constellation",
+   "f": "revista celeste",
+   "d": "2022-05-12",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rYmZBSGdpX1Rja1c4aWhia3haRjJXcFZfOEZQWHE4WmwtWXg4eWR5VHRCS3JGcmFyR1M0b0s5TDh2ak01SXVJc0FBU2xpXzZzX1N6em5CQlcwOXM?oc=5",
    "tema": "revistas",
    "r": ""
   },
