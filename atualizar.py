@@ -775,6 +775,99 @@ def casar(texto, gosto):
     return achados
 
 
+# ---------------------------------------------------------------------------
+# NOTÍCIAS (Google Notícias, RSS). Para criar um tema novo, acrescente uma linha.
+# O Google Notícias só entrega manchete, jornal e data; o resumo aparece quando o RSS traz um.
+# ---------------------------------------------------------------------------
+NOTICIAS_TEMAS = [
+    ("exposicoes", "Exposições", 'exposição "São Paulo" (MASP OR Pinacoteca OR MAM OR MIS OR "Itaú Cultural" OR Sesc OR Bienal)'),
+    ("cinema", "Cinema", 'cinema (estreia OR estreias OR "festival de cinema" OR "Mostra Internacional de Cinema" OR "Cinemateca")'),
+    ("shows", "Shows", 'show "São Paulo" (turnê OR "festival" OR ingressos OR "venda de ingressos")'),
+    ("teatro", "Teatro", 'teatro "São Paulo" (peça OR estreia OR temporada)'),
+    ("popular", "Imprensa popular", 'cultura "São Paulo" (site:brasildefato.com.br OR site:vermelho.org.br OR site:mst.org.br OR site:averdade.org.br OR site:jacobin.com.br)'),
+]
+MAX_NOTICIAS_TEMA = 12
+
+
+def _limpa_html(t):
+    t = re.sub(r"<[^>]+>", " ", t or "")
+    t = t.replace("&nbsp;", " ").replace("&amp;", "&").replace("&quot;", '"').replace("&#39;", "'")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def ler_rss_noticias(xml_texto, tema):
+    import xml.etree.ElementTree as ET
+    import email.utils
+    itens = []
+    raiz = ET.fromstring(xml_texto)
+    for it in raiz.iter("item"):
+        titulo = _limpa_html(it.findtext("title"))
+        link = (it.findtext("link") or "").strip()
+        fonte_el = it.find("source")
+        fonte = _limpa_html(fonte_el.text) if fonte_el is not None and fonte_el.text else ""
+        if fonte and titulo.endswith(" - " + fonte):
+            titulo = titulo[: -len(fonte) - 3].strip()
+        elif " - " in titulo and not fonte:
+            titulo, fonte = titulo.rsplit(" - ", 1)
+        try:
+            dt = email.utils.parsedate_to_datetime(it.findtext("pubDate") or "")
+            data = dt.date().isoformat()
+        except Exception:  # noqa: BLE001
+            data = HOJE.isoformat()
+        resumo = _limpa_html(it.findtext("description"))
+        if fonte and resumo.endswith(fonte):
+            resumo = resumo[: -len(fonte)].strip()
+        if norm(resumo)[:40] == norm(titulo)[:40] or len(resumo) < 40:
+            resumo = ""
+        if titulo and link:
+            itens.append({"t": titulo[:180], "f": fonte[:60], "d": data, "u": link, "tema": tema, "r": resumo[:300]})
+    return itens
+
+
+def coletar_noticias(gosto):
+    temas = list(NOTICIAS_TEMAS)
+    if gosto:
+        ou = " OR ".join('"' + g + '"' for g in gosto)
+        temas.append(("artistas", "Seus artistas", "(" + ou + ") (show OR turnê OR Brasil)"))
+    todos, linhas, vistos = [], [], set()
+    for tema, nome, q in temas:
+        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:30d")
+               + "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
+        linha = f"## Notícias: {nome}"
+        try:
+            _, _, xml_texto = baixar(url)
+            itens = ler_rss_noticias(xml_texto, tema)
+            itens.sort(key=lambda x: x["d"], reverse=True)
+            novos = []
+            for x in itens:
+                ch = norm(x["t"])[:60]
+                if ch in vistos:
+                    continue
+                vistos.add(ch)
+                novos.append(x)
+                if len(novos) >= MAX_NOTICIAS_TEMA:
+                    break
+            todos += novos
+            linha += f"\nLidas: {len(itens)} | guardadas: {len(novos)}"
+            for x in novos[:3]:
+                linha += f"\n  - {x['d']} | {x['f']} | {x['t'][:80]}"
+        except Exception as e:  # noqa: BLE001
+            linha += f"\nErro: {type(e).__name__}: {e}"
+        linhas.append(linha)
+    return todos, linhas
+
+
+def gravar_noticias(itens):
+    if not itens:
+        print("Nenhuma notícia achada. Mantendo noticias.js anterior.")
+        return
+    with open("noticias.js", "w", encoding="utf-8") as f:
+        f.write("// Gerado automaticamente por atualizar.py. Não edite à mão.\n")
+        f.write("window.NOTICIAS = " + json.dumps({"atualizado": HOJE.isoformat(), "itens": itens},
+                                                   ensure_ascii=False, indent=1) + ";\n")
+    print(f"noticias.js gravado com {len(itens)} notícias.")
+
+
 def main():
     gosto = ler_gosto()
     print(f"Artistas do gosto: {len(gosto)}")
@@ -872,6 +965,13 @@ def main():
 
     eventos.sort(key=lambda e: e["data"])
     eventos = eventos[:MAX_TOTAL]
+
+    try:
+        noticias, diag_n = coletar_noticias(gosto)
+        diag += diag_n
+        gravar_noticias(noticias)
+    except Exception as e:  # noqa: BLE001
+        diag.append(f"## Notícias\nErro: {type(e).__name__}: {e}")
 
     with open("diagnostico.txt", "w", encoding="utf-8") as f:
         ok_t, tot_t, falhas_t = rodar_testes_data()
