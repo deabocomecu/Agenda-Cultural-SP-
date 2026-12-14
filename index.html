@@ -1,1155 +1,579 @@
-#!/usr/bin/env python3
-"""Robô da Agenda Cultural SP.
-
-Roda todo dia no GitHub Actions. Visita algumas fontes, procura eventos, guarda
-os que citam os seus artistas (shows) e as exposições (museus), e grava auto.js.
-Usa só a biblioteca padrão do Python, não precisa instalar nada.
-"""
-import datetime
-import hashlib
-import json
-import os
-import re
-import sys
-import time
-import unicodedata
-import urllib.error
-import urllib.parse
-import urllib.request
-from html import unescape
-
-AGORA = datetime.datetime.utcnow() - datetime.timedelta(hours=3)  # horário de Brasília
-HOJE = AGORA.date()
-LIMITE = HOJE + datetime.timedelta(days=240)
-UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
-      "Chrome/124.0 Safari/537.36")
-
-# (nome, url, tipo, filtro)
-#   tipo   = "show" ou "exposicao"
-#   filtro = "gosto" (só eventos que citam os seus artistas) ou "todos" (até 40 mais próximos)
-PADRAO_SHOW = r"/(?:evento|eventos|show|shows|agenda|programacao|espetaculo|espetaculos|ingressos)/[^/?#]+/?$"
-
-FONTES = [
-    ("Sesc SP (música)", "https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica", "show", "gosto", "json", ""),
-    ("Sesc SP (exposições)", "https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=artes-visuais", "exposicao", "todos", "json", ""),
-    ("Sympla (festas e shows)", "https://www.sympla.com.br/eventos?cl=musica-e-balada", "show", "gosto", "links", r"/evento/"),
-    ("Sympla (home)", "https://www.sympla.com.br/", "show", "gosto", "links", r"/evento/"),
-    ("MASP", "https://masp.org.br/exposicoes", "exposicao", "todos", "links", r"masp\.org\.br/exposicoes/[^/?#]+/?$"),
-    ("Pinacoteca", "https://pinacoteca.org.br/programacao/tipo/exposicoes/", "exposicao", "todos", "links", r"pinacoteca\.org\.br/programacao/exposicoes/[^/?#]+/?$"),
-    ("MIS (exposições)", "https://mis-sp.org.br/exposicoes/", "exposicao", "todos", "links", r"mis-sp\.org\.br/exposicao/[^/?#]+/?$"),
-    ("MIS (programação)", "https://mis-sp.org.br/agenda/", "show", "gosto", "links", r"mis-sp\.org\.br/evento/[^/?#]+/?$"),
-    ("MAM", "https://mam.org.br/exposicoes/", "exposicao", "todos", "links", r"mam\.org\.br/exposic[^?#]*/[^/?#]+/?$"),
-    ("Museu Afro Brasil", "https://museuafrobrasil.org.br/", "exposicao", "todos", "links", r"museuafrobrasil\.org\.br/[^?#]*exposi[^?#]*/[^/?#]+/?$"),
-    ("Itaú Cultural", "https://www.itaucultural.org.br/agenda", "exposicao", "todos", "links", r"/secoes/agenda/"),
-    ("Museu da Língua Portuguesa", "https://www.museudalinguaportuguesa.org.br/programacao/", "exposicao", "todos", "links", r"museudalinguaportuguesa\.org\.br/(?:programacao|exposicoes?)/[^/?#]+/?$"),
-    ("Museu do Futebol (programação)", "https://museudofutebol.org.br/programacao/", "show", "gosto", "links", r"museudofutebol\.org\.br/evento/"),
-    ("Nubank Parque (antigo Allianz)", "https://allianzparque.com.br/", "show", "gosto", "bloco_shows", ""),
-    ("Casa Natura Musical", "https://www.casanaturamusical.com.br/", "show", "gosto", "links", PADRAO_SHOW),
-    ("Audio", "https://www.audiosp.com.br/", "show", "gosto", "bloco_shows", ""),
-    ("Museu do Ipiranga", "https://museudoipiranga.org.br/exposicoes/", "exposicao", "todos", "bloco", ""),
-]
-
-MAX_POR_FONTE_TODOS = 40
-MAX_TOTAL = 150
-
-CHAVES_TITULO = ["name", "title", "titulo", "título", "nome", "post_title"]
-CHAVES_LINK = ["url", "link", "permalink", "href"]
-CHAVES_DESC = ["description", "descricao", "descrição", "excerpt", "resumo", "subtitle", "subtitulo"]
-CHAVES_LOCAL = ["location", "local", "unidade", "venue", "place", "address"]
-CHAVES_INICIO = ["startDate", "start_date", "start", "data_inicio", "dataInicio", "data_inicial",
-                 "inicio", "início", "date_start", "dateStart", "data", "date", "datas", "dates",
-                 "dataHora", "datetime"]
-CHAVES_FIM = ["endDate", "end_date", "end", "data_fim", "dataFim", "data_final", "fim", "date_end", "dateEnd"]
-
-RE_ISO = re.compile(r"(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?")
-RE_BR = re.compile(r"(\d{1,2})/(\d{1,2})/(\d{4})(?:\D{1,6}(\d{1,2})[:h](\d{2}))?")
-
-
-def norm(s):
-    s = unicodedata.normalize("NFKD", str(s))
-    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
-    return re.sub(r"[^a-z0-9]+", " ", s).strip()
-
-
-def limpar_html(s):
-    return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", str(s)))).strip()
-
-
-def baixar(url, tentativas=2):
-    ultimo = None
-    for i in range(tentativas):
-        req = urllib.request.Request(url, headers={
-            "User-Agent": UA,
-            "Accept": "application/json,text/html;q=0.9,*/*;q=0.8",
-            "Accept-Language": "pt-BR,pt;q=0.9",
-        })
-        try:
-            with urllib.request.urlopen(req, timeout=45) as r:
-                corpo = r.read(4_000_000)
-                tipo = r.headers.get("Content-Type", "")
-                return r.status, tipo, corpo.decode("utf-8", errors="replace")
-        except urllib.error.HTTPError as e:
-            ultimo = e
-            if e.code not in (429, 500, 502, 503, 504) or i == tentativas - 1:
-                raise
-        except Exception as e:  # noqa: BLE001
-            ultimo = e
-            if i == tentativas - 1:
-                raise
-        time.sleep(15)
-    raise ultimo
-
-
-RE_DATA_TEXTO = re.compile(
-    r"(\d{1,2}\s*(?:de\s+)?(?:jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-zç]*\.?(?:\s+(?:de\s+)?\d{4})?"
-    r"|\d{1,2}/\d{1,2}(?:/\d{2,4})?)", re.I)
-RE_LINK_UTIL = re.compile(r"exposi|agenda|programa|calend|evento|mostra|cartaz|em-cartaz|atividade", re.I)
-
-
-def pistas(texto, base):
-    """Resumo curto de uma página, para eu ajustar o robô depois."""
-    out = []
-    m = re.search(r"<title[^>]*>(.*?)</title>", texto, re.S | re.I)
-    out.append("Título da página: " + (limpar_html(m.group(1))[:100] if m else "?"))
-    out.append("Blocos JSON-LD: %d | __NEXT_DATA__: %s | wp-json: %s" % (
-        len(re.findall(r"application/ld\+json", texto)),
-        "sim" if "__NEXT_DATA__" in texto else "não",
-        "sim" if "wp-json" in texto else "não"))
-    links, vistos = [], set()
-    for h, t in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', texto, re.S | re.I):
-        h = urllib.parse.urljoin(base, unescape(h))
-        if h in vistos or not RE_LINK_UTIL.search(h):
-            continue
-        vistos.add(h)
-        links.append(f"  {h}  [{limpar_html(t)[:50]}]")
-        if len(links) >= 12:
-            break
-    out.append("Links que parecem agenda/exposição:\n" + ("\n".join(links) or "  (nenhum)"))
-    corpo = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", texto, flags=re.S | re.I)
-    corpo = limpar_html(corpo)
-    trechos = []
-    for m in RE_DATA_TEXTO.finditer(corpo):
-        trechos.append("  ..." + corpo[max(0, m.start() - 70): m.end() + 40] + "...")
-        if len(trechos) >= 6:
-            break
-    out.append("Trechos com datas no texto:\n" + ("\n".join(trechos) or "  (nenhum)"))
-    return "\n".join(out)
-
-
-def parse_data(v):
-    """Devolve (date, 'HH:MM' ou '') ou None."""
-    if isinstance(v, str):
-        m = RE_ISO.search(v)
-        if m:
-            try:
-                d = datetime.date(int(m[1]), int(m[2]), int(m[3]))
-            except ValueError:
-                return None
-            hora = ""
-            if m[4] and not (m[4] == "00" and m[5] == "00"):
-                hora = f"{m[4]}:{m[5]}"
-            return d, hora
-        m = RE_BR.search(v)
-        if m:
-            try:
-                d = datetime.date(int(m[3]), int(m[2]), int(m[1]))
-            except ValueError:
-                return None
-            hora = f"{int(m[4]):02d}:{m[5]}" if m[4] else ""
-            return d, hora
-        return None
-    if isinstance(v, list):
-        for x in v:
-            r = parse_data(x)
-            if r:
-                return r
-        return None
-    if isinstance(v, dict):
-        for x in v.values():
-            r = parse_data(x)
-            if r:
-                return r
-    return None
-
-
-def achar_data(d, chaves):
-    for k in chaves:
-        if k in d:
-            r = parse_data(d[k])
-            if r:
-                return r
-    return None
-
-
-def pegar_texto(d, chaves):
-    for k in chaves:
-        v = d.get(k)
-        if isinstance(v, str) and v.strip():
-            return limpar_html(v)
-        if isinstance(v, dict):
-            for kk in ("rendered", "name", "title", "text"):
-                if isinstance(v.get(kk), str) and v[kk].strip():
-                    return limpar_html(v[kk])
-    return ""
-
-
-def pegar_local(d):
-    for k in CHAVES_LOCAL:
-        v = d.get(k)
-        if isinstance(v, str) and v.strip():
-            return limpar_html(v)[:80]
-        if isinstance(v, list) and v:
-            v = v[0]
-        if isinstance(v, dict):
-            for kk in ("name", "title", "nome", "rendered"):
-                if isinstance(v.get(kk), str) and v[kk].strip():
-                    return limpar_html(v[kk])[:80]
-    return ""
-
-
-def pegar_preco(d):
-    o = d.get("offers")
-    if isinstance(o, list) and o:
-        o = o[0]
-    if isinstance(o, dict):
-        p = o.get("price", o.get("lowPrice"))
-        try:
-            n = float(str(p).replace(",", "."))
-            return "Gratuito" if n == 0 else f"A partir de R$ {n:.2f}".replace(".", ",")
-        except (TypeError, ValueError):
-            pass
-    return ""
-
-
-EXIGE_EVENTO = False
-USO_DATAS = {}
-
-
-def como_evento(d, base):
-    if EXIGE_EVENTO and "event" not in str(d.get("@type", "")).lower():
-        return None
-    titulo = pegar_texto(d, CHAVES_TITULO)
-    link = pegar_texto(d, CHAVES_LINK)
-    if not titulo or not link or len(titulo) > 200:
-        return None
-    link = urllib.parse.urljoin(base, link)
-    if not link.startswith("http"):
-        return None
-    ini = achar_data(d, CHAVES_INICIO)
-    if not ini:
-        return None
-    data, hora = ini
-    fim_t = achar_data(d, CHAVES_FIM)
-    fim = fim_t[0] if fim_t else None
-    if fim and fim < data:
-        fim = None
-    ref = fim or data
-    if ref < HOJE or data > LIMITE:
-        return None
-    return {
-        "titulo": titulo, "link": link, "data": data, "fim": fim, "hora": hora,
-        "desc": pegar_texto(d, CHAVES_DESC), "local": pegar_local(d), "preco": pegar_preco(d),
-    }
-
-
-def caminhar(obj, base, saida, profundidade=0, contador=None):
-    if contador is None:
-        contador = [0]
-    contador[0] += 1
-    if profundidade > 14 or contador[0] > 300_000:
-        return
-    if isinstance(obj, dict):
-        ev = como_evento(obj, base)
-        if ev:
-            saida.append(ev)
-            return
-        for v in obj.values():
-            caminhar(v, base, saida, profundidade + 1, contador)
-    elif isinstance(obj, list):
-        for v in obj:
-            caminhar(v, base, saida, profundidade + 1, contador)
-
-
-def extrair(texto, tipo_http, base):
-    """Acha eventos em JSON puro, JSON-LD ou __NEXT_DATA__ de páginas HTML."""
-    saida = []
-    blocos = []
-    t = texto.lstrip()
-    if "json" in tipo_http.lower() or t[:1] in "{[":
-        try:
-            blocos.append(json.loads(texto))
-        except ValueError:
-            pass
-    if not blocos:
-        padrao = re.compile(
-            r'<script[^>]+(?:type="application/ld\+json"|id="__NEXT_DATA__")[^>]*>(.*?)</script>',
-            re.S | re.I)
-        for m in padrao.finditer(texto):
-            try:
-                blocos.append(json.loads(unescape(m.group(1)).strip()))
-            except ValueError:
-                continue
-    for b in blocos:
-        caminhar(b, base, saida)
-    return saida
-
-
-# ---------------------------------------------------------------------------
-# LEITOR DE DATAS: aceita todos os formatos que já vimos nos sites e alguns outros.
-# Para ensinar um formato novo, é só acrescentar uma linha em TESTES_DATA (no fim do
-# bloco) e, se falhar, ajustar as expressões abaixo. O diagnóstico roda esses testes
-# em toda execução e mostra o resultado no começo do diagnostico.txt.
-# ---------------------------------------------------------------------------
-MES3 = {"jan": 1, "fev": 2, "feb": 2, "mar": 3, "abr": 4, "apr": 4, "mai": 5, "may": 5,
-        "jun": 6, "jul": 7, "ago": 8, "aug": 8, "set": 9, "sep": 9, "out": 10, "oct": 10,
-        "nov": 11, "dez": 12, "dec": 12}
-_NOMES = ("janeiro|fevereiro|marco|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro|"
-          "january|february|march|april|june|july|august|september|october|november|december|"
-          "jan|fev|feb|mar|abr|apr|mai|may|jun|jul|ago|aug|set|sep|out|oct|nov|dez|dec")
-_M = r"(?:" + _NOMES + r")"
-_Y4 = r"20\d{2}"
-_Y2 = r"(?:2[5-9]|3[0-2])"
-_NA_FRENTE_MES = r"(?!\s*(?:de\s+)?" + _M + r"\b)"
-_ANO_OPC = r"(?:\s*(?:de\s+)?(?:" + _Y4 + r"|" + _Y2 + r"(?![\dh:])" + _NA_FRENTE_MES + r"))?"
-_LIGA = r"(?:a|à|ao|e|-|–|—|,)"
-
-RE_DATA_ANY = re.compile(
-    r"(?<![\d.])(?P<i_y>" + _Y4 + r")-(?P<i_m>\d{2})-(?P<i_d>\d{2})(?!\d)"                                      # 2026-12-13
-    r"|(?<![\d.])(?P<f_d>\d{1,2})[/.](?P<f_m>\d{1,2})[/.](?P<f_y>" + _Y4 + r"|" + _Y2 + r")(?![\d/.]\d)"       # 27.11.2026  13/12/26
-    r"|(?<!\d)(?P<s_d1>\d{1,2})\s*" + _LIGA + r"\s*(?P<s_d2>\d{1,2})\s*(?:de\s+)?(?P<s_m>" + _M + r")\b\.?"
-        r"(?:\s*(?:de\s+)?(?P<s_y>" + _Y4 + r"|" + _Y2 + r"(?![\dh:])" + _NA_FRENTE_MES + r"))?"                # 6 a 10 fev 2027
-    r"|(?<!\d)(?P<n_d1>\d{1,2})\s*" + _LIGA + r"\s*(?P<n_d2>\d{1,2})/(?P<n_m>\d{1,2})(?:/(?P<n_y>" + _Y4 + r"|" + _Y2 + r"))?(?![\d/])"  # 12 e 13/12
-    r"|(?P<e_m>" + _M + r")\b\.?\s+(?P<e_d>\d{1,2})(?:st|nd|rd|th)?,?\s+(?P<e_y>" + _Y4 + r")"               # December 12, 2026
-    r"|(?<!\d)(?P<t_d>\d{1,2})º?\s*(?:de\s+)?(?P<t_m>" + _M + r")\b\.?"
-        r"(?:\s*(?:de\s+)?(?P<t_y>" + _Y4 + r"|" + _Y2 + r"(?![\dh:])" + _NA_FRENTE_MES + r"))?"                # 13 dez 26 / 13 de dezembro
-    r"|(?<![\d.])(?P<k_d>\d{1,2})/(?P<k_m>\d{1,2})(?:/(?P<k_y>" + _Y4 + r"|" + _Y2 + r"))?(?![\d/])"          # 13/12
-    r"|(?<![\d.])(?P<p_d>\d{1,2})\.(?P<p_m>\d{1,2})(?=\s*\|?\s*(?:dom(?:ingo)?|segunda|seg|ter[çc]a|ter|quarta|qua|quinta|qui|sexta|sex|s[aá]bado|s[aá]b)\b)",             # 13.12 DOM
-    re.I)
-RE_GAP_FIM = re.compile(r"[\s|/,:.]*(?:a|à|ao|até|ate|e|to|through|término|termino|fim|final|–|—|-|\|)?[\s|/,:.]*", re.I)
-RE_ANTES_ATE = re.compile(r"(?:até|ate|through|until)\s*(?:o\s+dia\s+|dia\s+)?$", re.I)
-
-
-def _mk(y, mes, dia):
-    try:
-        y = int(y)
-        y = y + 2000 if y < 100 else y
-        if not 2024 <= y <= 2032:
-            return None
-        return datetime.date(y, int(mes), int(dia))
-    except (TypeError, ValueError):
-        return None
-
-
-def _mes(txt):
-    return MES3.get(txt.lower()[:3])
-
-
-def _tokens(txt):
-    """Lista de (inicio, fim_ou_None, tem_ano, posicao_ini, posicao_fim, mes_dia_ini, mes_dia_fim)."""
-    itens = []
-    for m in RE_DATA_ANY.finditer(txt):
-        g = m.groupdict()
-        ano = None
-        if g["i_y"]:
-            d = _mk(g["i_y"], g["i_m"], g["i_d"])
-            itens.append(("1", d, None, True, m, None, None))
-            continue
-        if g["f_d"]:
-            ano = g["f_y"]
-            d = _mk(ano, g["f_m"], g["f_d"])
-            itens.append(("1", d, None, True, m, None, None))
-            continue
-        if g["s_d1"]:
-            mes, ano = _mes(g["s_m"]), g["s_y"]
-            d1, d2 = int(g["s_d1"]), int(g["s_d2"])
-            if mes and d1 < d2:
-                itens.append(("2", None, None, bool(ano), m, (mes, d1), (mes, d2), ano))
-            continue
-        if g["n_d1"]:
-            mes, ano = int(g["n_m"]), g["n_y"]
-            d1, d2 = int(g["n_d1"]), int(g["n_d2"])
-            if 1 <= mes <= 12 and d1 < d2:
-                itens.append(("2", None, None, bool(ano), m, (mes, d1), (mes, d2), ano))
-            continue
-        if g["e_m"]:
-            mes = _mes(g["e_m"])
-            d = _mk(g["e_y"], mes, g["e_d"]) if mes else None
-            itens.append(("1", d, None, True, m, None, None))
-            continue
-        if g["t_d"]:
-            mes, ano = _mes(g["t_m"]), g["t_y"]
-            if mes:
-                itens.append(("m", None, None, bool(ano), m, (mes, int(g["t_d"])), None, ano))
-            continue
-        if g["k_d"]:
-            mes, ano = int(g["k_m"]), g["k_y"]
-            if 1 <= mes <= 12:
-                itens.append(("m", None, None, bool(ano), m, (mes, int(g["k_d"])), None, ano))
-            continue
-        if g["p_d"]:
-            mes = int(g["p_m"])
-            if 1 <= mes <= 12:
-                itens.append(("m", None, None, False, m, (mes, int(g["p_d"])), None, None))
-    return itens
-
-
-def datas_do_texto(txt, hoje=None):
-    """Devolve (inicio, fim|None) a partir de um texto, ou None."""
-    hoje = hoje or HOJE
-    itens = _tokens(txt)
-    if not itens:
-        return None
-
-    def resolver(it, ano_ref=None):
-        """Transforma o item em (data1, data2|None, tem_ano)."""
-        tipo = it[0]
-        if tipo == "1":
-            return (it[1], None, True) if it[1] else None
-        _, _, _, tem_ano, _, md1, md2, ano = it
-        def faz(md):
-            if ano:
-                return _mk(ano, md[0], md[1])
-            y = ano_ref if ano_ref else hoje.year
-            d = _mk(y, md[0], md[1])
-            if d and not ano_ref and d < hoje - datetime.timedelta(days=90):
-                d = _mk(y + 1, md[0], md[1])
-            return d
-        d1 = faz(md1)
-        d2 = faz(md2) if md2 else None
-        if d1 is None:
-            return None
-        if d2 and d2 < d1:
-            d2 = _mk(d1.year + 1, md2[0], md2[1]) if not ano else None
-        return d1, d2, bool(ano)
-
-    a = itens[0]
-    # data de 'fim' só ("até 7 de março")
-    antes = txt[max(0, a[4].start() - 25): a[4].start()]
-    if RE_ANTES_ATE.search(antes) and (len(itens) == 1 or itens[1][4].start() - a[4].end() > 20):
-        r = resolver(a)
-        if r:
-            d = r[1] or r[0]
-            return (hoje, d) if d >= hoje else (d, None)
-
-    # se o 1º item é um ano-faltante e o 2º tem ano, usa o ano do 2º como referência
-    b = itens[1] if len(itens) > 1 else None
-    ra = resolver(a)
-    if ra is None:
-        return None
-    ini, fim, tem_ano = ra
-    if fim:
-        return ini, fim
-    if b is not None:
-        gap = txt[a[4].end(): b[4].start()]
-        if len(gap) <= 22 and RE_GAP_FIM.fullmatch(gap):
-            if not tem_ano and b[0] != "1" and b[3]:
-                ref = _mk(b[7], b[5][0], b[5][1])
-                if ref:
-                    ra2 = resolver(a, ano_ref=ref.year)
-                    if ra2 and ra2[0] > ref:
-                        ra2 = resolver(a, ano_ref=ref.year - 1)
-                    if ra2:
-                        ini = ra2[0]
-            rb = resolver(b, ano_ref=ini.year)
-            if rb:
-                f = rb[0]
-                if f < ini and not rb[2]:
-                    f = _mk(ini.year + 1, b[5][0], b[5][1]) if b[0] != "1" else None
-                if f and f >= ini:
-                    return ini, f
-    return ini, None
-
-
-def hora_do_texto(txt):
-    m = re.search(r"(?<![\d.])([01]?\d|2[0-3])\s*(?:h|:)\s*([0-5]\d)?(?![\d])", txt, re.I)
-    if not m:
-        return ""
-    return f"{int(m.group(1)):02d}:{m.group(2) or '00'}"
-
-
-# (texto, início esperado, fim esperado) com hoje = 13/12/2026
-TESTES_DATA = [
-    ("09 OUT 26 25 JAN 27 MARÍLIA MENDONÇA", "2026-10-09", "2027-01-25"),
-    ("11 JAN 03 FEV 19h Enquadramento", "2027-01-11", "2027-02-03"),
-    ("03/12/26 até 07/03/27 Com 27 obras", "2026-12-03", "2027-03-07"),
-    ("22 a 23 mai 2027 Curitiba", "2027-05-22", "2027-05-23"),
-    ("6 a 10 fev 2027", "2027-02-06", "2027-02-10"),
-    ("13 de dezembro / 11:00 - 12:30", "2026-12-13", None),
-    ("Dom, 17 jan 2027 · 16h Salvador", "2027-01-17", None),
-    ("13.12 DOM 10H", "2026-12-13", None),
-    ("Vanessa Moreno Visita Djavan 13.12 | domingo ingressos sobre o evento", "2026-12-13", None),
-    ("Confraria do Pasmado 23.01 | sábado ingressos", "2027-01-23", None),
-    ("27.11.2026 — 4.4.2027 COMPRAR INGRESSOS", "2026-11-27", "2027-04-04"),
-    ("De 13.08.2026 a 05.03.2027 Funcionamento", "2026-08-13", "2027-03-05"),
-    ("início | 28 nov 26 término | 18 abr 27 Data", "2026-11-28", "2027-04-18"),
-    ("Em cartaz: de 5 de setembro de 2026 até 7 de março de 2027", "2026-09-05", "2027-03-07"),
-    ("07/07/2026 a 31/01/2027 Terça a domingo", "2026-07-07", "2027-01-31"),
-    ("de 15 de julho a 10 de agosto de 2027", "2027-07-15", "2027-08-10"),
-    ("de 20 de dezembro a 10 de janeiro", "2026-12-20", "2027-01-10"),
-    ("até 7 de março de 2027", "2026-12-13", "2027-03-07"),
-    ("Em cartaz até 31/01", "2026-12-13", "2027-01-31"),
-    ("2027-03-19T20:00:00-03:00", "2027-03-19", None),
-    ("December 12, 2026", "2026-12-12", None),
-    ("nos dias 12 e 13/12", "2026-12-12", "2026-12-13"),
-    ("19 a 21 de março de 2027", "2027-03-19", "2027-03-21"),
-    ("Sex 29/01 · 21h", "2027-01-29", None),
-    ("sábado, 30 de janeiro de 2027", "2027-01-30", None),
-    ("1º de maio de 2027", "2027-05-01", None),
-    ("A partir de 20/11/2026 Abertura", "2026-11-20", None),
-    ("19 Dezembro 2026 Sábado Chico Chico", "2026-12-19", None),
-    ("sem nada de data aqui, só a versão 1.5 e 10 marcas", None, None),
-]
-
-
-def rodar_testes_data():
-    """Roda TESTES_DATA com hoje = 13/12/2026. Devolve (acertos, total, falhas)."""
-    ref = datetime.date(2026, 12, 13)
-    falhas, ok = [], 0
-    for txt, ei, ef in TESTES_DATA:
-        r = datas_do_texto(txt, hoje=ref)
-        got = (r[0].isoformat() if r else None, r[1].isoformat() if r and r[1] else None)
-        if got == (ei, ef):
-            ok += 1
-        else:
-            falhas.append(f"  FALHOU: {txt!r} -> {got}, esperado {(ei, ef)}")
-    return ok, len(TESTES_DATA), falhas
-
-
-RE_LISTAGEM = re.compile(r"/(?:em-cartaz|futuras|passadas|panoramas)/?$|exposicoes-passadas", re.I)
-RE_EXCLUI = re.compile(r"confira a (?:agenda|programa)|evento finalizado|cancelad|oficinas? de |visitas? educativ|"
-                       r"visita (?:acompanhada|mediada)|agendamento", re.I)
-
-
-def titulo_da_pagina(texto):
-    m = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]+)"', texto, re.I) or \
-        re.search(r'<meta[^>]+content="([^"]+)"[^>]+property="og:title"', texto, re.I)
-    candidatos = []
-    if m:
-        candidatos.append(limpar_html(m.group(1)))
-    for h in re.findall(r"<h1[^>]*>(.*?)</h1>", texto, re.S | re.I):
-        candidatos.append(limpar_html(h))
-    m2 = re.search(r"<title[^>]*>(.*?)</title>", texto, re.S | re.I)
-    if m2:
-        candidatos.append(limpar_html(m2.group(1)))
-    for t in candidatos:
-        t = re.split(r"\s[|–—]\s|\s-\s", t)[0].strip()
-        t = re.sub(r"^Exposi[çc][õoãa]e?s?:\s*", "", t)
-        t = re.sub(r"\s*(?:Ir|Pular) para o conte[úu]do.*$", "", t, flags=re.I).strip()
-        if len(t) >= 3 and norm(t) not in ("masp", "mam", "mis", "exposicoes", "programacao", "agenda"):
-            return t
-    return ""
-
-
-def texto_apos_h1(texto):
-    corpo = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", texto, flags=re.S | re.I)
-    i = re.search(r"<h1", corpo, re.I)
-    corpo = corpo[i.start():] if i else corpo
-    return limpar_html(corpo)[:900]
-
-
-RE_PISTA_DATA = re.compile(r"\d{1,2}[./]\d{1,2}[./]\d{2,4}|\d{1,2}\s*(?:de\s+)?[a-zç]{3,9}\.?\s*(?:de\s+)?20\d{2}|20(?:26|27)", re.I)
-
-
-def trechos_data(corpo, n=3):
-    out = []
-    for m in RE_PISTA_DATA.finditer(corpo):
-        out.append("..." + corpo[max(0, m.start() - 80): m.end() + 60] + "...")
-        if len(out) >= n:
-            break
-    return " || ".join(out) or "(nenhuma data no texto)"
-
-
-def texto_corpo(texto):
-    corpo = re.sub(r"<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", texto, flags=re.S | re.I)
-    return limpar_html(corpo)
-
-
-def achar_datas_pagina(texto_card, pag, tipo, link):
-    """Procura as datas de uma página de evento/exposição, do jeito mais confiável ao menos.
-    Devolve ((inicio, fim|None), como_achou) ou (None, '')."""
-    global EXIGE_EVENTO
-    parcial = [None]
-
-    def bom(d, como=""):
-        if not d:
-            return False
-        if tipo == "exposicao" and not d[1]:
-            return False
-        if d[1] and d[0] == HOJE and d[1] > HOJE:  # só achou "até dd/mm": tenta algo melhor antes
-            if parcial[0] is None:
-                parcial[0] = (d, como + "(só fim)")
-            return False
-        return True
-    h1 = texto_apos_h1(pag)
-    d = datas_do_texto(texto_card)
-    if bom(d, "card"):
-        return d, "card"
-    d = datas_do_texto(h1)
-    if bom(d, "h1"):
-        return d, "h1"
-    i = re.search(r"<h1", pag, re.I)
-    trecho = pag[i.start(): i.start() + 8000] if i else pag[:8000]
-    tempos = re.findall(r'<time[^>]+datetime="([^"]+)"', trecho, re.I)
-    if tempos:
-        a = parse_data(tempos[0])
-        b = parse_data(tempos[1]) if len(tempos) > 1 else None
-        if a:
-            d = (a[0], b[0] if b and b[0] >= a[0] else None)
-            if bom(d, "time"):
-                return d, "time"
-    EXIGE_EVENTO = True
-    try:
-        evs = extrair(pag, "text/html", link)
-    finally:
-        EXIGE_EVENTO = False
-    for e in evs:
-        d = (e["data"], e["fim"])
-        if bom(d, "json-ld"):
-            return d, "json-ld"
-    corpo = texto_corpo(pag)
-    for km in re.finditer(r"em cartaz|data\b|per[ií]odo|quando", corpo, re.I):
-        d = datas_do_texto(corpo[km.end(): km.end() + 180])
-        if bom(d, "palavra-chave"):
-            return d, "palavra-chave"
-    d = datas_do_texto(corpo[:6000])
-    if bom(d, "corpo"):
-        return d, "corpo"
-    if parcial[0]:
-        return parcial[0]
-    if tipo == "exposicao":  # "A partir de 20/11/2026": exposição em curso, sem data de fim
-        for km in re.finditer(r"a partir d[eo](?:\s+dia)?|abertura:?\s*(?:dia)?", corpo, re.I):
-            d = datas_do_texto(corpo[km.end(): km.end() + 40])
-            if d and d[0] >= HOJE - datetime.timedelta(days=120):
-                return (d[0], None), "a-partir-de"
-    return None, ""
-
-
-def titulo_por_slug(pag, link):
-    """Quando a página não tem título útil, acha no texto o nome que bate com o endereço
-    (mantém acentos; ignora 'o', 'de', 'e'... e hífens)."""
-    lig = {"o", "a", "os", "as", "de", "da", "do", "das", "dos", "e", "em", "no", "na", "um", "uma"}
-    slug = [norm(w) for w in link.rstrip("/").rsplit("/", 1)[-1].split("-") if w]
-    sw = [w for w in slug if w not in lig]
-    corpo = texto_corpo(pag)
-    toks = corpo.split()
-    subs = []  # (subtoken normalizado, índice do token original)
-    for i, t in enumerate(toks):
-        for p in re.split(r"[-–—/]", t):
-            p = norm(p)
-            if p and p not in lig:
-                subs.append((p, i))
-    n = len(sw)
-    for k in range(len(subs) - n + 1):
-        if n and [x[0] for x in subs[k:k + n]] == sw:
-            i0, fim = subs[k][1], subs[k + n - 1][1] + 1
-            while fim < len(toks) and fim - i0 < 14 and not re.search(r"\d", toks[fim]) \
-                    and toks[fim].upper() not in ("COMPRAR", "COMPARTILHE", "INGRESSOS"):
-                fim += 1
-            t = " ".join(toks[i0:fim]).strip(" :–—-")
-            return t.title() if t.isupper() else t
-    return " ".join(link.rstrip("/").rsplit("/", 1)[-1].split("-")).capitalize()
-
-
-def imagem_da_pagina(pag, base):
-    """Imagem de divulgação da página (a mesma que aparece quando se compartilha o link)."""
-    for rx in (r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)',
-               r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',
-               r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)'):
-        m = re.search(rx, pag[:200000], re.I)
-        if m:
-            u = urllib.parse.urljoin(base, unescape(m.group(1)).strip())
-            if u.startswith("http") and not re.search(r"\.svg(\?|$)|logo", u, re.I):
-                return u[:400]
-    return ""
-
-
-def coletar_links(url, padrao, listagem, maximo, tipo="show"):
-    """Pega links da página-lista e abre cada um para ler título e datas."""
-    host = urllib.parse.urlparse(url).netloc.replace("www.", "")
-    rx = re.compile(padrao)
-    candidatos, vistos = [], set()
-    for h, t in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', listagem, re.S | re.I):
-        h = urllib.parse.urljoin(url, unescape(h)).split("?")[0] if "sympla" not in host else \
-            urllib.parse.urljoin(url, unescape(h)).split("?")[0]
-        if h in vistos or not rx.search(h) or host not in h.replace("www.", ""):
-            continue
-        vistos.add(h)
-        candidatos.append((h, limpar_html(t)))
-    achados, sem_data, erros = [], [], 0
-    for link, texto_card in candidatos[:maximo]:
-        if RE_EXCLUI.search(texto_card) or RE_LISTAGEM.search(link):
-            continue
-        time.sleep(1)
-        try:
-            _, _, pag = baixar(link, tentativas=1)
-        except Exception:  # noqa: BLE001
-            erros += 1
-            continue
-        # 1) dados estruturados (JSON-LD) da página do evento
-        ev = None
-        if "sympla" in host:  # só o Sympla tem JSON-LD de evento confiável
-            for e in extrair(pag, "text/html", link):
-                ev = e
-                break
-        if ev is None:
-            titulo = titulo_da_pagina(pag)
-            if not titulo:
-                titulo = titulo_por_slug(pag, link)
-            if RE_EXCLUI.search(titulo):
-                continue
-            d, como = achar_datas_pagina(texto_card, pag, tipo, link)
-            if not d:
-                sem_data.append((link, titulo + " :: DEPOIS DO TÍTULO: " + texto_apos_h1(pag)[:260] + " || DATAS NO TEXTO: " + trechos_data(limpar_html(re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", pag, flags=re.S | re.I)))))
-                continue
-            USO_DATAS[como] = USO_DATAS.get(como, 0) + 1
-            if como == "a-partir-de":
-                d = (d[0], None)
-            ini, fim = d
-            if tipo == "exposicao" and fim and (fim - ini).days < 6:
-                continue
-            ref = fim or ini
-            if ref < HOJE or ini > LIMITE:
-                continue
-            ev = {"titulo": titulo, "link": link, "data": ini, "fim": fim,
-                  "hora": hora_do_texto(texto_card) if tipo == "show" else "", "desc": "", "local": "", "preco": ""}
-        if RE_EXCLUI.search(ev["titulo"]):
-            continue
-        if "sympla" in host:
-            if "sao paulo" not in norm(pag[:200000]) or not re.search(r"são paulo\s*[·\-,|•]\s*sp|sao paulo\s*[·\-,|•]\s*sp",
-                                                                       pag[:200000], re.I):
-                continue
-        ev["img"] = imagem_da_pagina(pag, link)
-        achados.append(ev)
-    return achados, len(candidatos), sem_data, erros
-
-
-RE_BLOCO_SHOW = re.compile(
-    r"(?<!\d)(\d{1,2})\s+(janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)"
-    r"(?:\s+(?:de\s+)?(20\d{2}))?\s+(domingo|segunda(?:-feira)?|ter[çc]a(?:-feira)?|quarta(?:-feira)?|quinta(?:-feira)?|sexta(?:-feira)?|s[áa]bado)\b",
-    re.I)
-
-
-RE_SHOW_CURTO = re.compile(r"\bSHOW\s+(\d{1,2})\s+(Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez)(?:\s*&\s*\d{1,2}\s+(?:Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez))?\s+", re.I)
-
-
-def shows_curtos(corpo, url):
-    """Agendas escritas assim: 'SHOW 17 Dez SLAYER ... SHOW 19 Dez LIONEL RICHIE ...' (Nubank Parque)."""
-    achados = []
-    ms = list(RE_SHOW_CURTO.finditer(corpo))
-    for i, m in enumerate(ms):
-        fim_txt = ms[i + 1].start() if i + 1 < len(ms) else m.end() + 60
-        titulo = corpo[m.end(): min(fim_txt, m.end() + 80)]
-        titulo = re.split(r"\s(?:Ver agenda|Ver todos|Ingressos?|Comprar|Saiba|Confira|Conhe[çc]a|Fale|Siga|Mais atra[çc][õo]es|Aberto|Esgotado|Encerrado)\b|--|<!", titulo)[0].strip(" -–—|:")
-        if len(titulo) < 3:
-            continue
-        d = datas_do_texto(f"{m.group(1)} {m.group(2)}")
-        if not d or d[0] < HOJE or d[0] > LIMITE:
-            continue
-        achados.append({"titulo": titulo, "link": url, "data": d[0], "fim": None,
-                        "hora": "", "desc": "", "local": "Nubank Parque", "preco": ""})
-    return achados
-
-
-def shows_em_bloco(corpo, url):
-    """Agendas escritas assim: '19 Dezembro Sábado Chico Chico 31 Dezembro Quinta Réveillon...'."""
-    achados = []
-    ms = list(RE_BLOCO_SHOW.finditer(corpo))
-    for i, m in enumerate(ms):
-        fim_txt = ms[i + 1].start() if i + 1 < len(ms) else m.end() + 70
-        titulo = corpo[m.end(): min(fim_txt, m.end() + 70)]
-        titulo = re.split(r"\s(?:Programa[çc][ãa]o|Ingressos?|Comprar|Saiba|Eventos?|Mais|Fale|Siga|Ver todos|Confira)\b|--|<!", titulo)[0].strip(" -–—|:")
-        if len(titulo) < 3:
-            continue
-        d = datas_do_texto(f"{m.group(1)} {m.group(2)} {m.group(3) or ''}")
-        if not d or d[0] < HOJE or d[0] > LIMITE:
-            continue
-        achados.append({"titulo": titulo, "link": url, "data": d[0], "fim": None,
-                        "hora": "", "desc": "", "local": "", "preco": ""})
-    return achados
-
-
-def ler_gosto():
-    try:
-        with open("dados.js", encoding="utf-8") as f:
-            conteudo = f.read()
-        bloco = re.search(r"gosto:\s*\[(.*?)\]", conteudo, re.S).group(1)
-        return re.findall(r'"([^"]+)"', bloco)
-    except Exception as e:  # noqa: BLE001
-        print("Não consegui ler o gosto do dados.js:", e)
-        return []
-
-
-def casar(texto, gosto):
-    t = " " + norm(texto) + " "
-    achados = []
-    for nome in gosto:
-        n = norm(nome)
-        if n and re.search(r"(?<![a-z0-9])" + re.escape(n) + r"(?![a-z0-9])", t):
-            achados.append(nome)
-    return achados
-
-
-# ---------------------------------------------------------------------------
-# NOTÍCIAS (Google Notícias, RSS). Para criar um tema novo, acrescente uma linha.
-# O Google Notícias só entrega manchete, jornal e data; o resumo aparece quando o RSS traz um.
-# ---------------------------------------------------------------------------
-NOTICIAS_TEMAS = [
-    ("exposicoes", "Exposições", 'exposição "São Paulo" (MASP OR Pinacoteca OR MAM OR MIS OR "Itaú Cultural" OR Sesc OR Bienal)'),
-    ("cinema", "Cinema", 'cinema (estreia OR estreias OR "festival de cinema" OR "Mostra Internacional de Cinema" OR "Cinemateca")'),
-    ("shows", "Shows", 'show "São Paulo" (turnê OR "festival" OR ingressos OR "venda de ingressos")'),
-    ("teatro", "Teatro", 'teatro "São Paulo" (peça OR estreia OR temporada)'),
-    ("popular", "Imprensa popular", 'cultura (site:brasildefato.com.br OR site:vermelho.org.br OR site:mst.org.br OR site:averdade.org.br OR site:jacobin.com.br OR site:opoderpopular.org.br OR site:opiniaosocialista.com.br OR site:anovademocracia.com.br)'),
-    ("popular", "Imprensa popular (geral)", '(site:brasildefato.com.br OR site:mst.org.br OR site:averdade.org.br OR site:opoderpopular.org.br OR site:opiniaosocialista.com.br OR site:anovademocracia.com.br OR site:vermelho.org.br OR site:jacobin.com.br) "São Paulo"'),
-    ("comer", "Restaurantes (crítica)", 'restaurante "São Paulo" (crítica OR "onde comer" OR inaugura OR "novo restaurante" OR "melhores") (africano OR africana OR vegano OR vegana OR brasileira OR amazônica OR nordestina OR "comida de rua" OR japonesa)'),
-    ("revistas", "Revistas culturais", '(site:quatrocincoum.folha.uol.com.br OR site:revistacult.uol.com.br OR site:revistazum.com.br OR site:piseagrama.org OR site:select.art.br OR site:dasartes.com.br OR site:continente.com.br OR site:revistapiaui.folha.uol.com.br OR Serrote IMS OR "Revista Bravo")'),
-]
-MAX_NOTICIAS_TEMA = 12
-JANELA_NOTICIAS = {"revistas": "120d"}  # revistas saem devagar: olhar mais para trás
-MAX_POR_FONTE = {"popular": 3, "revistas": 3, "comer": 3, "exposicoes": 4, "cinema": 4, "shows": 4, "teatro": 4}
-MAX_POR_TEMA = {"popular": 10, "revistas": 15, "comer": 10}  # por busca
-
-
-def _limpa_html(t):
-    t = re.sub(r"<[^>]+>", " ", t or "")
-    t = t.replace("&nbsp;", " ").replace("&amp;", "&").replace("&quot;", '"').replace("&#39;", "'")
-    return re.sub(r"\s+", " ", t).strip()
-
-
-def ler_rss_noticias(xml_texto, tema):
-    import xml.etree.ElementTree as ET
-    import email.utils
-    itens = []
-    raiz = ET.fromstring(xml_texto)
-    for it in raiz.iter("item"):
-        titulo = _limpa_html(it.findtext("title"))
-        link = (it.findtext("link") or "").strip()
-        fonte_el = it.find("source")
-        fonte = _limpa_html(fonte_el.text) if fonte_el is not None and fonte_el.text else ""
-        if fonte and titulo.endswith(" - " + fonte):
-            titulo = titulo[: -len(fonte) - 3].strip()
-        elif " - " in titulo and not fonte:
-            titulo, fonte = titulo.rsplit(" - ", 1)
-        try:
-            dt = email.utils.parsedate_to_datetime(it.findtext("pubDate") or "")
-            data = dt.date().isoformat()
-        except Exception:  # noqa: BLE001
-            data = HOJE.isoformat()
-        resumo = _limpa_html(it.findtext("description"))
-        if fonte and resumo.endswith(fonte):
-            resumo = resumo[: -len(fonte)].strip()
-        if norm(resumo)[:40] == norm(titulo)[:40] or len(resumo) < 40:
-            resumo = ""
-        if titulo and link:
-            itens.append({"t": titulo[:180], "f": fonte[:60], "d": data, "u": link, "tema": tema, "r": resumo[:300]})
-    return itens
-
-
-def coletar_noticias(gosto):
-    temas = list(NOTICIAS_TEMAS)
-    if gosto:
-        ou = " OR ".join('"' + g + '"' for g in gosto)
-        temas.append(("artistas", "Seus artistas", "(" + ou + ") (show OR turnê OR Brasil)"))
-    todos, linhas, vistos = [], [], set()
-    for tema, nome, q in temas:
-        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:" + JANELA_NOTICIAS.get(tema, "30d"))
-               + "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
-        linha = f"## Notícias: {nome}"
-        try:
-            _, _, xml_texto = baixar(url)
-            itens = ler_rss_noticias(xml_texto, tema)
-            itens.sort(key=lambda x: x["d"], reverse=True)
-            novos = []
-            for x in itens:
-                ch = norm(x["t"])[:60]
-                if ch in vistos or x["t"].lower().startswith("posts com a tag"):
-                    continue
-                if sum(1 for y in novos if y["f"] == x["f"]) >= MAX_POR_FONTE.get(tema, 99):
-                    continue  # varia as fontes: não deixa um jornal ocupar a lista toda
-                vistos.add(ch)
-                novos.append(x)
-                if len(novos) >= MAX_POR_TEMA.get(tema, MAX_NOTICIAS_TEMA):
-                    break
-            todos += novos
-            linha += f"\nLidas: {len(itens)} | guardadas: {len(novos)}"
-            for x in novos[:3]:
-                linha += f"\n  - {x['d']} | {x['f']} | {x['t'][:80]}"
-        except Exception as e:  # noqa: BLE001
-            linha += f"\nErro: {type(e).__name__}: {e}"
-        linhas.append(linha)
-    return todos, linhas
-
-
-def gravar_noticias(itens):
-    if not itens:
-        print("Nenhuma notícia achada. Mantendo noticias.js anterior.")
-        return
-    with open("noticias.js", "w", encoding="utf-8") as f:
-        f.write("// Gerado automaticamente por atualizar.py. Não edite à mão.\n")
-        f.write("window.NOTICIAS = " + json.dumps({"atualizado": HOJE.isoformat(), "itens": itens},
-                                                   ensure_ascii=False, indent=1) + ";\n")
-    print(f"noticias.js gravado com {len(itens)} notícias.")
-
-
-# ---------------------------------------------------------------------------
-# TMDB: filmes em cartaz e em breve no Brasil, com pôster, ordenados pelo seu gosto.
-# Precisa da chave gratuita guardada no GitHub Secrets com o nome TMDB_KEY. Sem chave, pula.
-# Seu gosto vem do arquivo gosto_filmes.json (suas notas do Letterboxd).
-# ---------------------------------------------------------------------------
-TMDB_KEY = os.environ.get("TMDB_KEY", "").strip()
-
-
-def tmdb_get(caminho, **params):
-    params.setdefault("language", "pt-BR")
-    cab = {"User-Agent": UA, "Accept": "application/json"}
-    if TMDB_KEY.startswith("eyJ"):
-        cab["Authorization"] = "Bearer " + TMDB_KEY
-    else:
-        params["api_key"] = TMDB_KEY
-    req = urllib.request.Request("https://api.themoviedb.org/3" + caminho + "?" + urllib.parse.urlencode(params), headers=cab)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
-
-
-def pesos_de_genero(avaliados, achar_generos):
-    """avaliados: [(nome, ano, nota)]. Devolve {id_genero: peso} entre -1 e 1 e o conjunto de ids já vistos."""
-    soma, cont, vistos = {}, {}, set()
-    media = sum(float(n) for _, _, n in avaliados) / max(1, len(avaliados))  # sua média: o que está acima dela conta como gosto
-    for nome, ano, nota in avaliados:
-        info = achar_generos(nome, ano)
-        if not info:
-            continue
-        vistos.add(info["id"])
-        w = float(nota) - media
-        for g in info["generos"]:
-            soma[g] = soma.get(g, 0) + w
-            cont[g] = cont.get(g, 0) + 1
-    return {g: soma[g] / (cont[g] + 2) for g in soma}, vistos
-
-
-def pontuar_filme(f, pesos, nomes_genero):
-    gs = f.get("genre_ids", [])
-    if not gs:
-        return 0.0, ""
-    sc = sum(pesos.get(g, 0) for g in gs) / len(gs)
-    bons = [nomes_genero.get(g, "") for g in sorted(gs, key=lambda g: -pesos.get(g, 0)) if pesos.get(g, 0) > 0.1]
-    motivo = ("Você costuma gostar de: " + ", ".join(b for b in bons[:3] if b) + ".") if bons else ""
-    return sc, motivo
-
-
-def coletar_tmdb():
-    if not TMDB_KEY:
-        return None, ["## TMDB", "Sem chave (TMDB_KEY). Tudo bem: o passo é opcional."]
-    linhas = ["## TMDB"]
-    try:
-        with open("gosto_filmes.json", encoding="utf-8") as f:
-            gosto_f = json.load(f)
-    except Exception as e:  # noqa: BLE001
-        return None, linhas + [f"Não consegui ler gosto_filmes.json: {e}"]
-    nomes_genero = {g["id"]: g["name"] for g in tmdb_get("/genre/movie/list")["genres"]}
-
-    def achar(nome, ano):
-        try:
-            r = tmdb_get("/search/movie", query=nome, year=ano).get("results", [])
-            time.sleep(0.15)
-        except Exception:  # noqa: BLE001
-            return None
-        return {"id": r[0]["id"], "generos": r[0].get("genre_ids", [])} if r else None
-
-    pesos, vistos = pesos_de_genero([tuple(x) for x in gosto_f["avaliados"]], achar)
-    quer = set()
-    for nome, ano in gosto_f.get("watchlist", []):
-        i = achar(nome, ano)
-        if i:
-            quer.add(i["id"])
-    cands = {}
-    for caminho, grupo in (("/movie/now_playing", "cartaz"), ("/movie/upcoming", "breve")):
-        for pg in (1, 2, 3):
-            try:
-                dados = tmdb_get(caminho, region="BR", page=pg)
-            except Exception as e:  # noqa: BLE001
-                linhas.append(f"Erro em {caminho} p{pg}: {e}")
-                break
-            for f in dados.get("results", []):
-                cands.setdefault(f["id"], dict(f, grupo=grupo))
-            time.sleep(0.15)
-    filmes = []
-    for f in cands.values():
-        try:
-            d = datetime.date.fromisoformat(f.get("release_date") or "")
-        except ValueError:
-            continue
-        if d < HOJE - datetime.timedelta(days=60) or d > LIMITE or not f.get("poster_path"):
-            continue
-        sc, motivo = pontuar_filme(f, pesos, nomes_genero)
-        if f["id"] in vistos:
-            tag, motivo = "Já visto", "Está nas suas notas do Letterboxd."
-        elif f["id"] in quer:
-            tag, motivo = "Na sua watchlist", "Você marcou no Letterboxd para ver."
-        elif sc >= 0.12:
-            tag = "Combina com você"
-        elif sc >= -0.05:
-            tag = "Talvez"
-        else:
-            tag = "Fora do seu gosto"
-        filmes.append({"id": f["id"], "t": f.get("title", "")[:100], "d": d.isoformat(), "p": f["poster_path"],
-                       "s": (f.get("overview") or "")[:240], "g": [nomes_genero.get(g, "") for g in f.get("genre_ids", [])][:3],
-                       "n": round(f.get("vote_average") or 0, 1), "sc": round(sc, 2), "tag": tag, "motivo": motivo,
-                       "grupo": f["grupo"], "u": "https://www.themoviedb.org/movie/" + str(f["id"])})
-    filmes.sort(key=lambda x: (x["d"] < HOJE.isoformat(), x["tag"] != "Combina com você", x["d"]))
-    filmes = [x for x in filmes if x["tag"] != "Fora do seu gosto"][:60]
-    top = sorted(pesos.items(), key=lambda kv: -kv[1])
-    linhas.append("Pesos de gênero (maior = você gosta mais): " + ", ".join(f"{nomes_genero.get(g, g)}={w:.2f}" for g, w in top[:6]))
-    linhas.append(f"Filmes candidatos: {len(cands)} | guardados: {len(filmes)}")
-    for x in filmes[:5]:
-        linhas.append(f"  - {x['d']} | {x['tag']} | {x['t']}")
-    return filmes, linhas
-
-
-def gravar_tmdb(filmes):
-    if not filmes:
-        return
-    with open("tmdb.js", "w", encoding="utf-8") as f:
-        f.write("// Gerado automaticamente por atualizar.py. Não edite à mão.\n")
-        f.write("window.TMDB = " + json.dumps({"atualizado": HOJE.isoformat(), "filmes": filmes}, ensure_ascii=False, indent=1) + ";\n")
-    print(f"tmdb.js gravado com {len(filmes)} filmes.")
-
-
-def main():
-    gosto = ler_gosto()
-    print(f"Artistas do gosto: {len(gosto)}")
-    eventos, diag, vistos = [], [], set()
-
-    fontes = list(FONTES)
-    for art in gosto:
-        fontes.append(("Sympla busca: " + art, "https://www.sympla.com.br/eventos?s=" + urllib.parse.quote(art), "show", "gosto", "links", r"/evento/"))
-    for nome, url, tipo, filtro, modo, padrao in fontes:
-        linha = [f"## {nome}", f"URL: {url}"]
-        achados = []
-        try:
-            status, tipo_http, texto = baixar(url)
-            linha += [f"Status: {status}", f"Tipo: {tipo_http}", f"Tamanho: {len(texto)} caracteres"]
-            if modo == "links":
-                achados, ncand, sem_data, nerr = coletar_links(url, padrao, texto, 8 if nome.startswith("Sympla busca") else 25, tipo)
-                linha.append(f"Links candidatos: {ncand} | páginas sem data: {len(sem_data)} | falhas ao abrir: {nerr} | eventos achados: {len(achados)}")
-                for l, t in sem_data[:4]:
-                    linha.append(f"  (sem data) {l} | {t[:700]}")
-                if ncand == 0 and not nome.startswith("Sympla busca"):
-                    linha.append(pistas(texto, url))
-            elif modo == "bloco_shows":
-                achados = shows_em_bloco(texto_corpo(texto), url) + shows_curtos(texto_corpo(texto), url)
-                linha.append(f"Shows achados no texto da agenda: {len(achados)}")
-                if not achados:
-                    linha.append(pistas(texto, url))
-            elif modo == "bloco":
-                achados = []
-                corpo = texto_corpo(texto)
-                for m in re.finditer(r"exposi[çc][ãa]o\s+\w+\s+(.{3,90}?)\s+(\d{2}/\d{2}/\d{4})\s*a\s*(\d{2}/\d{2}/\d{4})", corpo, re.I):
-                    d = datas_do_texto(m.group(2) + " a " + m.group(3))
-                    if d and d[1] and d[1] >= HOJE:
-                        achados.append({"titulo": m.group(1).strip(), "link": url, "data": d[0], "fim": d[1],
-                                        "hora": "", "desc": "", "local": "", "preco": ""})
-                linha.append(f"Eventos achados no bloco de texto: {len(achados)}")
-                if not achados:
-                    linha.append(pistas(texto, url))
-            else:
-                achados = extrair(texto, tipo_http, url)
-                linha.append(f"Eventos achados na página: {len(achados)}")
-            if modo == "json":
-                linha.append("Amostra:\n" + texto[:600])
-        except urllib.error.HTTPError as e:
-            linha.append(f"Erro HTTP {e.code}")
-        except Exception as e:  # noqa: BLE001
-            linha.append(f"Erro: {type(e).__name__}: {e}")
-
-        if filtro == "gosto":
-            for ev in achados[:6]:
-                linha.append(f"  [lido] {ev['data']:%d/%m/%Y} {ev.get('hora') or ''} | {ev['titulo'][:60]}")
-        guardados = []
-        for ev in achados:
-            casados = casar(ev["titulo"] + " " + ev["desc"], gosto)
-            if filtro == "gosto" and not casados:
-                continue
-            guardados.append((ev, casados))
-        guardados.sort(key=lambda x: x[0]["data"])
-        if filtro == "todos":
-            guardados = guardados[:MAX_POR_FONTE_TODOS]
-
-        novos = 0
-        for ev, casados in guardados:
-            chave = (norm(ev["titulo"]), ev["data"].isoformat())
-            if chave in vistos:
-                continue
-            vistos.add(chave)
-            novos += 1
-            destaque = f"Achado automaticamente em {nome}."
-            if casados:
-                destaque += " Cita: " + ", ".join(casados) + "."
-            item = {
-                "id": "auto-" + hashlib.md5((ev["link"] + ev["data"].isoformat()).encode()).hexdigest()[:10],
-                "titulo": ev["titulo"][:120],
-                "artistas": casados,
-                "data": ev["data"].isoformat(),
-                "local": ev["local"] or nome,
-                "bairro": "",
-                "cat": tipo,
-                "preco": ev["preco"],
-                "destaque": destaque,
-                "link": ev["link"],
-                "fonte": nome,
-                "auto": True,
-            }
-            if ev.get("img"):
-                item["img"] = ev["img"]
-            if ev["fim"] and ev["fim"] != ev["data"]:
-                item["fim"] = ev["fim"].isoformat()
-            if ev["hora"]:
-                item["hora"] = ev["hora"]
-            eventos.append(item)
-        linha.append(f"Guardados depois do filtro: {novos}")
-        for ev, _ in guardados[:8]:
-            linha.append(f"  - {ev['data']} | {ev['titulo'][:70]} | {ev['link']}")
-        diag.append("\n".join(linha))
-        print(f"{nome}: {len(achados)} na página, {novos} guardados")
-
-    eventos.sort(key=lambda e: e["data"])
-    eventos = eventos[:MAX_TOTAL]
-
-    try:
-        filmes, diag_t = coletar_tmdb()
-        diag.append("\n".join(diag_t))
-        gravar_tmdb(filmes)
-    except Exception as e:  # noqa: BLE001
-        diag.append(f"## TMDB\nErro: {type(e).__name__}: {e}")
-    try:
-        noticias, diag_n = coletar_noticias(gosto)
-        diag += diag_n
-        gravar_noticias(noticias)
-    except Exception as e:  # noqa: BLE001
-        diag.append(f"## Notícias\nErro: {type(e).__name__}: {e}")
-
-    with open("diagnostico.txt", "w", encoding="utf-8") as f:
-        ok_t, tot_t, falhas_t = rodar_testes_data()
-        cab = f"Rodou em {AGORA:%d/%m/%Y %H:%M} (Brasília)\n"
-        cab += f"Teste do leitor de datas: {ok_t}/{tot_t} formatos ok\n" + "\n".join(falhas_t) + "\n"
-        cab += "Como as datas foram achadas: " + (", ".join(f"{k}={v}" for k, v in sorted(USO_DATAS.items())) or "nenhuma") + "\n\n"
-        f.write(cab + "\n\n".join(diag) + "\n")
-
-    if not eventos and os.path.exists("auto.js"):
-        print("Nenhum evento novo achado. Mantendo o auto.js anterior.")
-        return 0
-
-    with open("auto.js", "w", encoding="utf-8") as f:
-        f.write("// Gerado automaticamente por atualizar.py. Não edite à mão.\n")
-        f.write("window.AUTO = " + json.dumps(
-            {"atualizado": HOJE.isoformat(), "eventos": eventos}, ensure_ascii=False, indent=1) + ";\n")
-    print(f"auto.js gravado com {len(eventos)} eventos.")
-    return 0
-
-
-if __name__ == "__main__":
-    if "--testar" in sys.argv:
-        ok_t, tot_t, falhas_t = rodar_testes_data()
-        print(f"Leitor de datas: {ok_t}/{tot_t} ok")
-        print("\n".join(falhas_t))
-        sys.exit(0 if ok_t == tot_t else 1)
-    sys.exit(main())
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda Cultural SP</title>
+<style>
+  :root { --bg:#0f0e11; --card:#1a181d; --ink:#f4f1ec; --muted:#a59fa8; --line:#2b2830; --accent:#ff6b35; --accent2:#ffc247; }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  a { color:inherit; }
+  header { padding:28px 16px 4px; max-width:760px; margin:0 auto; }
+  h1 { margin:0; font-size:1.7rem; letter-spacing:-.02em; }
+  h1 span { color:var(--accent); }
+  header p { margin:4px 0 0; color:var(--muted); font-size:.95rem; }
+  main { max-width:760px; margin:0 auto; padding:0 16px 64px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin:14px 0 6px; }
+  .nav { position:sticky; top:0; z-index:5; background:var(--bg); padding:10px 0 4px; margin:0; border-bottom:1px solid var(--line); }
+  button.chip { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:8px 14px; border-radius:999px; font:inherit; font-size:.92rem; cursor:pointer; }
+  button.chip.on { background:var(--accent); border-color:var(--accent); color:#160a04; font-weight:600; }
+  button.chip.sm { padding:5px 11px; font-size:.82rem; }
+  h2 { font-size:1.05rem; margin:26px 0 4px; color:var(--accent2); text-transform:uppercase; letter-spacing:.08em; }
+  .hint { color:var(--muted); font-size:.88rem; margin:0 0 6px; }
+  .card { display:flex; gap:14px; background:var(--card); border:1px solid var(--line); border-radius:14px; margin-top:12px; overflow:hidden; }
+  .card.gosto { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent) inset; }
+  .cover { flex:0 0 84px; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; text-shadow:0 1px 6px rgba(0,0,0,.35); padding:10px 0; }
+  .cover .dia { font-size:2rem; font-weight:800; line-height:1; }
+  .cover .mes { font-size:.8rem; letter-spacing:.14em; font-weight:700; margin-top:2px; }
+  .cover .ate { font-size:.7rem; opacity:.9; margin-top:6px; }
+  .body { padding:12px 12px 12px 0; flex:1; min-width:0; }
+  .tags { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:4px; }
+  .tag { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; padding:2px 8px; border-radius:999px; background:var(--line); color:var(--muted); }
+  .tag.gosto { background:var(--accent); color:#160a04; font-weight:700; }
+  .card h3 { margin:0 0 2px; font-size:1.05rem; line-height:1.25; }
+  .meta { margin:0; color:var(--muted); font-size:.88rem; }
+  .destaque { margin:6px 0 0; font-size:.9rem; }
+  .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+  .actions a, .actions button { border:1px solid var(--line); background:transparent; color:var(--ink); padding:7px 11px; border-radius:8px; font:inherit; font-size:.85rem; text-decoration:none; cursor:pointer; }
+  .actions .main { background:var(--ink); color:#111; border-color:var(--ink); font-weight:600; }
+  .actions .on { background:var(--accent); border-color:var(--accent); color:#160a04; font-weight:600; }
+  .flat { display:block; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-top:12px; }
+  .flat h3 { margin:0 0 2px; font-size:1.05rem; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin-top:12px; }
+  summary { cursor:pointer; font-weight:600; }
+  .radar { list-style:none; padding:0; margin:10px 0 0; }
+  .radar li { padding:8px 0; border-top:1px solid var(--line); font-size:.92rem; }
+  .radar b { display:block; }
+  .radar .sim b::before { content:"● "; color:var(--accent); }
+  .radar .nao b::before { content:"○ "; color:var(--muted); }
+  .radar span { color:var(--muted); }
+  input[type=text], input[type=search] { width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--ink); font:inherit; }
+  .add { display:flex; gap:8px; margin-top:8px; }
+  .add input { flex:1; }
+  .hidden { display:none !important; }
+  .thumb { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; margin-bottom:8px; background:var(--line); }
+  .filme { display:flex; gap:12px; }
+  .filme img { width:92px; flex:0 0 92px; border-radius:8px; align-self:flex-start; background:var(--line); }
+  .filme .corpo { min-width:0; flex:1; }
+  h3.subsec { font-size:.95rem; margin:18px 0 2px; color:var(--accent); }
+  .estrelas { margin-top:8px; }
+  .estrelas button.est { background:none; border:0; color:var(--muted); font-size:1.5rem; padding:0 3px; cursor:pointer; }
+  .estrelas button.est.on { color:var(--accent); }
+  h2.sec { font-size:1.1rem; margin:18px 0 6px; }
+  .tag { display:inline-block; font-size:.78rem; padding:2px 9px; border-radius:99px; border:1px solid var(--line); color:var(--muted); margin-right:6px; }
+  .tag.on { border-color:var(--accent); color:var(--accent); }
+  .note { font-size:.85rem; color:var(--muted); margin-top:22px; }
+  p { margin:.5em 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Agenda Cultural <span>SP</span></h1>
+  <p id="atualizado"></p>
+</header>
+<main>
+  <div class="row nav" id="tabs"></div>
+
+  <section id="shows">
+    <details id="meusArtistas">
+      <summary>Meus artistas</summary>
+      <div class="row" id="chipsGosto"></div>
+      <div class="add"><input type="text" id="novoArtista" placeholder="Adicionar artista ou banda"><button class="chip on" id="btnAdd">Adicionar</button></div>
+      <p class="hint">Os shows com esses nomes ficam destacados em laranja. Os artistas que você adicionar ficam salvos só neste navegador.</p>
+    </details>
+    <details id="radarBox" open>
+      <summary>Radar dos seus artistas em SP</summary>
+      <ul class="radar" id="radar"></ul>
+    </details>
+
+    <div class="row" id="filtros"></div>
+    <div class="row" id="meses"></div>
+    <div id="lista"></div>
+    <p class="note">Datas, horários e preços podem mudar. Confira sempre no link de cada evento antes de comprar. Esta lista vem de pesquisa em sites de notícia e de ingressos, então pode ter shows que ainda não encontrei.</p>
+  </section>
+
+  <section id="museus" class="hidden">
+    <input type="search" id="buscaMuseu" placeholder="Buscar museu...">
+    <div class="row" id="filtrosMuseu"></div>
+    <div id="listaMuseus"></div>
+    <p class="note">Para ver exposições e horários, use o botão "Programação" de cada museu.</p>
+  </section>
+
+  <section id="cinema" class="hidden">
+    <h2 class="sec">Em cartaz e em breve</h2>
+    <p class="hint" id="infoTmdb"></p>
+    <div class="row" id="filtrosTmdb"></div>
+    <div id="listaTmdb"></div>
+    <p class="note" id="notaTmdb"></p>
+
+    <h2 class="sec">Calendário curado</h2>
+    <p class="hint" id="fontesCinema"></p>
+    <div class="row" id="filtrosCinema"></div>
+    <div id="listaEstreias"></div>
+
+    <details id="perfilBox" open>
+      <summary>Seu gosto de cinema</summary>
+      <p class="hint" id="resumoPerfil"></p>
+      <ul class="radar" id="padroes"></ul>
+      <p class="hint">Suas notas 5 estrelas:</p>
+      <div class="row" id="favoritos"></div>
+    </details>
+
+    <details id="wlBox">
+      <summary>Quero ver (sua watchlist)</summary>
+      <div id="watchlist"></div>
+    </details>
+
+    <h2 class="sec">Onde ver a programação</h2>
+    <div id="listaCinema"></div>
+    <p class="note">Estreias e datas vêm de listas públicas e podem mudar. Os horários das sessões ficam nos sites dos cinemas.</p>
+  </section>
+
+  <section id="noticias" class="hidden">
+    <h2 class="sec">Notícias culturais</h2>
+    <p class="hint" id="infoNoticias"></p>
+    <div class="row" id="filtrosNoticias"></div>
+    <div id="listaNoticias"></div>
+    <p class="note">As notícias vêm do Google Notícias, atualizadas pelo robô todo dia. Mostro manchete, jornal e data. Toque em "Ler" para abrir a matéria completa no site do jornal.</p>
+  </section>
+
+  <section id="comer" class="hidden">
+    <p class="hint" id="resumoComer"></p>
+    <input type="search" id="buscaComer" placeholder="Buscar restaurante, bairro ou tipo...">
+    <div class="row" id="filtrosComer"></div>
+    <div id="listaComer"></div>
+    <div id="criticaComer"></div>
+    <details id="novoRest">
+      <summary>Adicionar restaurante</summary>
+      <div class="add"><input type="text" id="restNome" placeholder="Nome do restaurante"><input type="text" id="restBairro" placeholder="Bairro (opcional)"><button class="chip on" id="btnRest">Adicionar</button></div>
+      <p class="hint">Os que você adicionar ficam salvos só neste navegador. Para entrar de vez na lista, me mande o nome.</p>
+    </details>
+    <p class="note">Sem horários nem notas de propósito, porque mudam toda hora. Use "Ver no Maps" para conferir o endereço e se está aberto. Os marcados como "Dica" são sugestões para você conferir.</p>
+  </section>
+
+  <section id="sobre" class="hidden">
+    <div class="flat">
+      <h3>Sobre</h3>
+      <p>A Agenda Cultural SP é um espaço para acompanhar shows, cinema, museus e outras atividades culturais em São Paulo, sem depender de rede social.</p>
+      <p>Ela nasceu para quem tenta fugir das redes sociais e do jeito como elas nos condicionam: aqui não há feed infinito nem algoritmo decidindo por você. Você escolhe o que quer ver e marca o que quer ir.</p>
+      <p class="meta">Os shows ficam no arquivo dados.js, que é atualizado todo mês com a pesquisa dos seus artistas.</p>
+    </div>
+  </section>
+</main>
+
+<script src="dados.js"></script>
+<script src="auto.js"></script>
+<script src="restaurantes.js"></script>
+<script src="cinema.js"></script>
+<script src="noticias.js"></script>
+<script src="tmdb.js"></script>
+<script>
+const D = window.DADOS || { shows:[], gosto:[], radar:[], museus:[], cinemas:[] };
+const AUTO = window.AUTO || { atualizado:"", eventos:[] };
+(function juntar() {
+  const k = s => String(s.titulo).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim() + "|" + s.data;
+  const tem = new Set(D.shows.map(k));
+  (AUTO.eventos || []).forEach(e => { if (!tem.has(k(e))) { D.shows.push(e); tem.add(k(e)); } });
+})();
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, "").trim();
+function load(k, def) { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? def : v; } catch (e) { return def; } }
+function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+let marcas = load("acsp-marcas", {});
+let extras = load("acsp-extras", []);
+let filtro = "todos", mesSel = "todos", filtroMuseu = "todos";
+
+const gostos = () => D.gosto.concat(extras);
+function ehGosto(s) {
+  return (s.artistas || []).some(a => gostos().some(g => {
+    const x = norm(a), y = norm(g);
+    return x && y && (x === y || (y.length > 3 && x.includes(y)) || (x.length > 3 && y.includes(x)));
+  }));
+}
+
+const MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const MESES_L = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const DIAS = ["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+const parse = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+const CATS = { festival:"Festival", samba:"Samba", carnaval:"Carnaval", show:"Show", exposicao:"Exposição" };
+const CORES = { festival:["#ff6b35","#7a1fa2"], samba:["#ffc247","#d62839"], carnaval:["#f72585","#4361ee"], show:["#2ec4b6","#3a0ca3"], exposicao:["#43aa8b","#264653"] };
+
+function dataTexto(s) {
+  const a = parse(s.data);
+  if (s.fim && s.fim !== s.data) {
+    const b = parse(s.fim);
+    return a.getMonth() === b.getMonth()
+      ? `${a.getDate()} a ${b.getDate()} de ${MESES_L[a.getMonth()]}`
+      : `${a.getDate()} de ${MESES_L[a.getMonth()]} a ${b.getDate()} de ${MESES_L[b.getMonth()]}`;
+  }
+  return `${DIAS[a.getDay()]}, ${a.getDate()} de ${MESES_L[a.getMonth()]}`;
+}
+
+// ---------- calendário (.ics) ----------
+function baixarIcs(s) {
+  const p = n => String(n).padStart(2, "0");
+  const ymd = d => d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate());
+  const t = x => String(x).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
+  const a = parse(s.data);
+  const agora = new Date();
+  const stamp = agora.getUTCFullYear() + p(agora.getUTCMonth() + 1) + p(agora.getUTCDate()) + "T" + p(agora.getUTCHours()) + p(agora.getUTCMinutes()) + "00Z";
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Agenda Cultural SP//PT", "BEGIN:VEVENT",
+    "UID:" + s.id + "@agenda-cultural-sp", "DTSTAMP:" + stamp, "SUMMARY:" + t(s.titulo),
+    "LOCATION:" + t(s.local + (s.bairro ? ", " + s.bairro : "") + ", São Paulo")];
+  if (s.hora) {
+    const [h, m] = s.hora.split(":").map(Number);
+    const fim = new Date(a.getFullYear(), a.getMonth(), a.getDate(), h + 3, m);
+    L.push("DTSTART;TZID=America/Sao_Paulo:" + ymd(a) + "T" + p(h) + p(m) + "00",
+           "DTEND;TZID=America/Sao_Paulo:" + ymd(fim) + "T" + p(fim.getHours()) + p(fim.getMinutes()) + "00");
+  } else {
+    const b = s.fim ? parse(s.fim) : a;
+    const f = new Date(b.getFullYear(), b.getMonth(), b.getDate() + 1);
+    L.push("DTSTART;VALUE=DATE:" + ymd(a), "DTEND;VALUE=DATE:" + ymd(f));
+  }
+  L.push("URL:" + s.link, "END:VEVENT", "END:VCALENDAR");
+  try {
+    const blob = new Blob([L.join("\r\n")], { type: "text/calendar" });
+    const url = URL.createObjectURL(blob);
+    const el = document.createElement("a");
+    el.href = url; el.download = s.id + ".ics";
+    document.body.appendChild(el); el.click(); el.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  } catch (e) { alert("Não consegui gerar o arquivo de calendário neste navegador."); }
+}
+
+// ---------- abas ----------
+const ABAS = [["shows","Shows"], ["museus","Museus"], ["cinema","Cinema"], ["comer","Comer"], ["noticias","Notícias"], ["sobre","Sobre"]];
+ABAS.forEach(([id, nome], i) => {
+  const b = document.createElement("button");
+  b.className = "chip" + (i === 0 ? " on" : ""); b.textContent = nome;
+  b.onclick = () => {
+    ABAS.forEach(([x]) => $(x).classList.toggle("hidden", x !== id));
+    [...$("tabs").children].forEach(c => c.classList.toggle("on", c === b));
+    window.scrollTo(0, 0);
+  };
+  $("tabs").appendChild(b);
+});
+
+function chips(el, lista, atual, onPick, small) {
+  el.innerHTML = "";
+  lista.forEach(([val, nome]) => {
+    const b = document.createElement("button");
+    b.className = "chip" + (small ? " sm" : "") + (val === atual ? " on" : "");
+    b.textContent = nome;
+    b.onclick = () => onPick(val);
+    el.appendChild(b);
+  });
+}
+
+// ---------- meus artistas ----------
+function renderGosto() {
+  const el = $("chipsGosto"); el.innerHTML = "";
+  D.gosto.forEach(g => { const s = document.createElement("span"); s.className = "tag gosto"; s.textContent = g; el.appendChild(s); });
+  extras.forEach(g => {
+    const b = document.createElement("button");
+    b.className = "chip sm on"; b.textContent = g + "  ×"; b.title = "Remover";
+    b.onclick = () => { extras = extras.filter(x => x !== g); save("acsp-extras", extras); renderGosto(); renderShows(); };
+    el.appendChild(b);
+  });
+}
+$("btnAdd").onclick = () => {
+  const v = $("novoArtista").value.trim();
+  if (!v || gostos().some(g => norm(g) === norm(v))) return;
+  extras.push(v); save("acsp-extras", extras); $("novoArtista").value = "";
+  renderGosto(); renderShows();
+};
+$("novoArtista").addEventListener("keydown", e => { if (e.key === "Enter") $("btnAdd").click(); });
+
+// ---------- radar ----------
+function renderRadar() {
+  $("radar").innerHTML = D.radar.map(r =>
+    `<li class="${r.tem ? "sim" : "nao"}"><b>${esc(r.artista)}</b><span>${esc(r.status)}</span></li>`).join("");
+}
+
+// ---------- shows ----------
+function renderShows() {
+  const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  let lista = D.shows.filter(s => parse(s.fim || s.data) >= hoje).sort((a, b) => parse(a.data) - parse(b.data) || (a.hora || "").localeCompare(b.hora || ""));
+
+  const mesesDisp = [];
+  lista.forEach(s => { const d = parse(s.data), k = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0"); if (!mesesDisp.some(m => m[0] === k)) mesesDisp.push([k, MESES[d.getMonth()] + "/" + String(d.getFullYear()).slice(2)]); });
+  if (mesSel !== "todos" && !mesesDisp.some(m => m[0] === mesSel)) mesSel = "todos";
+
+  chips($("filtros"), [["todos","Todos"], ["gosto","Do meu gosto"], ["samba","Samba e Carnaval"], ["festival","Festivais"], ["exposicao","Exposições"], ["quero","Quero ir"]], filtro, v => { filtro = v; renderShows(); });
+  chips($("meses"), [["todos","Todos os meses"]].concat(mesesDisp), mesSel, v => { mesSel = v; renderShows(); }, true);
+
+  lista = lista.filter(s => {
+    const d = parse(s.data), k = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0");
+    if (mesSel !== "todos" && k !== mesSel) return false;
+    if (filtro === "gosto") return ehGosto(s);
+    if (filtro === "samba") return s.cat === "samba" || s.cat === "carnaval";
+    if (filtro === "festival") return s.cat === "festival";
+    if (filtro === "exposicao") return s.cat === "exposicao";
+    if (filtro === "quero") return marcas[s.id] === "quero";
+    return s.cat !== "exposicao";
+  });
+
+  const el = $("lista"); el.innerHTML = "";
+  if (!lista.length) { el.innerHTML = '<p class="hint">Nada por aqui com esses filtros.</p>'; return; }
+
+  let mesAtual = "";
+  lista.forEach(s => {
+    const d = parse(s.data), titMes = MESES_L[d.getMonth()] + " de " + d.getFullYear();
+    if (titMes !== mesAtual) { mesAtual = titMes; const h = document.createElement("h2"); h.textContent = titMes; el.appendChild(h); }
+    const cores = CORES[s.cat] || CORES.show, gosto = ehGosto(s);
+    const c = document.createElement("article");
+    c.className = "card" + (gosto ? " gosto" : "");
+    const ate = s.fim && s.fim !== s.data ? `<span class="ate">até ${parse(s.fim).getDate()}/${String(parse(s.fim).getMonth() + 1).padStart(2, "0")}</span>` : "";
+    c.innerHTML = `
+      <div class="cover" style="background:linear-gradient(160deg,${cores[0]},${cores[1]})"><span class="dia">${d.getDate()}</span><span class="mes">${MESES[d.getMonth()].toUpperCase()}</span>${ate}</div>
+      <div class="body">
+        ${s.img ? `<img class="thumb" src="${esc(s.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+        <div class="tags"><span class="tag">${esc(CATS[s.cat] || "Show")}</span>${gosto ? '<span class="tag gosto">Do seu gosto</span>' : ""}${s.auto ? '<span class="tag">Automático</span>' : ""}</div>
+        <h3>${esc(s.titulo)}</h3>
+        <p class="meta">${esc(dataTexto(s))}${s.hora ? " · " + esc(s.hora.replace(":", "h")) : ""}</p>
+        <p class="meta">${esc(s.local)}${s.bairro ? " · " + esc(s.bairro) : ""}</p>
+        ${s.destaque ? `<p class="destaque">${esc(s.destaque)}</p>` : ""}
+        ${s.preco ? `<p class="meta">${esc(s.preco)}</p>` : ""}
+        <div class="actions"></div>
+      </div>`;
+    const ac = c.querySelector(".actions");
+    const l = document.createElement("a"); l.className = "main"; l.href = s.link; l.target = "_blank"; l.rel = "noopener"; l.textContent = "Ver detalhes";
+    const q = document.createElement("button"); q.textContent = "Quero ir"; if (marcas[s.id] === "quero") q.className = "on";
+    q.onclick = () => { marcas[s.id] = marcas[s.id] === "quero" ? null : "quero"; save("acsp-marcas", marcas); renderShows(); };
+    const cal = document.createElement("button"); cal.textContent = "Salvar no calendário"; cal.onclick = () => baixarIcs(s);
+    ac.append(l, q, cal);
+    el.appendChild(c);
+  });
+}
+
+// ---------- museus ----------
+function renderMuseus() {
+  const q = norm($("buscaMuseu").value);
+  chips($("filtrosMuseu"), [["todos","Todos"], ["quero","Quero ir"], ["fui","Já fui"]], filtroMuseu, v => { filtroMuseu = v; renderMuseus(); });
+  const el = $("listaMuseus"); el.innerHTML = "";
+  D.museus.filter(m => norm(m.n + m.t + m.b).includes(q))
+    .filter(m => filtroMuseu === "todos" || marcas["museu:" + m.n] === filtroMuseu)
+    .forEach(m => {
+      const c = document.createElement("div"); c.className = "flat";
+      c.innerHTML = `<h3>${esc(m.n)}</h3><p class="meta">${esc(m.t)} · ${esc(m.b)}</p><div class="actions"></div>`;
+      const ac = c.querySelector(".actions");
+      const l = document.createElement("a"); l.className = "main"; l.href = m.u; l.target = "_blank"; l.rel = "noopener"; l.textContent = "Programação";
+      ac.append(l);
+      [["quero","Quero ir"], ["fui","Já fui"]].forEach(([k, nome]) => {
+        const b = document.createElement("button"); b.textContent = nome; if (marcas["museu:" + m.n] === k) b.className = "on";
+        b.onclick = () => { marcas["museu:" + m.n] = marcas["museu:" + m.n] === k ? null : k; save("acsp-marcas", marcas); renderMuseus(); };
+        ac.append(b);
+      });
+      el.appendChild(c);
+    });
+  if (!el.children.length) el.innerHTML = '<p class="hint">Nada encontrado.</p>';
+}
+$("buscaMuseu").addEventListener("input", renderMuseus);
+
+// ---------- cinema ----------
+$("listaCinema").innerHTML = D.cinemas.map(c =>
+  `<div class="flat"><h3>${esc(c.n)}</h3><p class="meta">${esc(c.d)}</p><div class="actions"><a class="main" href="${esc(c.u)}" target="_blank" rel="noopener">Abrir site</a></div></div>`).join("");
+
+// ---------- comer ----------
+const COMER = window.COMER || { itens: [] };
+let extrasRest = load("acsp-comer-extras", []);
+let notasRest = load("acsp-notas-comer", {});
+let filtroComer = "lista";
+let promov = load("acsp-comer-promov", []);
+const origemDe = r => (r.origem === "dica" && promov.includes(r.id)) ? "lista" : r.origem;
+const ROT_TAG = { africano: "Africano", vegano: "Vegano", japones: "Japonês", brasileiro: "Brasileiro", lamen: "Lámen" };
+function todosRest() {
+  return COMER.itens.concat(extrasRest.map((r, i) => ({ id: "extra-" + i, nome: r.nome, bairro: r.bairro || "", cozinha: "", tags: [], origem: "sua", extra: true })));
+}
+const fuiRest = r => marcas["comer:" + r.id] === "fui";
+function cardRest(r) {
+  const c = document.createElement("div"); c.className = "flat";
+  const sub = [r.cozinha, r.bairro].filter(Boolean).join(" · ") || "Confira no Maps";
+  const tags = (r.tags || []).filter(t => ROT_TAG[t] && t !== "brasileiro" && t !== "japones").map(t => ROT_TAG[t]);
+  const nota = notasRest[r.id] || 0;
+  c.innerHTML = `<h3>${fuiRest(r) ? "✓ " : ""}${esc(r.nome)}</h3><p class="meta">${esc(sub)}${tags.length ? " · " + esc(tags.join(", ")) : ""}</p>${r.obs ? `<p class="meta">${esc(r.obs)}</p>` : ""}<div class="actions"></div><div class="estrelas" aria-label="Sua nota"></div>`;
+  const ac = c.querySelector(".actions");
+  const l = document.createElement("a"); l.className = "main"; l.target = "_blank"; l.rel = "noopener"; l.textContent = "Ver no Maps";
+  l.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(r.nome + " " + (r.bairro || "") + " São Paulo");
+  ac.append(l);
+  [["quero","Quero ir"], ["fui","Já fui"]].forEach(([k, nome]) => {
+    const b = document.createElement("button"); b.textContent = nome; if (marcas["comer:" + r.id] === k) b.className = "on";
+    b.onclick = () => { marcas["comer:" + r.id] = marcas["comer:" + r.id] === k ? null : k; save("acsp-marcas", marcas); renderComer(); };
+    ac.append(b);
+  });
+  if (r.origem === "dica") {
+    const noLista = promov.includes(r.id);
+    const p = document.createElement("button"); p.textContent = noLista ? "Tirar da minha lista" : "Pôr na minha lista"; if (noLista) p.className = "on";
+    p.onclick = () => { promov = noLista ? promov.filter(x => x !== r.id) : promov.concat(r.id); save("acsp-comer-promov", promov); renderComer(); };
+    ac.append(p);
+  }
+  if (r.extra) {
+    const x = document.createElement("button"); x.textContent = "Remover";
+    x.onclick = () => { extrasRest.splice(Number(r.id.split("-")[1]), 1); save("acsp-comer-extras", extrasRest); renderComer(); };
+    ac.append(x);
+  }
+  const est = c.querySelector(".estrelas");
+  for (let i = 1; i <= 5; i++) {
+    const b = document.createElement("button"); b.textContent = i <= nota ? "★" : "☆"; b.title = i + " estrela" + (i > 1 ? "s" : "");
+    b.className = "est" + (i <= nota ? " on" : "");
+    b.onclick = () => {
+      notasRest[r.id] = notasRest[r.id] === i ? 0 : i; save("acsp-notas-comer", notasRest);
+      if (notasRest[r.id]) { marcas["comer:" + r.id] = "fui"; save("acsp-marcas", marcas); }
+      renderComer();
+    };
+    est.append(b);
+  }
+  if (nota) { const t = document.createElement("span"); t.className = "meta"; t.textContent = " Sua nota: " + nota + " de 5"; est.append(t); }
+  return c;
+}
+const GRUPOS_DICA = [
+  ["africano", "Cozinha africana", "Porque na sua lista já estão Congolinária, Manden Baobá, Biyou'Z e Mama Africa."],
+  ["vegano", "Vegano e vegetariano", "Porque você tem a lista vegana do seu amigo e a Congolinária, que é vegana."],
+  ["japones", "Comida japonesa", "Porque na sua lista está o Suramu, de sushi sem salmão. Liberdade primeiro, depois o resto da cidade."],
+  ["lamen", "Lámen e ramen", "Casas de lámen na Liberdade e em outros bairros."],
+  ["brasileiro", "Brasileira e regional", "Porque na sua lista está o Bar da Dona Onça, e a crítica daqui destaca a cozinha brasileira."],
+  ["outros", "Outras", ""]];
+function grupoDica(r) {
+  const t = r.tags || [];
+  if (t.includes("africano")) return "africano";
+  if (t.includes("vegano") || t.includes("vegetariano")) return "vegano";
+  if (t.includes("lamen")) return "lamen";
+  if (t.includes("japones")) return "japones";
+  if (t.includes("brasileiro")) return "brasileiro";
+  return "outros";
+}
+function renderComer() {
+  const q = norm($("buscaComer").value);
+  const todos = todosRest();
+  const minha = todos.filter(r => origemDe(r) !== "dica");
+  $("resumoComer").textContent = `Sua lista: você foi a ${minha.filter(fuiRest).length} de ${minha.length}. Sugestões novas: ${todos.filter(r => origemDe(r) === "dica").length}.`;
+  chips($("filtrosComer"), [["lista","Minha lista"], ["nao","Ainda não fui"], ["fui","Já fui"], ["quero","Quero ir"], ["dica","Sugestões"], ["todos","Tudo"], ["africano","Africanos"], ["vegano","Veganos"], ["japones","Japonesa"], ["lamen","Lámen"]], filtroComer, v => { filtroComer = v; renderComer(); }, true);
+  const el = $("listaComer"); el.innerHTML = "";
+  const ok = r => {
+    if (!norm([r.nome, r.bairro, r.cozinha, (r.tags || []).join(" ")].join(" ")).includes(q)) return false;
+    if (filtroComer === "todos") return true;
+    if (filtroComer === "lista") return origemDe(r) !== "dica";
+    if (filtroComer === "dica") return origemDe(r) === "dica";
+    if (filtroComer === "nao") return !fuiRest(r);
+    if (filtroComer === "quero" || filtroComer === "fui") return marcas["comer:" + r.id] === filtroComer;
+    return (r.tags || []).includes(filtroComer);
+  };
+  const grupos = [["Minha lista", r => origemDe(r) !== "dica"], ["Sugestões para você", r => origemDe(r) === "dica"]];
+  grupos.forEach(([titulo, f]) => {
+    const itens = todos.filter(r => f(r) && ok(r));
+    if (!itens.length) return;
+    const h = document.createElement("h2"); h.className = "sec"; h.textContent = titulo + " (" + itens.length + ")"; el.appendChild(h);
+    if (titulo !== "Sugestões para você") { itens.forEach(r => el.appendChild(cardRest(r))); return; }
+    GRUPOS_DICA.forEach(([chave, nome, porque]) => {
+      const sub = itens.filter(r => grupoDica(r) === chave);
+      if (!sub.length) return;
+      const h3 = document.createElement("h3"); h3.className = "subsec"; h3.textContent = nome + " (" + sub.length + ")"; el.appendChild(h3);
+      if (porque) { const p = document.createElement("p"); p.className = "hint"; p.textContent = porque; el.appendChild(p); }
+      sub.forEach(r => el.appendChild(cardRest(r)));
+    });
+  });
+  if (!el.children.length) el.innerHTML = '<p class="hint">Nada encontrado.</p>';
+  const crit = (window.NOTICIAS && window.NOTICIAS.itens || []).filter(n => n.tema === "comer");
+  const cb = $("criticaComer"); cb.innerHTML = "";
+  if (crit.length) {
+    cb.innerHTML = '<h2 class="sec">O que a crítica anda dizendo</h2>' + crit.map(n =>
+      `<div class="flat"><h3>${esc(n.t)}</h3><p class="meta">${esc(n.f)}${n.f ? " · " : ""}${dataBR(n.d)}</p><div class="actions"><a class="main" href="${esc(n.u)}" target="_blank" rel="noopener">Ler</a></div></div>`).join("");
+  }
+}
+$("buscaComer").addEventListener("input", renderComer);
+$("btnRest").onclick = () => {
+  const n = $("restNome").value.trim(); if (!n) return;
+  extrasRest.push({ nome: n, bairro: $("restBairro").value.trim() });
+  save("acsp-comer-extras", extrasRest); $("restNome").value = ""; $("restBairro").value = ""; renderComer();
+};
+
+// ---------- cinema (TMDB) ----------
+const TM = window.TMDB || { filmes: [] };
+let filtroTm = "todos";
+function renderTmdb() {
+  const fs = TM.filmes || [];
+  $("infoTmdb").textContent = fs.length ? `Atualizado em ${dataBR(TM.atualizado)}. Ordenado pelo seu gosto do Letterboxd.` : "A lista automática aparece depois que a chave do TMDB for configurada e o robô rodar.";
+  $("notaTmdb").textContent = fs.length ? "Dados e pôsteres: TMDB. Este site usa a API do TMDB, mas não é endossado nem certificado por ela." : "";
+  if (!fs.length) { $("filtrosTmdb").innerHTML = ""; $("listaTmdb").innerHTML = ""; return; }
+  chips($("filtrosTmdb"), [["todos","Todos"], ["combina","Combina com você"], ["cartaz","Em cartaz"], ["breve","Em breve"], ["quero","Quero ver"]], filtroTm, v => { filtroTm = v; renderTmdb(); }, true);
+  const el = $("listaTmdb"); el.innerHTML = "";
+  fs.filter(f => {
+    if (filtroTm === "combina") return f.tag === "Combina com você";
+    if (filtroTm === "cartaz" || filtroTm === "breve") return f.grupo === filtroTm;
+    if (filtroTm === "quero") return marcas["tmdb:" + f.id] === "quero";
+    return true;
+  }).forEach(f => {
+    const c = document.createElement("div"); c.className = "flat filme";
+    c.innerHTML = `<img src="https://image.tmdb.org/t/p/w185${esc(f.p)}" alt="Pôster de ${esc(f.t)}" loading="lazy"><div class="corpo"><h3>${esc(f.t)}</h3><p class="meta"><span class="tag ${f.tag === "Combina com você" ? "on" : ""}">${esc(f.tag)}</span>${dataBR(f.d)}${f.n ? " · nota " + String(f.n).replace(".", ",") : ""}</p><p class="meta">${esc((f.g || []).filter(Boolean).join(", "))}</p>${f.motivo ? `<p class="meta">${esc(f.motivo)}</p>` : ""}<p class="meta">${esc(f.s)}</p><div class="actions"></div></div>`;
+    const ac = c.querySelector(".actions");
+    const l = document.createElement("a"); l.className = "main"; l.href = f.u; l.target = "_blank"; l.rel = "noopener"; l.textContent = "Mais no TMDB";
+    const b = document.createElement("button"); b.textContent = "Quero ver"; if (marcas["tmdb:" + f.id] === "quero") b.className = "on";
+    b.onclick = () => { marcas["tmdb:" + f.id] = marcas["tmdb:" + f.id] === "quero" ? null : "quero"; save("acsp-marcas", marcas); renderTmdb(); };
+    ac.append(l, b); el.appendChild(c);
+  });
+  if (!el.children.length) el.innerHTML = '<p class="hint">Nada com esse filtro.</p>';
+}
+
+// ---------- cinema ----------
+const CIN = window.CINEMA || { estreias: [], perfil: { padroes: [], favoritos: [] }, watchlist: [] };
+let filtroCinema = "todos";
+function dataBR(iso) { const [y, m, d] = iso.split("-"); return `${d}/${m}/${y}`; }
+function renderCinema() {
+  $("fontesCinema").textContent = CIN.fontes || "";
+  chips($("filtrosCinema"), [["todos","Todos"], ["combina","Combina com você"], ["breve","Em breve (2027)"], ["quero","Quero ver"]], filtroCinema, v => { filtroCinema = v; renderCinema(); });
+  const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  const el = $("listaEstreias"); el.innerHTML = "";
+  (CIN.estreias || []).slice().sort((a, b) => a.d.localeCompare(b.d)).filter(f => {
+    if (filtroCinema === "combina") return f.tag === "Combina com você";
+    if (filtroCinema === "breve") return f.tag === "Em breve";
+    if (filtroCinema === "quero") return marcas["filme:" + f.id] === "quero";
+    return true;
+  }).forEach(f => {
+    const c = document.createElement("div"); c.className = "flat";
+    const passou = parse(f.d) < hoje;
+    c.innerHTML = `<h3>${esc(f.t)}</h3><p class="meta"><span class="tag ${f.tag === "Combina com você" ? "on" : ""}">${esc(f.tag)}</span>${passou ? "Estreou em " : "Estreia em "}${dataBR(f.d)}</p><p class="meta">${esc(f.motivo)}</p><div class="actions"></div>`;
+    const ac = c.querySelector(".actions");
+    const l = document.createElement("a"); l.className = "main"; l.href = f.u; l.target = "_blank"; l.rel = "noopener"; l.textContent = "Fonte da data";
+    ac.append(l);
+    const b = document.createElement("button"); b.textContent = "Quero ver"; if (marcas["filme:" + f.id] === "quero") b.className = "on";
+    b.onclick = () => { marcas["filme:" + f.id] = marcas["filme:" + f.id] === "quero" ? null : "quero"; save("acsp-marcas", marcas); renderCinema(); };
+    ac.append(b);
+    el.appendChild(c);
+  });
+  if (!el.children.length) el.innerHTML = '<p class="hint">Nada com esse filtro.</p>';
+}
+(function perfilCinema() {
+  const p = CIN.perfil || {};
+  if (p.avaliados) $("resumoPerfil").textContent = `${p.assistidos} filmes assistidos, ${p.avaliados} com nota. Média ${String(p.media).replace(".", ",")} e ${p.cinco} notas 5 estrelas. Isso vem da sua exportação do Letterboxd.`;
+  $("padroes").innerHTML = (p.padroes || []).map(t => `<li>${esc(t)}</li>`).join("");
+  $("favoritos").innerHTML = (p.favoritos || []).map(f => `<a class="chip" href="${esc(f.u)}" target="_blank" rel="noopener" style="text-decoration:none">${esc(f.n)} (${f.a})</a>`).join("");
+  $("watchlist").innerHTML = (CIN.watchlist || []).map(f => `<div class="flat"><h3>${esc(f.n)}</h3><p class="meta">${f.a}</p><div class="actions"><a class="main" href="${esc(f.u)}" target="_blank" rel="noopener">Ver no Letterboxd</a></div></div>`).join("") || '<p class="hint">Sua lista está vazia.</p>';
+})();
+
+// ---------- notícias ----------
+const NOT = window.NOTICIAS || { itens: [] };
+const TEMAS_NOT = [["todos","Todas"], ["exposicoes","Exposições"], ["cinema","Cinema"], ["shows","Shows"], ["teatro","Teatro"], ["popular","Imprensa popular"], ["revistas","Revistas"], ["comer","Restaurantes"], ["artistas","Seus artistas"]];
+let filtroNot = "todos";
+function renderNoticias() {
+  const itens = NOT.itens || [];
+  $("infoNoticias").textContent = itens.length ? `Atualizado em ${dataBR(NOT.atualizado)}.` : "Ainda sem notícias. Elas aparecem depois da próxima rodada do robô.";
+  chips($("filtrosNoticias"), TEMAS_NOT.filter(([v]) => v === "todos" || itens.some(n => n.tema === v)), filtroNot, v => { filtroNot = v; renderNoticias(); }, true);
+  const el = $("listaNoticias"); el.innerHTML = "";
+  itens.filter(n => filtroNot === "todos" || n.tema === filtroNot).sort((a, b) => b.d.localeCompare(a.d)).forEach(n => {
+    const c = document.createElement("div"); c.className = "flat";
+    c.innerHTML = `<h3>${esc(n.t)}</h3><p class="meta">${esc(n.f)}${n.f ? " · " : ""}${dataBR(n.d)}</p>${n.r ? `<p class="meta">${esc(n.r)}</p>` : ""}<div class="actions"><a class="main" href="${esc(n.u)}" target="_blank" rel="noopener">Ler</a></div>`;
+    el.appendChild(c);
+  });
+}
+
+// ---------- início ----------
+if (D.atualizado) { const [y, m, d] = D.atualizado.split("-"); $("atualizado").textContent = `Shows, museus, cinema e restaurantes em São Paulo. Atualizado em ${d}/${m}/${y}.`; }
+if (AUTO.atualizado) { const [y2, m2, d2] = AUTO.atualizado.split("-"); $("atualizado").textContent += ` Busca automática em ${d2}/${m2}/${y2}.`; }
+renderGosto(); renderRadar(); renderShows(); renderMuseus(); renderComer(); renderCinema(); renderTmdb(); renderNoticias();
+</script>
+</body>
+</html>
