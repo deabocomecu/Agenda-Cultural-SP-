@@ -117,6 +117,14 @@
     <p class="note">Estreias e datas vêm de listas públicas e podem mudar. Os horários das sessões ficam nos sites dos cinemas.</p>
   </section>
 
+  <section id="noticias" class="hidden">
+    <h2 class="sec">Notícias culturais</h2>
+    <p class="hint" id="infoNoticias"></p>
+    <div class="row" id="filtrosNoticias"></div>
+    <div id="listaNoticias"></div>
+    <p class="note">As notícias vêm do Google Notícias, atualizadas pelo robô todo dia. Mostro manchete, jornal e data. Toque em "Ler" para abrir a matéria completa no site do jornal.</p>
+  </section>
+
   <section id="comer" class="hidden">
     <input type="search" id="buscaComer" placeholder="Buscar restaurante, bairro ou tipo...">
     <div class="row" id="filtrosComer"></div>
@@ -143,6 +151,7 @@
 <script src="auto.js"></script>
 <script src="restaurantes.js"></script>
 <script src="cinema.js"></script>
+<script src="noticias.js"></script>
 <script>
 const D = window.DADOS || { shows:[], gosto:[], radar:[], museus:[], cinemas:[] };
 const AUTO = window.AUTO || { atualizado:"", eventos:[] };
@@ -220,7 +229,7 @@ function baixarIcs(s) {
 }
 
 // ---------- abas ----------
-const ABAS = [["shows","Shows"], ["museus","Museus"], ["cinema","Cinema"], ["comer","Comer"], ["sobre","Sobre"]];
+const ABAS = [["shows","Shows"], ["museus","Museus"], ["cinema","Cinema"], ["comer","Comer"], ["noticias","Notícias"], ["sobre","Sobre"]];
 ABAS.forEach(([id, nome], i) => {
   const b = document.createElement("button");
   b.className = "chip" + (i === 0 ? " on" : ""); b.textContent = nome;
@@ -438,10 +447,26 @@ function renderCinema() {
   $("watchlist").innerHTML = (CIN.watchlist || []).map(f => `<div class="flat"><h3>${esc(f.n)}</h3><p class="meta">${f.a}</p><div class="actions"><a class="main" href="${esc(f.u)}" target="_blank" rel="noopener">Ver no Letterboxd</a></div></div>`).join("") || '<p class="hint">Sua lista está vazia.</p>';
 })();
 
+// ---------- notícias ----------
+const NOT = window.NOTICIAS || { itens: [] };
+const TEMAS_NOT = [["todos","Todas"], ["exposicoes","Exposições"], ["cinema","Cinema"], ["shows","Shows"], ["teatro","Teatro"], ["popular","Imprensa popular"], ["artistas","Seus artistas"]];
+let filtroNot = "todos";
+function renderNoticias() {
+  const itens = NOT.itens || [];
+  $("infoNoticias").textContent = itens.length ? `Atualizado em ${dataBR(NOT.atualizado)}.` : "Ainda sem notícias. Elas aparecem depois da próxima rodada do robô.";
+  chips($("filtrosNoticias"), TEMAS_NOT.filter(([v]) => v === "todos" || itens.some(n => n.tema === v)), filtroNot, v => { filtroNot = v; renderNoticias(); }, true);
+  const el = $("listaNoticias"); el.innerHTML = "";
+  itens.filter(n => filtroNot === "todos" || n.tema === filtroNot).sort((a, b) => b.d.localeCompare(a.d)).forEach(n => {
+    const c = document.createElement("div"); c.className = "flat";
+    c.innerHTML = `<h3>${esc(n.t)}</h3><p class="meta">${esc(n.f)}${n.f ? " · " : ""}${dataBR(n.d)}</p>${n.r ? `<p class="meta">${esc(n.r)}</p>` : ""}<div class="actions"><a class="main" href="${esc(n.u)}" target="_blank" rel="noopener">Ler</a></div>`;
+    el.appendChild(c);
+  });
+}
+
 // ---------- início ----------
 if (D.atualizado) { const [y, m, d] = D.atualizado.split("-"); $("atualizado").textContent = `Shows, museus, cinema e restaurantes em São Paulo. Atualizado em ${d}/${m}/${y}.`; }
 if (AUTO.atualizado) { const [y2, m2, d2] = AUTO.atualizado.split("-"); $("atualizado").textContent += ` Busca automática em ${d2}/${m2}/${y2}.`; }
-renderGosto(); renderRadar(); renderShows(); renderMuseus(); renderComer(); renderCinema();
+renderGosto(); renderRadar(); renderShows(); renderMuseus(); renderComer(); renderCinema(); renderNoticias();
 </script>
 </body>
 </html>
