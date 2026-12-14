@@ -43,7 +43,7 @@ FONTES = [
     ("Itaú Cultural", "https://www.itaucultural.org.br/agenda", "exposicao", "todos", "links", r"/secoes/agenda/"),
     ("Museu da Língua Portuguesa", "https://www.museudalinguaportuguesa.org.br/programacao/", "exposicao", "todos", "links", r"museudalinguaportuguesa\.org\.br/(?:programacao|exposicoes?)/[^/?#]+/?$"),
     ("Museu do Futebol (programação)", "https://museudofutebol.org.br/programacao/", "show", "gosto", "links", r"museudofutebol\.org\.br/evento/"),
-    ("Allianz Parque", "https://allianzparque.com.br/", "show", "gosto", "links", PADRAO_SHOW),
+    ("Nubank Parque (antigo Allianz)", "https://allianzparque.com.br/", "show", "gosto", "bloco_shows", ""),
     ("Casa Natura Musical", "https://www.casanaturamusical.com.br/", "show", "gosto", "links", PADRAO_SHOW),
     ("Audio", "https://www.audiosp.com.br/", "show", "gosto", "bloco_shows", ""),
     ("Museu do Ipiranga", "https://museudoipiranga.org.br/exposicoes/", "exposicao", "todos", "bloco", ""),
@@ -323,7 +323,7 @@ RE_DATA_ANY = re.compile(
     r"|(?<!\d)(?P<t_d>\d{1,2})º?\s*(?:de\s+)?(?P<t_m>" + _M + r")\b\.?"
         r"(?:\s*(?:de\s+)?(?P<t_y>" + _Y4 + r"|" + _Y2 + r"(?![\dh:])" + _NA_FRENTE_MES + r"))?"                # 13 dez 26 / 13 de dezembro
     r"|(?<![\d.])(?P<k_d>\d{1,2})/(?P<k_m>\d{1,2})(?:/(?P<k_y>" + _Y4 + r"|" + _Y2 + r"))?(?![\d/])"          # 13/12
-    r"|(?<![\d.])(?P<p_d>\d{1,2})\.(?P<p_m>\d{1,2})(?=\s*(?:dom|seg|ter|qua|qui|sex|s[aá]b)\b)",             # 13.12 DOM
+    r"|(?<![\d.])(?P<p_d>\d{1,2})\.(?P<p_m>\d{1,2})(?=\s*\|?\s*(?:dom(?:ingo)?|segunda|seg|ter[çc]a|ter|quarta|qua|quinta|qui|sexta|sex|s[aá]bado|s[aá]b)\b)",             # 13.12 DOM
     re.I)
 RE_GAP_FIM = re.compile(r"[\s|/,:.]*(?:a|à|ao|até|ate|e|to|through|término|termino|fim|final|–|—|-|\|)?[\s|/,:.]*", re.I)
 RE_ANTES_ATE = re.compile(r"(?:até|ate|through|until)\s*(?:o\s+dia\s+|dia\s+)?$", re.I)
@@ -477,6 +477,8 @@ TESTES_DATA = [
     ("13 de dezembro / 11:00 - 12:30", "2026-12-13", None),
     ("Dom, 17 jan 2027 · 16h Salvador", "2027-01-17", None),
     ("13.12 DOM 10H", "2026-12-13", None),
+    ("Vanessa Moreno Visita Djavan 13.12 | domingo ingressos sobre o evento", "2026-12-13", None),
+    ("Confraria do Pasmado 23.01 | sábado ingressos", "2027-01-23", None),
     ("27.11.2026 — 4.4.2027 COMPRAR INGRESSOS", "2026-11-27", "2027-04-04"),
     ("De 13.08.2026 a 05.03.2027 Funcionamento", "2026-08-13", "2027-03-05"),
     ("início | 28 nov 26 término | 18 abr 27 Data", "2026-11-28", "2027-04-18"),
@@ -713,6 +715,27 @@ RE_BLOCO_SHOW = re.compile(
     re.I)
 
 
+RE_SHOW_CURTO = re.compile(r"\bSHOW\s+(\d{1,2})\s+(Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez)(?:\s*&\s*\d{1,2}\s+(?:Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez))?\s+", re.I)
+
+
+def shows_curtos(corpo, url):
+    """Agendas escritas assim: 'SHOW 17 Dez SLAYER ... SHOW 19 Dez LIONEL RICHIE ...' (Nubank Parque)."""
+    achados = []
+    ms = list(RE_SHOW_CURTO.finditer(corpo))
+    for i, m in enumerate(ms):
+        fim_txt = ms[i + 1].start() if i + 1 < len(ms) else m.end() + 60
+        titulo = corpo[m.end(): min(fim_txt, m.end() + 80)]
+        titulo = re.split(r"\s(?:Ver agenda|Ver todos|Ingressos?|Comprar|Saiba|Confira|Conhe[çc]a|Fale|Siga)\b|--|<!", titulo)[0].strip(" -–—|:")
+        if len(titulo) < 3:
+            continue
+        d = datas_do_texto(f"{m.group(1)} {m.group(2)}")
+        if not d or d[0] < HOJE or d[0] > LIMITE:
+            continue
+        achados.append({"titulo": titulo, "link": url, "data": d[0], "fim": None,
+                        "hora": "", "desc": "", "local": "Nubank Parque", "preco": ""})
+    return achados
+
+
 def shows_em_bloco(corpo, url):
     """Agendas escritas assim: '19 Dezembro Sábado Chico Chico 31 Dezembro Quinta Réveillon...'."""
     achados = []
@@ -774,7 +797,7 @@ def main():
                 if ncand == 0 and not nome.startswith("Sympla busca"):
                     linha.append(pistas(texto, url))
             elif modo == "bloco_shows":
-                achados = shows_em_bloco(texto_corpo(texto), url)
+                achados = shows_em_bloco(texto_corpo(texto), url) + shows_curtos(texto_corpo(texto), url)
                 linha.append(f"Shows achados no texto da agenda: {len(achados)}")
                 if not achados:
                     linha.append(pistas(texto, url))
