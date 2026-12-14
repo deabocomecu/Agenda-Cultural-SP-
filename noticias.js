@@ -139,14 +139,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "J.K. Rowling diz que não vai à pré-estreia de 'Harry Potter' por 'compromissos familiares'",
-   "f": "UOL",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ0c0QktiZElZZDgzZEV6NXBCUjRXY0xET0hlb0tUb0hLRXpuWjlkaUxkNWlLZkF2RUZ5ZksxUklINnFYU013MkI4eEpMZ0hpTDZQZEF6OWhSSnV2UGR2Mkx0Y012RllBMGVzU3JrcjJmY0ZXcElfLUloVnlrd1ZrZldRZWlMWnNESU80RkU2dW9xU09kcmE5VHRzcDlGOVB2MmVJWE5VZjM3WWgtVjlPbnRmSjBsTFVqcHdGZm5mOWRMZVRBa2xnYXZsYmZEMXZUYjd1NjlURmE3dw?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
    "t": "\"Empeleitada\" estreia no Recife no domingo (13)",
    "f": "Revista Continente",
    "d": "2026-12-12",
@@ -195,6 +187,14 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Exibidores se manifestam contra ausência da janela de cinema",
+   "f": "Meio e Mensagem",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2h3NUZpVWlMR3p1SFRKb0labUxycUtJOFlrZXpKRjEzWkozY0pVWmxKcGIxaHozYXhUT2x1YkphVGFRcDh6UXJlbW1vUHEtQ1MtS3laeVZzN3pIWWN2cjFYYkRvb0V5NUY4NFpLZ1FqSHJmUGMzeEttcWpGUnZadjhaUzNfYzdfNnFhYkEtbE1BX3R4SFpNX1lCc0VyM1d4?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
    "t": "NFL leva Super Bowl Experience à Vila Leopoldina em São Paulo; veja ingressos",
    "f": "Guia Folha",
    "d": "2026-12-13",
@@ -235,6 +235,14 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Nazareth se junta ao White Lion para show em São Paulo",
+   "f": "Igor Miranda",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFU4SXNYVU5ZdGtsT2RHS1N5cEVWR2N3aV9DWTdJTGFQWGxmdVJ0UTBxR3hyQ2V6ZGJpaXhKQkJya3h2ekMxNjBkN0d2TkUyVmt5MUQtOTcyRk9mbE01eHY1em8yejFuUVh1bHBqcGlnQWFPREtjOWNfSV9va1lCcEdXakd0VmFLdW0xLWVlME1McVNf?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
    "t": "Zeca, Alcione e Aragão encerram turnê com Martinho da Vila em São Paulo",
    "f": "Billboard Brasil",
    "d": "2026-12-11",
@@ -247,14 +255,6 @@ window.NOTICIAS = {
    "f": "89 A Rádio Rock",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZcWJ6Q0xLQ1dOMmpIVy13Y291Q2NMRkRRRVRiU1o4NUxoUEViREREeTM4c0Uwa1NSdzhXM0lXaWhIWlo5WmZOTGRPbTNqV01odUFrU01TbnZBOWJUQnFaS19NUEQ0RTgxT0Q1cHZVTFUxbG5Kc0ViTTJPeHA?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Nazareth se junta ao White Lion para show em São Paulo",
-   "f": "Igor Miranda",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFU4SXNYVU5ZdGtsT2RHS1N5cEVWR2N3aV9DWTdJTGFQWGxmdVJ0UTBxR3hyQ2V6ZGJpaXhKQkJya3h2ekMxNjBkN0d2TkUyVmt5MUQtOTcyRk9mbE01eHY1em8yejFuUVh1bHBqcGlnQWFPREtjOWNfSV9va1lCcEdXakd0VmFLdW0xLWVlME1McVNf?oc=5",
    "tema": "shows",
    "r": ""
   },
@@ -275,18 +275,18 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Alanis Morissette anuncia show em São Paulo em novembro de 2027",
-   "f": "Guia Folha",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjFpNFNfS2hHU2M5VmE2TmZ2MjJqTmVUYVh0c0hvTjEwTUJReDczekRaM0h6UHNpdlZRdnlCT2FteFVGNXowOUN0Y2M1NWJBSllCNjA5Z2NRZlY3ay00Q3o1aEVGeGlxZE5hLU1VcmVvNURFdkVCbDNjY3o5SU9xVi1ZVDJwclZnX0cxZnJWNnc5RzZzeWJEQ2JxZnA1SU56N2VWc2hEaFMzTGlNRlVVSDFxOA?oc=5",
+   "t": "Xuxa anuncia ida da turnê para Buenos Aires: veja agenda de shows",
+   "f": "POPLine",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QQkJyTWRnbGw1Z2ZjRGc2RFNOUmx2TXVwS19QMVBIeU9nZjZ2ckt4WlRBUGhGeHpVYjhNOGFtd1owSGFRODFleHI4UTR3UHc0YnJSRHhqaDhDbFlRaktjanZXbzZOVmVJN1hGR0pUWjl3RHdwTm84VjRXMUpjU28?oc=5",
    "tema": "shows",
    "r": ""
   },
   {
-   "t": "Bon Jovi volta ao Brasil após oito anos e fará show único no The Town 2027, em São Paulo",
-   "f": "São Paulo para Crianças",
+   "t": "Alanis Morissette anuncia show em São Paulo em novembro de 2027",
+   "f": "Guia Folha",
    "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4U1dwMzF0cmQ4OWp5dUUyRkNhZGs3OUh5WEtfUzhxelJOWWlON2cxQ3ZYdERWdlRONVZVSkIxTWh0aFc3M1lrYm9hZFF5TkxBVUFBTlNuZEFnYUpVR19QNVZjMlU2MTJDc3RV?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjFpNFNfS2hHU2M5VmE2TmZ2MjJqTmVUYVh0c0hvTjEwTUJReDczekRaM0h6UHNpdlZRdnlCT2FteFVGNXowOUN0Y2M1NWJBSllCNjA5Z2NRZlY3ay00Q3o1aEVGeGlxZE5hLU1VcmVvNURFdkVCbDNjY3o5SU9xVi1ZVDJwclZnX0cxZnJWNnc5RzZzeWJEQ2JxZnA1SU56N2VWc2hEaFMzTGlNRlVVSDFxOA?oc=5",
    "tema": "shows",
    "r": ""
   },
@@ -819,14 +819,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Trailers do filme LINKIN PARK: UNSHATTER",
-   "f": "Ingresso.com",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSWs2amkzYWpsZjNKVDZ1Z19uQnlkbGdEOG5oZm5oLVRHdXlYYTlCQTVnckY3MVQwZk1KT28xYW83NE50UWFjZ2JnajM5ajNlbFQ2T3N4M09saXJORjhvTlhvRmc0UFZpWXNlMHZvMkVUTHlKSXRjc3N2b28xcE1YNkJzbXZZUUpnc1FfVDdwNjhWT0tuQXlNS1pjZS1oc014X0cydjE4RmNEUnhmOUM4dk51c09PV0NhbVN4MVBtU2oxVFJScXJQSDh4TEhqYzNPV1plVzNNVHZVQVc0MlhEQ1lmR2Nrc21lb3JsbnA2WjJ2cERPVlk5RG9fRQ?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
    "t": "Racionais MC’s anunciam tracklist e participações em novo EP; confira",
    "f": "Rolling Stone Brasil",
    "d": "2026-12-13",
@@ -867,14 +859,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Shows de janeiro no Rio em 2027 reúnem System of a Down, Faith No More, BK’ e Rush",
-   "f": "Sopa Cultural",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54QnRqM2wzZGk1VFlQMEZtOU9pUkY5YWpRREpHbEdLTW1Mb2MyaWV5U0xiZmZSLWh1aEtGbjB3c1ZBRzRDNi15b1dtVlNJcS03Q2cteHowVVMwaVlr?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
    "t": "Planeta Atlântida 2027: line-up por dia e ingressos",
    "f": "Rap Mídia",
    "d": "2026-12-13",
@@ -903,6 +887,22 @@ window.NOTICIAS = {
    "f": "89 A Rádio Rock",
    "d": "2026-12-12",
    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY1Y5Wm93SklXXzRLNlE4SGFwNWEzM3FDVnpkc1NFc1Axa0l2Z1ZfNmhlRlNKRGdSNHdUR2FGcVpOS290cXF6VVhSaW1QemMtNlJ3bVBOM0FuVWxqS2xFbWhTSHRtVGdBVnlpbFY2Yl9idzYxbjJpNlItUUpka0dPQ0FaMmVxdVE?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "Grupo de rap Racionais MC's anuncia o EP 'Terradeninguém.com', amostra de álbum previsto para meados de 2027",
+   "f": "G1",
+   "d": "2026-12-12",
+   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONFlzbXlqOGVha0Z0VmtNdS1wM0gzRzhOeTFwSTVENkZ6SUhFRkZOay1aTGk4WWZJUVpCX1lCR3BncmRrcUtEQkxyUTRwV2xOZnFJb0g0LXM3aVRzQnp3ZzlmMFJWNEJoMWlFTGc0VnJ0LUhtMHd1QXlHaERWSUF6TDBYSFcyQ01CTlFtcWtmNlBwYnpNbnZKUG1Gb2xSZVA3U2w0YTRaX0dWVHpCem9GYkgtT05mRUZRRHNISVJpVVJHcHBtUmdKVHVKWjN2SEd1NHdRN1ZjbGFGclpINC1oWUxERjF2dVlSNUxiQjdBazJRbTdVSElDai1EVVhLR1ItRzFuNHlVeHpQZExZR0RR0gGeAkFVX3lxTFB4WWw3TVNwTEwyUWhJY09yTEMyamNrS1g1dUJ2MURvZnVqdlhjMUVIWnNVN3A4VzdtNVhhN1FXRG5TXzllUVdpeGQ3OU8zX1ZvNHhORVlIR0pIM2lMeVpDNDBBcFUxQnhjTWhqR1RBUEhrNkplNnBFaEdUTXlKYXc4REdYNzRXT3hVSGVzeEFLT2RxOFpzNkhQQUFqb1NrU3UxSFdGcXo2X3hvYV9ORlliYmZ2a0Q3am1teWsxaTIwTUZTZEZscFVDSE13X0NEOUtMS0Nwcm85VGRhMVdsN05mMTQtVWtXZ04yRWh3WU5MdDVETDRmc3BxSzhvcGJGYU1Ba0pDYWZpc21fX0hqOGJSbXRaME13UTRueENobEE?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "Racionais MC’s anunciam terradeninguem.com, primeiro EP de inéditas em 12 anos",
+   "f": "Moodgate",
+   "d": "2026-12-12",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc1BweTVWaTFTeTdpLW9KWjYxTnNIdllxVm1GT1VyaW5nN2Y2ZlZTSnR1Z3hfNWsyU2RlemF2Wlo1ZU9IbUZ0SXhOTkFrd3BiZ1gxRzJnMFJyalFkcENjX2M5Mkk1OFlBUGxEUVctSHJBYTY3WU5zWVJObzNrN3JNNDdodHhBT3hjVmUxcWVFd2N3MFZDWlBKT2ZBNGxxa29Hc0Vab0VYc3dBX19IVV9hemNB?oc=5",
    "tema": "artistas",
    "r": ""
   }

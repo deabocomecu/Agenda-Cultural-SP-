@@ -1,7 +1,7 @@
-Rodou em 14/12/2026 07:01 (Brasília)
+Rodou em 14/12/2026 07:42 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=6, corpo=7, h1=152, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=6, corpo=7, h1=156, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -17,7 +17,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 131617 caracteres
+Tamanho: 130523 caracteres
 Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -104,7 +104,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 549367 caracteres
+Tamanho: 551421 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 5
@@ -127,12 +127,16 @@ Guardados depois do filtro: 2
 
 ## Museu da Língua Portuguesa
 URL: https://www.museudalinguaportuguesa.org.br/programacao/
-Erro: URLError: <urlopen error [Errno 101] Network is unreachable>
+Erro HTTP 429
 Guardados depois do filtro: 0
 
 ## Museu do Futebol (programação)
 URL: https://museudofutebol.org.br/programacao/
-Erro: URLError: <urlopen error [Errno 101] Network is unreachable>
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 268696 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 19/12/2026  | Encontro de Colecionadores de Figurinhas
 Guardados depois do filtro: 0
 
 ## Nubank Parque (antigo Allianz)
@@ -404,5 +408,5 @@ Lidas: 100 | guardadas: 13
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
   - 2026-12-13 | G1 | Grupo Racionais MC's reúne Seu Jorge, Max de Castro, Rashid e Luccas Carlos nos 
-  - 2026-12-13 | Ingresso.com | Trailers do filme LINKIN PARK: UNSHATTER
   - 2026-12-13 | Rolling Stone Brasil | Racionais MC’s anunciam tracklist e participações em novo EP; confira
+  - 2026-12-13 | Academia Brasileira de Marketing | Racionais MC's apostam em game para lançar EP inédito
