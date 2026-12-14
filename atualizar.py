@@ -913,12 +913,13 @@ def tmdb_get(caminho, **params):
 def pesos_de_genero(avaliados, achar_generos):
     """avaliados: [(nome, ano, nota)]. Devolve {id_genero: peso} entre -1 e 1 e o conjunto de ids já vistos."""
     soma, cont, vistos = {}, {}, set()
+    media = sum(float(n) for _, _, n in avaliados) / max(1, len(avaliados))  # sua média: o que está acima dela conta como gosto
     for nome, ano, nota in avaliados:
         info = achar_generos(nome, ano)
         if not info:
             continue
         vistos.add(info["id"])
-        w = (float(nota) - 3) / 2
+        w = float(nota) - media
         for g in info["generos"]:
             soma[g] = soma.get(g, 0) + w
             cont[g] = cont.get(g, 0) + 1
@@ -930,7 +931,7 @@ def pontuar_filme(f, pesos, nomes_genero):
     if not gs:
         return 0.0, ""
     sc = sum(pesos.get(g, 0) for g in gs) / len(gs)
-    bons = [nomes_genero.get(g, "") for g in sorted(gs, key=lambda g: -pesos.get(g, 0)) if pesos.get(g, 0) > 0.05]
+    bons = [nomes_genero.get(g, "") for g in sorted(gs, key=lambda g: -pesos.get(g, 0)) if pesos.get(g, 0) > 0.1]
     motivo = ("Você costuma gostar de: " + ", ".join(b for b in bons[:3] if b) + ".") if bons else ""
     return sc, motivo
 
@@ -984,9 +985,9 @@ def coletar_tmdb():
             tag, motivo = "Já visto", "Está nas suas notas do Letterboxd."
         elif f["id"] in quer:
             tag, motivo = "Na sua watchlist", "Você marcou no Letterboxd para ver."
-        elif sc >= 0.25:
+        elif sc >= 0.12:
             tag = "Combina com você"
-        elif sc >= 0.05:
+        elif sc >= -0.05:
             tag = "Talvez"
         else:
             tag = "Fora do seu gosto"
@@ -994,8 +995,8 @@ def coletar_tmdb():
                        "s": (f.get("overview") or "")[:240], "g": [nomes_genero.get(g, "") for g in f.get("genre_ids", [])][:3],
                        "n": round(f.get("vote_average") or 0, 1), "sc": round(sc, 2), "tag": tag, "motivo": motivo,
                        "grupo": f["grupo"], "u": "https://www.themoviedb.org/movie/" + str(f["id"])})
-    filmes.sort(key=lambda x: (x["tag"] != "Combina com você", x["d"]))
-    filmes = filmes[:60]
+    filmes.sort(key=lambda x: (x["d"] < HOJE.isoformat(), x["tag"] != "Combina com você", x["d"]))
+    filmes = [x for x in filmes if x["tag"] != "Fora do seu gosto"][:60]
     top = sorted(pesos.items(), key=lambda kv: -kv[1])
     linhas.append("Pesos de gênero (maior = você gosta mais): " + ", ".join(f"{nomes_genero.get(g, g)}={w:.2f}" for g, w in top[:6]))
     linhas.append(f"Filmes candidatos: {len(cands)} | guardados: {len(filmes)}")
