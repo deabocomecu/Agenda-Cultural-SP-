@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.AUTO = {
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-14",
  "eventos": [
   {
    "id": "auto-02fe9aa6fc",
@@ -151,21 +151,6 @@ window.AUTO = {
    "fonte": "MIS (exposições)",
    "auto": true,
    "fim": "2027-01-25"
-  },
-  {
-   "id": "auto-fb5684fb42",
-   "titulo": "Afropindorama",
-   "artistas": [],
-   "data": "2026-10-10",
-   "local": "Museu Afro Brasil",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Museu Afro Brasil.",
-   "link": "https://museuafrobrasil.org.br/exposicao/afropindorama/",
-   "fonte": "Museu Afro Brasil",
-   "auto": true,
-   "fim": "2026-12-13"
   },
   {
    "id": "auto-824cdfb7c2",

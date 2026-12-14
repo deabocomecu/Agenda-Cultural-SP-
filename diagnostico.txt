@@ -1,4 +1,4 @@
-Rodou em 13/12/2026 23:53 (Brasília)
+Rodou em 14/12/2026 00:10 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
 Como as datas foram achadas: a-partir-de=1, card=7, corpo=7, h1=156, json-ld=1, palavra-chave=8
@@ -26,7 +26,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 181119 caracteres
+Tamanho: 182213 caracteres
 Links candidatos: 17 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -51,7 +51,7 @@ Guardados depois do filtro: 6
 URL: https://pinacoteca.org.br/programacao/tipo/exposicoes/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 209826 caracteres
+Tamanho: 209684 caracteres
 Links candidatos: 9 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 7
   (sem data) https://pinacoteca.org.br/programacao/exposicoes/nos-jovens/ | Nós, Jovens :: DEPOIS DO TÍTULO: Exposições: Nós, Jovens Sobre a exposição “Nós, Jovens” reúne reproduções de vinte obras criadas por adolescentes que cumprem medida socioeducativa em São Paulo e por jovens em uma instituição de custódia em West Yorkshire, na Inglaterra, durante oficinas de e || DATAS NO TEXTO: ..., durante oficinas de experimentação plástica realizadas entre abril e julho de 2026. Ao todo, foram doze oficinas realizadas simultaneamente em... || ...ceria entre o projeto e a University of Warwick, no Reino Unido. E até o fim de 2026, o projeto lança uma publicação digital bilíngue e gratuita... || ...ndations for Change . SERVIÇO Autoclassificação indicativa: Livre Em cartaz:
 Guardados depois do filtro: 7
@@ -102,13 +102,12 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 555771 caracteres
-Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 6
+Tamanho: 552217 caracteres
+Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
-Guardados depois do filtro: 6
+Guardados depois do filtro: 5
   - 2026-06-26 | Afríquia: o artista como colecionador | https://museuafrobrasil.org.br/exposicao/afriquia-o-artista-como-colecionador/
   - 2026-09-26 | NZO | https://museuafrobrasil.org.br/exposicao/nzo-memorias-afro-brasileiras-2/
-  - 2026-10-10 | Afropindorama | https://museuafrobrasil.org.br/exposicao/afropindorama/
   - 2026-10-31 | Encantário Ibeji | https://museuafrobrasil.org.br/exposicao/encantario-ibeji-salve-as-criancas/
   - 2026-11-20 | Emanoel Araujo | https://museuafrobrasil.org.br/exposicao/emanoel-araujo-ventos-do-benin/
   - 2026-12-12 | Exposição Revista Raça Brasil | https://museuafrobrasil.org.br/exposicao/exposicao-revista-raca-brasil-30-anos/
@@ -134,9 +133,7 @@ URL: https://museudofutebol.org.br/programacao/
 Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 268696 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
-  [lido] 13/12/2026  | Atividade Educativa
-  [lido] 13/12/2026  | Atividade Educativa
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 19/12/2026  | Encontro de Colecionadores de Figurinhas
 Guardados depois do filtro: 0
 
@@ -219,9 +216,10 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Queens%20of%20the%20Stone%20Age
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132995 caracteres
-Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 132829 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
 
 ## Sympla busca: Linkin Park
@@ -244,36 +242,40 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Tame%20Impala
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132911 caracteres
-Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 132745 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
 
 ## Sympla busca: Marcelo D2
 URL: https://www.sympla.com.br/eventos?s=Marcelo%20D2
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132904 caracteres
-Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 132738 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
 
 ## Sympla busca: Kendrick Lamar
 URL: https://www.sympla.com.br/eventos?s=Kendrick%20Lamar
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132932 caracteres
-Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 132766 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
 
 ## Sympla busca: Kanye West
 URL: https://www.sympla.com.br/eventos?s=Kanye%20West
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132904 caracteres
-Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 132738 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
 
 ## Sympla busca: Tyler, The Creator
@@ -288,36 +290,38 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Sade
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 133448 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 13/03/2027  | A Arte de Contar Histórias e do Brincar na Saúde
+Tamanho: 132198 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: ROSALÍA
 URL: https://www.sympla.com.br/eventos?s=ROSAL%C3%8DA
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132883 caracteres
-Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 132717 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
 
 ## Sympla busca: Frank Ocean
 URL: https://www.sympla.com.br/eventos?s=Frank%20Ocean
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132911 caracteres
-Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 132745 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
 
 ## Sympla busca: Childish Gambino
 URL: https://www.sympla.com.br/eventos?s=Childish%20Gambino
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132946 caracteres
-Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 132780 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
 Guardados depois do filtro: 0
 
 ## Sympla busca: Pantera
@@ -351,23 +355,32 @@ Lidas: 100 | guardadas: 12
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
   - 2026-12-13 | Guia Folha | NFL leva Super Bowl Experience à Vila Leopoldina em São Paulo; veja ingressos
-  - 2026-12-13 | GZH | Sandy e Junior: pré-venda de ingressos começa nesta terça; veja preços e como co
+  - 2026-12-13 | topingressos.com.br | Festival Villa Country com Luan Pereira, Ayala & Julio Cesar em São Paulo
   - 2026-12-13 | 89 A Rádio Rock | Liberation Festival 2026: como foi
 
 ## Notícias: Teatro
-Lidas: 93 | guardadas: 12
+Lidas: 94 | guardadas: 12
   - 2026-12-13 | VEJA SÃO PAULO | Documentário sobre o Teatro de Contêiner estreia com sessões grátis
   - 2026-12-13 | A Crítica de Campo Grande | Coro e orquestra dos Arautos do Evangelho abrem temporada de Natal nesta segunda
   - 2026-12-13 | Cartão de Visita News | Forever Young celebra 10 anos com nova temporada no Teatro Sabesp Frei Caneca em
 
 ## Notícias: Imprensa popular
-Lidas: 0 | guardadas: 0
+Lidas: 100 | guardadas: 10
+  - 2026-12-13 | Brasil de Fato | Apenas dois pontos do Guaíba estão próprios para banho em Porto Alegre, aponta r
+  - 2026-12-13 | Brasil de Fato | ‘Estamos construindo uma metodologia para o povo deixar de depender de caridade’
+  - 2026-12-13 | Brasil de Fato | Ato na Avenida Paulista critica privatizações de Tarcísio e defende setor públic
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
   - 2026-12-12 | Brasil de Fato | José Sarney é internado em São Luís para tratar infecção urinária
   - 2026-12-12 | Brasil de Fato | Como a Longa Marcha saiu vitoriosa na China e levou a revolução socialista ‘mais
   - 2026-12-11 | Brasil de Fato | Ações policiais na Rua da Feira atualiza histórico de repressão da cultura popul
+
+## Notícias: Restaurantes (crítica)
+Lidas: 100 | guardadas: 10
+  - 2026-12-03 | O GLOBO | Lumio: novo restaurante do Copacabana Palace inaugura e substitui Cipriani com p
+  - 2026-11-27 | Viagem e Turismo | Farol 360: Como é o novo restaurante panorâmico do centro de São Paulo
+  - 2026-11-25 | Só Notícia Boa | Sai ranking dos melhores restaurantes do mundo: 17 são brasileiros; veja a lista
 
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 13
