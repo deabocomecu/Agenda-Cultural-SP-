@@ -382,7 +382,9 @@ $("listaCinema").innerHTML = D.cinemas.map(c =>
 const COMER = window.COMER || { itens: [] };
 let extrasRest = load("acsp-comer-extras", []);
 let notasRest = load("acsp-notas-comer", {});
-let filtroComer = "todos";
+let filtroComer = "lista";
+let promov = load("acsp-comer-promov", []);
+const origemDe = r => (r.origem === "dica" && promov.includes(r.id)) ? "lista" : r.origem;
 const ROT_TAG = { africano: "Africano", vegano: "Vegano", japones: "Japonês", brasileiro: "Brasileiro", lamen: "Lámen" };
 function todosRest() {
   return COMER.itens.concat(extrasRest.map((r, i) => ({ id: "extra-" + i, nome: r.nome, bairro: r.bairro || "", cozinha: "", tags: [], origem: "sua", extra: true })));
@@ -403,6 +405,12 @@ function cardRest(r) {
     b.onclick = () => { marcas["comer:" + r.id] = marcas["comer:" + r.id] === k ? null : k; save("acsp-marcas", marcas); renderComer(); };
     ac.append(b);
   });
+  if (r.origem === "dica") {
+    const noLista = promov.includes(r.id);
+    const p = document.createElement("button"); p.textContent = noLista ? "Tirar da minha lista" : "Pôr na minha lista"; if (noLista) p.className = "on";
+    p.onclick = () => { promov = noLista ? promov.filter(x => x !== r.id) : promov.concat(r.id); save("acsp-comer-promov", promov); renderComer(); };
+    ac.append(p);
+  }
   if (r.extra) {
     const x = document.createElement("button"); x.textContent = "Remover";
     x.onclick = () => { extrasRest.splice(Number(r.id.split("-")[1]), 1); save("acsp-comer-extras", extrasRest); renderComer(); };
@@ -441,20 +449,20 @@ function grupoDica(r) {
 function renderComer() {
   const q = norm($("buscaComer").value);
   const todos = todosRest();
-  const minha = todos.filter(r => r.origem === "lista" || r.origem === "sua");
-  $("resumoComer").textContent = `Sua lista: você foi a ${minha.filter(fuiRest).length} de ${minha.length}. Sugestões: ${todos.filter(r => r.origem === "dica").length}.`;
-  chips($("filtrosComer"), [["todos","Todos"], ["lista","Minha lista"], ["nao","Ainda não fui"], ["fui","Já fui"], ["quero","Quero ir"], ["africano","Africanos"], ["vegano","Veganos"], ["japones","Japonesa"], ["lamen","Lámen"], ["dica","Sugestões"]], filtroComer, v => { filtroComer = v; renderComer(); }, true);
+  const minha = todos.filter(r => origemDe(r) !== "dica");
+  $("resumoComer").textContent = `Sua lista: você foi a ${minha.filter(fuiRest).length} de ${minha.length}. Sugestões novas: ${todos.filter(r => origemDe(r) === "dica").length}.`;
+  chips($("filtrosComer"), [["lista","Minha lista"], ["nao","Ainda não fui"], ["fui","Já fui"], ["quero","Quero ir"], ["dica","Sugestões"], ["todos","Tudo"], ["africano","Africanos"], ["vegano","Veganos"], ["japones","Japonesa"], ["lamen","Lámen"]], filtroComer, v => { filtroComer = v; renderComer(); }, true);
   const el = $("listaComer"); el.innerHTML = "";
   const ok = r => {
     if (!norm([r.nome, r.bairro, r.cozinha, (r.tags || []).join(" ")].join(" ")).includes(q)) return false;
     if (filtroComer === "todos") return true;
-    if (filtroComer === "lista") return r.origem === "lista" || r.origem === "sua";
-    if (filtroComer === "dica") return r.origem === "dica";
+    if (filtroComer === "lista") return origemDe(r) !== "dica";
+    if (filtroComer === "dica") return origemDe(r) === "dica";
     if (filtroComer === "nao") return !fuiRest(r);
     if (filtroComer === "quero" || filtroComer === "fui") return marcas["comer:" + r.id] === filtroComer;
     return (r.tags || []).includes(filtroComer);
   };
-  const grupos = [["Minha lista", r => r.origem === "lista" || r.origem === "sua"], ["Sugestões para você", r => r.origem === "dica"]];
+  const grupos = [["Minha lista", r => origemDe(r) !== "dica"], ["Sugestões para você", r => origemDe(r) === "dica"]];
   grupos.forEach(([titulo, f]) => {
     const itens = todos.filter(r => f(r) && ok(r));
     if (!itens.length) return;
