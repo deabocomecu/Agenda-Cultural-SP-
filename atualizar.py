@@ -790,6 +790,7 @@ NOTICIAS_TEMAS = [
 ]
 MAX_NOTICIAS_TEMA = 12
 JANELA_NOTICIAS = {"revistas": "120d"}  # revistas saem devagar: olhar mais para trás
+MAX_POR_FONTE = {"popular": 3, "revistas": 3, "exposicoes": 4, "cinema": 4, "shows": 4, "teatro": 4}
 MAX_POR_TEMA = {"popular": 10, "revistas": 15}  # por busca
 
 
@@ -845,8 +846,10 @@ def coletar_noticias(gosto):
             novos = []
             for x in itens:
                 ch = norm(x["t"])[:60]
-                if ch in vistos:
+                if ch in vistos or x["t"].lower().startswith("posts com a tag"):
                     continue
+                if sum(1 for y in novos if y["f"] == x["f"]) >= MAX_POR_FONTE.get(tema, 99):
+                    continue  # varia as fontes: não deixa um jornal ocupar a lista toda
                 vistos.add(ch)
                 novos.append(x)
                 if len(novos) >= MAX_POR_TEMA.get(tema, MAX_NOTICIAS_TEMA):
