@@ -12,7 +12,7 @@ window.TMDB = {
     "Animação"
    ],
    "n": 0,
-   "sc": 0.24,
+   "sc": 0.2,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "breve",
@@ -28,7 +28,7 @@ window.TMDB = {
     "Terror"
    ],
    "n": 0,
-   "sc": 0.34,
+   "sc": 0.31,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror.",
    "grupo": "breve",
@@ -46,7 +46,7 @@ window.TMDB = {
     "Mistério"
    ],
    "n": 0,
-   "sc": 0.24,
+   "sc": 0.21,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Mistério, Thriller.",
    "grupo": "breve",
@@ -64,7 +64,7 @@ window.TMDB = {
     "Terror"
    ],
    "n": 0,
-   "sc": 0.17,
+   "sc": 0.14,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Animação.",
    "grupo": "breve",
@@ -82,7 +82,7 @@ window.TMDB = {
     "Fantasia"
    ],
    "n": 7.6,
-   "sc": 0.03,
+   "sc": 0.02,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
    "grupo": "breve",
@@ -99,11 +99,28 @@ window.TMDB = {
     "Thriller"
    ],
    "n": 0,
-   "sc": 0.06,
+   "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1216052"
+  },
+  {
+   "id": 1324893,
+   "t": "Cinco Júlias",
+   "d": "2026-12-24",
+   "p": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
+   "s": "Cinco jovens mulheres, todas chamadas Júlia, encaram verdades profundas quando suas mensagens mais íntimas se tornam públicas.",
+   "g": [
+    "Comédia",
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1324893"
   },
   {
    "id": 1536433,
@@ -163,7 +180,7 @@ window.TMDB = {
     "Comédia"
    ],
    "n": 0,
-   "sc": 0.1,
+   "sc": 0.08,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "breve",
@@ -180,7 +197,7 @@ window.TMDB = {
     "Drama"
    ],
    "n": 0,
-   "sc": 0.06,
+   "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "breve",
@@ -197,29 +214,11 @@ window.TMDB = {
     "Thriller"
    ],
    "n": 0,
-   "sc": 0.06,
+   "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1701996"
-  },
-  {
-   "id": 1117898,
-   "t": "O Gatola da Cartola",
-   "d": "2026-11-05",
-   "p": "/sAUr79TPVXMmZrpsqGh6xTH9jy6.jpg",
-   "s": "O Gatola da Cartola assume sua tarefa mais difícil até agora no I.I.I.I. — Instituto para Instituir a Imaginação e a Inspiração: animar e alegrar Gabby e Sebastian, dois irmãos com dificuldade para se adaptar à cidade para a qual acabaram d",
-   "g": [
-    "Animação",
-    "Fantasia",
-    "Aventura"
-   ],
-   "n": 7.3,
-   "sc": 0.12,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Família, Animação, Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1117898"
   },
   {
    "id": 1232569,
@@ -233,65 +232,11 @@ window.TMDB = {
     "Mistério"
    ],
    "n": 6.2,
-   "sc": 0.26,
+   "sc": 0.23,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Mistério, Fantasia.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1232569"
-  },
-  {
-   "id": 1330421,
-   "t": "Lago dos Ossos",
-   "d": "2026-11-12",
-   "p": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
-   "s": "Um casal de férias tem sua viagem romântica interrompida quando outro casal, atraente e misterioso, aparece dizendo que alugaram acidentalmente a mesma casa de veraneio isolada à beira do Lago dos Ossos. Eles entram num acordo e decidem com",
-   "g": [
-    "Terror",
-    "Mistério",
-    "Thriller"
-   ],
-   "n": 5.9,
-   "sc": 0.24,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Terror, Mistério, Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1330421"
-  },
-  {
-   "id": 1157869,
-   "t": "Contos Paralelos",
-   "d": "2026-11-12",
-   "p": "/vyrIBiX5iD2c5Ru38DljRx9VgEm.jpg",
-   "s": "Em busca de inspiração para seu novo romance, Sylvie, uma escritora francesa em crise criativa, passa os dias observando secretamente os vizinhos do prédio em frente ao seu apartamento em Paris. Tentando recuperar o brilho de seus anos de p",
-   "g": [
-    "Drama",
-    "Thriller",
-    "Mistério"
-   ],
-   "n": 5.8,
-   "sc": 0.12,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Mistério, Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1157869"
-  },
-  {
-   "id": 1538497,
-   "t": "Enfeitiçadas: Bem-vindos a Hexe",
-   "d": "2026-11-26",
-   "p": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
-   "s": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
-   "g": [
-    "Animação",
-    "Aventura",
-    "Fantasia"
-   ],
-   "n": 6.4,
-   "sc": 0.12,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Família, Animação, Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1538497"
   },
   {
    "id": 1379486,
@@ -304,7 +249,7 @@ window.TMDB = {
     "Thriller"
    ],
    "n": 6.4,
-   "sc": 0.24,
+   "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
    "grupo": "cartaz",
@@ -343,6 +288,40 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1476614"
   },
   {
+   "id": 1649403,
+   "t": "George Michael: The Faith Tour",
+   "d": "2026-11-04",
+   "p": "/iYhKD5SxhCiRgcFzmjMSW3snRX0.jpg",
+   "s": "Registro das duas apresentações de George Michael na Faith Tour de 1988 no Palais Omnisports de Paris-Bercy, filmado em 35 mm.",
+   "g": [
+    "Música",
+    "Documentário"
+   ],
+   "n": 8.5,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1649403"
+  },
+  {
+   "id": 1753205,
+   "t": "Rammstein: Live in Mexico City",
+   "d": "2026-11-04",
+   "p": "/6M4nPsDpV38qOI62gDmBvJFUx7s.jpg",
+   "s": "Filmado ao longo de três noites lotadas no Foro Sol, com capacidade para 65 mil pessoas, Rammstein - Live in Mexico City registra uma das apresentações mais marcantes da monumental turnê mundial de estádios de cinco anos da banda.",
+   "g": [
+    "Música",
+    "Documentário"
+   ],
+   "n": 9.4,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1753205"
+  },
+  {
    "id": 1381071,
    "t": "Godzilla Minus Zero",
    "d": "2026-11-05",
@@ -354,11 +333,29 @@ window.TMDB = {
     "Ação"
    ],
    "n": 7.6,
-   "sc": 0.02,
+   "sc": 0.01,
    "tag": "Já visto",
    "motivo": "Está nas suas notas do Letterboxd.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1381071"
+  },
+  {
+   "id": 1117898,
+   "t": "O Gatola da Cartola",
+   "d": "2026-11-05",
+   "p": "/sAUr79TPVXMmZrpsqGh6xTH9jy6.jpg",
+   "s": "O Gatola da Cartola assume sua tarefa mais difícil até agora no I.I.I.I. — Instituto para Instituir a Imaginação e a Inspiração: animar e alegrar Gabby e Sebastian, dois irmãos com dificuldade para se adaptar à cidade para a qual acabaram d",
+   "g": [
+    "Animação",
+    "Fantasia",
+    "Aventura"
+   ],
+   "n": 7.3,
+   "sc": 0.1,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Família, Animação, Fantasia.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1117898"
   },
   {
    "id": 891621,
@@ -441,11 +438,64 @@ window.TMDB = {
     "Thriller"
    ],
    "n": 6.0,
-   "sc": 0.08,
+   "sc": 0.07,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1244523"
+  },
+  {
+   "id": 1404684,
+   "t": "Apenas uma Ilusão",
+   "d": "2026-11-12",
+   "p": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
+   "s": "Em 1985, Vincent, prestes a completar 13 anos, vive em uma família de classe média na periferia de Paris, entre um irmão mais velho e pais em conflito constante. Nesse universo instável entre a infância e a adolescência, surgem as primeiras",
+   "g": [
+    "Comédia",
+    "Drama"
+   ],
+   "n": 7.2,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1404684"
+  },
+  {
+   "id": 1330421,
+   "t": "Lago dos Ossos",
+   "d": "2026-11-12",
+   "p": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
+   "s": "Um casal de férias tem sua viagem romântica interrompida quando outro casal, atraente e misterioso, aparece dizendo que alugaram acidentalmente a mesma casa de veraneio isolada à beira do Lago dos Ossos. Eles entram num acordo e decidem com",
+   "g": [
+    "Terror",
+    "Mistério",
+    "Thriller"
+   ],
+   "n": 5.9,
+   "sc": 0.21,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Terror, Mistério, Thriller.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1330421"
+  },
+  {
+   "id": 1157869,
+   "t": "Contos Paralelos",
+   "d": "2026-11-12",
+   "p": "/vyrIBiX5iD2c5Ru38DljRx9VgEm.jpg",
+   "s": "Em busca de inspiração para seu novo romance, Sylvie, uma escritora francesa em crise criativa, passa os dias observando secretamente os vizinhos do prédio em frente ao seu apartamento em Paris. Tentando recuperar o brilho de seus anos de p",
+   "g": [
+    "Drama",
+    "Thriller",
+    "Mistério"
+   ],
+   "n": 5.8,
+   "sc": 0.1,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Mistério, Thriller.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1157869"
   },
   {
    "id": 1511171,
@@ -526,7 +576,7 @@ window.TMDB = {
     "Comédia"
    ],
    "n": 7.8,
-   "sc": 0.08,
+   "sc": 0.06,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
@@ -602,6 +652,58 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1765072"
   },
   {
+   "id": 1538497,
+   "t": "Enfeitiçadas: Bem-vindos a Hexe",
+   "d": "2026-11-26",
+   "p": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
+   "s": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
+   "g": [
+    "Animação",
+    "Aventura",
+    "Fantasia"
+   ],
+   "n": 6.4,
+   "sc": 0.1,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Família, Animação, Fantasia.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1538497"
+  },
+  {
+   "id": 1564614,
+   "t": "Leviticus: Ritual de Sangue",
+   "d": "2026-11-26",
+   "p": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
+   "s": "Dois adolescentes precisam escapar de um monstro violento capaz de se transformar na pessoa que a vítima mais deseja no mundo. Por estarem apaixonados, a criatura assume a aparência de um para atrair o outro, transformando o afeto em uma ar",
+   "g": [
+    "Terror",
+    "Romance"
+   ],
+   "n": 6.8,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Terror.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1564614"
+  },
+  {
+   "id": 1554956,
+   "t": "O Intruso",
+   "d": "2026-11-26",
+   "p": "/ymRR1YD9qJ8E6iwAJZlM6o1QP9I.jpg",
+   "s": "Em uma ilha de Orkney, dois irmãos sobrevivem caçando aves marinhas, recontando as histórias de seus antepassados ​​e defendendo a ilha dos temidos \"recém-chegados\". O mundo deles vira de cabeça para baixo com a chegada de um funcionário pú",
+   "g": [
+    "Comédia",
+    "Drama"
+   ],
+   "n": 7.2,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1554956"
+  },
+  {
    "id": 1074074,
    "t": "O Ser Querido",
    "d": "2026-11-26",
@@ -629,7 +731,7 @@ window.TMDB = {
     "Família"
    ],
    "n": 6.9,
-   "sc": 0.09,
+   "sc": 0.07,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "cartaz",
@@ -681,7 +783,7 @@ window.TMDB = {
     "Thriller"
    ],
    "n": 7.7,
-   "sc": 0.06,
+   "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
@@ -699,11 +801,28 @@ window.TMDB = {
     "Crime"
    ],
    "n": 8.6,
-   "sc": 0.06,
+   "sc": 0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação, Mistério.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/940009"
+  },
+  {
+   "id": 1452168,
+   "t": "Behemoth! Uma Vida Composta em Peças",
+   "d": "2026-12-03",
+   "p": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
+   "s": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, ele embarca em uma jornada de autoconhecim",
+   "g": [
+    "Música",
+    "Drama"
+   ],
+   "n": 7.0,
+   "sc": -0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1452168"
   },
   {
    "id": 1476746,
@@ -734,7 +853,7 @@ window.TMDB = {
     "Comédia"
    ],
    "n": 6.5,
-   "sc": 0.12,
+   "sc": 0.1,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação, Fantasia.",
    "grupo": "cartaz",
@@ -752,7 +871,7 @@ window.TMDB = {
     "Aventura"
    ],
    "n": 6.8,
-   "sc": 0.0,
+   "sc": -0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
@@ -770,7 +889,7 @@ window.TMDB = {
     "Aventura"
    ],
    "n": 6.7,
-   "sc": 0.0,
+   "sc": -0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
