@@ -347,18 +347,18 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "[Agenda Funarte SP] Documentário “Enquanto Havia um Teatro” estreia em São Paulo",
-   "f": "Governo Federal",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdFFqMnlpSFl4UWhzTXJyTFp2dW1DMW00M3Y1YmQ2blFxZnFONHhVQU9CR3pwM3doMk42T2wyLXdKa3cxWnItcVRxc1d4UTBXMXNlT09GQVB0LUZWTHE4SWQyM2pFMmxxZFAwTGtSeFhGRUxKS0Y3SjlwOUxNdFBiTjlpLXlwQ1ptOW1vSzdCRlNGOTlUTGRkaFJuRmVQV1I3V0JHaHJ0OXBkRUlhLTRpV2l0R2VjcHJFZi15QzVzcFQxU0hiVF9RUmEzYzZuYjBuT1FCVnFyZTR2Z2ZsTDVvdnZtVWs?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
    "t": "Teatro infantil em SP: peças em cartaz para crianças por região",
    "f": "São Paulo para Crianças",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NZnFpNXl3bEJNNGlmQlBfMTl3Mnhfck1XOU9yRVZtYkVjdDU1Zm55XzlhSUJKZE5PY29VQWZwWTRhY1JrME1IanpPemJwNnE5eDY2NnFDc3pZdkVwdlFnb0pZMUpRZXZ3ck81WGhxeFJ1aXd3cGJB?oc=5",
+   "tema": "teatro",
+   "r": ""
+  },
+  {
+   "t": "[Agenda Funarte SP] Documentário “Enquanto Havia um Teatro” estreia em São Paulo",
+   "f": "Governo Federal",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdFFqMnlpSFl4UWhzTXJyTFp2dW1DMW00M3Y1YmQ2blFxZnFONHhVQU9CR3pwM3doMk42T2wyLXdKa3cxWnItcVRxc1d4UTBXMXNlT09GQVB0LUZWTHE4SWQyM2pFMmxxZFAwTGtSeFhGRUxKS0Y3SjlwOUxNdFBiTjlpLXlwQ1ptOW1vSzdCRlNGOTlUTGRkaFJuRmVQV1I3V0JHaHJ0OXBkRUlhLTRpV2l0R2VjcHJFZi15QzVzcFQxU0hiVF9RUmEzYzZuYjBuT1FCVnFyZTR2Z2ZsTDVvdnZtVWs?oc=5",
    "tema": "teatro",
    "r": ""
   },
@@ -371,18 +371,18 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Peça 'A História dos Ursos Pandas' faz temporada no Teatro Escola Macunaíma",
-   "f": "Terra",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTzZmb2o3azZwTENUSWttZjZGN0w5NFZya1UwVER6OEp6UHUxTWhRbTJjbDVWTUpMMEp5MldPblpWSnZCX3o2VnpfSWhwVUVYdGRQeFlvUmlsQmI2SE10MFliWTRpbmFicXBRNDYxcldkMVduTEVsRVY0UlFzWk1LdUZtcF81UEZqSE9aa3dLT3RDZmU1bDNtWjR5aEVfNUxnRTVNY2hGaVp6V3pwVXdnaDlmS183Rkg5cU9ZTE5UVnAxVkx3UlpJOW4xVHkzaVBUd2NobjBGVW5WNzFzcWxuTGVNTjd3ZDkt?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
    "t": "Maria Clara e JP no teatro: como foi o show ‘Brincar e Imaginar’",
    "f": "São Paulo para Crianças",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZjdhamduRjRWd1ZjZG01YXlGYnNoMUJnOUVMYWR3UVllNVZHdm9XaTRKQ0h2cmhvUTFvSXg5NUFXMlVycU5VQlpXd0Jwc3M5bWFHSlJPZEpuUXlTTHFrOXJXUzBLcEVkZzlzS29JRkRVNGlMTFlISmhUZE9URmxtTnd0RUNyZXBGN1RjX21wTWI4TVFTdnhLamlna1ZlMmNRSjdsYkdSZ3dqSS16OHA5SWR3ckE5TUZGeXRrZGRtcWVzYkRDM2ZFakJYWWctbnVzMEdFdA?oc=5",
+   "tema": "teatro",
+   "r": ""
+  },
+  {
+   "t": "Peça 'A História dos Ursos Pandas' faz temporada no Teatro Escola Macunaíma",
+   "f": "Terra",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTzZmb2o3azZwTENUSWttZjZGN0w5NFZya1UwVER6OEp6UHUxTWhRbTJjbDVWTUpMMEp5MldPblpWSnZCX3o2VnpfSWhwVUVYdGRQeFlvUmlsQmI2SE10MFliWTRpbmFicXBRNDYxcldkMVduTEVsRVY0UlFzWk1LdUZtcF81UEZqSE9aa3dLT3RDZmU1bDNtWjR5aEVfNUxnRTVNY2hGaVp6V3pwVXdnaDlmS183Rkg5cU9ZTE5UVnAxVkx3UlpJOW4xVHkzaVBUd2NobjBGVW5WNzFzcWxuTGVNTjd3ZDkt?oc=5",
    "tema": "teatro",
    "r": ""
   },
@@ -419,6 +419,14 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Governo bloqueia 126 mil sites e remove 383 aplicativos de apostas em 2026",
+   "f": "Vermelho",
+   "d": "2026-12-13",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYy0wanRXTFJDTFhFdkFRbEtLdElvNDB0YjJnTHdFTDZTQ2FnNVBoX0tDeVJWUk9BV0xPZFkwVkh1RF9pcVhSN1ZrbzdsbWVDWGZnN0d1WkJuNjBMMGN4LXp2NzN6blZXai1RZGs0ZzdnWTdtVnl5X2gzbmc4LTRTUzB0d3pkTi1PZ19wVVV0cTV4ZFcwdkZrYTlkZnNlVEFfbzVVdTR0VzFac1YtTnlr?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
    "t": "Assembleia da Juventude Sem Terra debate organização e permanência no campo durante 35º Encontro Estadual do MST",
    "f": "mst.org.br",
    "d": "2026-12-12",
@@ -439,14 +447,6 @@ window.NOTICIAS = {
    "f": "Vermelho",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYmxFLTlUN0FEc1ZubVBIVndTZzdKbGl5YlRFSENuN1RUVV9ybnJoUE1vRWpPR0tiQS04T3g5UFlyVk1DbU5jTmJ4MGg4bDNEVnowUFl2bzE2bGRkNzJheHN2Q0NJczliSlJZSjhhNGNscVYxSEpRMU9XSWN4UTlSb21QQnJPWmhvMzFZRUZkcmRxSEppakRCRjdMWkhVblJIcVRsT2U4NGRaVkFPQjJGbjhfZ0haSmpQWUNjTGpFWHEtYjFMQWc?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Mulheres já são maioria na pós-graduação, mas desigualdade persiste na docência",
-   "f": "Vermelho",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTEtpUnFjVWVmRFhsZE1wNEJFV2piSkJLRVVSa1hUbzdZODMzZ19GT1BGaEw1Z2c0QkcwbFVpNnVIOGlvT3BGc056ZHFjMWxaUUJXX3lBNmpNVG9lY1hhcTlYR2VWUU1XZTBjaVNrUllWRnF1OWQzY1dUMTNJeVJBUHREeS00NC1WXzBhUjJTdXVta3dPRmFvLVdabHBvRDB6cFdORjVFanptanlXZU5IeXB5RU4?oc=5",
    "tema": "popular",
    "r": ""
   },
@@ -491,6 +491,14 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Mulheres já são maioria na pós-graduação, mas desigualdade persiste na docência",
+   "f": "Vermelho",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTEtpUnFjVWVmRFhsZE1wNEJFV2piSkJLRVVSa1hUbzdZODMzZ19GT1BGaEw1Z2c0QkcwbFVpNnVIOGlvT3BGc056ZHFjMWxaUUJXX3lBNmpNVG9lY1hhcTlYR2VWUU1XZTBjaVNrUllWRnF1OWQzY1dUMTNJeVJBUHREeS00NC1WXzBhUjJTdXVta3dPRmFvLVdabHBvRDB6cFdORjVFanptanlXZU5IeXB5RU4?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
    "t": "Globo de Ouro 2027: indicações destacam disputas políticas, autoritarismo e conflitos sociais",
    "f": "Vermelho",
    "d": "2026-12-07",
@@ -511,14 +519,6 @@ window.NOTICIAS = {
    "f": "Vermelho",
    "d": "2026-11-26",
    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnYzOVd3Vng4SEFCeTRQXzlhT1AyamUxZlFFU3VBQmVVU3J0bHNoanloQ0IybmFzU1dzX28wbDZhV1FreFZ4Zi1JZmRiRndkem11VC1pblVUcFlCNGZCOWhobzIxem1OUjdSWmk5WFI5YXl5ZFVrSmJra1NvZkl3WWZaVFdab1ZXUGRPNVQwUGZOOXBPMXBsODNNRUlMbXRCWEp0RWZSVFRacnhibFQtLQ?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Há 21 anos, o Brasil perdia Francisco Milani, o comunista do humor",
-   "f": "Vermelho",
-   "d": "2026-08-13",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUElUUFNyRjk4VDdpN2Y2d3BkLVVuOHhjamxUUmV3SHM2eGFoUjdiMEktWVRiSG8tbXFaSXBKaURXNHloQ1hmaVRZOW5oZVZoZ1lWSWtiZC1fTmh3czg2TmpQMTBlSVk3dHVGc2pEeGdFQTFXQnJWM1QxTnVDMjhmcEk0TFdSdDNObUd1emtoRG53MUgyWlBLWlJ3blNWMXlHTUE?oc=5",
    "tema": "popular",
    "r": ""
   },
@@ -747,6 +747,14 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Trailers do filme LINKIN PARK: UNSHATTER",
+   "f": "Ingresso.com",
+   "d": "2026-12-13",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSWs2amkzYWpsZjNKVDZ1Z19uQnlkbGdEOG5oZm5oLVRHdXlYYTlCQTVnckY3MVQwZk1KT28xYW83NE50UWFjZ2JnajM5ajNlbFQ2T3N4M09saXJORjhvTlhvRmc0UFZpWXNlMHZvMkVUTHlKSXRjc3N2b28xcE1YNkJzbXZZUUpnc1FfVDdwNjhWT0tuQXlNS1pjZS1oc014X0cydjE4RmNEUnhmOUM4dk51c09PV0NhbVN4MVBtU2oxVFJScXJQSDh4TEhqYzNPV1plVzNNVHZVQVc0MlhEQ1lmR2Nrc21lb3JsbnA2WjJ2cERPVlk5RG9fRQ?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
    "t": "Racionais MC's apostam em game para lançar EP inédito",
    "f": "Academia Brasileira de Marketing",
    "d": "2026-12-13",
@@ -779,14 +787,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Shows de janeiro no Rio em 2027 reúnem System of a Down, Faith No More, BK’ e Rush",
-   "f": "Sopa Cultural",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54QnRqM2wzZGk1VFlQMEZtOU9pUkY5YWpRREpHbEdLTW1Mb2MyaWV5U0xiZmZSLWh1aEtGbjB3c1ZBRzRDNi15b1dtVlNJcS03Q2cteHowVVMwaVlr?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
    "t": "Racionais MC’s lançam jogo de luta que libera faixas do novo EP",
    "f": "Live MKT News",
    "d": "2026-12-13",
@@ -803,14 +803,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "LINKIN PARK: UNSHATTER",
-   "f": "Ingresso.com",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWjd6Sk9rNERhWjdQX0VJRXNoZUs1SFZfTHZnSGVuTDVrakoyMkszNy1mbE9jeHVfZllWYjBQYXVob2otRFhPd243Q2Zoekd5RVVuY1RHXzZNQzVQR2xDdzRrNnM4Nlp5SkdFcGQxdk9xdTR5ZkJ1N1dhZGRwSC1nOGp1emFOY2NIVlFtQXJxTi1KU1BPbmI2MGZlaEVmZjdUWjhDVHozb2xueGJqNjJxUXBESUVQTmd3WXlfY2pYcjFpeTJKRHJUbzJ6Z1dtZGdRV2F2UlZYSVBFOTIyTVYtbjl6UWtuYWd4MnhqNDJhanVpMUJWRlA3WmtwMlpJQ2FGakRJRQ?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
    "t": "Linkin Park é a maior banda de rock de 2026, aponta a Pollstar",
    "f": "89 A Rádio Rock",
    "d": "2026-12-12",
@@ -823,6 +815,14 @@ window.NOTICIAS = {
    "f": "G1",
    "d": "2026-12-12",
    "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONFlzbXlqOGVha0Z0VmtNdS1wM0gzRzhOeTFwSTVENkZ6SUhFRkZOay1aTGk4WWZJUVpCX1lCR3BncmRrcUtEQkxyUTRwV2xOZnFJb0g0LXM3aVRzQnp3ZzlmMFJWNEJoMWlFTGc0VnJ0LUhtMHd1QXlHaERWSUF6TDBYSFcyQ01CTlFtcWtmNlBwYnpNbnZKUG1Gb2xSZVA3U2w0YTRaX0dWVHpCem9GYkgtT05mRUZRRHNISVJpVVJHcHBtUmdKVHVKWjN2SEd1NHdRN1ZjbGFGclpINC1oWUxERjF2dVlSNUxiQjdBazJRbTdVSElDai1EVVhLR1ItRzFuNHlVeHpQZExZR0RR0gGeAkFVX3lxTFB4WWw3TVNwTEwyUWhJY09yTEMyamNrS1g1dUJ2MURvZnVqdlhjMUVIWnNVN3A4VzdtNVhhN1FXRG5TXzllUVdpeGQ3OU8zX1ZvNHhORVlIR0pIM2lMeVpDNDBBcFUxQnhjTWhqR1RBUEhrNkplNnBFaEdUTXlKYXc4REdYNzRXT3hVSGVzeEFLT2RxOFpzNkhQQUFqb1NrU3UxSFdGcXo2X3hvYV9ORlliYmZ2a0Q3am1teWsxaTIwTUZTZEZscFVDSE13X0NEOUtMS0Nwcm85VGRhMVdsN05mMTQtVWtXZ04yRWh3WU5MdDVETDRmc3BxSzhvcGJGYU1Ba0pDYWZpc21fX0hqOGJSbXRaME13UTRueENobEE?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "Racionais MC’s anunciam terradeninguem.com, primeiro EP de inéditas em 12 anos",
+   "f": "Moodgate",
+   "d": "2026-12-12",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc1BweTVWaTFTeTdpLW9KWjYxTnNIdllxVm1GT1VyaW5nN2Y2ZlZTSnR1Z3hfNWsyU2RlemF2Wlo1ZU9IbUZ0SXhOTkFrd3BiZ1gxRzJnMFJyalFkcENjX2M5Mkk1OFlBUGxEUVctSHJBYTY3WU5zWVJObzNrN3JNNDdodHhBT3hjVmUxcWVFd2N3MFZDWlBKT2ZBNGxxa29Hc0Vab0VYc3dBX19IVV9hemNB?oc=5",
    "tema": "artistas",
    "r": ""
   }

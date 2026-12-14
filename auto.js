@@ -30,6 +30,7 @@ window.AUTO = {
    "link": "https://museuafrobrasil.org.br/exposicao/afriquia-o-artista-como-colecionador/",
    "fonte": "Museu Afro Brasil",
    "auto": true,
+   "img": "https://museuafrobrasil.org.br/wp-content/uploads/2026/06/Afriquia_1254x1254_mais_preenchido.png",
    "fim": "2027-01-31"
   },
   {
@@ -60,6 +61,7 @@ window.AUTO = {
    "link": "https://masp.org.br/exposicoes/historias-latino-americanas",
    "fonte": "MASP",
    "auto": true,
+   "img": "https://nyc3.digitaloceanspaces.com/masp/images/img_01_masp_preto_branco.jpg",
    "fim": "2027-01-31"
   },
   {
@@ -120,6 +122,7 @@ window.AUTO = {
    "link": "https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/",
    "fonte": "MAM",
    "auto": true,
+   "img": "https://mam.org.br/wp-content/uploads/2025/11/captura-de-tela-2026-05-19-as-114154.png",
    "fim": "2027-01-10"
   },
   {
@@ -135,6 +138,7 @@ window.AUTO = {
    "link": "https://museuafrobrasil.org.br/exposicao/nzo-memorias-afro-brasileiras-2/",
    "fonte": "Museu Afro Brasil",
    "auto": true,
+   "img": "https://museuafrobrasil.org.br/wp-content/uploads/2026/11/Poster-Terracota-de-Memorias-Afro-brasileiras-2.png",
    "fim": "2027-02-28"
   },
   {
@@ -150,6 +154,7 @@ window.AUTO = {
    "link": "https://mis-sp.org.br/exposicao/marilia-mendonca-sentimento-louco/",
    "fonte": "MIS (exposições)",
    "auto": true,
+   "img": "https://mis-sp.org.br/wp-content/uploads/2026/07/Marilia-Mendonca_Banner_site-scaled.png",
    "fim": "2027-01-25"
   },
   {
@@ -180,6 +185,7 @@ window.AUTO = {
    "link": "https://mis-sp.org.br/exposicao/caleidoscopio-xapiri-yanomam/",
    "fonte": "MIS (exposições)",
    "auto": true,
+   "img": "https://mis-sp.org.br/wp-content/uploads/2026/10/folder-4-revisado_Pagina_2_Imagem_0001.jpg",
    "fim": "2027-01-04"
   },
   {
@@ -195,6 +201,7 @@ window.AUTO = {
    "link": "https://masp.org.br/exposicoes/rosa-elena-curruchich-cronicas-de-comalapa",
    "fonte": "MASP",
    "auto": true,
+   "img": "https://nyc3.digitaloceanspaces.com/masp/images/img_01_masp_preto_branco.jpg",
    "fim": "2027-04-04"
   },
   {
@@ -210,6 +217,7 @@ window.AUTO = {
    "link": "https://masp.org.br/exposicoes/pablo-delano-museu-da-antiga-colonia",
    "fonte": "MASP",
    "auto": true,
+   "img": "https://nyc3.digitaloceanspaces.com/masp/images/img_01_masp_preto_branco.jpg",
    "fim": "2027-01-31"
   },
   {
@@ -225,6 +233,7 @@ window.AUTO = {
    "link": "https://masp.org.br/exposicoes/sala-de-video-edgar-calel",
    "fonte": "MASP",
    "auto": true,
+   "img": "https://nyc3.digitaloceanspaces.com/masp/images/img_01_masp_preto_branco.jpg",
    "fim": "2027-01-31"
   },
   {
@@ -240,6 +249,7 @@ window.AUTO = {
    "link": "https://museuafrobrasil.org.br/exposicao/encantario-ibeji-salve-as-criancas/",
    "fonte": "Museu Afro Brasil",
    "auto": true,
+   "img": "https://museuafrobrasil.org.br/wp-content/uploads/2026/10/Encantario_Ibejis_1254x1254.png",
    "fim": "2027-03-01"
   },
   {
@@ -270,6 +280,7 @@ window.AUTO = {
    "link": "https://www.itaucultural.org.br/secoes/agenda/ocupacao-itau-cultural-homenageia-o-cineasta-hector-babenco",
    "fonte": "Itaú Cultural",
    "auto": true,
+   "img": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/20643/file/optimized-79e7c5d8fb3f4e4d40ad77575a355b21.jpeg",
    "fim": "2027-02-14"
   },
   {
@@ -285,6 +296,7 @@ window.AUTO = {
    "link": "https://museuafrobrasil.org.br/exposicao/emanoel-araujo-ventos-do-benin/",
    "fonte": "Museu Afro Brasil",
    "auto": true,
+   "img": "https://museuafrobrasil.org.br/wp-content/uploads/2026/11/Banner_VENTOS_DO_BENIM_1254x1254px-1.png",
    "fim": "2027-02-21"
   },
   {
@@ -300,6 +312,7 @@ window.AUTO = {
    "link": "https://masp.org.br/exposicoes/jesus-soto",
    "fonte": "MASP",
    "auto": true,
+   "img": "https://nyc3.digitaloceanspaces.com/masp/images/img_01_masp_preto_branco.jpg",
    "fim": "2027-04-04"
   },
   {
@@ -315,6 +328,7 @@ window.AUTO = {
    "link": "https://masp.org.br/exposicoes/manuel-herreros-mateo-manaure-mi-nombre-es-venezuela",
    "fonte": "MASP",
    "auto": true,
+   "img": "https://nyc3.digitaloceanspaces.com/masp/images/img_01_masp_preto_branco.jpg",
    "fim": "2027-04-04"
   },
   {
@@ -345,6 +359,7 @@ window.AUTO = {
    "link": "https://mis-sp.org.br/exposicao/tudo-que-paira-nova-fotografia-2026/",
    "fonte": "MIS (exposições)",
    "auto": true,
+   "img": "https://mis-sp.org.br/wp-content/uploads/2026/11/7082211463_5f0c6e16e8_o.jpg",
    "fim": "2027-01-31"
   },
   {
@@ -360,6 +375,7 @@ window.AUTO = {
    "link": "https://www.itaucultural.org.br/secoes/agenda/entrecodigos-coloca-arte-e-inteligencia-artificial-em-dialogo-no-itau-cultural",
    "fonte": "Itaú Cultural",
    "auto": true,
+   "img": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/21005/file/optimized-20968a4fdebac4791a21929852efd2e5.jpeg",
    "fim": "2027-03-07"
   },
   {
@@ -375,6 +391,7 @@ window.AUTO = {
    "link": "https://museuafrobrasil.org.br/exposicao/exposicao-revista-raca-brasil-30-anos/",
    "fonte": "Museu Afro Brasil",
    "auto": true,
+   "img": "https://museuafrobrasil.org.br/wp-content/uploads/2026/12/Revista_Raca_1254x1254_sem_desfoque.png",
    "fim": "2027-05-13"
   }
  ]

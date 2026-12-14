@@ -1,7 +1,7 @@
-Rodou em 14/12/2026 00:10 (Brasília)
+Rodou em 14/12/2026 00:33 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=7, corpo=7, h1=156, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=6, corpo=7, h1=156, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -26,9 +26,11 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 182213 caracteres
-Links candidatos: 17 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 181730 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
+  [lido] 19/12/2026  | Samba da Rosa
 Guardados depois do filtro: 0
 
 ## MASP
@@ -102,7 +104,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 552217 caracteres
+Tamanho: 548423 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 5
@@ -116,7 +118,7 @@ Guardados depois do filtro: 5
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 226217 caracteres
+Tamanho: 226921 caracteres
 Links candidatos: 12 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 2
   (sem data) https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural | “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural :: DEPOIS DO TÍTULO: “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (quinta-feira), o espetáculo A dança das cores , que celebra  || DATAS NO TEXTO: ...” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural ... || ...isuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (qu.
 Guardados depois do filtro: 2
@@ -340,6 +342,15 @@ Tamanho: 72715 caracteres
 Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
+## TMDB
+Pesos de gênero (maior = você gosta mais): Terror=0.68, Família=0.67, Fantasia=0.60, Drama=0.58, Thriller=0.57, Ação=0.57
+Filmes candidatos: 82 | guardados: 60
+  - 2026-10-29 | Combina com você | Feito Pipa
+  - 2026-11-04 | Combina com você | O Sentido da Vida
+  - 2026-11-05 | Combina com você | Klara e o Sol
+  - 2026-11-05 | Combina com você | O Gatola da Cartola
+  - 2026-11-05 | Combina com você | Cavalo Selvagem Nove
+
 ## Notícias: Exposições
 Lidas: 100 | guardadas: 12
   - 2026-12-13 | Sesc São Paulo | Pinta e Borda: O inesperado à espreita
@@ -392,4 +403,4 @@ Lidas: 100 | guardadas: 13
 Lidas: 100 | guardadas: 12
   - 2026-12-13 | G1 | Grupo Racionais MC's reúne Seu Jorge, Max de Castro, Rashid e Luccas Carlos nos 
   - 2026-12-13 | Rolling Stone Brasil | Racionais MC’s anunciam tracklist e participações em novo EP; confira
-  - 2026-12-13 | Academia Brasileira de Marketing | Racionais MC's apostam em game para lançar EP inédito
+  - 2026-12-13 | Ingresso.com | Trailers do filme LINKIN PARK: UNSHATTER
