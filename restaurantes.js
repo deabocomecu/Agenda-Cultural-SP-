@@ -32,6 +32,6 @@ window.COMER = {
     { id: "rato-rosa", nome: "Rato Rosa", bairro: "República", cozinha: "Pizzaria vegana", tags: ["vegano"], origem: "dica" },
     { id: "camelia-ododo", nome: "Camélia Òdòdó", bairro: "Vila Madalena", cozinha: "Orgânica, vegetariana e vegana (chef Bela Gil)", tags: ["vegano", "brasileiro"], origem: "dica" },
     { id: "gopala", nome: "Gopala", bairro: "Cerqueira César e Vila Madalena", cozinha: "Indiana com ingredientes brasileiros, vegetariana e vegana", tags: ["vegano"], origem: "dica" },
-    { id: "banana-verde", nome: "Banana Verde", bairro: "Vila Madalena", cozinha: "Vegetariana sofisticada, com opções veganas", tags: [], origem: "dica" }
+    { id: "banana-verde", nome: "Banana Verde", bairro: "Vila Madalena", cozinha: "Vegetariana sofisticada, com opções veganas", tags: ["vegetariano"], origem: "dica" }
   ]
 };
