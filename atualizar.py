@@ -725,7 +725,7 @@ def shows_curtos(corpo, url):
     for i, m in enumerate(ms):
         fim_txt = ms[i + 1].start() if i + 1 < len(ms) else m.end() + 60
         titulo = corpo[m.end(): min(fim_txt, m.end() + 80)]
-        titulo = re.split(r"\s(?:Ver agenda|Ver todos|Ingressos?|Comprar|Saiba|Confira|Conhe[çc]a|Fale|Siga)\b|--|<!", titulo)[0].strip(" -–—|:")
+        titulo = re.split(r"\s(?:Ver agenda|Ver todos|Ingressos?|Comprar|Saiba|Confira|Conhe[çc]a|Fale|Siga|Mais atra[çc][õo]es|Aberto|Esgotado|Encerrado)\b|--|<!", titulo)[0].strip(" -–—|:")
         if len(titulo) < 3:
             continue
         d = datas_do_texto(f"{m.group(1)} {m.group(2)}")
