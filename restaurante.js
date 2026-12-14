@@ -13,7 +13,7 @@ window.COMER = {
     { id: "mama-africa", nome: "Mama Africa", bairro: "", cozinha: "Africana", tags: ["africano"], origem: "lista", obs: "Tem mais de uma unidade. Confira a mais perto de você no Maps." },
     { id: "mocoto", nome: "Mocotó", bairro: "Vila Medeiros", cozinha: "Nordestina", tags: ["brasileiro"], origem: "dica" },
     { id: "casa-de-francisca", nome: "Casa de Francisca", bairro: "Centro", cozinha: "Brasileira, com música ao vivo", tags: ["brasileiro"], origem: "dica" },
-    { id: "armazem-do-campo", nome: "Armazém do Campo", bairro: "", cozinha: "Brasileira", tags: ["brasileiro"], origem: "dica" },
+    { id: "armazem-do-campo", nome: "Restaurante da Reforma Agrária (Armazém do Campo)", bairro: "Campos Elíseos", cozinha: "Brasileira, alimentos agroecológicos de assentamentos", tags: ["brasileiro"], origem: "dica", obs: "Alameda Nothmann, 806. Segunda a sábado, no almoço. Também é empório, café e espaço cultural, com rodas de samba e debates." },
     { id: "tordesilhas", nome: "Tordesilhas", bairro: "Jardins", cozinha: "Brasileira", tags: ["brasileiro"], origem: "dica" },
     { id: "cora", nome: "Cora", bairro: "", cozinha: "Brasileira", tags: ["brasileiro"], origem: "dica" },
     { id: "amazonia", nome: "Amazônia Casa Brasileira", bairro: "", cozinha: "Ingredientes do Norte", tags: ["brasileiro"], origem: "dica" }
