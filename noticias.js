@@ -187,10 +187,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Festival de Cinema Brasileiro em Tóquio exibe filmes de Kleber Mendonça Filho e documentário sobre Zico",
-   "f": "Rádio Metrópole",
+   "t": "Exibidores se manifestam contra ausência da janela de cinema",
+   "f": "Meio e Mensagem",
    "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWmR5TG1XUng5VnRMNUdCc0sycWIzLUhnUXFkMUw5SldDazI5Y0x4QXRqT0ZjQ1MycHc3UDN6YzhnS0djNUZVdmlnQUJMdE9DZENLRjFsZFFvREFVTlA3Tzh3cEZzM0pFOXp6Y0NtZjJLVXNFUng4Y3hKRXRHSVNuczdJVDI3VTByYXVMdVF3NnF5QmF3ajBpQ1hXR1hITlBKN0ZiVEFTcklrdmtwTE9mNUxRMnJkUXVtd2ROSmw2Zm4xZFlqa3gyUm52VkVVOUdNM3ljLWs4YW9mbmxGNU5FVmVDeDRTYzZH?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2h3NUZpVWlMR3p1SFRKb0labUxycUtJOFlrZXpKRjEzWkozY0pVWmxKcGIxaHozYXhUT2x1YkphVGFRcDh6UXJlbW1vUHEtQ1MtS3laeVZzN3pIWWN2cjFYYkRvb0V5NUY4NFpLZ1FqSHJmUGMzeEttcWpGUnZadjhaUzNfYzdfNnFhYkEtbE1BX3R4SFpNX1lCc0VyM1d4?oc=5",
    "tema": "cinema",
    "r": ""
   },
@@ -207,14 +207,6 @@ window.NOTICIAS = {
    "f": "GZH",
    "d": "2026-12-13",
    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZEJvUkItaFFIX2M1dUJabFFDMG9iOG1pQTVRaG5obDJKbnhpUUs1TTRPZ3BpY01tY2lTYVhqalpNRDdkTEd1NzliTldxS0piYVN2d1ZrQl95eV8wV3JGaU1MMW1mTzJMZm5vTzJwbi1tTVExV0VHOFVVSHlscjlEUUNrSkpFM3U1YmRsZHFOOWcwUUh4Q2REZ2Nqa3BKZVJUaEFLZXV0ZG5NbE1TUWEwaVg5MWtzZnhkenRkcnNUZmMzQkJrMEtOSlRvQkZXdXRjazdFU3o3cE9mRkJJZVlBUEdqalBNMzNmRGdFallxWl9fN3dWSHIwS290Rno?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Liberation Festival 2026: como foi",
-   "f": "89 A Rádio Rock",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ214amI2dXRPaDduTVpCbXdZdGJXX1FCemNrSzJKTWhzU3B2bXR6cHFUTXg0d3M3Wktrc2xsMmZiam1wT1NhLXRMZ05pZDd2RWhKYlRvNnlVaHJURHdIMmc3UGEyb1QtZGk5dkZua1V4T2JYa0I2SEp3UnJZTHVvYVV5cFBLQXlWVXV5dnVxZVZSM3hwdTdQVWw3UDBDQ01KSi1sZUNn?oc=5",
    "tema": "shows",
    "r": ""
   },
@@ -291,6 +283,14 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Bon Jovi volta ao Brasil após oito anos e fará show único no The Town 2027, em São Paulo",
+   "f": "São Paulo para Crianças",
+   "d": "2026-12-10",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4U1dwMzF0cmQ4OWp5dUUyRkNhZGs3OUh5WEtfUzhxelJOWWlON2cxQ3ZYdERWdlRONVZVSkIxTWh0aFc3M1lrYm9hZFF5TkxBVUFBTlNuZEFnYUpVR19QNVZjMlU2MTJDc3RV?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
    "t": "Documentário sobre o Teatro de Contêiner estreia com sessões grátis",
    "f": "VEJA SÃO PAULO",
    "d": "2026-12-13",
@@ -347,18 +347,18 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Teatro infantil em SP: peças em cartaz para crianças por região",
-   "f": "São Paulo para Crianças",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NZnFpNXl3bEJNNGlmQlBfMTl3Mnhfck1XOU9yRVZtYkVjdDU1Zm55XzlhSUJKZE5PY29VQWZwWTRhY1JrME1IanpPemJwNnE5eDY2NnFDc3pZdkVwdlFnb0pZMUpRZXZ3ck81WGhxeFJ1aXd3cGJB?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
    "t": "[Agenda Funarte SP] Documentário “Enquanto Havia um Teatro” estreia em São Paulo",
    "f": "Governo Federal",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdFFqMnlpSFl4UWhzTXJyTFp2dW1DMW00M3Y1YmQ2blFxZnFONHhVQU9CR3pwM3doMk42T2wyLXdKa3cxWnItcVRxc1d4UTBXMXNlT09GQVB0LUZWTHE4SWQyM2pFMmxxZFAwTGtSeFhGRUxKS0Y3SjlwOUxNdFBiTjlpLXlwQ1ptOW1vSzdCRlNGOTlUTGRkaFJuRmVQV1I3V0JHaHJ0OXBkRUlhLTRpV2l0R2VjcHJFZi15QzVzcFQxU0hiVF9RUmEzYzZuYjBuT1FCVnFyZTR2Z2ZsTDVvdnZtVWs?oc=5",
+   "tema": "teatro",
+   "r": ""
+  },
+  {
+   "t": "Teatro infantil em SP: peças em cartaz para crianças por região",
+   "f": "São Paulo para Crianças",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NZnFpNXl3bEJNNGlmQlBfMTl3Mnhfck1XOU9yRVZtYkVjdDU1Zm55XzlhSUJKZE5PY29VQWZwWTRhY1JrME1IanpPemJwNnE5eDY2NnFDc3pZdkVwdlFnb0pZMUpRZXZ3ck81WGhxeFJ1aXd3cGJB?oc=5",
    "tema": "teatro",
    "r": ""
   },
