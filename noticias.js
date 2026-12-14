@@ -203,10 +203,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Sandy e Junior: pré-venda de ingressos começa nesta terça; veja preços e como comprar",
-   "f": "GZH",
+   "t": "Festival Villa Country com Luan Pereira, Ayala & Julio Cesar em São Paulo",
+   "f": "topingressos.com.br",
    "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZEJvUkItaFFIX2M1dUJabFFDMG9iOG1pQTVRaG5obDJKbnhpUUs1TTRPZ3BpY01tY2lTYVhqalpNRDdkTEd1NzliTldxS0piYVN2d1ZrQl95eV8wV3JGaU1MMW1mTzJMZm5vTzJwbi1tTVExV0VHOFVVSHlscjlEUUNrSkpFM3U1YmRsZHFOOWcwUUh4Q2REZ2Nqa3BKZVJUaEFLZXV0ZG5NbE1TUWEwaVg5MWtzZnhkenRkcnNUZmMzQkJrMEtOSlRvQkZXdXRjazdFU3o3cE9mRkJJZVlBUEdqalBNMzNmRGdFallxWl9fN3dWSHIwS290Rno?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEx0WXFuRHRDTGJLTjVjYnNvcGVkNFRGdHBJRmljTGhiYjVEUzZFS2xVZVhMMmlISGxVZjNpX0tnU1lqTjcxa2dYMTk5QUhGREQxcEoyOFNCSmtFQ0hRQ2xJS1hwQzlWUDRoNzFtWmNxWFdjQzBqMU5ndUxMNW5XaU1QVi1LWEEtV3ZzSXJZM3QzSVV2TlVFOEFGVjlrR2c5?oc=5",
    "tema": "shows",
    "r": ""
   },
@@ -215,6 +215,30 @@ window.NOTICIAS = {
    "f": "89 A Rádio Rock",
    "d": "2026-12-13",
    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ214amI2dXRPaDduTVpCbXdZdGJXX1FCemNrSzJKTWhzU3B2bXR6cHFUTXg0d3M3Wktrc2xsMmZiam1wT1NhLXRMZ05pZDd2RWhKYlRvNnlVaHJURHdIMmc3UGEyb1QtZGk5dkZua1V4T2JYa0I2SEp3UnJZTHVvYVV5cFBLQXlWVXV5dnVxZVZSM3hwdTdQVWw3UDBDQ01KSi1sZUNn?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "Dimmu Borgir no Liberation Festival 2026: veja cinco vídeos do show em São Paulo",
+   "f": "MND Metal Never Die",
+   "d": "2026-12-13",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUnl1eUhUZkd4VEM2djNtUTZRS2Y4amVHcWxhU2ZjX28xX2loSzh5UG5Jcmtob19mU2NxNVBtTUhlMnJudi1aWmNmX3Frekwwbng2T3FPTzdLVFpOcUdmZGplYnFKdTRYNV9kSnBYNFlRa2lXQzVDTTI2NERzMUhqeDVrRWh5QXp5dldubUF1bGE3TTdaN0lCMlRIYVhfTHB3dDFEMzdqcWR5bjMt?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "Sandy e Junior: pré-venda de ingressos começa nesta terça; veja preços e como comprar",
+   "f": "GZH",
+   "d": "2026-12-13",
+   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZEJvUkItaFFIX2M1dUJabFFDMG9iOG1pQTVRaG5obDJKbnhpUUs1TTRPZ3BpY01tY2lTYVhqalpNRDdkTEd1NzliTldxS0piYVN2d1ZrQl95eV8wV3JGaU1MMW1mTzJMZm5vTzJwbi1tTVExV0VHOFVVSHlscjlEUUNrSkpFM3U1YmRsZHFOOWcwUUh4Q2REZ2Nqa3BKZVJUaEFLZXV0ZG5NbE1TUWEwaVg5MWtzZnhkenRkcnNUZmMzQkJrMEtOSlRvQkZXdXRjazdFU3o3cE9mRkJJZVlBUEdqalBNMzNmRGdFallxWl9fN3dWSHIwS290Rno?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "HammerFall no Brasil em 2027: quatro shows, datas e ingressos",
+   "f": "MND Metal Never Die",
+   "d": "2026-12-13",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUUVzdVlkSkxQRDJzX2xOdElaRTREU1J5U29EY0RxR1RLdU5vTkszTzFCTWxpT3NqeDNHSDJ2M2lpT0o4eUg4ektmcVlqejFOU2pVNUN6NUtPbDltcHB3N2wxQnp2M1F6UlNtNC14ZTVZM25JWUJfcTNjZ092TC10cGZLa1Njd2FvbXpwSWlXaTE2dw?oc=5",
    "tema": "shows",
    "r": ""
   },
@@ -263,30 +287,6 @@ window.NOTICIAS = {
    "f": "Igor Miranda",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFU4SXNYVU5ZdGtsT2RHS1N5cEVWR2N3aV9DWTdJTGFQWGxmdVJ0UTBxR3hyQ2V6ZGJpaXhKQkJya3h2ekMxNjBkN0d2TkUyVmt5MUQtOTcyRk9mbE01eHY1em8yejFuUVh1bHBqcGlnQWFPREtjOWNfSV9va1lCcEdXakd0VmFLdW0xLWVlME1McVNf?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Boicote bolsonarista não impacta venda de ingressos de shows de Sandy e Junior",
-   "f": "Aos Fatos",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOGl6NXZNM1VuQjZFMzdxOFlVRVVpZjFIbm9uRnlkWEVhN1QtOE40bmNwRnZWT3prOFhrdXpFZTlNVG5wQ01mc0EtYW01TkdHVG5CSV8wSjFCQm1IcU52VFhDMGdlVXJkakk2TWJoM2xHR2tQQlVGUmo5VWhhakRjMHN2UFA2UENPNEU5Qw?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Bon Jovi e São Paulo, de 1990 ao The Town",
-   "f": "89 A Rádio Rock",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT2hvUkthTlB3dVRsRnFIY09NM0NOalFLMEhGRzBBR3ZMRWdtTE5KMjdVbUQ5QktTQ01MWWlJWUl0VUxadkFwOXNaVFhFZEo4QUJnU09EOThxQjJvVkNwMlRlNHdLcjJBOER3eUlfTl9qTGhMdTdxbnhpNzRteV95TDhDTGdrV1psbVJsbA?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Alanis Morissette anuncia show em São Paulo em novembro de 2027",
-   "f": "Guia Folha",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjFpNFNfS2hHU2M5VmE2TmZ2MjJqTmVUYVh0c0hvTjEwTUJReDczekRaM0h6UHNpdlZRdnlCT2FteFVGNXowOUN0Y2M1NWJBSllCNjA5Z2NRZlY3ay00Q3o1aEVGeGlxZE5hLU1VcmVvNURFdkVCbDNjY3o5SU9xVi1ZVDJwclZnX0cxZnJWNnc5RzZzeWJEQ2JxZnA1SU56N2VWc2hEaFMzTGlNRlVVSDFxOA?oc=5",
    "tema": "shows",
    "r": ""
   },
@@ -347,18 +347,18 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "[Agenda Funarte SP] Documentário “Enquanto Havia um Teatro” estreia em São Paulo",
-   "f": "Governo Federal",
-   "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdFFqMnlpSFl4UWhzTXJyTFp2dW1DMW00M3Y1YmQ2blFxZnFONHhVQU9CR3pwM3doMk42T2wyLXdKa3cxWnItcVRxc1d4UTBXMXNlT09GQVB0LUZWTHE4SWQyM2pFMmxxZFAwTGtSeFhGRUxKS0Y3SjlwOUxNdFBiTjlpLXlwQ1ptOW1vSzdCRlNGOTlUTGRkaFJuRmVQV1I3V0JHaHJ0OXBkRUlhLTRpV2l0R2VjcHJFZi15QzVzcFQxU0hiVF9RUmEzYzZuYjBuT1FCVnFyZTR2Z2ZsTDVvdnZtVWs?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
    "t": "Teatro infantil em SP: peças em cartaz para crianças por região",
    "f": "São Paulo para Crianças",
    "d": "2026-12-11",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NZnFpNXl3bEJNNGlmQlBfMTl3Mnhfck1XOU9yRVZtYkVjdDU1Zm55XzlhSUJKZE5PY29VQWZwWTRhY1JrME1IanpPemJwNnE5eDY2NnFDc3pZdkVwdlFnb0pZMUpRZXZ3ck81WGhxeFJ1aXd3cGJB?oc=5",
+   "tema": "teatro",
+   "r": ""
+  },
+  {
+   "t": "[Agenda Funarte SP] Documentário “Enquanto Havia um Teatro” estreia em São Paulo",
+   "f": "Governo Federal",
+   "d": "2026-12-11",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdFFqMnlpSFl4UWhzTXJyTFp2dW1DMW00M3Y1YmQ2blFxZnFONHhVQU9CR3pwM3doMk42T2wyLXdKa3cxWnItcVRxc1d4UTBXMXNlT09GQVB0LUZWTHE4SWQyM2pFMmxxZFAwTGtSeFhGRUxKS0Y3SjlwOUxNdFBiTjlpLXlwQ1ptOW1vSzdCRlNGOTlUTGRkaFJuRmVQV1I3V0JHaHJ0OXBkRUlhLTRpV2l0R2VjcHJFZi15QzVzcFQxU0hiVF9RUmEzYzZuYjBuT1FCVnFyZTR2Z2ZsTDVvdnZtVWs?oc=5",
    "tema": "teatro",
    "r": ""
   },
@@ -371,18 +371,18 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Peça 'A História dos Ursos Pandas' faz temporada no Teatro Escola Macunaíma",
-   "f": "Terra",
+   "t": "Maria Clara e JP no teatro: como foi o show ‘Brincar e Imaginar’",
+   "f": "São Paulo para Crianças",
    "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTzZmb2o3azZwTENUSWttZjZGN0w5NFZya1UwVER6OEp6UHUxTWhRbTJjbDVWTUpMMEp5MldPblpWSnZCX3o2VnpfSWhwVUVYdGRQeFlvUmlsQmI2SE10MFliWTRpbmFicXBRNDYxcldkMVduTEVsRVY0UlFzWk1LdUZtcF81UEZqSE9aa3dLT3RDZmU1bDNtWjR5aEVfNUxnRTVNY2hGaVp6V3pwVXdnaDlmS183Rkg5cU9ZTE5UVnAxVkx3UlpJOW4xVHkzaVBUd2NobjBGVW5WNzFzcWxuTGVNTjd3ZDkt?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZjdhamduRjRWd1ZjZG01YXlGYnNoMUJnOUVMYWR3UVllNVZHdm9XaTRKQ0h2cmhvUTFvSXg5NUFXMlVycU5VQlpXd0Jwc3M5bWFHSlJPZEpuUXlTTHFrOXJXUzBLcEVkZzlzS29JRkRVNGlMTFlISmhUZE9URmxtTnd0RUNyZXBGN1RjX21wTWI4TVFTdnhLamlna1ZlMmNRSjdsYkdSZ3dqSS16OHA5SWR3ckE5TUZGeXRrZGRtcWVzYkRDM2ZFakJYWWctbnVzMEdFdA?oc=5",
    "tema": "teatro",
    "r": ""
   },
   {
-   "t": "Mais de 100 passeios gratuitos com crianças em São Paulo",
-   "f": "Passeios Kids",
+   "t": "Peça 'A História dos Ursos Pandas' faz temporada no Teatro Escola Macunaíma",
+   "f": "Terra",
    "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUt1ZlNiLVlhRzBMRkpzeTM0V2xHQjlKWEVDY3d1MEFKTS1qQmZjeXY3aVkzeHlaYmI0UWJ0SnBfT0lfU211VWJ3ZFJKT3F0NHdLNkk5NWQ4QzZ4S1IySFVFNmlGU2xLVVRDRmgyOE4tQU0tbmRZODE4Q2dXUWxxRGpNR2tPS0xK?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTzZmb2o3azZwTENUSWttZjZGN0w5NFZya1UwVER6OEp6UHUxTWhRbTJjbDVWTUpMMEp5MldPblpWSnZCX3o2VnpfSWhwVUVYdGRQeFlvUmlsQmI2SE10MFliWTRpbmFicXBRNDYxcldkMVduTEVsRVY0UlFzWk1LdUZtcF81UEZqSE9aa3dLT3RDZmU1bDNtWjR5aEVfNUxnRTVNY2hGaVp6V3pwVXdnaDlmS183Rkg5cU9ZTE5UVnAxVkx3UlpJOW4xVHkzaVBUd2NobjBGVW5WNzFzcWxuTGVNTjd3ZDkt?oc=5",
    "tema": "teatro",
    "r": ""
   },
@@ -411,14 +411,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Lula pede que STF rejeite ação patronal contrária à escala 5X2",
-   "f": "Vermelho",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDU4X0I4RmtTNGVSS2JBLWxDOGRXV0FiRHFjcS1sYkZHM0lsVEdnTVFwVWhIMHZ3ZjlUcHlrN2ZDSFhOWUszcnhBZm5uWHZVdkxsaEJSMHJYbVFjVW5ZVUhsejlqSkhsYUJYRkpoV3FfT0xrZWlTd1NYNHhZZFVCWnJ4Y241ampiY0RaUTRxZzViM3ZuaTlrUngxLXhlZTQ?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
    "t": "Cancelamento de festival geek em SP tem organizador detido e denúncia contra GCM",
    "f": "Brasil de Fato",
    "d": "2026-12-13",
@@ -431,6 +423,14 @@ window.NOTICIAS = {
    "f": "Vermelho",
    "d": "2026-12-13",
    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOWxEWERqclhEMGVUYzdROXd4TThVX3RoSzVDUHhqNEhkRjgySEpGaGxjaEhuYm96UlEyWUV6UkpvbGZpa003ZndPZS03YzBkbGFZYTFWQUtPaEhibXhidW5mc1EyYk8xaFdiWm5vamZqZk9fN0JXSDU3ZWJwV2NmVlFiaHh4UGdlaEVya3N4dkFUWU92dm9wOVZVRzdEWGptektOR0VHTFROWUFfY0xUOUZ4QVpOZ1E?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
+   "t": "Lula pede que STF rejeite ação patronal contrária à escala 5X2",
+   "f": "Vermelho",
+   "d": "2026-12-13",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDU4X0I4RmtTNGVSS2JBLWxDOGRXV0FiRHFjcS1sYkZHM0lsVEdnTVFwVWhIMHZ3ZjlUcHlrN2ZDSFhOWUszcnhBZm5uWHZVdkxsaEJSMHJYbVFjVW5ZVUhsejlqSkhsYUJYRkpoV3FfT0xrZWlTd1NYNHhZZFVCWnJ4Y241ampiY0RaUTRxZzViM3ZuaTlrUngxLXhlZTQ?oc=5",
    "tema": "popular",
    "r": ""
   },
@@ -531,14 +531,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Shows de janeiro no Rio em 2027 reúnem System of a Down, Faith No More, BK’ e Rush",
-   "f": "Sopa Cultural",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54QnRqM2wzZGk1VFlQMEZtOU9pUkY5YWpRREpHbEdLTW1Mb2MyaWV5U0xiZmZSLWh1aEtGbjB3c1ZBRzRDNi15b1dtVlNJcS03Q2cteHowVVMwaVlr?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
    "t": "Racionais MC’s lançam jogo de luta que libera faixas do novo EP",
    "f": "Live MKT News",
    "d": "2026-12-13",
@@ -575,6 +567,14 @@ window.NOTICIAS = {
    "f": "G1",
    "d": "2026-12-12",
    "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONFlzbXlqOGVha0Z0VmtNdS1wM0gzRzhOeTFwSTVENkZ6SUhFRkZOay1aTGk4WWZJUVpCX1lCR3BncmRrcUtEQkxyUTRwV2xOZnFJb0g0LXM3aVRzQnp3ZzlmMFJWNEJoMWlFTGc0VnJ0LUhtMHd1QXlHaERWSUF6TDBYSFcyQ01CTlFtcWtmNlBwYnpNbnZKUG1Gb2xSZVA3U2w0YTRaX0dWVHpCem9GYkgtT05mRUZRRHNISVJpVVJHcHBtUmdKVHVKWjN2SEd1NHdRN1ZjbGFGclpINC1oWUxERjF2dVlSNUxiQjdBazJRbTdVSElDai1EVVhLR1ItRzFuNHlVeHpQZExZR0RR0gGeAkFVX3lxTFB4WWw3TVNwTEwyUWhJY09yTEMyamNrS1g1dUJ2MURvZnVqdlhjMUVIWnNVN3A4VzdtNVhhN1FXRG5TXzllUVdpeGQ3OU8zX1ZvNHhORVlIR0pIM2lMeVpDNDBBcFUxQnhjTWhqR1RBUEhrNkplNnBFaEdUTXlKYXc4REdYNzRXT3hVSGVzeEFLT2RxOFpzNkhQQUFqb1NrU3UxSFdGcXo2X3hvYV9ORlliYmZ2a0Q3am1teWsxaTIwTUZTZEZscFVDSE13X0NEOUtMS0Nwcm85VGRhMVdsN05mMTQtVWtXZ04yRWh3WU5MdDVETDRmc3BxSzhvcGJGYU1Ba0pDYWZpc21fX0hqOGJSbXRaME13UTRueENobEE?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "BK' em Curitiba: horário, local e ingressos do show",
+   "f": "Rap Mídia",
+   "d": "2026-12-12",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TZndGeTg5TmFpTG50NjBpYUhnd3J1TUtaQ1RTeUV2dkFTb0djcFp5Y2NqTEplSl9rQ2lZdW1pVmhGVHRkeFFZSlY1dlZUSDRNT3JVSkVEMjF4MklVcG5MTUlWWUtMZGotTUloZEh2bEFmYk1mZXY3T1hDTHE?oc=5",
    "tema": "artistas",
    "r": ""
   }

@@ -1,7 +1,7 @@
-Rodou em 13/12/2026 23:03 (Brasília)
+Rodou em 13/12/2026 23:26 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=7, corpo=7, h1=152, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=7, corpo=7, h1=156, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -102,7 +102,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 552207 caracteres
+Tamanho: 547867 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 6
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 6
@@ -126,12 +126,18 @@ Guardados depois do filtro: 2
 
 ## Museu da Língua Portuguesa
 URL: https://www.museudalinguaportuguesa.org.br/programacao/
-Erro: URLError: <urlopen error [Errno 101] Network is unreachable>
+Erro HTTP 429
 Guardados depois do filtro: 0
 
 ## Museu do Futebol (programação)
 URL: https://museudofutebol.org.br/programacao/
-Erro: URLError: <urlopen error [Errno 101] Network is unreachable>
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 268696 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
+  [lido] 13/12/2026  | Atividade Educativa
+  [lido] 13/12/2026  | Atividade Educativa
+  [lido] 19/12/2026  | Encontro de Colecionadores de Figurinhas
 Guardados depois do filtro: 0
 
 ## Nubank Parque (antigo Allianz)
@@ -145,7 +151,7 @@ Shows achados no texto da agenda: 6
   [lido] 23/12/2026  | ANYMA PRESENTS: AEDEN
   [lido] 16/01/2027  | FUGEES 30 YEARS OF THE SCORE
   [lido] 24/01/2027  | RUSH Fifty Something
-  [lido] 30/01/2027  | NEY MATOGROSSO TOUR 85 ANOS DE OUSADIA Mais atrações Aberto
+  [lido] 30/01/2027  | NEY MATOGROSSO TOUR 85 ANOS DE OUSADIA
 Guardados depois do filtro: 0
 
 ## Casa Natura Musical
@@ -345,11 +351,11 @@ Lidas: 100 | guardadas: 12
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
   - 2026-12-13 | Guia Folha | NFL leva Super Bowl Experience à Vila Leopoldina em São Paulo; veja ingressos
-  - 2026-12-13 | GZH | Sandy e Junior: pré-venda de ingressos começa nesta terça; veja preços e como co
+  - 2026-12-13 | topingressos.com.br | Festival Villa Country com Luan Pereira, Ayala & Julio Cesar em São Paulo
   - 2026-12-13 | 89 A Rádio Rock | Liberation Festival 2026: como foi
 
 ## Notícias: Teatro
-Lidas: 92 | guardadas: 12
+Lidas: 94 | guardadas: 12
   - 2026-12-13 | VEJA SÃO PAULO | Documentário sobre o Teatro de Contêiner estreia com sessões grátis
   - 2026-12-13 | A Crítica de Campo Grande | Coro e orquestra dos Arautos do Evangelho abrem temporada de Natal nesta segunda
   - 2026-12-13 | Cartão de Visita News | Forever Young celebra 10 anos com nova temporada no Teatro Sabesp Frei Caneca em
