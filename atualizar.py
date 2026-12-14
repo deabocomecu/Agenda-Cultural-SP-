@@ -650,6 +650,19 @@ def titulo_por_slug(pag, link):
     return " ".join(link.rstrip("/").rsplit("/", 1)[-1].split("-")).capitalize()
 
 
+def imagem_da_pagina(pag, base):
+    """Imagem de divulgação da página (a mesma que aparece quando se compartilha o link)."""
+    for rx in (r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)',
+               r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',
+               r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)'):
+        m = re.search(rx, pag[:200000], re.I)
+        if m:
+            u = urllib.parse.urljoin(base, unescape(m.group(1)).strip())
+            if u.startswith("http") and not re.search(r"\.svg(\?|$)|logo", u, re.I):
+                return u[:400]
+    return ""
+
+
 def coletar_links(url, padrao, listagem, maximo, tipo="show"):
     """Pega links da página-lista e abre cada um para ler título e datas."""
     host = urllib.parse.urlparse(url).netloc.replace("www.", "")
@@ -705,6 +718,7 @@ def coletar_links(url, padrao, listagem, maximo, tipo="show"):
             if "sao paulo" not in norm(pag[:200000]) or not re.search(r"são paulo\s*[·\-,|•]\s*sp|sao paulo\s*[·\-,|•]\s*sp",
                                                                        pag[:200000], re.I):
                 continue
+        ev["img"] = imagem_da_pagina(pag, link)
         achados.append(ev)
     return achados, len(candidatos), sem_data, erros
 
@@ -876,6 +890,129 @@ def gravar_noticias(itens):
     print(f"noticias.js gravado com {len(itens)} notícias.")
 
 
+# ---------------------------------------------------------------------------
+# TMDB: filmes em cartaz e em breve no Brasil, com pôster, ordenados pelo seu gosto.
+# Precisa da chave gratuita guardada no GitHub Secrets com o nome TMDB_KEY. Sem chave, pula.
+# Seu gosto vem do arquivo gosto_filmes.json (suas notas do Letterboxd).
+# ---------------------------------------------------------------------------
+TMDB_KEY = os.environ.get("TMDB_KEY", "").strip()
+
+
+def tmdb_get(caminho, **params):
+    params.setdefault("language", "pt-BR")
+    cab = {"User-Agent": UA, "Accept": "application/json"}
+    if TMDB_KEY.startswith("eyJ"):
+        cab["Authorization"] = "Bearer " + TMDB_KEY
+    else:
+        params["api_key"] = TMDB_KEY
+    req = urllib.request.Request("https://api.themoviedb.org/3" + caminho + "?" + urllib.parse.urlencode(params), headers=cab)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def pesos_de_genero(avaliados, achar_generos):
+    """avaliados: [(nome, ano, nota)]. Devolve {id_genero: peso} entre -1 e 1 e o conjunto de ids já vistos."""
+    soma, cont, vistos = {}, {}, set()
+    for nome, ano, nota in avaliados:
+        info = achar_generos(nome, ano)
+        if not info:
+            continue
+        vistos.add(info["id"])
+        w = (float(nota) - 3) / 2
+        for g in info["generos"]:
+            soma[g] = soma.get(g, 0) + w
+            cont[g] = cont.get(g, 0) + 1
+    return {g: soma[g] / (cont[g] + 2) for g in soma}, vistos
+
+
+def pontuar_filme(f, pesos, nomes_genero):
+    gs = f.get("genre_ids", [])
+    if not gs:
+        return 0.0, ""
+    sc = sum(pesos.get(g, 0) for g in gs) / len(gs)
+    bons = [nomes_genero.get(g, "") for g in sorted(gs, key=lambda g: -pesos.get(g, 0)) if pesos.get(g, 0) > 0.05]
+    motivo = ("Você costuma gostar de: " + ", ".join(b for b in bons[:3] if b) + ".") if bons else ""
+    return sc, motivo
+
+
+def coletar_tmdb():
+    if not TMDB_KEY:
+        return None, ["## TMDB", "Sem chave (TMDB_KEY). Tudo bem: o passo é opcional."]
+    linhas = ["## TMDB"]
+    try:
+        with open("gosto_filmes.json", encoding="utf-8") as f:
+            gosto_f = json.load(f)
+    except Exception as e:  # noqa: BLE001
+        return None, linhas + [f"Não consegui ler gosto_filmes.json: {e}"]
+    nomes_genero = {g["id"]: g["name"] for g in tmdb_get("/genre/movie/list")["genres"]}
+
+    def achar(nome, ano):
+        try:
+            r = tmdb_get("/search/movie", query=nome, year=ano).get("results", [])
+            time.sleep(0.15)
+        except Exception:  # noqa: BLE001
+            return None
+        return {"id": r[0]["id"], "generos": r[0].get("genre_ids", [])} if r else None
+
+    pesos, vistos = pesos_de_genero([tuple(x) for x in gosto_f["avaliados"]], achar)
+    quer = set()
+    for nome, ano in gosto_f.get("watchlist", []):
+        i = achar(nome, ano)
+        if i:
+            quer.add(i["id"])
+    cands = {}
+    for caminho, grupo in (("/movie/now_playing", "cartaz"), ("/movie/upcoming", "breve")):
+        for pg in (1, 2, 3):
+            try:
+                dados = tmdb_get(caminho, region="BR", page=pg)
+            except Exception as e:  # noqa: BLE001
+                linhas.append(f"Erro em {caminho} p{pg}: {e}")
+                break
+            for f in dados.get("results", []):
+                cands.setdefault(f["id"], dict(f, grupo=grupo))
+            time.sleep(0.15)
+    filmes = []
+    for f in cands.values():
+        try:
+            d = datetime.date.fromisoformat(f.get("release_date") or "")
+        except ValueError:
+            continue
+        if d < HOJE - datetime.timedelta(days=60) or d > LIMITE or not f.get("poster_path"):
+            continue
+        sc, motivo = pontuar_filme(f, pesos, nomes_genero)
+        if f["id"] in vistos:
+            tag, motivo = "Já visto", "Está nas suas notas do Letterboxd."
+        elif f["id"] in quer:
+            tag, motivo = "Na sua watchlist", "Você marcou no Letterboxd para ver."
+        elif sc >= 0.25:
+            tag = "Combina com você"
+        elif sc >= 0.05:
+            tag = "Talvez"
+        else:
+            tag = "Fora do seu gosto"
+        filmes.append({"id": f["id"], "t": f.get("title", "")[:100], "d": d.isoformat(), "p": f["poster_path"],
+                       "s": (f.get("overview") or "")[:240], "g": [nomes_genero.get(g, "") for g in f.get("genre_ids", [])][:3],
+                       "n": round(f.get("vote_average") or 0, 1), "sc": round(sc, 2), "tag": tag, "motivo": motivo,
+                       "grupo": f["grupo"], "u": "https://www.themoviedb.org/movie/" + str(f["id"])})
+    filmes.sort(key=lambda x: (x["tag"] != "Combina com você", x["d"]))
+    filmes = filmes[:60]
+    top = sorted(pesos.items(), key=lambda kv: -kv[1])
+    linhas.append("Pesos de gênero (maior = você gosta mais): " + ", ".join(f"{nomes_genero.get(g, g)}={w:.2f}" for g, w in top[:6]))
+    linhas.append(f"Filmes candidatos: {len(cands)} | guardados: {len(filmes)}")
+    for x in filmes[:5]:
+        linhas.append(f"  - {x['d']} | {x['tag']} | {x['t']}")
+    return filmes, linhas
+
+
+def gravar_tmdb(filmes):
+    if not filmes:
+        return
+    with open("tmdb.js", "w", encoding="utf-8") as f:
+        f.write("// Gerado automaticamente por atualizar.py. Não edite à mão.\n")
+        f.write("window.TMDB = " + json.dumps({"atualizado": HOJE.isoformat(), "filmes": filmes}, ensure_ascii=False, indent=1) + ";\n")
+    print(f"tmdb.js gravado com {len(filmes)} filmes.")
+
+
 def main():
     gosto = ler_gosto()
     print(f"Artistas do gosto: {len(gosto)}")
@@ -960,6 +1097,8 @@ def main():
                 "fonte": nome,
                 "auto": True,
             }
+            if ev.get("img"):
+                item["img"] = ev["img"]
             if ev["fim"] and ev["fim"] != ev["data"]:
                 item["fim"] = ev["fim"].isoformat()
             if ev["hora"]:
@@ -974,6 +1113,12 @@ def main():
     eventos.sort(key=lambda e: e["data"])
     eventos = eventos[:MAX_TOTAL]
 
+    try:
+        filmes, diag_t = coletar_tmdb()
+        diag.append("\n".join(diag_t))
+        gravar_tmdb(filmes)
+    except Exception as e:  # noqa: BLE001
+        diag.append(f"## TMDB\nErro: {type(e).__name__}: {e}")
     try:
         noticias, diag_n = coletar_noticias(gosto)
         diag += diag_n
