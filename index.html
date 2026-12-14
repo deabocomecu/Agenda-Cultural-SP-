@@ -383,7 +383,7 @@ const COMER = window.COMER || { itens: [] };
 let extrasRest = load("acsp-comer-extras", []);
 let notasRest = load("acsp-notas-comer", {});
 let filtroComer = "todos";
-const ROT_TAG = { africano: "Africano", vegano: "Vegano", japones: "Japonês", brasileiro: "Brasileiro" };
+const ROT_TAG = { africano: "Africano", vegano: "Vegano", japones: "Japonês", brasileiro: "Brasileiro", lamen: "Lámen" };
 function todosRest() {
   return COMER.itens.concat(extrasRest.map((r, i) => ({ id: "extra-" + i, nome: r.nome, bairro: r.bairro || "", cozinha: "", tags: [], origem: "sua", extra: true })));
 }
@@ -425,12 +425,16 @@ function cardRest(r) {
 const GRUPOS_DICA = [
   ["africano", "Cozinha africana", "Porque na sua lista já estão Congolinária, Manden Baobá, Biyou'Z e Mama Africa."],
   ["vegano", "Vegano e vegetariano", "Porque você tem a lista vegana do seu amigo e a Congolinária, que é vegana."],
+  ["japones", "Comida japonesa", "Porque na sua lista está o Suramu, de sushi sem salmão. Liberdade primeiro, depois o resto da cidade."],
+  ["lamen", "Lámen e ramen", "Casas de lámen na Liberdade e em outros bairros."],
   ["brasileiro", "Brasileira e regional", "Porque na sua lista está o Bar da Dona Onça, e a crítica daqui destaca a cozinha brasileira."],
   ["outros", "Outras", ""]];
 function grupoDica(r) {
   const t = r.tags || [];
   if (t.includes("africano")) return "africano";
   if (t.includes("vegano") || t.includes("vegetariano")) return "vegano";
+  if (t.includes("lamen")) return "lamen";
+  if (t.includes("japones")) return "japones";
   if (t.includes("brasileiro")) return "brasileiro";
   return "outros";
 }
@@ -439,7 +443,7 @@ function renderComer() {
   const todos = todosRest();
   const minha = todos.filter(r => r.origem === "lista" || r.origem === "sua");
   $("resumoComer").textContent = `Sua lista: você foi a ${minha.filter(fuiRest).length} de ${minha.length}. Sugestões: ${todos.filter(r => r.origem === "dica").length}.`;
-  chips($("filtrosComer"), [["todos","Todos"], ["lista","Minha lista"], ["nao","Ainda não fui"], ["fui","Já fui"], ["quero","Quero ir"], ["africano","Africanos"], ["vegano","Veganos"], ["dica","Sugestões"]], filtroComer, v => { filtroComer = v; renderComer(); }, true);
+  chips($("filtrosComer"), [["todos","Todos"], ["lista","Minha lista"], ["nao","Ainda não fui"], ["fui","Já fui"], ["quero","Quero ir"], ["africano","Africanos"], ["vegano","Veganos"], ["japones","Japonesa"], ["lamen","Lámen"], ["dica","Sugestões"]], filtroComer, v => { filtroComer = v; renderComer(); }, true);
   const el = $("listaComer"); el.innerHTML = "";
   const ok = r => {
     if (!norm([r.nome, r.bairro, r.cozinha, (r.tags || []).join(" ")].join(" ")).includes(q)) return false;
