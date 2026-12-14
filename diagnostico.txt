@@ -1,7 +1,7 @@
-Rodou em 13/12/2026 18:25 (Brasília)
-Teste do leitor de datas: 27/27 formatos ok
+Rodou em 13/12/2026 23:03 (Brasília)
+Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=7, corpo=7, h1=145, json-ld=1, palavra-chave=16
+Como as datas foram achadas: a-partir-de=1, card=7, corpo=7, h1=152, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -26,7 +26,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 181187 caracteres
+Tamanho: 181119 caracteres
 Links candidatos: 17 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -79,14 +79,14 @@ Guardados depois do filtro: 3
 URL: https://mis-sp.org.br/agenda/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 174466 caracteres
-Links candidatos: 8 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 8
+Tamanho: 172889 caracteres
+Links candidatos: 7 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 7
   [lido] 30/11/2026  | Declaração de Interesse Pontos MIS 2027
-  [lido] 13/12/2026  | Maratona Infantil
   [lido] 15/12/2026  | Lançamento do documentário “Dançando com o tempo” e do livro
   [lido] 16/12/2026  | Vozes em Cena
   [lido] 17/12/2026  | Clube do Filme do Livro
   [lido] 19/12/2026  | Feira das Ideias
+  [lido] 19/12/2026  | Exibição + bate-papo
 Guardados depois do filtro: 0
 
 ## MAM
@@ -102,7 +102,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 549853 caracteres
+Tamanho: 552207 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 6
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 6
@@ -117,7 +117,7 @@ Guardados depois do filtro: 6
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 226603 caracteres
+Tamanho: 226217 caracteres
 Links candidatos: 12 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 2
   (sem data) https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural | “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural :: DEPOIS DO TÍTULO: “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (quinta-feira), o espetáculo A dança das cores , que celebra  || DATAS NO TEXTO: ...” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural ... || ...isuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (qu.
 Guardados depois do filtro: 2
@@ -126,55 +126,40 @@ Guardados depois do filtro: 2
 
 ## Museu da Língua Portuguesa
 URL: https://www.museudalinguaportuguesa.org.br/programacao/
-Erro HTTP 429
+Erro: URLError: <urlopen error [Errno 101] Network is unreachable>
 Guardados depois do filtro: 0
 
 ## Museu do Futebol (programação)
 URL: https://museudofutebol.org.br/programacao/
-Status: 200
-Tipo: text/html; charset=UTF-8
-Tamanho: 268696 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
-  [lido] 13/12/2026  | Atividade Educativa
-  [lido] 13/12/2026  | Atividade Educativa
-  [lido] 19/12/2026  | Encontro de Colecionadores de Figurinhas
+Erro: URLError: <urlopen error [Errno 101] Network is unreachable>
 Guardados depois do filtro: 0
 
-## Allianz Parque
+## Nubank Parque (antigo Allianz)
 URL: https://allianzparque.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
 Tamanho: 257171 caracteres
-Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
-Título da página: Início - Nubank Parque
-Blocos JSON-LD: 1 | __NEXT_DATA__: não | wp-json: sim
-Links que parecem agenda/exposição:
-  https://nubankparque.com/faca-seu-evento/  [Conheça os Espaços]
-Trechos com datas no texto:
-  ...tecer no Nubank Parque nas próximas semanas. Ver agenda completa SHOW 17 Dez SLAYER REIGN IN BLOOD 40 ANOS SHOW 19 D...
-  ...s. Ver agenda completa SHOW 17 Dez SLAYER REIGN IN BLOOD 40 ANOS SHOW 19 Dez LIONEL RICHIE SHOW 23 Dez ANYMA PRESENT...
-  ...W 17 Dez SLAYER REIGN IN BLOOD 40 ANOS SHOW 19 Dez LIONEL RICHIE SHOW 23 Dez ANYMA PRESENTS: AEDEN SHOW 16 Jan FUGEE...
-  ...ANOS SHOW 19 Dez LIONEL RICHIE SHOW 23 Dez ANYMA PRESENTS: AEDEN SHOW 16 Jan FUGEES 30 YEARS OF THE SCORE SHOW 24 Ja...
-  ...z ANYMA PRESENTS: AEDEN SHOW 16 Jan FUGEES 30 YEARS OF THE SCORE SHOW 24 Jan & 26 Jan RUSH Fifty Something SHOW 30 J...
-  ...RESENTS: AEDEN SHOW 16 Jan FUGEES 30 YEARS OF THE SCORE SHOW 24 Jan & 26 Jan RUSH Fifty Something SHOW 30 Jan NEY MA...
+Shows achados no texto da agenda: 6
+  [lido] 17/12/2026  | SLAYER REIGN IN BLOOD 40 ANOS
+  [lido] 19/12/2026  | LIONEL RICHIE
+  [lido] 23/12/2026  | ANYMA PRESENTS: AEDEN
+  [lido] 16/01/2027  | FUGEES 30 YEARS OF THE SCORE
+  [lido] 24/01/2027  | RUSH Fifty Something
+  [lido] 30/01/2027  | NEY MATOGROSSO TOUR 85 ANOS DE OUSADIA Mais atrações Aberto
 Guardados depois do filtro: 0
 
 ## Casa Natura Musical
 URL: https://www.casanaturamusical.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 253285 caracteres
-Links candidatos: 20 | páginas sem data: 4 | falhas ao abrir: 0 | eventos achados: 16
-  (sem data) https://casanaturamusical.com.br/eventos/vanessa-moreno-visita-djavan-2/ | Vanessa Moreno Visita Djavan :: DEPOIS DO TÍTULO: Vanessa Moreno Visita Djavan 13.12 | domingo ingressos sobre o evento sobre No dia 13.12 , Vanessa Moreno retorna ao palco da Casa Natura Musical para apresentar o show “Vanessa Moreno Visita Djavan” , baseado em seu segundo álbum solo de estúdio, lançado em a || DATAS NO TEXTO: ... MC Tha 22.01 ingressos Explode Coração Festa de lançamento do tema do Carnaval 2027 a casa informações eventos apoie blog assine a newsletter N... || ...n Headphones Naming Rights Cerveja oficial Ingressos Sustentabilidade Alvará nº 2026/09442-00 Assine a nossa newsletter Nome Email Enviar...
-  (sem data) https://casanaturamusical.com.br/eventos/confraria-do-pasmado-2/ | Confraria do Pasmado :: DEPOIS DO TÍTULO: Confraria do Pasmado 23.01 | sábado ingressos sobre o evento sobre No dia 23.01 , a Casa Natura Musical recebe a Confraria do Pasmado , um dos blocos que marcaram a história recente do Carnaval de rua de São Paulo. Nascido em 2003, a partir dos encontros music || DATAS NO TEXTO: ... MC Tha 22.01 ingressos Explode Coração Festa de lançamento do tema do Carnaval 2027 a casa informações eventos apoie blog assine a newsletter N... || ...n Headphones Naming Rights Cerveja oficial Ingressos Sustentabilidade Alvará nº 2026/09442-00 Assine a nossa newsletter Nome Email Enviar...
-  (sem data) https://casanaturamusical.com.br/eventos/rodrigo-alarcon-apresenta-bloco-do-desamor/ | Rodrigo Alarcon apresenta Bloco do Desamor :: DEPOIS DO TÍTULO: Rodrigo Alarcon apresenta Bloco do Desamor 31.01 | domingo ingressos sobre o evento sobre No dia 31.01 , recebemo s Rodrigo Alarcon na Casa Natura Musical para a quinta edição do Bloco do Desamor ! O carnaval da sofrência volta a tomar conta do nosso palco com || DATAS NO TEXTO: ... MC Tha 22.01 ingressos Explode Coração Festa de lançamento do tema do Carnaval 2027 a casa informações eventos apoie blog assine a newsletter N... || ...n Headphones Naming Rights Cerveja oficial Ingressos Sustentabilidade Alvará nº 2026/09442-00 Assine a nossa newsletter Nome Email Enviar...
-  (sem data) https://casanaturamusical.com.br/eventos/frequencias-jambu-bad-luv/ | Frequências: Jambu + Bad Luv :: DEPOIS DO TÍTULO: Frequências: Jambu + Bad Luv 28.02 | domingo ingressos sobre o evento sobre No dia 28.02 , a Casa Natura Musical recebe mais uma edição do projeto Frequências, desta vez com Jambu , celebrando os cinco anos de ‘tudo é mt distante’, e BAD LUV , com o álbum ‘O M || DATAS NO TEXTO: ...palco, eles apresentam o segundo álbum de estúdio da banda O MEDO NÃO ME PAROU (2026), composto por nove faixas que transitam entre o post-hardc... || ... MC Tha 22.01 ingressos Explode Coração Festa de lançamento do tema do Carnaval 2027 a casa informações eventos apoie blog assine a newsletter N... || ...n Headphones Naming Rights Cerveja oficial Ingressos Susten
+Tamanho: 249258 caracteres
+Links candidatos: 19 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 19
   [lido] 16/01/2027  | Gaby Amarantos
   [lido] 17/01/2027  | Ilú Obá de Min part. MC Tha
   [lido] 22/01/2027  | Explode Coração
+  [lido] 23/01/2027  | Confraria do Pasmado
   [lido] 24/01/2027  | Ritaleena
   [lido] 28/01/2027  | Majis
-  [lido] 29/01/2027  | Bloco Pagu
 Guardados depois do filtro: 0
 
 ## Audio
@@ -203,8 +188,8 @@ Guardados depois do filtro: 1
 URL: https://www.sympla.com.br/eventos?s=BK%27
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 72750 caracteres
-Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 75237 caracteres
+Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 17/12/2026  | AUDIÇÃO 2026
 Guardados depois do filtro: 0
 
@@ -297,9 +282,9 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Sade
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 133049 caracteres
+Tamanho: 133448 caracteres
 Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 13/12/2026  | Procure Saber
+  [lido] 13/03/2027  | A Arte de Contar Histórias e do Brincar na Saúde
 Guardados depois do filtro: 0
 
 ## Sympla busca: ROSALÍA
@@ -344,3 +329,39 @@ Tipo: text/html; charset=utf-8
 Tamanho: 72715 caracteres
 Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
+
+## Notícias: Exposições
+Lidas: 100 | guardadas: 12
+  - 2026-12-13 | Sesc São Paulo | Pinta e Borda: O inesperado à espreita
+  - 2026-12-13 | ABC Agora | VegFest leva mais de 120 expositores à Bienal do Ibirapuera e amplia programação
+  - 2026-12-13 | Gnoticia | Luiz Gonzaga ganha exposição gratuita sobre sua trajetória em São Paulo
+
+## Notícias: Cinema
+Lidas: 100 | guardadas: 12
+  - 2026-12-14 | Agite Manaus | Protagonizado por Tainá Müller, animação infantil Malu Tatu estreia no cinema no
+  - 2026-12-13 | Folha de S.Paulo | Ailton Krenak estreia como diretor de cinema em filme baseado em mitos indígenas
+  - 2026-12-13 | Amazônia Vox | Cinema amplia vozes e saberes indígenas com estreia de documentário sobre Davi K
+
+## Notícias: Shows
+Lidas: 100 | guardadas: 12
+  - 2026-12-13 | Guia Folha | NFL leva Super Bowl Experience à Vila Leopoldina em São Paulo; veja ingressos
+  - 2026-12-13 | GZH | Sandy e Junior: pré-venda de ingressos começa nesta terça; veja preços e como co
+  - 2026-12-13 | 89 A Rádio Rock | Liberation Festival 2026: como foi
+
+## Notícias: Teatro
+Lidas: 92 | guardadas: 12
+  - 2026-12-13 | VEJA SÃO PAULO | Documentário sobre o Teatro de Contêiner estreia com sessões grátis
+  - 2026-12-13 | A Crítica de Campo Grande | Coro e orquestra dos Arautos do Evangelho abrem temporada de Natal nesta segunda
+  - 2026-12-13 | Cartão de Visita News | Forever Young celebra 10 anos com nova temporada no Teatro Sabesp Frei Caneca em
+
+## Notícias: Imprensa popular
+Lidas: 100 | guardadas: 12
+  - 2026-12-13 | Brasil de Fato | Ato na Avenida Paulista critica privatizações de Tarcísio e defende setor públic
+  - 2026-12-13 | Vermelho | Governo bloqueia 126 mil sites e remove 383 aplicativos de apostas em 2026
+  - 2026-12-13 | Vermelho | Após vitória nas urnas, PCdoB define prioridades para o novo ciclo político
+
+## Notícias: Seus artistas
+Lidas: 100 | guardadas: 12
+  - 2026-12-13 | G1 | Grupo Racionais MC's reúne Seu Jorge, Max de Castro, Rashid e Luccas Carlos nos 
+  - 2026-12-13 | Rolling Stone Brasil | Racionais MC’s anunciam tracklist e participações em novo EP; confira
+  - 2026-12-13 | Academia Brasileira de Marketing | Racionais MC's apostam em game para lançar EP inédito
