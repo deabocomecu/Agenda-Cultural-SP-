@@ -1020,6 +1020,119 @@ def gravar_tmdb(filmes):
     print(f"tmdb.js gravado com {len(filmes)} filmes.")
 
 
+# ---------------------------------------------------------------------------
+# TESTE: descobertas de restaurantes (Wanderboat + Guia Michelin)
+# Ainda é só um teste: o robô tenta ler as páginas e conta no diagnostico.txt
+# o que conseguiu. Respeita o robots.txt de cada site e não insiste se for barrado.
+# ---------------------------------------------------------------------------
+BUSCAS_RESTAURANTES = [
+    # (grupo, pergunta). Michelin vale para qualquer cozinha; as outras cozinhas não exigem estrela.
+    ("michelin", "restaurantes com estrela Michelin em São Paulo"),
+    ("japonesa", "melhores restaurantes japoneses em São Paulo"),
+    ("coreana", "melhores restaurantes coreanos em São Paulo"),
+    ("arabe", "melhores restaurantes árabes em São Paulo"),
+    ("italiana", "melhores restaurantes italianos em São Paulo"),
+    ("pizzaria", "melhores pizzarias de São Paulo"),
+    ("hamburgueria", "melhores hamburguerias de São Paulo"),
+    ("descobertas", "restaurantes em alta em São Paulo cozinha peruana tailandesa mexicana nordestina mineira"),
+]
+SITES_RESTAURANTES = [
+    # (nome, endereço-base, modelo de busca; {q} = pergunta já codificada)
+    ("Wanderboat", "https://wanderboat.ai", ["/", "/search?q={q}", "/explore?q={q}"]),
+    ("Guia Michelin", "https://guide.michelin.com",
+     ["/br/pt_BR/sao-paulo-region/sao-paulo/restaurants", "/br/pt_BR/restaurants/3-stars-michelin/2-stars-michelin/1-star-michelin"]),
+]
+
+
+def robots_permite(base, caminho):
+    import urllib.robotparser
+    rp = urllib.robotparser.RobotFileParser()
+    try:
+        status, _, txt = baixar(base + "/robots.txt")
+        rp.parse(txt.splitlines())
+    except Exception as e:  # noqa: BLE001
+        return True, f"robots.txt não lido ({type(e).__name__}); seguindo com cuidado"
+    ok = rp.can_fetch(UA, base + caminho)
+    return ok, "robots.txt " + ("permite" if ok else "NÃO permite")
+
+
+def nomes_em_json(obj, saida, prof=0):
+    """Procura nomes de restaurantes em dados estruturados (JSON-LD, __NEXT_DATA__)."""
+    if prof > 12:
+        return
+    if isinstance(obj, dict):
+        tipos = obj.get("@type")
+        tipos = tipos if isinstance(tipos, list) else [tipos]
+        if any(t in ("Restaurant", "FoodEstablishment", "BarOrPub", "CafeOrCoffeeShop", "Bakery") for t in tipos) \
+                and isinstance(obj.get("name"), str):
+            saida.append({"nome": obj["name"].strip(),
+                          "url": obj.get("url") if isinstance(obj.get("url"), str) else "",
+                          "cozinha": obj.get("servesCuisine") if isinstance(obj.get("servesCuisine"), (str, list)) else ""})
+        for v in obj.values():
+            nomes_em_json(v, saida, prof + 1)
+    elif isinstance(obj, list):
+        for v in obj[:300]:
+            nomes_em_json(v, saida, prof + 1)
+
+
+def achar_restaurantes(texto):
+    achados = []
+    for m in re.finditer(r'<script[^>]+type="application/(?:ld\+)?json"[^>]*>(.*?)</script>', texto, re.S | re.I):
+        try:
+            nomes_em_json(json.loads(m.group(1)), achados)
+        except ValueError:
+            pass
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', texto, re.S)
+    if m:
+        try:
+            nomes_em_json(json.loads(m.group(1)), achados)
+        except ValueError:
+            pass
+    vistos, unicos = set(), []
+    for a in achados:
+        k = norm(a["nome"])
+        if k not in vistos:
+            vistos.add(k)
+            unicos.append(a)
+    return unicos
+
+
+def sondar_restaurantes():
+    diag = ["## Teste: descobertas de restaurantes"]
+    todos = []
+    for nome, base, modelos in SITES_RESTAURANTES:
+        diag.append(f"### {nome} ({base})")
+        for modelo in modelos:
+            perguntas = BUSCAS_RESTAURANTES[:2] if "{q}" in modelo else [("-", "")]
+            for grupo, pergunta in perguntas:
+                caminho = modelo.replace("{q}", urllib.parse.quote(pergunta))
+                ok, motivo = robots_permite(base, caminho.split("?")[0])
+                linha = f"- {caminho[:110]} | {motivo}"
+                if not ok:
+                    diag.append(linha + " | não tentei")
+                    continue
+                try:
+                    status, tipo_http, texto = baixar(base + caminho, tentativas=1)
+                    achados = achar_restaurantes(texto)
+                    titulo = titulo_da_pagina(texto) or ""
+                    linha += f" | status {status} | {len(texto)} caracteres | título: {titulo[:70]} | restaurantes em dados estruturados: {len(achados)}"
+                    if "<noscript" in texto.lower() and len(achados) == 0:
+                        linha += " | página parece carregar só no navegador"
+                    for a in achados[:6]:
+                        linha += f"\n    {a['nome']} {a['cozinha']} {a['url']}"
+                    for a in achados:
+                        a["grupo"] = grupo
+                        a["fonte"] = nome
+                    todos += achados
+                except urllib.error.HTTPError as e:
+                    linha += f" | Erro HTTP {e.code}"
+                except Exception as e:  # noqa: BLE001
+                    linha += f" | Erro: {type(e).__name__}: {e}"
+                diag.append(linha)
+    diag.append(f"Total lido de forma estruturada: {len(todos)}")
+    return todos, diag
+
+
 def main():
     gosto = ler_gosto()
     print(f"Artistas do gosto: {len(gosto)}")
@@ -1132,6 +1245,12 @@ def main():
         gravar_noticias(noticias)
     except Exception as e:  # noqa: BLE001
         diag.append(f"## Notícias\nErro: {type(e).__name__}: {e}")
+
+    try:
+        _rest, diag_r = sondar_restaurantes()
+        diag += ["\n".join(diag_r)]
+    except Exception as e:  # noqa: BLE001
+        diag.append(f"## Teste: descobertas de restaurantes\nErro: {type(e).__name__}: {e}")
 
     with open("diagnostico.txt", "w", encoding="utf-8") as f:
         ok_t, tot_t, falhas_t = rodar_testes_data()
