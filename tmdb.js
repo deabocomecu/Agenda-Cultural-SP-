@@ -333,7 +333,7 @@ window.TMDB = {
     "Ação"
    ],
    "n": 7.6,
-   "sc": 0.0,
+   "sc": -0.01,
    "tag": "Já visto",
    "motivo": "Está nas suas notas do Letterboxd.",
    "grupo": "cartaz",
@@ -403,7 +403,7 @@ window.TMDB = {
     "Thriller"
    ],
    "n": 6.7,
-   "sc": 0.04,
+   "sc": 0.03,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
@@ -525,7 +525,7 @@ window.TMDB = {
     "Fantasia"
    ],
    "n": 7.4,
-   "sc": -0.03,
+   "sc": -0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
    "grupo": "cartaz",
@@ -594,7 +594,7 @@ window.TMDB = {
     "Thriller"
    ],
    "n": 8.2,
-   "sc": 0.04,
+   "sc": 0.03,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
@@ -818,7 +818,7 @@ window.TMDB = {
     "Thriller"
    ],
    "n": 5.6,
-   "sc": 0.05,
+   "sc": 0.02,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
@@ -854,7 +854,7 @@ window.TMDB = {
     "Aventura"
    ],
    "n": 6.8,
-   "sc": -0.02,
+   "sc": -0.03,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
@@ -872,7 +872,7 @@ window.TMDB = {
     "Aventura"
    ],
    "n": 6.7,
-   "sc": -0.02,
+   "sc": -0.03,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",

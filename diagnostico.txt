@@ -1,7 +1,7 @@
-Rodou em 15/12/2026 07:27 (Brasília)
+Rodou em 15/12/2026 13:52 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=8, corpo=7, h1=151, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=10, corpo=7, h1=149, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -26,7 +26,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 181819 caracteres
+Tamanho: 181820 caracteres
 Links candidatos: 17 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
@@ -81,8 +81,8 @@ Guardados depois do filtro: 3
 URL: https://mis-sp.org.br/agenda/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 172889 caracteres
-Links candidatos: 7 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 7
+Tamanho: 174672 caracteres
+Links candidatos: 8 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 8
   [lido] 30/11/2026  | Declaração de Interesse Pontos MIS 2027
   [lido] 15/12/2026  | Lançamento do documentário “Dançando com o tempo” e do livro
   [lido] 16/12/2026  | Vozes em Cena
@@ -104,7 +104,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 548033 caracteres
+Tamanho: 554349 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 5
@@ -118,7 +118,7 @@ Guardados depois do filtro: 5
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 226509 caracteres
+Tamanho: 226217 caracteres
 Links candidatos: 12 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 2
   (sem data) https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural | “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural :: DEPOIS DO TÍTULO: “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (quinta-feira), o espetáculo A dança das cores , que celebra  || DATAS NO TEXTO: ...” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural ... || ...isuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (qu.
 Guardados depois do filtro: 2
@@ -134,8 +134,8 @@ Guardados depois do filtro: 0
 URL: https://museudofutebol.org.br/programacao/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 268696 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 256130 caracteres
+Links candidatos: 9 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 19/12/2026  | Encontro de Colecionadores de Figurinhas
 Guardados depois do filtro: 0
 
@@ -162,7 +162,7 @@ Guardados depois do filtro: 0
 URL: https://www.casanaturamusical.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 249172 caracteres
+Tamanho: 249261 caracteres
 Links candidatos: 19 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 19
   [lido] 16/01/2027  | Gaby Amarantos
   [lido] 17/01/2027  | Ilú Obá de Min part. MC Tha
@@ -223,7 +223,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Queens%20of%20the%20Stone%20Age
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132694 caracteres
+Tamanho: 132707 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
@@ -241,15 +241,15 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=System%20of%20a%20Down
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 75754 caracteres
-Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Tamanho: 78555 caracteres
+Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Tame Impala
 URL: https://www.sympla.com.br/eventos?s=Tame%20Impala
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132610 caracteres
+Tamanho: 132623 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
@@ -259,7 +259,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Marcelo%20D2
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132603 caracteres
+Tamanho: 132616 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
@@ -269,7 +269,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kendrick%20Lamar
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132631 caracteres
+Tamanho: 132644 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
@@ -279,7 +279,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kanye%20West
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132603 caracteres
+Tamanho: 132616 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
@@ -314,7 +314,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Frank%20Ocean
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132610 caracteres
+Tamanho: 132623 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
@@ -324,7 +324,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Childish%20Gambino
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132645 caracteres
+Tamanho: 132658 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
@@ -342,13 +342,13 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Black%20Sabbath
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 75580 caracteres
-Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Tamanho: 78435 caracteres
+Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## TMDB
 Pesos de gênero (maior = você gosta mais): Família=0.42, Terror=0.31, Mistério=0.20, Animação=0.20, Fantasia=0.17, Thriller=0.13
-Filmes candidatos: 82 | guardados: 52
+Filmes candidatos: 83 | guardados: 52
   - 2026-12-17 | Combina com você | Malu Tatu
   - 2027-01-01 | Combina com você | Homens mortos não contam histórias
   - 2027-01-01 | Combina com você | A Morte Não Se Farta
@@ -357,33 +357,33 @@ Filmes candidatos: 82 | guardados: 52
 
 ## Notícias: Exposições
 Lidas: 100 | guardadas: 12
-  - 2026-12-15 | Sesc São Paulo | Sesc Parque Dom Pedro II celebra inauguração com mais de 80 atividades gratuitas
+  - 2026-12-15 | BS9 | Guarujá leva Colaboradores do Museu da Fortaleza da Barra para evento na Pinacot
+  - 2026-12-14 | Sesc São Paulo | Sesc Parque Dom Pedro II celebra inauguração com mais de 80 atividades gratuitas
   - 2026-12-14 | São Paulo para Crianças | MASP terá exposição inédita de Van Gogh e programação especial em 2027
-  - 2026-12-14 | VEJA SÃO PAULO | Sesc Parque Dom Pedro II: exposição inaugural da unidade resgata o rio Tamanduat
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
-  - 2026-12-15 | Espaço do Povo | Filme reconstrói história do Teatro de Contêiner Mungunzá, demolido em março
-  - 2026-12-15 | Quero Bolsa | Tem cena pós-créditos em Vingadores: Doutor Destino? Veja o que já sabemos
-  - 2026-12-14 | Gshow | Jade Picon fala de sua estreia no cinema e como lida com críticas: 'Aprendi a nã
+  - 2026-12-15 | FFW | Mule e saia lápis Versace: look de R$ 21 mil de Jade Picon em pré-estreia de pri
+  - 2026-12-15 | Portal IN - Pompeu Vasconcelos | Cinco Júlias: Jade Picon em première no cinema
+  - 2026-12-15 | Brasil Fora da Caverna | "Talismã", de Thais Fujinaga, estreia em 24 salas e leva debate sobre maternidad
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
-  - 2026-12-15 | Jornal Folha do Litoral | Paulo Ricardo volta a São Paulo, neste sábado, com show da tour "Reinventar", ap
-  - 2026-12-15 | Estadão | Xuxa em SP em 2027: Pré-venda de ingressos para 5º show começa nesta terça; veja
-  - 2026-12-14 | GZH | Sandy e Junior: ingressos para seis shows em São Paulo estão esgotados
+  - 2026-12-15 | Rolling Stone Brasil | Wu-Tang Clan anuncia show em São Paulo para turnê de despedida
+  - 2026-12-15 | Alpha FM 101.7 | Xuxa adiciona novo show em São Paulo para 2027 pela turnê "O Último Voo da Nave"
+  - 2026-12-15 | O GLOBO | The Town 2027 abre venda de ingressos; saiba valores e como comprar
 
 ## Notícias: Teatro
-Lidas: 90 | guardadas: 12
+Lidas: 88 | guardadas: 12
   - 2026-12-14 | Viva a Cidade | "Drácula – O Musical" estreia no Teatro das Artes
   - 2026-12-14 | Blog do Arcanjo | Acusada de transfake, peça de Edwin Luisi é cancelada por festival; ator diz est
   - 2026-12-14 | MT HOJE | PRISCILLA esgota ingressos em menos de 24h para shows de estreia da Eco Tour em 
 
 ## Notícias: Imprensa popular
 Lidas: 100 | guardadas: 9
-  - 2026-12-15 | Brasil de Fato | ‘Coragem’: tributo ‘10 anos sem Dom Paulo’ lembra legado e conselhos do cardeal 
-  - 2026-12-15 | Brasil de Fato | ‘O apagamento é o comum no Brasil’, afirma filho de Marighell ao criticar Anisti
-  - 2026-12-14 | Brasil de Fato | Seminário nacional de letramento racial coloca Ceilândia no centro do debate sob
+  - 2026-12-15 | mst.org.br | V Feira da Reforma Agrária de Mato Grosso reafirma compromisso com alimentos sau
+  - 2026-12-15 | Brasil de Fato | Moro exalta perfil técnico de secretariado que reúne políticos, sua esposa e ali
+  - 2026-12-15 | Brasil de Fato | Uerj resgata nomes de 132 vítimas da repressão e amplia trabalho da Comissão da 
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
@@ -399,18 +399,30 @@ Lidas: 100 | guardadas: 10
 
 ## Notícias: Restaurantes (jornais especializados)
 Lidas: 100 | guardadas: 10
-  - 2026-12-14 | VEJA SÃO PAULO | 9 rotisserias em São Paulo com caprichadas refeições para levar para casa
+  - 2026-12-15 | VEJA SÃO PAULO | 9 rotisserias em São Paulo com caprichadas refeições para levar para casa
   - 2026-12-14 | VEJA SÃO PAULO | Cervejaria Central chega aos 9 anos com novos sócios e pizzas renovadas | Notas 
   - 2026-12-14 | VEJA SÃO PAULO | Bar Léo faz 86 anos com intercâmbio de bolinhos | Notas Etílicas - Por Saulo Yas
 
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 13
-  - 2026-12-15 | Dasartes | ANTONIO RABADAN | GALERIA SOBRESOLO
-  - 2026-12-15 | Dasartes | Vestígios da Paisagem | Forte de Copacabana
-  - 2026-12-14 | Dasartes | Ziel Karapotó | Aura
+  - 2026-12-15 | Dasartes | Exposição de Heitor dos Prazeres é eleita a segunda melhor do ano em Nova York
+  - 2026-12-15 | Dasartes | Escultura Águia, de João Turin, ganha novo espaço no Memorial Paranista, em Curi
+  - 2026-12-15 | Dasartes | Fundação Bienal anuncia curadores do Brasil na Bienal de Arquitetura de Veneza 2
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
-  - 2026-12-15 | TV Sim Brasil | Racionais MC's lançam 1º EP inédito em 12 anos, com Seu Jorge
-  - 2026-12-14 | O GLOBO | Apartamento que pertenceu a Kim Kardashian e Kanye West vai à venda por R$ 15,8 
-  - 2026-12-14 | Forbes Brasil | Kanye West Coloca À Venda Apartamento Que Já Foi de Kim Kardashian por R$ 15,8 M
+  - 2026-12-15 | G1 | Racionais MC’s mostram em EP coeso como é sobreviver no inferno da selva de São 
+  - 2026-12-15 | VEJA SÃO PAULO | O que os Racionais MC’s têm a dizer sobre São Paulo em 2026
+  - 2026-12-15 | CNN Brasil | Com SP no foco, grupo de rap Racionais Mc's lança EP inédito
+
+## Teste: descobertas de restaurantes
+### Wanderboat (https://wanderboat.ai)
+- / | robots.txt permite | Erro HTTP 403
+- /search?q=restaurantes%20com%20estrela%20Michelin%20em%20S%C3%A3o%20Paulo | robots.txt permite | Erro HTTP 403
+- /search?q=melhores%20restaurantes%20japoneses%20em%20S%C3%A3o%20Paulo | robots.txt permite | Erro HTTP 403
+- /explore?q=restaurantes%20com%20estrela%20Michelin%20em%20S%C3%A3o%20Paulo | robots.txt permite | Erro HTTP 403
+- /explore?q=melhores%20restaurantes%20japoneses%20em%20S%C3%A3o%20Paulo | robots.txt permite | Erro HTTP 403
+### Guia Michelin (https://guide.michelin.com)
+- /br/pt_BR/sao-paulo-region/sao-paulo/restaurants | robots.txt permite | status 202 | 2015 caracteres | título: JavaScript is disabled | restaurantes em dados estruturados: 0 | página parece carregar só no navegador
+- /br/pt_BR/restaurants/3-stars-michelin/2-stars-michelin/1-star-michelin | robots.txt permite | status 202 | 2015 caracteres | título: JavaScript is disabled | restaurantes em dados estruturados: 0 | página parece carregar só no navegador
+Total lido de forma estruturada: 0
