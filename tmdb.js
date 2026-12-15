@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-15",
  "filmes": [
   {
    "id": 1817963,
@@ -333,7 +333,7 @@ window.TMDB = {
     "Ação"
    ],
    "n": 7.6,
-   "sc": 0.01,
+   "sc": 0.0,
    "tag": "Já visto",
    "motivo": "Está nas suas notas do Letterboxd.",
    "grupo": "cartaz",
@@ -384,7 +384,7 @@ window.TMDB = {
    "g": [
     "Drama"
    ],
-   "n": 8.0,
+   "n": 7.9,
    "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
@@ -402,8 +402,8 @@ window.TMDB = {
     "Crime",
     "Thriller"
    ],
-   "n": 6.6,
-   "sc": 0.06,
+   "n": 6.7,
+   "sc": 0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
@@ -490,7 +490,7 @@ window.TMDB = {
     "Thriller",
     "Mistério"
    ],
-   "n": 5.8,
+   "n": 5.9,
    "sc": 0.1,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Mistério, Thriller.",
@@ -525,7 +525,7 @@ window.TMDB = {
     "Fantasia"
    ],
    "n": 7.4,
-   "sc": -0.02,
+   "sc": -0.03,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
    "grupo": "cartaz",
@@ -594,7 +594,7 @@ window.TMDB = {
     "Thriller"
    ],
    "n": 8.2,
-   "sc": 0.06,
+   "sc": 0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
@@ -662,7 +662,7 @@ window.TMDB = {
     "Aventura",
     "Fantasia"
    ],
-   "n": 6.4,
+   "n": 6.5,
    "sc": 0.1,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação, Fantasia.",
@@ -756,23 +756,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1376415"
   },
   {
-   "id": 1078446,
-   "t": "Noite Ainda Mais Infeliz",
-   "d": "2026-12-03",
-   "p": "/e2olETeXHDasOr30feVU7JCxFJN.jpg",
-   "s": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
-   "g": [
-    "Ação",
-    "Comédia"
-   ],
-   "n": 6.8,
-   "sc": -0.04,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1078446"
-  },
-  {
    "id": 1408207,
    "t": "O Nascimento de Cristo: ZERO D.C.",
    "d": "2026-12-03",
@@ -782,7 +765,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.6,
+   "n": 7.7,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -800,7 +783,7 @@ window.TMDB = {
     "Ficção científica",
     "Crime"
    ],
-   "n": 8.6,
+   "n": 8.5,
    "sc": 0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação, Mistério.",
@@ -817,7 +800,7 @@ window.TMDB = {
     "Música",
     "Drama"
    ],
-   "n": 7.0,
+   "n": 7.1,
    "sc": -0.01,
    "tag": "Talvez",
    "motivo": "",
@@ -835,7 +818,7 @@ window.TMDB = {
     "Thriller"
    ],
    "n": 5.6,
-   "sc": 0.07,
+   "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
@@ -871,7 +854,7 @@ window.TMDB = {
     "Aventura"
    ],
    "n": 6.8,
-   "sc": -0.01,
+   "sc": -0.02,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
@@ -889,11 +872,28 @@ window.TMDB = {
     "Aventura"
    ],
    "n": 6.7,
-   "sc": -0.01,
+   "sc": -0.02,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/44725"
+  },
+  {
+   "id": 26606,
+   "t": "Performance",
+   "d": "2026-12-12",
+   "p": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
+   "s": "A primeira de várias incursões de Jagger no cinema, o pôlemico Performance sofreu várias montagens diferentes até seu lançamento. Um gângster (James Fox) jurado de morte por seus pares se refugia na mansão de um rockstar decadente (Mick Jag",
+   "g": [
+    "Crime",
+    "Drama"
+   ],
+   "n": 6.7,
+   "sc": 0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/26606"
   }
  ]
 };
