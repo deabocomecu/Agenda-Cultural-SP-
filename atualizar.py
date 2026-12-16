@@ -802,14 +802,23 @@ NOTICIAS_TEMAS = [
     ("popular", "Imprensa popular (geral)", '(site:brasildefato.com.br OR site:mst.org.br OR site:averdade.org.br OR site:opoderpopular.org.br OR site:opiniaosocialista.com.br OR site:anovademocracia.com.br OR site:vermelho.org.br OR site:jacobin.com.br) "São Paulo"'),
     ("comer", "Restaurantes (crítica)", 'restaurante "São Paulo" (crítica OR "onde comer" OR inaugura OR "novo restaurante" OR "melhores") (africano OR africana OR vegano OR vegana OR brasileira OR amazônica OR nordestina OR "comida de rua" OR japonesa)'),
     ("comer", "Restaurantes (jornais especializados)", '(site:guia.folha.uol.com.br OR site:vejasp.abril.com.br OR site:paladar.estadao.com.br OR site:timeout.com OR site:guide.michelin.com OR site:revistamenu.com.br OR site:vogue.globo.com) restaurante "São Paulo"'),
+    ("comer", "Restaurantes (Michelin)", '"estrela Michelin" restaurante "São Paulo"'),
+    ("comer", "Restaurantes (cozinhas do mundo)", 'restaurante "São Paulo" (japonês OR japonesa OR coreano OR coreana OR árabe OR libanês OR italiano OR italiana) (melhores OR novo OR inaugura OR "onde comer")'),
+    ("comer", "Pizzarias e hamburguerias", '(pizzaria OR pizzarias OR hamburgueria OR hambúrguer) "São Paulo" (melhores OR ranking OR inaugura OR nova OR "onde comer")'),
+    ("comer", "Restaurantes em alta", 'restaurante "São Paulo" (peruano OR peruana OR tailandês OR tailandesa OR mexicano OR mexicana OR nordestino OR mineiro OR "em alta" OR "bombando" OR "fila")'),
+    ("editais", "Editais e fomento", '(edital OR editais OR "inscrições abertas" OR fomento OR chamamento) cultura "São Paulo" (ProAC OR PROMAC OR "Lei de Fomento" OR "Secretaria de Cultura" OR "Paulo Gustavo" OR "Aldir Blanc" OR "VAI")'),
+    ("editais", "Editais: literatura e quadrinhos", '(edital OR prêmio OR "inscrições abertas" OR bolsa) (literatura OR livro OR livros OR escritores OR escritoras OR quadrinhos OR "histórias em quadrinhos" OR HQ) "São Paulo"'),
+    ("editais", "Editais: cinema e audiovisual", '(edital OR "inscrições abertas" OR fomento) (cinema OR audiovisual OR "festival de cinema" OR "curta-metragem" OR roteiro) "São Paulo"'),
+    ("editais", "Editais: teatro, música e festivais", '(edital OR "inscrições abertas" OR fomento OR "chamada pública") (teatro OR festival OR música OR dança OR circo) "São Paulo" cultura'),
     ("revistas", "Revistas culturais", '(site:quatrocincoum.folha.uol.com.br OR site:revistacult.uol.com.br OR site:revistazum.com.br OR site:piseagrama.org OR site:select.art.br OR site:dasartes.com.br OR site:continente.com.br OR site:revistapiaui.folha.uol.com.br OR Serrote IMS OR "Revista Bravo")'),
 ]
 MAX_NOTICIAS_TEMA = 12
 # matérias do tema "comer" precisam falar de comida (o Google traz de tudo dos jornais de guia)
 FILTRO_TEMA = {"comer": re.compile(r"restaurante|\bbar(es)?\b|boteco|cozinha|culin|gastronom|chef|card[aá]pio|rod[ií]zio|l[aá]men|ramen|sushi|japon|pizza|padaria|caf[eé]|rotisseria|a[cç]ougue|emp[oó]rio|prato|menu|degusta|comida|vegan|feijoada|hamb[uú]rguer|bistr[oô]|brasserie|trattoria|churrasc", re.I)}
-JANELA_NOTICIAS = {"revistas": "120d"}  # revistas saem devagar: olhar mais para trás
-MAX_POR_FONTE = {"popular": 3, "revistas": 3, "comer": 3, "exposicoes": 4, "cinema": 4, "shows": 4, "teatro": 4}
-MAX_POR_TEMA = {"popular": 10, "revistas": 15, "comer": 10}  # por busca
+FILTRO_TEMA["editais"] = re.compile(r"edital|editais|inscri|fomento|pr[eê]mio|chamamento|chamada p[uú]blica|bolsa|ProAC|PROMAC|Aldir|Paulo Gustavo|credenciamento|sele[cç][aã]o|concurso", re.I)
+JANELA_NOTICIAS = {"revistas": "120d", "editais": "60d"}  # revistas saem devagar: olhar mais para trás
+MAX_POR_FONTE = {"popular": 3, "revistas": 3, "comer": 3, "editais": 3, "exposicoes": 4, "cinema": 4, "shows": 4, "teatro": 4}
+MAX_POR_TEMA = {"popular": 10, "revistas": 15, "comer": 10, "editais": 10}  # por busca
 
 
 def _limpa_html(t):
@@ -1021,116 +1030,89 @@ def gravar_tmdb(filmes):
 
 
 # ---------------------------------------------------------------------------
-# TESTE: descobertas de restaurantes (Wanderboat + Guia Michelin)
-# Ainda é só um teste: o robô tenta ler as páginas e conta no diagnostico.txt
-# o que conseguiu. Respeita o robots.txt de cada site e não insiste se for barrado.
+# EDITAIS E INCENTIVOS À CULTURA (Prefeitura de São Paulo)
+# O robô lê a página de editais da Secretaria Municipal de Cultura, abre cada edital
+# e procura o prazo de inscrição. Editais já encerrados ficam de fora.
 # ---------------------------------------------------------------------------
-BUSCAS_RESTAURANTES = [
-    # (grupo, pergunta). Michelin vale para qualquer cozinha; as outras cozinhas não exigem estrela.
-    ("michelin", "restaurantes com estrela Michelin em São Paulo"),
-    ("japonesa", "melhores restaurantes japoneses em São Paulo"),
-    ("coreana", "melhores restaurantes coreanos em São Paulo"),
-    ("arabe", "melhores restaurantes árabes em São Paulo"),
-    ("italiana", "melhores restaurantes italianos em São Paulo"),
-    ("pizzaria", "melhores pizzarias de São Paulo"),
-    ("hamburgueria", "melhores hamburguerias de São Paulo"),
-    ("descobertas", "restaurantes em alta em São Paulo cozinha peruana tailandesa mexicana nordestina mineira"),
-]
-SITES_RESTAURANTES = [
-    # (nome, endereço-base, modelo de busca; {q} = pergunta já codificada)
-    ("Wanderboat", "https://wanderboat.ai", ["/", "/search?q={q}", "/explore?q={q}"]),
-    ("Guia Michelin", "https://guide.michelin.com",
-     ["/br/pt_BR/sao-paulo-region/sao-paulo/restaurants", "/br/pt_BR/restaurants/3-stars-michelin/2-stars-michelin/1-star-michelin"]),
-]
+URL_EDITAIS = "https://prefeitura.sp.gov.br/cultura/editais/"
+MAX_EDITAIS = 40
 
 
-def robots_permite(base, caminho):
-    import urllib.robotparser
-    rp = urllib.robotparser.RobotFileParser()
-    try:
-        status, _, txt = baixar(base + "/robots.txt")
-        rp.parse(txt.splitlines())
-    except Exception as e:  # noqa: BLE001
-        return True, f"robots.txt não lido ({type(e).__name__}); seguindo com cuidado"
-    ok = rp.can_fetch(UA, base + caminho)
-    return ok, "robots.txt " + ("permite" if ok else "NÃO permite")
+def links_de_editais(html, base):
+    achados, vistos = [], set()
+    for m in re.finditer(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', html, re.S | re.I):
+        href, texto = m.group(1), limpar_html(m.group(2))
+        if "/web/cultura/w/" not in href and "/cultura/w/" not in href:
+            continue
+        if len(texto) < 8 or re.search(r"^(leia mais|saiba mais|ver mais|voltar|editais)$", texto, re.I):
+            continue
+        url = urllib.parse.urljoin(base, href).split("?")[0]
+        if url in vistos:
+            continue
+        vistos.add(url)
+        achados.append((texto[:140], url))
+    return achados
 
 
-def nomes_em_json(obj, saida, prof=0):
-    """Procura nomes de restaurantes em dados estruturados (JSON-LD, __NEXT_DATA__)."""
-    if prof > 12:
+def prazo_do_edital(corpo):
+    """Procura o trecho sobre inscrições e tenta ler as datas dali."""
+    for m in re.finditer(r"inscri[çc][õo]es?[^.]{0,160}", corpo, re.I):
+        trecho = m.group(0)
+        d = datas_do_texto(trecho)
+        if d:
+            fim = d[1] or d[0]
+            if not re.search(r"20\d\d", trecho) and (fim - HOJE).days > 120:
+                continue  # sem ano e longe demais: provavelmente é um prazo antigo que o leitor jogou para o ano que vem
+            return trecho.strip()[:200], d[0], fim
+    m = re.search(r"inscri[çc][õo]es?[^.]{0,160}", corpo, re.I)
+    return (m.group(0).strip()[:200] if m else ""), None, None
+
+
+def coletar_editais():
+    linhas = ["## Editais e incentivos (Prefeitura de São Paulo)", f"URL: {URL_EDITAIS}"]
+    itens = []
+    status, _, html = baixar(URL_EDITAIS)
+    links = links_de_editais(html, URL_EDITAIS)
+    linhas.append(f"Status: {status} | links de editais na página: {len(links)}")
+    abertos = encerrados = sem_prazo = falhas = 0
+    for titulo, url in links[:MAX_EDITAIS]:
+        try:
+            _, _, pag = baixar(url, tentativas=1)
+        except Exception as e:  # noqa: BLE001
+            falhas += 1
+            linhas.append(f"  (falhou) {url} | {type(e).__name__}")
+            continue
+        corpo = texto_corpo(pag)
+        trecho, ini, fim = prazo_do_edital(corpo)
+        t = titulo_da_pagina(pag) or titulo
+        if len(t) < 8:
+            t = titulo
+        if fim and fim < HOJE:
+            encerrados += 1
+            continue
+        if not fim:
+            sem_prazo += 1
+        else:
+            abertos += 1
+        itens.append({"id": "ed-" + hashlib.md5(url.encode()).hexdigest()[:10], "t": t[:150], "u": url,
+                      "prazo": trecho, "ini": ini.isoformat() if ini else "", "fim": fim.isoformat() if fim else ""})
+        time.sleep(0.6)
+    linhas.append(f"Com prazo aberto: {abertos} | sem prazo lido: {sem_prazo} | encerrados (fora da lista): {encerrados} | falhas: {falhas}")
+    for x in itens[:8]:
+        linhas.append(f"  - {x['fim'] or 'sem data'} | {x['t'][:70]} | {x['prazo'][:80]}")
+    return itens, ["\n".join(linhas)]
+
+
+def gravar_editais(itens):
+    if not itens:
+        print("Nenhum edital achado. Mantendo editais.js anterior.")
         return
-    if isinstance(obj, dict):
-        tipos = obj.get("@type")
-        tipos = tipos if isinstance(tipos, list) else [tipos]
-        if any(t in ("Restaurant", "FoodEstablishment", "BarOrPub", "CafeOrCoffeeShop", "Bakery") for t in tipos) \
-                and isinstance(obj.get("name"), str):
-            saida.append({"nome": obj["name"].strip(),
-                          "url": obj.get("url") if isinstance(obj.get("url"), str) else "",
-                          "cozinha": obj.get("servesCuisine") if isinstance(obj.get("servesCuisine"), (str, list)) else ""})
-        for v in obj.values():
-            nomes_em_json(v, saida, prof + 1)
-    elif isinstance(obj, list):
-        for v in obj[:300]:
-            nomes_em_json(v, saida, prof + 1)
-
-
-def achar_restaurantes(texto):
-    achados = []
-    for m in re.finditer(r'<script[^>]+type="application/(?:ld\+)?json"[^>]*>(.*?)</script>', texto, re.S | re.I):
-        try:
-            nomes_em_json(json.loads(m.group(1)), achados)
-        except ValueError:
-            pass
-    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', texto, re.S)
-    if m:
-        try:
-            nomes_em_json(json.loads(m.group(1)), achados)
-        except ValueError:
-            pass
-    vistos, unicos = set(), []
-    for a in achados:
-        k = norm(a["nome"])
-        if k not in vistos:
-            vistos.add(k)
-            unicos.append(a)
-    return unicos
-
-
-def sondar_restaurantes():
-    diag = ["## Teste: descobertas de restaurantes"]
-    todos = []
-    for nome, base, modelos in SITES_RESTAURANTES:
-        diag.append(f"### {nome} ({base})")
-        for modelo in modelos:
-            perguntas = BUSCAS_RESTAURANTES[:2] if "{q}" in modelo else [("-", "")]
-            for grupo, pergunta in perguntas:
-                caminho = modelo.replace("{q}", urllib.parse.quote(pergunta))
-                ok, motivo = robots_permite(base, caminho.split("?")[0])
-                linha = f"- {caminho[:110]} | {motivo}"
-                if not ok:
-                    diag.append(linha + " | não tentei")
-                    continue
-                try:
-                    status, tipo_http, texto = baixar(base + caminho, tentativas=1)
-                    achados = achar_restaurantes(texto)
-                    titulo = titulo_da_pagina(texto) or ""
-                    linha += f" | status {status} | {len(texto)} caracteres | título: {titulo[:70]} | restaurantes em dados estruturados: {len(achados)}"
-                    if "<noscript" in texto.lower() and len(achados) == 0:
-                        linha += " | página parece carregar só no navegador"
-                    for a in achados[:6]:
-                        linha += f"\n    {a['nome']} {a['cozinha']} {a['url']}"
-                    for a in achados:
-                        a["grupo"] = grupo
-                        a["fonte"] = nome
-                    todos += achados
-                except urllib.error.HTTPError as e:
-                    linha += f" | Erro HTTP {e.code}"
-                except Exception as e:  # noqa: BLE001
-                    linha += f" | Erro: {type(e).__name__}: {e}"
-                diag.append(linha)
-    diag.append(f"Total lido de forma estruturada: {len(todos)}")
-    return todos, diag
+    itens.sort(key=lambda x: (x["fim"] == "", x["fim"]))
+    with open("editais.js", "w", encoding="utf-8") as f:
+        f.write("// Gerado automaticamente por atualizar.py. Não edite à mão.\n")
+        f.write("window.EDITAIS = " + json.dumps({"atualizado": HOJE.isoformat(), "itens": itens},
+                                                  ensure_ascii=False, indent=1) + ";\n")
+    print(f"editais.js gravado com {len(itens)} editais.")
 
 
 def main():
@@ -1247,10 +1229,11 @@ def main():
         diag.append(f"## Notícias\nErro: {type(e).__name__}: {e}")
 
     try:
-        _rest, diag_r = sondar_restaurantes()
-        diag += ["\n".join(diag_r)]
+        editais, diag_e = coletar_editais()
+        diag += diag_e
+        gravar_editais(editais)
     except Exception as e:  # noqa: BLE001
-        diag.append(f"## Teste: descobertas de restaurantes\nErro: {type(e).__name__}: {e}")
+        diag.append(f"## Editais\nErro: {type(e).__name__}: {e}")
 
     with open("diagnostico.txt", "w", encoding="utf-8") as f:
         ok_t, tot_t, falhas_t = rodar_testes_data()
