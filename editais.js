@@ -19,18 +19,18 @@ window.EDITAIS = {
    "fim": "2027-03-17"
   },
   {
-   "id": "ed-5a1b5723c1",
-   "t": "Prefeitura por meio da Secretaria Municipal de Cultura e Economia Criativa lança 12 editais, confira a lista completa",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/prefeitura-por-meio-da-secretaria-municipal-de-cultura-e-economia-criativa-lan%C3%A7a-12-editais-confira-a-lista-completa",
-   "prazo": "inscrições se iniciam no dia 25 de maio, confira todos os editais na íntegra: Edital no 16/2026/SMC/CFOC/SFA – 11a EDIÇÃO DO PROGRAMA MUNICIPAL DE FOMENTO AO CIRCO PARA A",
-   "ini": "2027-05-25",
-   "fim": "2027-05-25"
-  },
-  {
    "id": "ed-9f3ce3b8ec",
    "t": "Praças da Cultura",
    "u": "https://prefeitura.sp.gov.br/web/cultura/w/praças-de-cultura-1",
    "prazo": "",
+   "ini": "",
+   "fim": ""
+  },
+  {
+   "id": "ed-5a1b5723c1",
+   "t": "Prefeitura por meio da Secretaria Municipal de Cultura e Economia Criativa lança 12 editais, confira a lista completa",
+   "u": "https://prefeitura.sp.gov.br/web/cultura/w/prefeitura-por-meio-da-secretaria-municipal-de-cultura-e-economia-criativa-lan%C3%A7a-12-editais-confira-a-lista-completa",
+   "prazo": "inscrições se iniciam no dia 25 de maio, confira todos os editais na íntegra: Edital no 16/2026/SMC/CFOC/SFA – 11a EDIÇÃO DO PROGRAMA MUNICIPAL DE FOMENTO AO CIRCO PARA A",
    "ini": "",
    "fim": ""
   },

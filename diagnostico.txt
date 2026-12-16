@@ -1,4 +1,4 @@
-Rodou em 16/12/2026 09:25 (Brasília)
+Rodou em 16/12/2026 09:46 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
 Como as datas foram achadas: a-partir-de=1, card=13, card(só fim)=1, corpo=7, h1=153, json-ld=1, palavra-chave=8
@@ -17,7 +17,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 136160 caracteres
+Tamanho: 137254 caracteres
 Links candidatos: 17 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
@@ -27,7 +27,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 182652 caracteres
+Tamanho: 181558 caracteres
 Links candidatos: 24 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 4
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
@@ -106,7 +106,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 552691 caracteres
+Tamanho: 552923 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 5
@@ -120,13 +120,13 @@ Guardados depois do filtro: 5
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 225842 caracteres
+Tamanho: 225823 caracteres
 Links candidatos: 12 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 3
   (sem data) https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural | “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural :: DEPOIS DO TÍTULO: “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (quinta-feira), o espetáculo A dança das cores , que celebra  || DATAS NO TEXTO: ...” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural ... || ...isuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (qu.
 Guardados depois do filtro: 3
   - 2026-11-16 | “Ocupação Itaú Cultural” homenageia o cineasta Hector Babenco | https://www.itaucultural.org.br/secoes/agenda/ocupacao-itau-cultural-homenageia-o-cineasta-hector-babenco
   - 2026-12-03 | “Entrecódigos” coloca arte e inteligência artificial em diálogo no Ita | https://www.itaucultural.org.br/secoes/agenda/entrecodigos-coloca-arte-e-inteligencia-artificial-em-dialogo-no-itau-cultural
-  - 2026-12-16 | Luiz Gonzaga, o Rei do Baião, é homenageado pelo projeto "'Ocupação" | https://www.itaucultural.org.br/secoes/agenda/o-rei-do-baiao-luiz-gonzaga-e-homenageado-pelo-projeto-ocupacao
+  - 2026-12-16 | Luiz Gonzaga, o Rei do Baião, é homenageado pelo projeto "Ocupação" | https://www.itaucultural.org.br/secoes/agenda/o-rei-do-baiao-luiz-gonzaga-e-homenageado-pelo-projeto-ocupacao
 
 ## Museu da Língua Portuguesa
 URL: https://www.museudalinguaportuguesa.org.br/programacao/
@@ -355,24 +355,24 @@ Filmes candidatos: 79 | guardados: 56
 
 ## Notícias: Exposições
 Lidas: 100 | guardadas: 12
-  - 2026-12-15 | ArteQueAcontece | “O teu centro é onde você está”: Uma pinacoteca em Fortaleza
+  - 2026-12-16 | Estadão | Ajuste fiscal pode atrasar a reforma do Sesc Galeria no Centro de São Paulo
   - 2026-12-15 | São Paulo Secreto | Exposição gratuita de Zeh Palito no Sesc Belenzinho
   - 2026-12-15 | Prefeitura de Várzea Paulista | Ponto MIS promove exibição do filme “Chega de Saudade” com participação do CCPI
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
   - 2026-12-16 | Exame | Quantas cenas pós-créditos tem 'Vingadores: Doutor Destino'? Filme estreia hoje
-  - 2026-12-16 | Jornal Correio | Festival de cinema sobre futebol terá oito filmes e entrada gratuita em Salvador
-  - 2026-12-16 | brado jornal | Salvador recebe festival de cinema com oito filmes sobre futebol e sessões gratu
+  - 2026-12-16 | UOL | Outro Canal: Globo transforma filme 'Antártida' em série para fazer dobradinha c
+  - 2026-12-15 | Gshow | Jade Picon celebra estreia em filme: 'Pela primeira vez em uma tela de cinema'
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
   - 2026-12-16 | 89 A Rádio Rock | Slayer em SP: horários, ingressos, como chegar e estacionar
+  - 2026-12-16 | Rato de Show | Soul Asylum volta a São Paulo para show único no Cine Joia em junho de 2027
   - 2026-12-15 | Tenho Mais Discos Que Amigos | Thrice volta ao Brasil em 2027 com shows em São Paulo e Curitiba
-  - 2026-12-15 | Só Notícia Boa | Começa pré-venda para show da Xuxa em São Paulo e Brasília: “O Último Voo da Nav
 
 ## Notícias: Teatro
-Lidas: 90 | guardadas: 12
+Lidas: 93 | guardadas: 12
   - 2026-12-16 | CONCERTO | Home | Orquestra Sinfônica Heliópolis anuncia temporada com doze programas
   - 2026-12-15 | Rato de Show | Paulo Ricardo volta ao Teatro Bradesco com a turnê Reinventar depois de estreia 
   - 2026-12-14 | Viva a Cidade | "Drácula – O Musical" estreia no Teatro das Artes
@@ -420,7 +420,7 @@ Lidas: 73 | guardadas: 10
   - 2026-12-10 | ND Mais | Gigante dos supermercados inaugura loja com pizzaria e sushi em cidade que Havan
 
 ## Notícias: Restaurantes em alta
-Lidas: 72 | guardadas: 10
+Lidas: 73 | guardadas: 10
   - 2026-12-16 | Portal Revista Kdea 360 | Celebração em alta: Gastronomia premiada e clima intimista
   - 2026-12-15 | Estadão | Restaurantes para comer creme de papaia em São Paulo
   - 2026-12-15 | Estadão | Onde provar em São Paulo ingredientes e receitas da culinária amazônica?
@@ -453,21 +453,21 @@ Lidas: 74 | guardadas: 4
 Lidas: 100 | guardadas: 13
   - 2026-12-16 | Dasartes | Entre Mundos: Brasil e Suécia, 200 anos de travessias | Fundação Biblioteca Naci
   - 2026-12-16 | Dasartes | Instalação de Lubaina Himid e Magda Stawarska é vandalizada em Paris
-  - 2026-12-16 | Dasartes | São Paulo
+  - 2026-12-15 | Dasartes | Exposição de Heitor dos Prazeres é eleita a segunda melhor do ano em Nova York
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
   - 2026-12-16 | 89 A Rádio Rock | Racionais MC's disponibiliza clipes das inéditas “O Chefe I” e “O Chefe II”
   - 2026-12-16 | Portal NE9 | Expo Favela Ceará reúne autoridades e com MV Bill e Djonga em Fortaleza
-  - 2026-12-16 | O Hoje | Racionais MC’s lançam jogo gratuito para divulgar novo EP; veja como jogar
+  - 2026-12-16 | bra1.com.br | Kanye West renova votos com Bianca Censori para provocar Kim Kardashian: ?Quer m
 
 ## Editais e incentivos (Prefeitura de São Paulo)
 URL: https://prefeitura.sp.gov.br/cultura/editais/
 Status: 200 | links de editais na página: 42
   (falhou) https://prefeitura.sp.gov.br/web/cultura/w/prefeitura-de-s%C3%A3o-paulo-abre-inscri%C3%A7% | HTTPError 404
-Com prazo aberto: 3 | sem prazo lido: 8 | encerrados (fora da lista): 10 | não eram editais: 20 | falhas: 1
+Com prazo aberto: 2 | sem prazo lido: 9 | encerrados (fora da lista): 10 | não eram editais: 20 | falhas: 1
   - sem data | Praças da Cultura | 
-  - 2027-05-25 | Prefeitura por meio da Secretaria Municipal de Cultura e Economia Cria | inscrições se iniciam no dia 25 de maio, confira todos os editais na íntegra: Ed
+  - sem data | Prefeitura por meio da Secretaria Municipal de Cultura e Economia Cria | inscrições se iniciam no dia 25 de maio, confira todos os editais na íntegra: Ed
   - sem data | Secretaria Municipal de Cultura e Economia Criativa abre Edital de Cre | inscrições
   - 2027-03-04 | Secretaria Municipal de Cultura e Economia Criativa lança a 9ª edição  | inscrições para projetos iniciam no dia 04 de março e finalizam até o fim do dia
   - sem data | Fomento à Cultura da Periferia | inscrições são realizadas por meio de editais anuais, conforme as disposições da

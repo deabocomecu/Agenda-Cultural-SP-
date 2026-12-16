@@ -396,7 +396,7 @@ window.AUTO = {
   },
   {
    "id": "auto-446eb94a13",
-   "titulo": "Luiz Gonzaga, o Rei do Baião, é homenageado pelo projeto \"'Ocupação\"",
+   "titulo": "Luiz Gonzaga, o Rei do Baião, é homenageado pelo projeto \"Ocupação\"",
    "artistas": [],
    "data": "2026-12-16",
    "local": "Itaú Cultural",
