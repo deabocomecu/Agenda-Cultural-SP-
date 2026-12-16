@@ -139,6 +139,19 @@
     <p class="note">As notícias vêm do Google Notícias, atualizadas pelo robô todo dia. Mostro manchete, jornal e data. Toque em "Ler" para abrir a matéria completa no site do jornal.</p>
   </section>
 
+  <section id="editais" class="hidden">
+    <h2 class="sec">Incentivo à Cultura</h2>
+    <p class="hint" id="infoEditais"></p>
+    <div class="row" id="filtrosEditais"></div>
+    <h2 class="sec">Editais da Prefeitura</h2>
+    <div id="listaEditais"></div>
+    <h2 class="sec">Notícias de editais e fomento</h2>
+    <div id="noticiasEditais"></div>
+    <h2 class="sec">Onde ficam os editais oficiais</h2>
+    <div id="fontesEditais"></div>
+    <p class="note">Os editais da Prefeitura vêm da página da Secretaria Municipal de Cultura, lida pelo robô todo dia. As notícias vêm do Google Notícias. Confira sempre o prazo e as regras no texto oficial do edital, porque o robô pode errar uma data.</p>
+  </section>
+
   <section id="critica" class="hidden">
     <h2 class="sec">Crítica de restaurantes</h2>
     <p class="hint" id="infoCritica"></p>
@@ -179,6 +192,7 @@
 <script src="cinema.js"></script>
 <script src="noticias.js"></script>
 <script src="tmdb.js"></script>
+<script src="editais.js"></script>
 <script>
 const D = window.DADOS || { shows:[], gosto:[], radar:[], museus:[], cinemas:[] };
 const AUTO = window.AUTO || { atualizado:"", eventos:[] };
@@ -256,7 +270,7 @@ function baixarIcs(s) {
 }
 
 // ---------- abas ----------
-const ABAS = [["shows","Shows"], ["museus","Museus"], ["cinema","Cinema"], ["comer","Restaurantes"], ["critica","Crítica"], ["noticias","Notícias"], ["sobre","Sobre"]];
+const ABAS = [["shows","Shows"], ["museus","Museus"], ["cinema","Cinema"], ["comer","Restaurantes"], ["critica","Crítica"], ["editais","Incentivo à Cultura"], ["noticias","Notícias"], ["sobre","Sobre"]];
 ABAS.forEach(([id, nome], i) => {
   const b = document.createElement("button");
   b.className = "chip" + (i === 0 ? " on" : ""); b.textContent = nome;
@@ -394,7 +408,7 @@ if (!window.COMER) {
 // origem: "lista" (sua lista) ou "dica" (sugestão para conferir). tags: africano, vegano, japones, brasileiro...
 // Não coloquei horários nem notas de propósito: mudam toda hora. Use o botão "Ver no Maps".
 window.COMER = {
-  atualizado: "2026-12-13",
+  atualizado: "2026-12-15",
   itens: [
     { id: "suramu", nome: "Suramu", bairro: "Santana", cozinha: "Sushi sem salmão", tags: ["japones"], origem: "lista" },
     { id: "dona-onca", nome: "Bar da Dona Onça", bairro: "Centro (Copan)", cozinha: "Brasileira", tags: ["brasileiro"], origem: "lista" },
@@ -431,13 +445,13 @@ window.COMER = {
     { id: "sushi-kenzo", nome: "Sushi Kenzo", bairro: "Liberdade", cozinha: "Sushi, sashimi e pratos como uma-jyu e hokkaidon", tags: ["japones"], origem: "dica", obs: "R. Thomaz Gonzaga, 45, loja F." },
     { id: "kidoairaku", nome: "Kidoairaku", bairro: "Liberdade", cozinha: "Izakaya: nasu dengaku, katsu sando, petiscos", tags: ["japones"], origem: "dica", obs: "R. São Joaquim, 381." },
     { id: "deigo", nome: "Deigo", bairro: "Liberdade", cozinha: "Culinária de Okinawa e sushi", tags: ["japones"], origem: "dica", obs: "Praça Almeida Júnior, 25." },
-    { id: "kinoshita", nome: "Kinoshita", bairro: "Vila Nova Conceição", cozinha: "Japonesa kappo, sofisticada", tags: ["japones"], origem: "dica" },
-    { id: "kan-suke", nome: "Kan Suke", bairro: "Paraíso", cozinha: "Japonesa tradicional, omakase com sushi", tags: ["japones"], origem: "dica" },
-    { id: "jun-sakamoto", nome: "Jun Sakamoto", bairro: "Pinheiros", cozinha: "Sushi e menu degustação no balcão", tags: ["japones"], origem: "dica" },
-    { id: "oizumi", nome: "Oizumi Sushi", bairro: "Cidade Monções", cozinha: "Sushi em omakase", tags: ["japones"], origem: "dica" },
-    { id: "murakami", nome: "Murakami", bairro: "Jardins", cozinha: "Sushi, sashimi, tempura e wagyu", tags: ["japones"], origem: "dica" },
-    { id: "kuro", nome: "Kuro", bairro: "Jardins", cozinha: "Sushi grelhado com binchotan, omakase", tags: ["japones"], origem: "dica" },
-    { id: "kazuo", nome: "Kazuo", bairro: "Jardim Europa", cozinha: "Sushi e sashimi no balcão, omakase", tags: ["japones"], origem: "dica" },
+    { id: "kinoshita", nome: "Kinoshita", bairro: "Vila Nova Conceição", cozinha: "Japonesa kappo, sofisticada", tags: ["japones", "michelin"], origem: "dica" },
+    { id: "kan-suke", nome: "Kan Suke", bairro: "Paraíso", cozinha: "Japonesa tradicional, omakase com sushi", tags: ["japones", "michelin"], origem: "dica" },
+    { id: "jun-sakamoto", nome: "Jun Sakamoto", bairro: "Pinheiros", cozinha: "Sushi e menu degustação no balcão", tags: ["japones", "michelin"], origem: "dica" },
+    { id: "oizumi", nome: "Oizumi Sushi", bairro: "Cidade Monções", cozinha: "Sushi em omakase", tags: ["japones", "michelin"], origem: "dica" },
+    { id: "murakami", nome: "Murakami", bairro: "Jardins", cozinha: "Sushi, sashimi, tempura e wagyu", tags: ["japones", "michelin"], origem: "dica" },
+    { id: "kuro", nome: "Kuro", bairro: "Jardins", cozinha: "Sushi grelhado com binchotan, omakase", tags: ["japones", "michelin"], origem: "dica" },
+    { id: "kazuo", nome: "Kazuo", bairro: "Jardim Europa", cozinha: "Sushi e sashimi no balcão, omakase", tags: ["japones", "michelin"], origem: "dica" },
     { id: "lamen-kazu", nome: "Lámen Kazu", bairro: "Liberdade", cozinha: "Lámen tradicional, com opção vegetariana", tags: ["lamen"], origem: "dica", obs: "R. Thomaz Gonzaga. Os guias divergem no número (51 ou 87). Confirme no Maps." },
     { id: "aska", nome: "Aska Lámen", bairro: "Liberdade", cozinha: "Lámen, considerado o mais antigo de SP", tags: ["lamen"], origem: "dica", obs: "Rua Barão de Iguape ou Galvão Bueno, conforme o guia. Confirme no Maps. Costuma ter fila e não aceita crédito." },
     { id: "ikkousha", nome: "Ikkousha", bairro: "Liberdade", cozinha: "Lámen tonkatsu (caldo de osso de porco), com opção vegetariana", tags: ["lamen"], origem: "dica", obs: "R. Thomaz Gonzaga, 45." },
@@ -448,7 +462,51 @@ window.COMER = {
     { id: "nara", nome: "Nara Lámen", bairro: "Saúde", cozinha: "Lámen", tags: ["lamen"], origem: "dica", obs: "R. Carneiro da Cunha, 172." },
     { id: "tan-tan", nome: "Tan Tan", bairro: "Pinheiros", cozinha: "Lámen", tags: ["lamen"], origem: "dica", obs: "R. Fradique Coutinho, 153." },
     { id: "misoya", nome: "Misoya Ramen", bairro: "Consolação", cozinha: "Lámen de missô", tags: ["lamen"], origem: "dica", obs: "R. Augusta, 1008." },
-    { id: "tamashii", nome: "Tamashii Ramen", bairro: "Pinheiros", cozinha: "Lámen", tags: ["lamen"], origem: "dica", obs: "R. Mourato Coelho, 1168." }
+    { id: "tamashii", nome: "Tamashii Ramen", bairro: "Pinheiros", cozinha: "Lámen", tags: ["lamen"], origem: "dica", obs: "R. Mourato Coelho, 1168." },
+    { id: "dom", nome: "D.O.M.", bairro: "", cozinha: "Brasileira contemporânea", tags: ["michelin", "brasileiro"], origem: "dica", obs: "Estrela Michelin na lista de jul/2025 do guia; confira a situação atual." },
+    { id: "evvai", nome: "Evvai", bairro: "", cozinha: "Italiana e brasileira", tags: ["michelin", "italiana"], origem: "dica", obs: "Estrelada no guia; a Michelin informa 3 estrelas no guia de 2026. Confira." },
+    { id: "tuju", nome: "Tuju", bairro: "", cozinha: "Brasileira contemporânea", tags: ["michelin", "brasileiro"], origem: "dica", obs: "Estrelada no guia; a Michelin informa 3 estrelas no guia de 2026. Confira." },
+    { id: "fame-osteria", nome: "Fame Osteria", bairro: "", cozinha: "Italiana, menu degustação", tags: ["michelin", "italiana"], origem: "dica", obs: "Estrela Michelin na lista de jul/2025 do guia; confira a situação atual." },
+    { id: "huto", nome: "Huto", bairro: "", cozinha: "Japonesa", tags: ["michelin", "japones"], origem: "dica", obs: "Estrela Michelin na lista de jul/2025 do guia; confira a situação atual." },
+    { id: "kanoe", nome: "KANOE", bairro: "", cozinha: "Japonesa, omakase", tags: ["michelin", "japones"], origem: "dica", obs: "Estrela Michelin na lista de jul/2025 do guia; confira a situação atual." },
+    { id: "mani", nome: "Maní", bairro: "Jardim Paulistano", cozinha: "Brasileira contemporânea", tags: ["michelin", "brasileiro"], origem: "dica", obs: "Estrela Michelin na lista de jul/2025 do guia; confira a situação atual." },
+    { id: "picchi", nome: "Picchi", bairro: "Jardins (hotel Regent Park)", cozinha: "Italiana, menu degustação", tags: ["michelin", "italiana"], origem: "dica", obs: "Estrela Michelin na lista de jul/2025 do guia; confira a situação atual." },
+    { id: "ryo", nome: "Ryo Gastronomia", bairro: "", cozinha: "Japonesa", tags: ["michelin", "japones"], origem: "dica", obs: "Estrela Michelin na lista de jul/2025 do guia; confira a situação atual." },
+    { id: "tangara", nome: "Tangará Jean-Georges", bairro: "Morumbi (perto do Parque Burle Marx)", cozinha: "Contemporânea de influência francesa", tags: ["michelin"], origem: "dica", obs: "Estrela Michelin na lista de jul/2025 do guia; confira a situação atual." },
+    { id: "seok-joung", nome: "Seok Joung", bairro: "Bom Retiro", cozinha: "Coreana, carnes na grelha", tags: ["coreana"], origem: "dica", obs: "R. Correia de Melo, 135." },
+    { id: "komah", nome: "Komah", bairro: "Barra Funda", cozinha: "Coreana: japchae e bibimbap", tags: ["coreana"], origem: "dica", obs: "R. Cônego Vicente Miguel Marino, 378." },
+    { id: "portal-coreia", nome: "Portal da Coreia", bairro: "Liberdade", cozinha: "Coreana, churrasco", tags: ["coreana"], origem: "dica", obs: "R. da Glória, 729." },
+    { id: "new-shin-la", nome: "New Shin La Kwan", bairro: "Bom Retiro", cozinha: "Coreana, churrasco na mesa", tags: ["coreana"], origem: "dica", obs: "R. Prates, 343." },
+    { id: "butumak", nome: "Butumak", bairro: "Bom Retiro", cozinha: "Coreana: bibimbap e topokki", tags: ["coreana"], origem: "dica", obs: "R. Três Rios, 209." },
+    { id: "surah", nome: "Surah Korean Cuisine", bairro: "Itaim Bibi", cozinha: "Coreana: churrasco, dumplings, frango frito", tags: ["coreana"], origem: "dica", obs: "R. Bandeira Paulista, 455." },
+    { id: "arabia", nome: "Arábia", bairro: "Jardins", cozinha: "Árabe de influência libanesa", tags: ["arabe"], origem: "dica" },
+    { id: "baruk", nome: "Baruk Cozinha Árabe", bairro: "Itaim Bibi e Vila Olímpia", cozinha: "Árabe moderna para compartilhar", tags: ["arabe"], origem: "dica" },
+    { id: "brasserie-victoria", nome: "Brasserie Victória", bairro: "Itaim Bibi", cozinha: "Árabe: esfihas e pratos libaneses", tags: ["arabe"], origem: "dica" },
+    { id: "casa-garabed", nome: "Casa Garabed", bairro: "Santana", cozinha: "Esfihas e receitas armênias", tags: ["arabe"], origem: "dica" },
+    { id: "halim", nome: "Halim", bairro: "Paraíso", cozinha: "Libanesa caseira", tags: ["arabe"], origem: "dica" },
+    { id: "tenda-do-nilo", nome: "Tenda do Nilo", bairro: "Paraíso", cozinha: "Libanesa familiar", tags: ["arabe"], origem: "dica" },
+    { id: "shahiya", nome: "Shahiya", bairro: "Moema", cozinha: "Árabe: kibe cru, kafta e esfihas", tags: ["arabe"], origem: "dica" },
+    { id: "make-hommus", nome: "Make Hommus. Not War", bairro: "Pinheiros", cozinha: "Homus", tags: ["arabe", "vegetariano"], origem: "dica" },
+    { id: "shuk", nome: "Shuk Falafel & Kebabs", bairro: "Pinheiros", cozinha: "Falafel e kebab, estilo rua", tags: ["arabe"], origem: "dica" },
+    { id: "borgo-mooca", nome: "Borgo Mooca", bairro: "Santa Cecília", cozinha: "Italiana criativa de ingredientes da estação", tags: ["italiana"], origem: "dica" },
+    { id: "fasano", nome: "Fasano", bairro: "", cozinha: "Italiana clássica", tags: ["italiana"], origem: "dica" },
+    { id: "mondo", nome: "Mondo", bairro: "Jardins (R. Oscar Freire)", cozinha: "Italiana tradicional, almoço executivo", tags: ["italiana"], origem: "dica" },
+    { id: "piselli", nome: "Piselli", bairro: "Jardins", cozinha: "Italiana clássica de inspiração piemontesa", tags: ["italiana"], origem: "dica" },
+    { id: "percussi", nome: "Vinheria Percussi", bairro: "", cozinha: "Italiana, massa fresca e vinhos", tags: ["italiana"], origem: "dica" },
+    { id: "zena", nome: "Zena Cucina", bairro: "", cozinha: "Italiana casual, massa fresca", tags: ["italiana"], origem: "dica", obs: "Bib Gourmand da Michelin." },
+    { id: "leggera", nome: "Leggera Pizza Napoletana", bairro: "Jardins e Perdizes", cozinha: "Pizza napolitana", tags: ["pizza"], origem: "dica", obs: "1ª no 50 Top Pizza América Latina 2025." },
+    { id: "pizza-mooca", nome: "A Pizza da Mooca", bairro: "Mooca", cozinha: "Pizza", tags: ["pizza"], origem: "dica", obs: "5ª no 50 Top Pizza América Latina 2025." },
+    { id: "qt-pizza", nome: "QT Pizza Bar", bairro: "", cozinha: "Pizza", tags: ["pizza"], origem: "dica", obs: "5ª no 50 Top Pizza América Latina 2025." },
+    { id: "unica", nome: "Unica Pizzeria", bairro: "", cozinha: "Pizza", tags: ["pizza"], origem: "dica", obs: "7ª no 50 Top Pizza América Latina 2025." },
+    { id: "veridiana", nome: "Veridiana", bairro: "", cozinha: "Pizza", tags: ["pizza"], origem: "dica", obs: "11ª no 50 Top Pizza América Latina 2025." },
+    { id: "buzina", nome: "Buzina", bairro: "Pinheiros", cozinha: "Hambúrguer; opção vegetariana de arroz vermelho e cogumelos", tags: ["hamburguer"], origem: "dica" },
+    { id: "holy-burger", nome: "Holy Burger", bairro: "Vila Buarque", cozinha: "Hambúrguer com carne maturada", tags: ["hamburguer"], origem: "dica" },
+    { id: "guarita", nome: "Guarita Burger", bairro: "Consolação", cozinha: "Smash burger, preço acessível", tags: ["hamburguer"], origem: "dica" },
+    { id: "seu-oswaldo", nome: "Hambúrguer do Seu Oswaldo", bairro: "Ipiranga", cozinha: "Clássico desde 1966", tags: ["hamburguer"], origem: "dica" },
+    { id: "osnir", nome: "Osnir Hamburger", bairro: "Praça da Árvore e Vila Zelina", cozinha: "Clássico desde 1969", tags: ["hamburguer"], origem: "dica" },
+    { id: "mr-mills", nome: "Mr. Mill's", bairro: "Paraíso", cozinha: "Clássicos americanos", tags: ["hamburguer"], origem: "dica" },
+    { id: "z-deli", nome: "Z Deli Sandwich", bairro: "Itaim, Centro, Pinheiros e Jardins", cozinha: "Pastrami e sanduíches", tags: ["hamburguer"], origem: "dica" },
+    { id: "fatz", nome: "Fatz", bairro: "Pinheiros", cozinha: "Sanduíche de frango crocante e opções veganas", tags: ["hamburguer"], origem: "dica" }
   ]
 };
 
@@ -506,18 +564,30 @@ function cardRest(r) {
   return c;
 }
 const GRUPOS_DICA = [
+  ["michelin", "Estrela Michelin (qualquer cozinha)", "Restaurantes com estrela na lista de jul/2025 do Guia Michelin. Confira a situação atual no guia."],
   ["africano", "Cozinha africana", "Porque na sua lista já estão Congolinária, Manden Baobá, Biyou'Z e Mama Africa."],
   ["vegano", "Vegano e vegetariano", "Porque você tem a lista vegana do seu amigo e a Congolinária, que é vegana."],
   ["japones", "Comida japonesa", "Porque na sua lista está o Suramu, de sushi sem salmão. Liberdade primeiro, depois o resto da cidade."],
   ["lamen", "Lámen e ramen", "Casas de lámen na Liberdade e em outros bairros."],
+  ["coreana", "Coreana", "Bom Retiro e Liberdade concentram as casas coreanas."],
+  ["arabe", "Árabe", "Esfihas, quibes e cozinha libanesa e síria."],
+  ["italiana", "Italiana", "Cantinas clássicas e massa fresca."],
+  ["pizza", "Pizzarias", "Pizzarias de São Paulo entre as melhores do ranking 50 Top Pizza América Latina 2025."],
+  ["hamburguer", "Hamburguerias", "De clássicos antigos a smash burger."],
   ["brasileiro", "Brasileira e regional", "Porque na sua lista está o Bar da Dona Onça, e a crítica daqui destaca a cozinha brasileira."],
   ["outros", "Outras", ""]];
 function grupoDica(r) {
   const t = r.tags || [];
   if (t.includes("africano")) return "africano";
   if (t.includes("vegano") || t.includes("vegetariano")) return "vegano";
+  if (t.includes("michelin")) return "michelin";
   if (t.includes("lamen")) return "lamen";
   if (t.includes("japones")) return "japones";
+  if (t.includes("coreana")) return "coreana";
+  if (t.includes("arabe")) return "arabe";
+  if (t.includes("italiana")) return "italiana";
+  if (t.includes("pizza")) return "pizza";
+  if (t.includes("hamburguer")) return "hamburguer";
   if (t.includes("brasileiro")) return "brasileiro";
   return "outros";
 }
@@ -526,7 +596,7 @@ function renderComer() {
   const todos = todosRest();
   const minha = todos.filter(r => origemDe(r) !== "dica");
   $("resumoComer").textContent = `Sua lista: você foi a ${minha.filter(fuiRest).length} de ${minha.length}. Sugestões novas: ${todos.filter(r => origemDe(r) === "dica").length}.`;
-  chips($("filtrosComer"), [["lista","Minha lista"], ["nao","Ainda não fui"], ["fui","Já fui"], ["quero","Quero ir"], ["dica","Sugestões"], ["todos","Tudo"], ["africano","Africanos"], ["vegano","Veganos"], ["japones","Japonesa"], ["lamen","Lámen"]], filtroComer, v => { filtroComer = v; renderComer(); }, true);
+  chips($("filtrosComer"), [["lista","Minha lista"], ["nao","Ainda não fui"], ["fui","Já fui"], ["quero","Quero ir"], ["dica","Sugestões"], ["todos","Tudo"], ["africano","Africanos"], ["vegano","Veganos"], ["michelin","Michelin"], ["japones","Japonesa"], ["lamen","Lámen"], ["coreana","Coreana"], ["arabe","Árabe"], ["italiana","Italiana"], ["pizza","Pizza"], ["hamburguer","Hambúrguer"]], filtroComer, v => { filtroComer = v; renderComer(); }, true);
   const el = $("listaComer"); el.innerHTML = "";
   const ok = r => {
     if (!norm([r.nome, r.bairro, r.cozinha, (r.tags || []).join(" ")].join(" ")).includes(q)) return false;
@@ -624,6 +694,58 @@ function renderCinema() {
   $("watchlist").innerHTML = (CIN.watchlist || []).map(f => `<div class="flat"><h3>${esc(f.n)}</h3><p class="meta">${f.a}</p><div class="actions"><a class="main" href="${esc(f.u)}" target="_blank" rel="noopener">Ver no Letterboxd</a></div></div>`).join("") || '<p class="hint">Sua lista está vazia.</p>';
 })();
 
+// ---------- incentivo à cultura ----------
+let filtroEd = "todos";
+const AREAS_ED = [["todos","Todos"], ["interesse","Tenho interesse"], ["literatura","Literatura e quadrinhos"], ["audiovisual","Cinema e audiovisual"], ["palco","Teatro, dança e circo"], ["musica","Música e festivais"], ["outros","Outros"]];
+function areaEd(t) {
+  t = norm(t);
+  if (/literat|livro|escritor|quadrinh|\bhq\b|poesia|biblioteca|leitura|edit(ora|orial)|conto|romance/.test(t)) return "literatura";
+  if (/cinema|audiovisual|filme|curta|roteiro|document|cineclube|cinemateca/.test(t)) return "audiovisual";
+  if (/teatro|danca|circo|performance|palco/.test(t)) return "palco";
+  if (/music|festival|samba|reggae|forro|hip.?hop|rap|carnaval|bloco|show/.test(t)) return "musica";
+  return "outros";
+}
+const FONTES_EDITAIS = [
+  ["Editais da Secretaria Municipal de Cultura (Prefeitura)", "https://prefeitura.sp.gov.br/cultura/editais/", "Fomento ao Teatro, Dança, VAI, PROMAC, Zé Renato e outros."],
+  ["Diário Oficial da Cidade de São Paulo", "https://diariooficial.prefeitura.sp.gov.br/", "Onde os editais e resultados saem oficialmente. Use a busca do site com a palavra edital."],
+  ["Diário Oficial do Estado de São Paulo", "https://www.doe.sp.gov.br/", "Publicação oficial do Governo do Estado, onde saem os editais do ProAC."],
+  ["Secretaria da Cultura do Estado de São Paulo", "https://www.cultura.sp.gov.br/", "Procure por ProAC e editais abertos."]];
+function renderEditais() {
+  const ED = window.EDITAIS || { itens: [] };
+  const not = ((window.NOTICIAS && window.NOTICIAS.itens) || []).filter(n => n.tema === "editais");
+  $("infoEditais").textContent = (ED.itens.length || not.length)
+    ? `Atualizado em ${dataBR(ED.atualizado || (window.NOTICIAS && window.NOTICIAS.atualizado))}. Literatura e quadrinhos aparecem primeiro.`
+    : "Ainda sem editais. Eles aparecem depois da próxima rodada do robô.";
+  chips($("filtrosEditais"), AREAS_ED, filtroEd, v => { filtroEd = v; renderEditais(); }, true);
+  const passa = (texto, id) => {
+    if (filtroEd === "todos") return true;
+    if (filtroEd === "interesse") return marcas["edital:" + id] === "interesse";
+    return areaEd(texto) === filtroEd;
+  };
+  const ordem = t => areaEd(t) === "literatura" ? 0 : 1;
+  const el = $("listaEditais"); el.innerHTML = "";
+  ED.itens.filter(x => passa(x.t + " " + x.prazo, x.id)).sort((a, b) => ordem(a.t) - ordem(b.t) || (a.fim || "9").localeCompare(b.fim || "9")).forEach(x => {
+    const c = document.createElement("div"); c.className = "flat";
+    const prazo = x.fim ? `Inscrições até ${dataBR(x.fim)}` : "Prazo: veja no edital";
+    c.innerHTML = `<h3>${esc(x.t)}</h3><p class="meta"><span class="tag">${esc((AREAS_ED.find(a => a[0] === areaEd(x.t + " " + x.prazo)) || [0, "Outros"])[1])}</span>${esc(prazo)}</p>${x.prazo ? `<p class="meta">${esc(x.prazo)}</p>` : ""}<div class="actions"></div>`;
+    const ac = c.querySelector(".actions");
+    const l = document.createElement("a"); l.className = "main"; l.href = x.u; l.target = "_blank"; l.rel = "noopener"; l.textContent = "Ver edital"; ac.append(l);
+    const b = document.createElement("button"); b.textContent = "Tenho interesse"; if (marcas["edital:" + x.id] === "interesse") b.className = "on";
+    b.onclick = () => { marcas["edital:" + x.id] = marcas["edital:" + x.id] === "interesse" ? null : "interesse"; save("acsp-marcas", marcas); renderEditais(); };
+    ac.append(b);
+    el.appendChild(c);
+  });
+  if (!el.children.length) el.innerHTML = '<p class="hint">Nenhum edital da Prefeitura com esse filtro.</p>';
+  const en = $("noticiasEditais"); en.innerHTML = "";
+  not.filter(n => passa(n.t, "n" + n.u.slice(-12))).sort((a, b) => ordem(a.t) - ordem(b.t) || b.d.localeCompare(a.d)).forEach(n => {
+    const c = document.createElement("div"); c.className = "flat";
+    c.innerHTML = `<h3>${esc(n.t)}</h3><p class="meta">${esc(n.f)}${n.f ? " · " : ""}${dataBR(n.d)}</p><div class="actions"><a class="main" href="${esc(n.u)}" target="_blank" rel="noopener">Ler</a></div>`;
+    en.appendChild(c);
+  });
+  if (!en.children.length) en.innerHTML = '<p class="hint">Nenhuma notícia com esse filtro.</p>';
+  $("fontesEditais").innerHTML = FONTES_EDITAIS.map(([n, u, d]) => `<div class="flat"><h3>${esc(n)}</h3><p class="meta">${esc(d)}</p><div class="actions"><a class="main" href="${esc(u)}" target="_blank" rel="noopener">Abrir</a></div></div>`).join("");
+}
+
 // ---------- crítica de restaurantes ----------
 let filtroCrit = "todos";
 const FONTES_CRITICA = [
@@ -651,7 +773,7 @@ const NOT = window.NOTICIAS || { itens: [] };
 const TEMAS_NOT = [["todos","Todas"], ["exposicoes","Exposições"], ["cinema","Cinema"], ["shows","Shows"], ["teatro","Teatro"], ["popular","Imprensa popular"], ["revistas","Revistas"], ["artistas","Seus artistas"]];
 let filtroNot = "todos";
 function renderNoticias() {
-  const itens = (NOT.itens || []).filter(n => n.tema !== "comer");
+  const itens = (NOT.itens || []).filter(n => n.tema !== "comer" && n.tema !== "editais");
   $("infoNoticias").textContent = itens.length ? `Atualizado em ${dataBR(NOT.atualizado)}.` : "Ainda sem notícias. Elas aparecem depois da próxima rodada do robô.";
   chips($("filtrosNoticias"), TEMAS_NOT.filter(([v]) => v === "todos" || itens.some(n => n.tema === v)), filtroNot, v => { filtroNot = v; renderNoticias(); }, true);
   const el = $("listaNoticias"); el.innerHTML = "";
@@ -665,7 +787,7 @@ function renderNoticias() {
 // ---------- início ----------
 if (D.atualizado) { const [y, m, d] = D.atualizado.split("-"); $("atualizado").textContent = `Shows, museus, cinema e restaurantes em São Paulo. Atualizado em ${d}/${m}/${y}.`; }
 if (AUTO.atualizado) { const [y2, m2, d2] = AUTO.atualizado.split("-"); $("atualizado").textContent += ` Busca automática em ${d2}/${m2}/${y2}.`; }
-renderGosto(); renderRadar(); renderShows(); renderMuseus(); renderComer(); renderCinema(); renderTmdb(); renderCritica(); renderNoticias();
+renderGosto(); renderRadar(); renderShows(); renderMuseus(); renderComer(); renderCinema(); renderTmdb(); renderCritica(); renderEditais(); renderNoticias();
 </script>
 </body>
 </html>
