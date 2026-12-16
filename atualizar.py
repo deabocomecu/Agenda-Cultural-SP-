@@ -818,15 +818,14 @@ MAX_NOTICIAS_TEMA = 12
 FILTRO_TEMA = {"comer": re.compile(r"restaurante|\bbar(es)?\b|boteco|cozinha|culin|gastronom|chef|card[aá]pio|rod[ií]zio|l[aá]men|ramen|sushi|japon|pizza|padaria|caf[eé]|rotisseria|a[cç]ougue|emp[oó]rio|prato|menu|degusta|comida|vegan|feijoada|hamb[uú]rguer|bistr[oô]|brasserie|trattoria|churrasc", re.I)}
 FILTRO_TEMA["editais"] = re.compile(r"edital|editais|inscri|fomento|pr[eê]mio|chamamento|chamada p[uú]blica|bolsa|ProAC|PROMAC|Aldir|Paulo Gustavo|credenciamento|sele[cç][aã]o|concurso", re.I)
 # palavras que denunciam matéria fora do assunto (esporte, crime, vaga de emprego, outras cidades)
-OUTRAS_CIDADES = r"Rio de Janeiro|\bRio\b|Copacabana|Nova York|Curitiba|Uberl[aâ]ndia|Belo Horizonte|Salvador|Recife|Bras[ií]lia|Lisboa|Goi[aáâ]s|Tocantins|Bahia|Paran[aáà]|\bDF\b|Campo Grande|\bMS\b|Mato Grosso|Pernambuco|Cear[aá]|Maranh[aã]o|Amazonas|Minas Gerais|Santa Catarina|Rio Grande do Sul"
+OUTRAS_CIDADES = r"Rio de Janeiro|\bRio\b|Copacabana|Nova York|Curitiba|Uberl[aâ]ndia|Belo Horizonte|Salvador|Recife|Bras[ií]lia|Lisboa|Goi[aáâ]s|Tocantins|Bahia|Paran[aáà]|\bDF\b|Campo Grande|\bMS\b|Mato Grosso|Pernambuco|Cear[aá]|Maranh[aã]o|Amazonas|Minas Gerais|Santa Catarina|Rio Grande do Sul|Fortaleza|Natal\\b|Porto Alegre|Manaus|Bel[eé]m|Florian[oó]polis|Goi[aâ]nia|Cuiab[aá]|S[aã]o Lu[ií]s|Vit[oó]ria"
 FILTRO_NEG = {  # sempre corta
     "comer": re.compile(r"morto|morre|tiro\b|assassin|preso\b|pol[ií]cia|MasterChef|Bob Esponja|Tartarugas Ninja", re.I),
     "editais": re.compile(r"concurso p[uú]blico|concursos?\b|vagas?\b|professor titular|cargos?\b|cursos? gratuitos?", re.I),
     "artistas": re.compile(r"ao vivo|onde assistir|\bx\b|DAZN|palpite|escala[cç]|futebol|handebol|basquete|v[oô]lei|\bjogo\b(?! gratuito)|McDonald|Burger King|brindes", re.I),
 }
 FILTRO_CIDADE = {  # corta se cita outra cidade e não cita São Paulo
-    "comer": re.compile(OUTRAS_CIDADES, re.I),
-    "editais": re.compile(OUTRAS_CIDADES, re.I),
+    t: re.compile(OUTRAS_CIDADES, re.I) for t in ("comer", "editais", "cinema", "teatro", "exposicoes", "shows")
 }
 EXIGE_SP = {"editais": re.compile(r"S[aã]o Paulo|\bSP\b|paulist|ProAC|PROMAC|MITsp|Rouanet|Paulo Gustavo|Aldir Blanc|PNAB|federal|nacional", re.I)}
 JANELA_NOTICIAS = {"revistas": "120d", "editais": "60d"}  # revistas saem devagar: olhar mais para trás
@@ -890,6 +889,8 @@ def coletar_noticias(gosto):
                     continue
                 if tema in FILTRO_TEMA and not FILTRO_TEMA[tema].search(x["t"] + " " + x["r"]):
                     continue
+                if len(x["t"].strip()) < 14:
+                    continue  # título curto demais (ex.: só "São Paulo")
                 if tema in FILTRO_NEG and FILTRO_NEG[tema].search(x["t"]):
                     continue
                 if tema in FILTRO_CIDADE and FILTRO_CIDADE[tema].search(x["t"] + " " + x["f"]) \
@@ -1083,7 +1084,7 @@ def prazo_do_edital(corpo):
         d = datas_do_texto(trecho[:110])
         if d:
             fim = d[1] or d[0]
-            if not re.search(r"(?:de|/|\.)\s*20\d\d", trecho[:110]) and (fim - HOJE).days > 100:
+            if not re.search(r"\d{1,2}\s+de\s+[a-zçã]+\s+de\s+20\d\d|\d{1,2}[/.]\d{1,2}[/.](?:20)?\d\d", trecho[:110], re.I) and (fim - HOJE).days > 100:
                 continue  # sem ano e longe demais: provavelmente é um prazo antigo que o leitor jogou para o ano que vem
             return trecho.strip()[:200], d[0], fim
     m = re.search(r"inscri[çc][õo]es?[^.]{0,160}", corpo, re.I)
