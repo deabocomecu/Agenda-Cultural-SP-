@@ -1,7 +1,7 @@
-Rodou em 16/12/2026 06:38 (Brasília)
+Rodou em 16/12/2026 09:25 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=13, card(só fim)=1, corpo=7, h1=152, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=13, card(só fim)=1, corpo=7, h1=153, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -17,7 +17,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 137254 caracteres
+Tamanho: 136160 caracteres
 Links candidatos: 17 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
@@ -95,14 +95,18 @@ Guardados depois do filtro: 0
 
 ## MAM
 URL: https://mam.org.br/exposicoes/
-Erro: URLError: <urlopen error timed out>
-Guardados depois do filtro: 0
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 90503 caracteres
+Links candidatos: 5 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Guardados depois do filtro: 1
+  - 2026-09-12 | 39º Panorama da Arte Brasileira: Depois que tudo foi dito | https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/
 
 ## Museu Afro Brasil
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 549051 caracteres
+Tamanho: 552691 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 5
@@ -357,15 +361,15 @@ Lidas: 100 | guardadas: 12
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
-  - 2026-12-15 | Gshow | Jade Picon celebra estreia em filme: 'Pela primeira vez em uma tela de cinema'
-  - 2026-12-15 | Jornal Grande Bahia | Cineasta baiano Lucas Lyrio estreia documentário “Petromar” em festival internac
-  - 2026-12-15 | Estação Nerd | Filhas da Noite | Filmado no Recife produção estreia no Cinema da Fundação nesta
+  - 2026-12-16 | Exame | Quantas cenas pós-créditos tem 'Vingadores: Doutor Destino'? Filme estreia hoje
+  - 2026-12-16 | Jornal Correio | Festival de cinema sobre futebol terá oito filmes e entrada gratuita em Salvador
+  - 2026-12-16 | brado jornal | Salvador recebe festival de cinema com oito filmes sobre futebol e sessões gratu
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
+  - 2026-12-16 | 89 A Rádio Rock | Slayer em SP: horários, ingressos, como chegar e estacionar
   - 2026-12-15 | Tenho Mais Discos Que Amigos | Thrice volta ao Brasil em 2027 com shows em São Paulo e Curitiba
   - 2026-12-15 | Só Notícia Boa | Começa pré-venda para show da Xuxa em São Paulo e Brasília: “O Último Voo da Nav
-  - 2026-12-15 | Wikimetal | Promoção Slayer: Valendo 01 par de ingressos para show em São Paulo
 
 ## Notícias: Teatro
 Lidas: 90 | guardadas: 12
@@ -404,7 +408,7 @@ Lidas: 10 | guardadas: 5
   - 2026-12-14 | MICHELIN Guide | Onde jantar na noite de Ano Novo em São Paulo: menus especiais
 
 ## Notícias: Restaurantes (cozinhas do mundo)
-Lidas: 72 | guardadas: 10
+Lidas: 71 | guardadas: 10
   - 2026-12-15 | Viva a Cidade | Restaurantes em shopping de SP: 9 casas para conhecer
   - 2026-12-15 | Globo | Em restaurante novo, Bela Gil homenageia Preta e cria cozinha contemporânea insp
   - 2026-12-13 | Estadão | Achadinho: restaurante árabe no Brooklin tem pratos bem servidos e executivo a R
@@ -412,8 +416,8 @@ Lidas: 72 | guardadas: 10
 ## Notícias: Pizzarias e hamburguerias
 Lidas: 73 | guardadas: 10
   - 2026-12-15 | Giro News | Food Masters dobra agenda de eventos e entra no mercado de hamburguerias
-  - 2026-12-11 | São Paulo para Crianças | Bob Esponja Burguer & Restaurante: 1º oficial do mundo, em SP
   - 2026-12-10 | CNN Brasil | Festival de pizza da Bráz reúne chefs do Brasil, Itália, EUA e Japão
+  - 2026-12-10 | ND Mais | Gigante dos supermercados inaugura loja com pizzaria e sushi em cidade que Havan
 
 ## Notícias: Restaurantes em alta
 Lidas: 72 | guardadas: 10
@@ -431,16 +435,16 @@ Lidas: 100 | guardadas: 10
 Lidas: 100 | guardadas: 10
   - 2026-12-16 | O GLOBO | Micheliny Verunschk e Julia Codo vencem Prêmio São Paulo de Literatura
   - 2026-12-16 | Quatro cinco um | Micheliny Verunschk e Julia Codo vencem o 19º Prêmio São Paulo de Literatura
-  - 2026-12-16 | Terra | Micheliny Verunschk e Julia Codo vencem o Prêmio São Paulo de Literatura 2026; c
+  - 2026-12-16 | Estadão | Micheliny Verunschk e Julia Codo vencem o Prêmio São Paulo de Literatura 2026; c
 
 ## Notícias: Editais: cinema e audiovisual
 Lidas: 67 | guardadas: 5
-  - 2026-12-09 | A Crítica de Campo Grande | Produtoras de MS podem disputar edital de R$ 30 milhões para filmes em coproduçã
-  - 2026-12-03 | Prefeitura de São Paulo | Prefeitura de São Paulo abre inscrições para cursos gratuitos do Rede Daora no p
+  - 2026-12-08 | Tribuna do Sertão | Ambev abre inscrições para edital que beneficiará 250 blocos independentes de Sã
   - 2026-10-28 | Agência Brasil | BNDES anuncia projetos selecionados no Edital de Cinema 2026 | Radioagência Naci
+  - 2026-10-26 | jornaldearuja.com | Governo de SP Impulsiona Cinema Nacional: ProAC e Lei Paulo Gustavo Levam Filmes
 
 ## Notícias: Editais: teatro, música e festivais
-Lidas: 75 | guardadas: 3
+Lidas: 74 | guardadas: 4
   - 2026-12-15 | atlaspublico.com.br | Secretaria de Fomento homologa 283 projetos da Lei Rouanet, com captação autoriz
   - 2026-12-02 | Prefeitura de São Paulo | Prefeitura de SP recebe indicações para comissões julgadoras do próximo Fomento 
   - 2026-11-26 | www.correiodamanha.com.br | São Paulo abre novo edital para patrocínio do carnaval
@@ -448,14 +452,25 @@ Lidas: 75 | guardadas: 3
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 13
   - 2026-12-16 | Dasartes | Entre Mundos: Brasil e Suécia, 200 anos de travessias | Fundação Biblioteca Naci
-  - 2026-12-15 | Dasartes | Exposição de Heitor dos Prazeres é eleita a segunda melhor do ano em Nova York
-  - 2026-12-15 | Dasartes | Escultura Águia, de João Turin, ganha novo espaço no Memorial Paranista, em Curi
+  - 2026-12-16 | Dasartes | Instalação de Lubaina Himid e Magda Stawarska é vandalizada em Paris
+  - 2026-12-16 | Dasartes | São Paulo
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
+  - 2026-12-16 | 89 A Rádio Rock | Racionais MC's disponibiliza clipes das inéditas “O Chefe I” e “O Chefe II”
   - 2026-12-16 | Portal NE9 | Expo Favela Ceará reúne autoridades e com MV Bill e Djonga em Fortaleza
   - 2026-12-16 | O Hoje | Racionais MC’s lançam jogo gratuito para divulgar novo EP; veja como jogar
-  - 2026-12-16 | Portal Rap Dab | DK47 comenta novo EP dos Racionais MC’s e exalta a genialidade do grupo
 
-## Editais
-Erro: HTTPError: HTTP Error 403: Forbidden
+## Editais e incentivos (Prefeitura de São Paulo)
+URL: https://prefeitura.sp.gov.br/cultura/editais/
+Status: 200 | links de editais na página: 42
+  (falhou) https://prefeitura.sp.gov.br/web/cultura/w/prefeitura-de-s%C3%A3o-paulo-abre-inscri%C3%A7% | HTTPError 404
+Com prazo aberto: 3 | sem prazo lido: 8 | encerrados (fora da lista): 10 | não eram editais: 20 | falhas: 1
+  - sem data | Praças da Cultura | 
+  - 2027-05-25 | Prefeitura por meio da Secretaria Municipal de Cultura e Economia Cria | inscrições se iniciam no dia 25 de maio, confira todos os editais na íntegra: Ed
+  - sem data | Secretaria Municipal de Cultura e Economia Criativa abre Edital de Cre | inscrições
+  - 2027-03-04 | Secretaria Municipal de Cultura e Economia Criativa lança a 9ª edição  | inscrições para projetos iniciam no dia 04 de março e finalizam até o fim do dia
+  - sem data | Fomento à Cultura da Periferia | inscrições são realizadas por meio de editais anuais, conforme as disposições da
+  - sem data | Fomento ao Forró: 4ª Edição abre inscrições | inscrições - Secretaria Municipal de Cultura e Economia Criativa - Prefeitura Es
+  - sem data | Fomento de Apoio a Bibliotecas Comunitárias: 1ª Edição abre inscrições | inscrições - Secretaria Municipal de Cultura e Economia Criativa - Prefeitura Es
+  - sem data | Secretaria Municipal de Cultura e Economia Criativa abre credenciament | inscrições entre os dias 17 de fevereiro e 8 de abril, com cadastramento dos pro

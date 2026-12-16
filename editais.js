@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.EDITAIS = {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "itens": [
   {
    "id": "ed-31a3d3dd36",
@@ -19,14 +19,6 @@ window.EDITAIS = {
    "fim": "2027-03-17"
   },
   {
-   "id": "ed-f9b9568879",
-   "t": "Secretaria Municipal de Cultura e Economia Criativa abre credenciamento de 232 atividades para a Jornada do Patrimônio 2025",
-   "u": "https://capital.sp.gov.br/web/cultura/w/secretaria-municipal-de-cultura-e-economia-criativa-abre-credenciamento-de-232-atividades-para-a-jornada-do-patrim%C3%B4nio-2025",
-   "prazo": "inscrições entre os dias 17 de fevereiro e 8 de abril, com cadastramento dos projetos pela plataforma Porta de Entrada São Paulo, 17 de fevereiro de 2025 - A Prefeitura d",
-   "ini": "2027-02-17",
-   "fim": "2027-04-08"
-  },
-  {
    "id": "ed-5a1b5723c1",
    "t": "Prefeitura por meio da Secretaria Municipal de Cultura e Economia Criativa lança 12 editais, confira a lista completa",
    "u": "https://prefeitura.sp.gov.br/web/cultura/w/prefeitura-por-meio-da-secretaria-municipal-de-cultura-e-economia-criativa-lan%C3%A7a-12-editais-confira-a-lista-completa",
@@ -43,14 +35,6 @@ window.EDITAIS = {
    "fim": ""
   },
   {
-   "id": "ed-77a416110d",
-   "t": "Edital de Cultura Negra",
-   "u": "https://capital.sp.gov.br/web/cultura/w/edital-de-cultura-negra",
-   "prazo": "inscrições prorrogadas até o dia 18 de junho , a política visa apoiar comunidades, coletivos e artistas que realizam atividades voltadas às culturas negras em diferentes",
-   "ini": "",
-   "fim": ""
-  },
-  {
    "id": "ed-e6f47046de",
    "t": "Secretaria Municipal de Cultura e Economia Criativa abre Edital de Credenciamento do Mês do Hip-Hop",
    "u": "https://capital.sp.gov.br/web/cultura/w/secretaria-municipal-de-cultura-e-economia-criativa-abre-edital-de-credenciamento-do-m%C3%AAs-do-hip-hop",
@@ -59,42 +43,10 @@ window.EDITAIS = {
    "fim": ""
   },
   {
-   "id": "ed-fe7ae94b32",
-   "t": "Edital de credenciamento de oficineiros",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/edital-de-credenciamento-de-oficineiros-2%C2%BA-semestre-de-2025",
-   "prazo": "inscrições de credenciamento para os Centros de Cultura e Teatros são realizadas pelo site Porta de Entrada, a partir de 14 de maio",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-46949bb407",
-   "t": "Rede Daora",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/rede-daora-pagina-",
-   "prazo": "inscrições deferidas e indeferidas do Edital de Chamamento Público n° 33/2025/SMC/CFOC/SFC",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-46eb1ed76a",
-   "t": "Secretaria Municipal de Cultura e Economia Criativa de São Paulo abre inscrições para a 4ª edição do Edital de Fomento à Capoeira",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/noticias/35402",
-   "prazo": "inscrições para a 4ª edição do Edital de Fomento à Capoeira - Secretaria Municipal de Cultura e Economia Criativa - Prefeitura Este site precisa que o seu navegador tenha",
-   "ini": "",
-   "fim": ""
-  },
-  {
    "id": "ed-9a2699d16d",
    "t": "Fomento à Cultura da Periferia",
    "u": "https://prefeitura.sp.gov.br/web/cultura/w/editais/27841",
    "prazo": "inscrições são realizadas por meio de editais anuais, conforme as disposições da Lei Municipal nº 16",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-9098354709",
-   "t": "Ed. Fomento ao Circo",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/noticias/35318",
-   "prazo": "inscrições, conforme o art",
    "ini": "",
    "fim": ""
   },
@@ -115,6 +67,14 @@ window.EDITAIS = {
    "fim": ""
   },
   {
+   "id": "ed-f9b9568879",
+   "t": "Secretaria Municipal de Cultura e Economia Criativa abre credenciamento de 232 atividades para a Jornada do Patrimônio 2025",
+   "u": "https://capital.sp.gov.br/web/cultura/w/secretaria-municipal-de-cultura-e-economia-criativa-abre-credenciamento-de-232-atividades-para-a-jornada-do-patrim%C3%B4nio-2025",
+   "prazo": "inscrições entre os dias 17 de fevereiro e 8 de abril, com cadastramento dos projetos pela plataforma Porta de Entrada São Paulo, 17 de fevereiro de 2025 - A Prefeitura d",
+   "ini": "",
+   "fim": ""
+  },
+  {
    "id": "ed-96454f991c",
    "t": "PNAB (Política Nacional Aldir Blanc)",
    "u": "https://capital.sp.gov.br/web/cultura/w/lei-aldir-blanc-pnab-1-1",
@@ -127,22 +87,6 @@ window.EDITAIS = {
    "t": "Edital de Chamamento Público: Ocupação de Salas Para Ensaio do Centro de Referência da Dança",
    "u": "https://capital.sp.gov.br/web/cultura/w/edital-de-chamamento-p%C3%BAblico-ocupa%C3%A7%C3%A3o-de-salas-para-ensaio-do-centro-de-refer%C3%AAncia-da-dan%C3%A7a",
    "prazo": "inscrições de grupos e artistas da dança, com experiência e/ ou que atuem na área, em qualquer modalidade de dança, para utilizarem salas do CRD",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-58a6e8d1ea",
-   "t": "Secretaria Municipal de Cultura e Economia Criativa lança edital de ocupação do Centro Cultural Tendal da Lapa",
-   "u": "https://capital.sp.gov.br/web/cultura/w/secretaria-municipal-de-cultura-e-economia-criativa-lan%C3%A7a-edital-de-ocupa%C3%A7%C3%A3o-do-centro-cultural-tendal-da-lapa",
-   "prazo": "inscrições estão abertas por meio do formulário online",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-5dffaa2ff9",
-   "t": "Resultado do Edital",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/resultado-do-edital-2",
-   "prazo": "inscrições , das quais 16 candidaturas foram consideradas habilitadas, conforme os critérios estabelecidos no edital",
    "ini": "",
    "fim": ""
   }
