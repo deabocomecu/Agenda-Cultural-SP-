@@ -248,7 +248,7 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.4,
+   "n": 6.6,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
@@ -843,6 +843,24 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/464198"
   },
   {
+   "id": 464305,
+   "t": "Mire! O Rei do Beisebol Pirata",
+   "d": "2026-12-03",
+   "p": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
+   "s": "",
+   "g": [
+    "Comédia",
+    "Animação",
+    "Fantasia"
+   ],
+   "n": 6.2,
+   "sc": 0.1,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação, Fantasia.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/464305"
+  },
+  {
    "id": 23446,
    "t": "One Piece: Aventura na Ilha Espiral",
    "d": "2026-12-10",
@@ -877,23 +895,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/44725"
-  },
-  {
-   "id": 26606,
-   "t": "Performance",
-   "d": "2026-12-12",
-   "p": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
-   "s": "A primeira de várias incursões de Jagger no cinema, o pôlemico Performance sofreu várias montagens diferentes até seu lançamento. Um gângster (James Fox) jurado de morte por seus pares se refugia na mansão de um rockstar decadente (Mick Jag",
-   "g": [
-    "Crime",
-    "Drama"
-   ],
-   "n": 6.7,
-   "sc": 0.01,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/26606"
   }
  ]
 };

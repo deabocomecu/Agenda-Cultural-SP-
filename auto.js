@@ -393,6 +393,22 @@ window.AUTO = {
    "auto": true,
    "img": "https://museuafrobrasil.org.br/wp-content/uploads/2026/12/Revista_Raca_1254x1254_sem_desfoque.png",
    "fim": "2027-05-13"
+  },
+  {
+   "id": "auto-446eb94a13",
+   "titulo": "Luiz Gonzaga, o Rei do Baião, é homenageado pelo projeto \"'Ocupação\"",
+   "artistas": [],
+   "data": "2026-12-16",
+   "local": "Itaú Cultural",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Itaú Cultural.",
+   "link": "https://www.itaucultural.org.br/secoes/agenda/o-rei-do-baiao-luiz-gonzaga-e-homenageado-pelo-projeto-ocupacao",
+   "fonte": "Itaú Cultural",
+   "auto": true,
+   "img": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/21028/file/optimized-3076535b1ca6c4d20fec2cbd7406ef17.jpeg",
+   "fim": "2027-04-11"
   }
  ]
 };
