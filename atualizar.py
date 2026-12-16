@@ -818,11 +818,15 @@ MAX_NOTICIAS_TEMA = 12
 FILTRO_TEMA = {"comer": re.compile(r"restaurante|\bbar(es)?\b|boteco|cozinha|culin|gastronom|chef|card[aá]pio|rod[ií]zio|l[aá]men|ramen|sushi|japon|pizza|padaria|caf[eé]|rotisseria|a[cç]ougue|emp[oó]rio|prato|menu|degusta|comida|vegan|feijoada|hamb[uú]rguer|bistr[oô]|brasserie|trattoria|churrasc", re.I)}
 FILTRO_TEMA["editais"] = re.compile(r"edital|editais|inscri|fomento|pr[eê]mio|chamamento|chamada p[uú]blica|bolsa|ProAC|PROMAC|Aldir|Paulo Gustavo|credenciamento|sele[cç][aã]o|concurso", re.I)
 # palavras que denunciam matéria fora do assunto (esporte, crime, vaga de emprego, outras cidades)
-OUTRAS_CIDADES = r"Rio de Janeiro|\bRio\b|Copacabana|Nova York|Curitiba|Uberl[aâ]ndia|Belo Horizonte|Salvador|Recife|Bras[ií]lia|Lisboa|Goi[aáâ]s|Tocantins|Bahia|Paran[aáà]|Ubatuba|\bDF\b"
-FILTRO_NEG = {
-    "comer": re.compile(r"morto|morre|tiro\b|assassin|preso\b|pol[ií]cia|MasterChef|Bob Esponja|Tartarugas Ninja|" + OUTRAS_CIDADES, re.I),
-    "editais": re.compile(r"concurso p[uú]blico|concursos?\b|vagas?\b|professor titular|cargos?\b|" + OUTRAS_CIDADES, re.I),
-    "artistas": re.compile(r"ao vivo|onde assistir|\bx\b|DAZN|palpite|escala[cç]|futebol|handebol|basquete|v[oô]lei|\bjogo\b(?! gratuito)", re.I),
+OUTRAS_CIDADES = r"Rio de Janeiro|\bRio\b|Copacabana|Nova York|Curitiba|Uberl[aâ]ndia|Belo Horizonte|Salvador|Recife|Bras[ií]lia|Lisboa|Goi[aáâ]s|Tocantins|Bahia|Paran[aáà]|\bDF\b|Campo Grande|\bMS\b|Mato Grosso|Pernambuco|Cear[aá]|Maranh[aã]o|Amazonas|Minas Gerais|Santa Catarina|Rio Grande do Sul"
+FILTRO_NEG = {  # sempre corta
+    "comer": re.compile(r"morto|morre|tiro\b|assassin|preso\b|pol[ií]cia|MasterChef|Bob Esponja|Tartarugas Ninja", re.I),
+    "editais": re.compile(r"concurso p[uú]blico|concursos?\b|vagas?\b|professor titular|cargos?\b|cursos? gratuitos?", re.I),
+    "artistas": re.compile(r"ao vivo|onde assistir|\bx\b|DAZN|palpite|escala[cç]|futebol|handebol|basquete|v[oô]lei|\bjogo\b(?! gratuito)|McDonald|Burger King|brindes", re.I),
+}
+FILTRO_CIDADE = {  # corta se cita outra cidade e não cita São Paulo
+    "comer": re.compile(OUTRAS_CIDADES, re.I),
+    "editais": re.compile(OUTRAS_CIDADES, re.I),
 }
 EXIGE_SP = {"editais": re.compile(r"S[aã]o Paulo|\bSP\b|paulist|ProAC|PROMAC|MITsp|Rouanet|Paulo Gustavo|Aldir Blanc|PNAB|federal|nacional", re.I)}
 JANELA_NOTICIAS = {"revistas": "120d", "editais": "60d"}  # revistas saem devagar: olhar mais para trás
@@ -887,8 +891,10 @@ def coletar_noticias(gosto):
                 if tema in FILTRO_TEMA and not FILTRO_TEMA[tema].search(x["t"] + " " + x["r"]):
                     continue
                 if tema in FILTRO_NEG and FILTRO_NEG[tema].search(x["t"]):
-                    if not (tema == "comer" and re.search(r"S[aã]o Paulo|\bSP\b|paulist", x["t"]) and not re.search(r"morto|morre|tiro\b|assassin|preso\b|pol[ií]cia", x["t"], re.I)):
-                        continue
+                    continue
+                if tema in FILTRO_CIDADE and FILTRO_CIDADE[tema].search(x["t"] + " " + x["f"]) \
+                        and not re.search(r"S[aã]o Paulo|\bSP\b|paulist", x["t"]):
+                    continue
                 if tema in EXIGE_SP and not EXIGE_SP[tema].search(x["t"] + " " + x["r"]):
                     continue
                 if sum(1 for y in novos if y["f"] == x["f"]) >= MAX_POR_FONTE.get(tema, 99):
@@ -1050,6 +1056,7 @@ def gravar_tmdb(filmes):
 # ---------------------------------------------------------------------------
 URL_EDITAIS = "https://prefeitura.sp.gov.br/cultura/editais/"
 MAX_EDITAIS = 45
+RE_JA_PROCESSADO = re.compile(r"deferid|homologa|resultado (?:final|preliminar)|habilitad|encerrad|classificad|contemplad|prorrogad", re.I)
 RE_NAO_EDITAL = re.compile(r"servi[çc]os|organograma|servidores|endere[çc]os|prote[çc][ãa]o de dados|concursos|acesso [àa]|ouvidoria|contato|fale conosco|transpar[eê]ncia|institucional|quem somos|hist[óo]ria", re.I)
 
 
@@ -1073,10 +1080,10 @@ def prazo_do_edital(corpo):
     """Procura o trecho sobre inscrições e tenta ler as datas dali."""
     for m in re.finditer(r"inscri[çc][õo]es?[^.]{0,160}", corpo, re.I):
         trecho = m.group(0)
-        d = datas_do_texto(trecho)
+        d = datas_do_texto(trecho[:110])
         if d:
             fim = d[1] or d[0]
-            if not re.search(r"20\d\d", trecho) and (fim - HOJE).days > 120:
+            if not re.search(r"(?:de|/|\.)\s*20\d\d", trecho[:110]) and (fim - HOJE).days > 100:
                 continue  # sem ano e longe demais: provavelmente é um prazo antigo que o leitor jogou para o ano que vem
             return trecho.strip()[:200], d[0], fim
     m = re.search(r"inscri[çc][õo]es?[^.]{0,160}", corpo, re.I)
@@ -1092,10 +1099,11 @@ def coletar_editais():
     abertos = encerrados = sem_prazo = falhas = descartados = 0
     for titulo, url in links[:MAX_EDITAIS]:
         try:
-            _, _, pag = baixar(url, tentativas=1)
+            time.sleep(1.5)
+            _, _, pag = baixar(url, tentativas=2)
         except Exception as e:  # noqa: BLE001
             falhas += 1
-            linhas.append(f"  (falhou) {url} | {type(e).__name__}")
+            linhas.append(f"  (falhou) {url[:90]} | {type(e).__name__} {getattr(e, 'code', '')}")
             continue
         corpo = texto_corpo(pag)
         if RE_NAO_EDITAL.search(titulo) or not re.search(r"inscri", corpo, re.I) \
@@ -1103,6 +1111,9 @@ def coletar_editais():
             descartados += 1
             continue
         trecho, ini, fim = prazo_do_edital(corpo)
+        if not fim and (RE_JA_PROCESSADO.search(corpo[:3500]) or not re.search(r"2026|2027", corpo)):
+            descartados += 1  # sem prazo e com cara de resultado, lista de habilitados ou edital antigo
+            continue
         t = titulo_da_pagina(pag) or titulo
         if len(t) < 8:
             t = titulo
