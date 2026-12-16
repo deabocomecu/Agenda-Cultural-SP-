@@ -76,6 +76,7 @@ def limpar_html(s):
 
 
 def baixar(url, tentativas=2):
+    url = urllib.parse.quote(url, safe=":/?&=%#@+,;~!*()'[]$")  # endereços com acento (ç, ã) quebravam
     ultimo = None
     for i in range(tentativas):
         req = urllib.request.Request(url, headers={
@@ -816,6 +817,14 @@ MAX_NOTICIAS_TEMA = 12
 # matérias do tema "comer" precisam falar de comida (o Google traz de tudo dos jornais de guia)
 FILTRO_TEMA = {"comer": re.compile(r"restaurante|\bbar(es)?\b|boteco|cozinha|culin|gastronom|chef|card[aá]pio|rod[ií]zio|l[aá]men|ramen|sushi|japon|pizza|padaria|caf[eé]|rotisseria|a[cç]ougue|emp[oó]rio|prato|menu|degusta|comida|vegan|feijoada|hamb[uú]rguer|bistr[oô]|brasserie|trattoria|churrasc", re.I)}
 FILTRO_TEMA["editais"] = re.compile(r"edital|editais|inscri|fomento|pr[eê]mio|chamamento|chamada p[uú]blica|bolsa|ProAC|PROMAC|Aldir|Paulo Gustavo|credenciamento|sele[cç][aã]o|concurso", re.I)
+# palavras que denunciam matéria fora do assunto (esporte, crime, vaga de emprego, outras cidades)
+OUTRAS_CIDADES = r"Rio de Janeiro|\bRio\b|Copacabana|Nova York|Curitiba|Uberl[aâ]ndia|Belo Horizonte|Salvador|Recife|Bras[ií]lia|Lisboa|Goi[aáâ]s|Tocantins|Bahia|Paran[aáà]|Ubatuba|\bDF\b"
+FILTRO_NEG = {
+    "comer": re.compile(r"morto|morre|tiro\b|assassin|preso\b|pol[ií]cia|MasterChef|Bob Esponja|Tartarugas Ninja|" + OUTRAS_CIDADES, re.I),
+    "editais": re.compile(r"concurso p[uú]blico|concursos?\b|vagas?\b|professor titular|cargos?\b|" + OUTRAS_CIDADES, re.I),
+    "artistas": re.compile(r"ao vivo|onde assistir|\bx\b|DAZN|palpite|escala[cç]|futebol|handebol|basquete|v[oô]lei|\bjogo\b(?! gratuito)", re.I),
+}
+EXIGE_SP = {"editais": re.compile(r"S[aã]o Paulo|\bSP\b|paulist|ProAC|PROMAC|MITsp|Rouanet|Paulo Gustavo|Aldir Blanc|PNAB|federal|nacional", re.I)}
 JANELA_NOTICIAS = {"revistas": "120d", "editais": "60d"}  # revistas saem devagar: olhar mais para trás
 MAX_POR_FONTE = {"popular": 3, "revistas": 3, "comer": 3, "editais": 3, "exposicoes": 4, "cinema": 4, "shows": 4, "teatro": 4}
 MAX_POR_TEMA = {"popular": 10, "revistas": 15, "comer": 10, "editais": 10}  # por busca
@@ -876,6 +885,11 @@ def coletar_noticias(gosto):
                 if ch in vistos or x["t"].lower().startswith("posts com a tag"):
                     continue
                 if tema in FILTRO_TEMA and not FILTRO_TEMA[tema].search(x["t"] + " " + x["r"]):
+                    continue
+                if tema in FILTRO_NEG and FILTRO_NEG[tema].search(x["t"]):
+                    if not (tema == "comer" and re.search(r"S[aã]o Paulo|\bSP\b|paulist", x["t"]) and not re.search(r"morto|morre|tiro\b|assassin|preso\b|pol[ií]cia", x["t"], re.I)):
+                        continue
+                if tema in EXIGE_SP and not EXIGE_SP[tema].search(x["t"] + " " + x["r"]):
                     continue
                 if sum(1 for y in novos if y["f"] == x["f"]) >= MAX_POR_FONTE.get(tema, 99):
                     continue  # varia as fontes: não deixa um jornal ocupar a lista toda
@@ -1035,7 +1049,8 @@ def gravar_tmdb(filmes):
 # e procura o prazo de inscrição. Editais já encerrados ficam de fora.
 # ---------------------------------------------------------------------------
 URL_EDITAIS = "https://prefeitura.sp.gov.br/cultura/editais/"
-MAX_EDITAIS = 40
+MAX_EDITAIS = 45
+RE_NAO_EDITAL = re.compile(r"servi[çc]os|organograma|servidores|endere[çc]os|prote[çc][ãa]o de dados|concursos|acesso [àa]|ouvidoria|contato|fale conosco|transpar[eê]ncia|institucional|quem somos|hist[óo]ria", re.I)
 
 
 def links_de_editais(html, base):
@@ -1074,7 +1089,7 @@ def coletar_editais():
     status, _, html = baixar(URL_EDITAIS)
     links = links_de_editais(html, URL_EDITAIS)
     linhas.append(f"Status: {status} | links de editais na página: {len(links)}")
-    abertos = encerrados = sem_prazo = falhas = 0
+    abertos = encerrados = sem_prazo = falhas = descartados = 0
     for titulo, url in links[:MAX_EDITAIS]:
         try:
             _, _, pag = baixar(url, tentativas=1)
@@ -1083,6 +1098,10 @@ def coletar_editais():
             linhas.append(f"  (falhou) {url} | {type(e).__name__}")
             continue
         corpo = texto_corpo(pag)
+        if RE_NAO_EDITAL.search(titulo) or not re.search(r"inscri", corpo, re.I) \
+                or not re.search(r"edital|chamamento|credenciamento|sele[cç][aã]o|fomento|pr[eê]mio", titulo + " " + corpo[:2500], re.I):
+            descartados += 1
+            continue
         trecho, ini, fim = prazo_do_edital(corpo)
         t = titulo_da_pagina(pag) or titulo
         if len(t) < 8:
@@ -1097,7 +1116,7 @@ def coletar_editais():
         itens.append({"id": "ed-" + hashlib.md5(url.encode()).hexdigest()[:10], "t": t[:150], "u": url,
                       "prazo": trecho, "ini": ini.isoformat() if ini else "", "fim": fim.isoformat() if fim else ""})
         time.sleep(0.6)
-    linhas.append(f"Com prazo aberto: {abertos} | sem prazo lido: {sem_prazo} | encerrados (fora da lista): {encerrados} | falhas: {falhas}")
+    linhas.append(f"Com prazo aberto: {abertos} | sem prazo lido: {sem_prazo} | encerrados (fora da lista): {encerrados} | não eram editais: {descartados} | falhas: {falhas}")
     for x in itens[:8]:
         linhas.append(f"  - {x['fim'] or 'sem data'} | {x['t'][:70]} | {x['prazo'][:80]}")
     return itens, ["\n".join(linhas)]
