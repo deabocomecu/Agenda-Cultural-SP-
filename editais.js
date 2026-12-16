@@ -11,6 +11,14 @@ window.EDITAIS = {
    "fim": "2027-03-04"
   },
   {
+   "id": "ed-ac8c277220",
+   "t": "Programas da Supervisão de Formação Cultural da Secretaria Municipal de Cultura e Economia Criativa publica editais de credenciamento",
+   "u": "https://capital.sp.gov.br/web/cultura/w/programas-da-supervis%C3%A3o-de-forma%C3%A7%C3%A3o-cultural-da-secretaria-municipal-de-cultura-e-economia-criativa-publica-edital-de-inscri%C3%A7%C3%B5es",
+   "prazo": "inscrições no dia 17 de março, às 11h , e estará aberta permanentemente, enquanto o Edital estiver vigente",
+   "ini": "2027-03-17",
+   "fim": "2027-03-17"
+  },
+  {
    "id": "ed-f9b9568879",
    "t": "Secretaria Municipal de Cultura e Economia Criativa abre credenciamento de 232 atividades para a Jornada do Patrimônio 2025",
    "u": "https://capital.sp.gov.br/web/cultura/w/secretaria-municipal-de-cultura-e-economia-criativa-abre-credenciamento-de-232-atividades-para-a-jornada-do-patrim%C3%B4nio-2025",
@@ -27,81 +35,9 @@ window.EDITAIS = {
    "fim": "2027-05-25"
   },
   {
-   "id": "ed-52a8debcf1",
-   "t": "Quadro de Serviços",
-   "u": "https://capital.sp.gov.br/web/cultura/w/quadro-de-servicos",
-   "prazo": "",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-8f7d4436ee",
-   "t": "Acesso à Proteção de Dados Pessoais",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/acesso-%C3%A0-prote%C3%A7%C3%A3o-de-dados-pessoais",
-   "prazo": "",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-e72472874d",
-   "t": "Organograma e Estrutura Administrativa",
-   "u": "https://capital.sp.gov.br/web/cultura/w/acesso_a_informacao/28512",
-   "prazo": "",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-629ad7ef72",
-   "t": "Lista de Servidores e Contatos",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/acesso_a_informacao/16061",
-   "prazo": "",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-4f4648dfed",
-   "t": "Concursos",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/concursos",
-   "prazo": "",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-e7854c7807",
-   "t": "Endereços e Serviços",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/servicos/541",
-   "prazo": "",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-f0161bc9a9",
-   "t": "Rede Daora",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/rede_daora/331628",
-   "prazo": "",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-d31a3e9594",
-   "t": "Vocacional",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/vocacional",
-   "prazo": "",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-6cc4228d43",
-   "t": "Publicações",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/relatorios/19964",
-   "prazo": "",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-5095a0ca7d",
-   "t": "Prefeitura publica edital de Gestão Compartilhada das Casas de Cultura",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/noticias/33205",
+   "id": "ed-9f3ce3b8ec",
+   "t": "Praças da Cultura",
+   "u": "https://prefeitura.sp.gov.br/web/cultura/w/praças-de-cultura-1",
    "prazo": "",
    "ini": "",
    "fim": ""
@@ -135,22 +71,6 @@ window.EDITAIS = {
    "t": "Rede Daora",
    "u": "https://prefeitura.sp.gov.br/web/cultura/w/rede-daora-pagina-",
    "prazo": "inscrições deferidas e indeferidas do Edital de Chamamento Público n° 33/2025/SMC/CFOC/SFC",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-3023901f47",
-   "t": "CHAMAMENTO PÚBLICO: PROGRAMA PRAÇAS DE CULTURA 1ª EDIÇÃO",
-   "u": "https://prefeitura.sp.gov.br/web/cultura/w/editais/34618",
-   "prazo": "",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-2331985f73",
-   "t": "Fomentos",
-   "u": "https://capital.sp.gov.br/web/cultura/w/avisos-5",
-   "prazo": "",
    "ini": "",
    "fim": ""
   },
@@ -223,14 +143,6 @@ window.EDITAIS = {
    "t": "Resultado do Edital",
    "u": "https://prefeitura.sp.gov.br/web/cultura/w/resultado-do-edital-2",
    "prazo": "inscrições , das quais 16 candidaturas foram consideradas habilitadas, conforme os critérios estabelecidos no edital",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-ef9849b523",
-   "t": "Programa Aldeias",
-   "u": "https://capital.sp.gov.br/web/cultura/w/cidadania_cultural/20402",
-   "prazo": "",
    "ini": "",
    "fim": ""
   }

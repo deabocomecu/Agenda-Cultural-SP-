@@ -1,4 +1,4 @@
-Rodou em 15/12/2026 21:55 (Brasília)
+Rodou em 15/12/2026 22:07 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
 Como as datas foram achadas: a-partir-de=1, card=11, corpo=7, h1=148, json-ld=1, palavra-chave=8
@@ -104,7 +104,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 551181 caracteres
+Tamanho: 547565 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 5
@@ -118,7 +118,7 @@ Guardados depois do filtro: 5
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 226558 caracteres
+Tamanho: 225842 caracteres
 Links candidatos: 12 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 3
   (sem data) https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural | “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural :: DEPOIS DO TÍTULO: “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (quinta-feira), o espetáculo A dança das cores , que celebra  || DATAS NO TEXTO: ...” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural ... || ...isuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (qu.
 Guardados depois do filtro: 3
@@ -370,12 +370,12 @@ Lidas: 100 | guardadas: 12
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
-  - 2026-12-15 | Só Notícia Boa | Começa pré-venda para show da Xuxa em São Paulo e Brasília: “O Último Voo da Nav
-  - 2026-12-15 | Wikimetal | Promoção Slayer: Valendo 01 par de ingressos para show em São Paulo
+  - 2026-12-16 | 89 A Rádio Rock | Slayer em SP: horários, ingressos, como chegar e estacionar
+  - 2026-12-16 | Rato de Show | Soul Asylum volta a São Paulo para show único no Cine Joia em junho de 2027
   - 2026-12-15 | Tenho Mais Discos Que Amigos | Thrice volta ao Brasil em 2027 com shows em São Paulo e Curitiba
 
 ## Notícias: Teatro
-Lidas: 88 | guardadas: 12
+Lidas: 89 | guardadas: 12
   - 2026-12-15 | Rato de Show | Paulo Ricardo volta ao Teatro Bradesco com a turnê Reinventar depois de estreia 
   - 2026-12-14 | Viva a Cidade | "Drácula – O Musical" estreia no Teatro das Artes
   - 2026-12-14 | Blog do Arcanjo | Acusada de transfake, peça de Edwin Luisi é cancelada por festival; ator diz est
@@ -394,39 +394,39 @@ Lidas: 100 | guardadas: 10
 
 ## Notícias: Restaurantes (crítica)
 Lidas: 100 | guardadas: 10
-  - 2026-12-03 | O GLOBO | Lumio: novo restaurante do Copacabana Palace inaugura e substitui Cipriani com p
   - 2026-12-02 | Estadão | São Paulo tem cinco restaurantes entre os brasileiros no 50 Best América Latina
   - 2026-11-27 | Viagem e Turismo | Farol 360: Como é o novo restaurante panorâmico do centro de São Paulo
+  - 2026-11-25 | Só Notícia Boa | Sai ranking dos melhores restaurantes do mundo: 17 são brasileiros; veja a lista
 
 ## Notícias: Restaurantes (jornais especializados)
 Lidas: 100 | guardadas: 10
-  - 2026-12-15 | Globo | Restaurante de chef brasileiro conquista segunda estrela Michelin em Nova York
-  - 2026-12-15 | VEJA SÃO PAULO | MasterChef Profissionais: salada de restaurante cinco-estrelas vira campo minado
   - 2026-12-15 | VEJA SÃO PAULO | 9 rotisserias em São Paulo com caprichadas refeições para levar para casa
+  - 2026-12-14 | VEJA SÃO PAULO | Cervejaria Central chega aos 9 anos com novos sócios e pizzas renovadas | Notas 
+  - 2026-12-14 | VEJA SÃO PAULO | Bar Léo faz 86 anos com intercâmbio de bolinhos | Notas Etílicas - Por Saulo Yas
 
 ## Notícias: Restaurantes (Michelin)
-Lidas: 9 | guardadas: 6
-  - 2026-12-15 | Forbes Brasil | Frevo, Restaurante de Chef Brasileiro em Nova York, Ganha 2ª Estrela Michelin
-  - 2026-12-15 | Folha de S.Paulo | Frevo, restaurante de chef brasileiro em Nova York, ganha segunda estrela Michel
+Lidas: 9 | guardadas: 3
   - 2026-12-15 | ELLE Brasil | 5 restaurantes estrelados em São Paulo com benefícios Mastercard
+  - 2026-12-15 | Portal Business | Iguatemi São Paulo terá terraço gastronômico de R$ 296 milhões com filial de res
+  - 2026-11-23 | CNN Brasil | Brasil tem 17 restaurantes entre os mil melhores do mundo no La Liste 2027
 
 ## Notícias: Restaurantes (cozinhas do mundo)
 Lidas: 70 | guardadas: 10
   - 2026-12-15 | Viva a Cidade | Restaurantes em shopping de SP: 9 casas para conhecer
   - 2026-12-15 | Globo | Em restaurante novo, Bela Gil homenageia Preta e cria cozinha contemporânea insp
-  - 2026-12-15 | O Tempo | Onde comer no Rio: 5 restaurantes para descobrir neste verão
+  - 2026-12-14 | MICHELIN Guide | Onde jantar na noite de Ano Novo em São Paulo: menus especiais
 
 ## Notícias: Pizzarias e hamburguerias
 Lidas: 73 | guardadas: 10
   - 2026-12-15 | Giro News | Food Masters dobra agenda de eventos e entra no mercado de hamburguerias
   - 2026-12-11 | São Paulo para Crianças | Bob Esponja Burguer & Restaurante: 1º oficial do mundo, em SP
-  - 2026-12-10 | São Paulo para Crianças | Pizzaria Tartarugas Ninja na Paulista: esgoto de NY e loja oficial
+  - 2026-12-10 | CNN Brasil | Festival de pizza da Bráz reúne chefs do Brasil, Itália, EUA e Japão
 
 ## Notícias: Restaurantes em alta
-Lidas: 74 | guardadas: 10
+Lidas: 73 | guardadas: 10
   - 2026-12-15 | Estadão | Restaurantes para comer creme de papaia em São Paulo
   - 2026-12-15 | Estadão | Onde provar em São Paulo ingredientes e receitas da culinária amazônica?
-  - 2026-12-15 | G1 | Empresário é morto com tiro em restaurante em Uberlândia
+  - 2026-12-14 | Estadão | Sal Gastronomia: restaurante de Henrique Fogaça tem menu especial de Natal
 
 ## Notícias: Editais e fomento
 Lidas: 100 | guardadas: 10
@@ -435,22 +435,21 @@ Lidas: 100 | guardadas: 10
   - 2026-11-27 | Prefeitura de Ubatuba | Fundart faz homologação dos contemplados na Lei Paulo Gustavo
 
 ## Notícias: Editais: literatura e quadrinhos
-Lidas: 92 | guardadas: 10
+Lidas: 96 | guardadas: 10
   - 2026-12-16 | O GLOBO | Micheliny Verunschk e Julia Codo vencem Prêmio São Paulo de Literatura
+  - 2026-12-16 | Quatro cinco um | Micheliny Verunschk e Julia Codo vencem o 19º Prêmio São Paulo de Literatura
   - 2026-12-16 | Terra | Micheliny Verunschk e Julia Codo vencem o Prêmio São Paulo de Literatura 2026; c
-  - 2026-12-14 | VEJA SÃO PAULO | Quem é Edimilson de Almeida Pereira, poeta brasileiro que venceu o Prêmio Oceano
 
 ## Notícias: Editais: cinema e audiovisual
-Lidas: 67 | guardadas: 10
-  - 2026-12-15 | REDE BRASIL DE TELEVISÃO | Governo do Tocantins lança edital de fomento ao audiovisual com R$ 1,2 milhão
-  - 2026-12-11 | PCI Concursos | USP - SP abre concurso para professor titular na Escola de Comunicações e Artes
-  - 2026-12-11 | JC Concursos | Concurso da USCS: novo edital abre 150 vagas para cargos administrativos
+Lidas: 66 | guardadas: 5
+  - 2026-12-09 | A Crítica de Campo Grande | Produtoras de MS podem disputar edital de R$ 30 milhões para filmes em coproduçã
+  - 2026-12-03 | Prefeitura de São Paulo | Prefeitura de São Paulo abre inscrições para cursos gratuitos do Rede Daora no p
+  - 2026-10-28 | Agência Brasil | BNDES anuncia projetos selecionados no Edital de Cinema 2026 | Radioagência Naci
 
 ## Notícias: Editais: teatro, música e festivais
-Lidas: 74 | guardadas: 10
+Lidas: 74 | guardadas: 2
   - 2026-12-15 | atlaspublico.com.br | Secretaria de Fomento homologa 283 projetos da Lei Rouanet, com captação autoriz
-  - 2026-12-11 | ojornalismo | Seis propostas goianas são habilitadas para edital Ocupa Goiás – MITsp 2027
-  - 2026-12-10 | Goias.GOV | Seis propostas goianas são habilitadas para o edital Ocupa Goiás – MITsp 2027 – 
+  - 2026-12-02 | Prefeitura de São Paulo | Prefeitura de SP recebe indicações para comissões julgadoras do próximo Fomento 
 
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 13
@@ -460,20 +459,20 @@ Lidas: 100 | guardadas: 13
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
-  - 2026-12-16 | DAZN | Assista BK Pardubice x Juventus ao vivo online | DAZN BR
-  - 2026-12-16 | Goal.com | OL Lyonnes x BK Haecken FF ao vivo hoje: onde assistir na TV e online?
-  - 2026-12-16 | O Hoje | Racionais MC’s lançam jogo gratuito para divulgar novo EP; veja como jogar
+  - 2026-12-15 | ba.gov.br | Edi Rock, dos Racionais MC’s, participa de ação de cultura Hip Hop na Penitenciá
+  - 2026-12-15 | O GLOBO | Crítica: Racionais MC's dão gostinho do novo álbum, em EP com arrasadora faixa d
+  - 2026-12-15 | InfoMoney | McDonald’s e BK apostam em brindes para adultos e fazem sucesso com nostalgia
 
 ## Editais e incentivos (Prefeitura de São Paulo)
 URL: https://prefeitura.sp.gov.br/cultura/editais/
 Status: 200 | links de editais na página: 42
-  (falhou) https://prefeitura.sp.gov.br/web/cultura/w/praças-de-cultura-1 | UnicodeEncodeError
-Com prazo aberto: 3 | sem prazo lido: 26 | encerrados (fora da lista): 10 | falhas: 1
-  - sem data | Quadro de Serviços | 
-  - sem data | Acesso à Proteção de Dados Pessoais | 
-  - sem data | Organograma e Estrutura Administrativa | 
-  - sem data | Lista de Servidores e Contatos | 
-  - sem data | Concursos | 
-  - sem data | Endereços e Serviços | 
-  - sem data | Rede Daora | 
-  - sem data | Vocacional | 
+  (falhou) https://prefeitura.sp.gov.br/web/cultura/w/prefeitura-de-s%C3%A3o-paulo-abre-inscri%C3%A7%C3%B5es-para-edital-do-programa-municipal-de-apoio-a-projetos-culturais-promac-2026 | HTTPError
+Com prazo aberto: 4 | sem prazo lido: 14 | encerrados (fora da lista): 10 | não eram editais: 13 | falhas: 1
+  - sem data | Praças da Cultura | 
+  - 2027-05-25 | Prefeitura por meio da Secretaria Municipal de Cultura e Economia Cria | inscrições se iniciam no dia 25 de maio, confira todos os editais na íntegra: Ed
+  - sem data | Edital de Cultura Negra | inscrições prorrogadas até o dia 18 de junho , a política visa apoiar comunidade
+  - sem data | Secretaria Municipal de Cultura e Economia Criativa abre Edital de Cre | inscrições
+  - sem data | Edital de credenciamento de oficineiros | inscrições de credenciamento para os Centros de Cultura e Teatros são realizadas
+  - sem data | Rede Daora | inscrições deferidas e indeferidas do Edital de Chamamento Público n° 33/2025/SM
+  - 2027-03-04 | Secretaria Municipal de Cultura e Economia Criativa lança a 9ª edição  | inscrições para projetos iniciam no dia 04 de março e finalizam até o fim do dia
+  - sem data | Secretaria Municipal de Cultura e Economia Criativa de São Paulo abre  | inscrições para a 4ª edição do Edital de Fomento à Capoeira - Secretaria Municip
