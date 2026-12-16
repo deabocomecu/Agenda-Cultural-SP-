@@ -135,8 +135,9 @@
     <h2 class="sec">Notícias culturais</h2>
     <p class="hint" id="infoNoticias"></p>
     <div class="row" id="filtrosNoticias"></div>
+    <details id="gostoNot"></details>
     <div id="listaNoticias"></div>
-    <p class="note">As notícias vêm do Google Notícias, atualizadas pelo robô todo dia. Mostro manchete, jornal e data. Toque em "Ler" para abrir a matéria completa no site do jornal.</p>
+    <p class="note">As notícias vêm do Google Notícias, atualizadas pelo robô todo dia. Mostro manchete, jornal e data. Toque em "Ler" para abrir a matéria completa. Use "Quero mais" e "Menos disso": o site aprende o que você gosta e reordena.</p>
   </section>
 
   <section id="livrarias" class="hidden">
@@ -991,14 +992,64 @@ function renderEditais() {
   });
   if (!el.children.length) el.innerHTML = '<p class="hint">Nenhum edital da Prefeitura com esse filtro.</p>';
   const en = $("noticiasEditais"); en.innerHTML = "";
-  not.filter(n => passa(n.t, "n" + n.u.slice(-12))).sort((a, b) => ordem(a.t) - ordem(b.t) || b.d.localeCompare(a.d)).forEach(n => {
-    const c = document.createElement("div"); c.className = "flat";
-    c.innerHTML = `<h3>${esc(n.t)}</h3><p class="meta">${esc(n.f)}${n.f ? " · " : ""}${dataBR(n.d)}</p><div class="actions"><a class="main" href="${esc(n.u)}" target="_blank" rel="noopener">Ler</a></div>`;
-    en.appendChild(c);
-  });
-  if (!en.children.length) en.innerHTML = '<p class="hint">Nenhuma notícia com esse filtro.</p>';
+  listarNot(en, not.filter(n => passa(n.t, "n" + n.u.slice(-12))), renderTudoNot);
   $("fontesEditais").innerHTML = FONTES_EDITAIS.map(([n, u, d]) => `<div class="flat"><h3>${esc(n)}</h3><p class="meta">${esc(d)}</p><div class="actions"><a class="main" href="${esc(u)}" target="_blank" rel="noopener">Abrir</a></div></div>`).join("");
 }
+
+
+// ---------- gosto nas notícias (Quero mais / Menos disso) ----------
+let gostoNot = load("acsp-gosto-noticias", { f: {}, p: {}, it: {} });
+let mostrarOcultas = false;
+const PARADAS = new Set("sobre depois antes entre ainda deste desta desse dessa pelo pela pelos pelas seus suas seu sua quando onde porque como mais menos muito tambem outro outra outros outras fazer parte novo nova novos novas paulo paulista capital cidade estado brasil brasileiro brasileira segundo segunda primeiro primeira ganha ganhar abre abrir leva chega volta anuncia anunciam veja saiba confira".split(" "));
+function palavrasNot(t) { return Array.from(new Set(norm(t).split(" ").filter(w => w.length >= 5 && !PARADAS.has(w)))); }
+function notaNot(n) {
+  let s = (gostoNot.f[n.f] || 0) * 2;
+  palavrasNot(n.t).forEach(w => { s += gostoNot.p[w] || 0; });
+  return s + (gostoNot.it[n.u] || 0) * 5;
+}
+const ocultaNot = n => (gostoNot.it[n.u] || 0) < 0 || notaNot(n) <= -4;
+function votarNot(n, v) {
+  const antes = gostoNot.it[n.u] || 0, depois = antes === v ? 0 : v, delta = depois - antes;
+  if (depois) gostoNot.it[n.u] = depois; else delete gostoNot.it[n.u];
+  if (n.f) gostoNot.f[n.f] = (gostoNot.f[n.f] || 0) + delta;
+  palavrasNot(n.t).forEach(w => { gostoNot.p[w] = (gostoNot.p[w] || 0) + delta * 0.5; });
+  save("acsp-gosto-noticias", gostoNot);
+}
+function ordenarNot(lista) {
+  const dias = n => (Date.parse(n.d) || 0) / 86400000;
+  return lista.slice().sort((a, b) => (dias(b) + notaNot(b) * 3) - (dias(a) + notaNot(a) * 3));
+}
+function cartaoNot(n, rr) {
+  const c = document.createElement("div"); c.className = "flat";
+  c.innerHTML = `<h3>${esc(n.t)}</h3><p class="meta">${esc(n.f)}${n.f ? " · " : ""}${dataBR(n.d)}</p>${n.r ? `<p class="meta">${esc(n.r)}</p>` : ""}<div class="actions"><a class="main" href="${esc(n.u)}" target="_blank" rel="noopener">Ler</a></div>`;
+  const ac = c.querySelector(".actions"), v = gostoNot.it[n.u] || 0;
+  const mais = document.createElement("button"); mais.textContent = "Quero mais"; if (v > 0) mais.className = "on";
+  mais.onclick = () => { votarNot(n, 1); rr(); }; ac.append(mais);
+  const menos = document.createElement("button"); menos.textContent = "Menos disso"; if (v < 0) menos.className = "on";
+  menos.onclick = () => { votarNot(n, -1); rr(); }; ac.append(menos);
+  if (ocultaNot(n)) c.style.opacity = "0.5";
+  return c;
+}
+function listarNot(el, lista, rr) {
+  el.innerHTML = "";
+  const ord = ordenarNot(lista), visiveis = ord.filter(n => !ocultaNot(n)), ocultas = ord.filter(ocultaNot);
+  visiveis.forEach(n => el.appendChild(cartaoNot(n, rr)));
+  if (ocultas.length) {
+    const b = document.createElement("button"); b.className = "chip"; b.textContent = mostrarOcultas ? `Esconder ${ocultas.length} ocultas` : `Mostrar ${ocultas.length} ocultas (menos disso)`;
+    b.onclick = () => { mostrarOcultas = !mostrarOcultas; rr(); }; el.appendChild(b);
+    if (mostrarOcultas) ocultas.forEach(n => el.appendChild(cartaoNot(n, rr)));
+  }
+  if (!lista.length) el.innerHTML = '<p class="hint">Nada com esse filtro.</p>';
+}
+function painelGosto() {
+  const top = (o, sinal, k) => Object.entries(o).filter(([, v]) => v * sinal > 0).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).slice(0, k).map(([n]) => n);
+  const mais = top(gostoNot.f, 1, 5).concat(top(gostoNot.p, 1, 6)), menos = top(gostoNot.f, -1, 5).concat(top(gostoNot.p, -1, 6));
+  const el = $("gostoNot");
+  el.innerHTML = `<summary>Meu gosto nas notícias</summary><p class="meta">${mais.length || menos.length ? `Sobem: ${esc(mais.join(", ") || "nada ainda")}.<br>Descem: ${esc(menos.join(", ") || "nada ainda")}.` : "Toque em Quero mais ou Menos disso nas notícias. O site aprende as fontes e palavras e reordena a lista. Fica salvo só neste navegador."}</p>`;
+  const z = document.createElement("button"); z.textContent = "Zerar meu gosto"; z.onclick = () => { if (confirm("Apagar tudo o que o site aprendeu nas notícias?")) { gostoNot = { f: {}, p: {}, it: {} }; save("acsp-gosto-noticias", gostoNot); renderTudoNot(); } };
+  el.append(z);
+}
+function renderTudoNot() { renderNoticias(); renderCritica(); renderEditais(); }
 
 // ---------- crítica de restaurantes ----------
 let filtroCrit = "todos";
@@ -1014,11 +1065,7 @@ function renderCritica() {
   const fontes = Array.from(new Set(itens.map(n => n.f).filter(Boolean)));
   chips($("filtrosCritica"), [["todos","Todas"]].concat(fontes.slice(0, 8).map(f => [f, f])), filtroCrit, v => { filtroCrit = v; renderCritica(); }, true);
   const el = $("listaCritica"); el.innerHTML = "";
-  itens.filter(n => filtroCrit === "todos" || n.f === filtroCrit).sort((a, b) => b.d.localeCompare(a.d)).forEach(n => {
-    const c = document.createElement("div"); c.className = "flat";
-    c.innerHTML = `<h3>${esc(n.t)}</h3><p class="meta">${esc(n.f)}${n.f ? " · " : ""}${dataBR(n.d)}</p>${n.r ? `<p class="meta">${esc(n.r)}</p>` : ""}<div class="actions"><a class="main" href="${esc(n.u)}" target="_blank" rel="noopener">Ler</a></div>`;
-    el.appendChild(c);
-  });
+  listarNot(el, itens.filter(n => filtroCrit === "todos" || n.f === filtroCrit), renderTudoNot);
   $("fontesCritica").innerHTML = FONTES_CRITICA.map(([n, u, d]) => `<div class="flat"><h3>${esc(n)}</h3><p class="meta">${esc(d)}</p><div class="actions"><a class="main" href="${u}" target="_blank" rel="noopener">Abrir</a></div></div>`).join("");
 }
 
@@ -1031,11 +1078,8 @@ function renderNoticias() {
   $("infoNoticias").textContent = itens.length ? `Atualizado em ${dataBR(NOT.atualizado)}.` : "Ainda sem notícias. Elas aparecem depois da próxima rodada do robô.";
   chips($("filtrosNoticias"), TEMAS_NOT.filter(([v]) => v === "todos" || itens.some(n => n.tema === v)), filtroNot, v => { filtroNot = v; renderNoticias(); }, true);
   const el = $("listaNoticias"); el.innerHTML = "";
-  itens.filter(n => filtroNot === "todos" || n.tema === filtroNot).sort((a, b) => b.d.localeCompare(a.d)).forEach(n => {
-    const c = document.createElement("div"); c.className = "flat";
-    c.innerHTML = `<h3>${esc(n.t)}</h3><p class="meta">${esc(n.f)}${n.f ? " · " : ""}${dataBR(n.d)}</p>${n.r ? `<p class="meta">${esc(n.r)}</p>` : ""}<div class="actions"><a class="main" href="${esc(n.u)}" target="_blank" rel="noopener">Ler</a></div>`;
-    el.appendChild(c);
-  });
+  listarNot(el, itens.filter(n => filtroNot === "todos" || n.tema === filtroNot), renderTudoNot);
+  painelGosto();
 }
 
 // ---------- início ----------
