@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.AUTO = {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "eventos": [
   {
    "id": "auto-02fe9aa6fc",
@@ -108,22 +108,6 @@ window.AUTO = {
    "fonte": "Pinacoteca",
    "auto": true,
    "fim": "2027-01-31"
-  },
-  {
-   "id": "auto-631af1feaa",
-   "titulo": "39º Panorama da Arte Brasileira: Depois que tudo foi dito",
-   "artistas": [],
-   "data": "2026-09-12",
-   "local": "MAM",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em MAM.",
-   "link": "https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/",
-   "fonte": "MAM",
-   "auto": true,
-   "img": "https://mam.org.br/wp-content/uploads/2025/11/captura-de-tela-2026-05-19-as-114154.png",
-   "fim": "2027-01-10"
   },
   {
    "id": "auto-6c0f40940b",

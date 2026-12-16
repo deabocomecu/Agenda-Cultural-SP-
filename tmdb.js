@@ -1,23 +1,7 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "filmes": [
-  {
-   "id": 1817963,
-   "t": "Malu Tatu",
-   "d": "2026-12-17",
-   "p": "/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
-   "s": "Malu, uma jovem tatu-mulita, desafia regras para salvar sua comunidade da seca. Determinada a provar seu valor como construtora, ela enfrenta seu chefe e um perigoso caçador humano. Em sua jornada pelo mundo exterior, faz alianças improváve",
-   "g": [
-    "Animação"
-   ],
-   "n": 0,
-   "sc": 0.2,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Animação.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1817963"
-  },
   {
    "id": 1470173,
    "t": "Homens mortos não contam histórias",
@@ -85,7 +69,7 @@ window.TMDB = {
    "sc": 0.02,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
-   "grupo": "breve",
+   "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/36265"
   },
   {
@@ -180,7 +164,7 @@ window.TMDB = {
     "Comédia"
    ],
    "n": 0,
-   "sc": 0.08,
+   "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "breve",
@@ -221,6 +205,126 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1701996"
   },
   {
+   "id": 1381273,
+   "t": "Tigre de Papel",
+   "d": "2027-01-07",
+   "p": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+   "s": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio ",
+   "g": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "n": 7.0,
+   "sc": 0.05,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Thriller.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1381273"
+  },
+  {
+   "id": 1260649,
+   "t": "Jumanji: Mundo Real",
+   "d": "2027-01-07",
+   "p": "/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
+   "s": "Nossos heróis já escaparam das selvas de Jumanji antes, mas desta vez o jogo vem até nós. Jumanji se liberta do console, liberando o caos em nosso mundo.",
+   "g": [
+    "Aventura",
+    "Comédia",
+    "Fantasia"
+   ],
+   "n": 0,
+   "sc": -0.04,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Fantasia.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1260649"
+  },
+  {
+   "id": 1021848,
+   "t": "Rainha ao Mar",
+   "d": "2027-01-07",
+   "p": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
+   "s": "Ao ver a mãe idosa sofrendo de demência em estágio avançado, Amanda volta para Londres com a filha adolescente. Amanda e seu padrasto se encontram divididos por um conflito moral: Leslie ainda é capaz de tomar decisões críticas? Se não, que",
+   "g": [
+    "Drama"
+   ],
+   "n": 7.5,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1021848"
+  },
+  {
+   "id": 1454680,
+   "t": "Victor, como Hugo",
+   "d": "2027-01-07",
+   "p": "/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
+   "s": "Imbuído da essência de Victor Hugo, o ator Robert Zucchini busca seu lugar entre o palco e a vida. Todas as noites, ele lota teatros compartilhando seu amor pelas palavras, até o dia em que sua filha, que ele não viu crescer, reaparece...",
+   "g": [
+    "Drama",
+    "Comédia"
+   ],
+   "n": 6.0,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1454680"
+  },
+  {
+   "id": 1291712,
+   "t": "As Provadoras de Hitler",
+   "d": "2027-01-07",
+   "p": "/gEZil4ruWKPaZGCoo4uYxn7F0be.jpg",
+   "s": "Outono de 1943, Segunda Guerra Mundial. Rosa, uma jovem forçada a fugir de Berlim por causa dos bombardeios, refugia-se na casa dos sogros enquanto o marido combate. Ela descobre que o vilarejo vizinho esconde a Toca do Lobo, um dos princip",
+   "g": [
+    "Drama",
+    "História"
+   ],
+   "n": 6.7,
+   "sc": -0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1291712"
+  },
+  {
+   "id": 587357,
+   "t": "Senhorita Moxy",
+   "d": "2027-01-07",
+   "p": "/8YFuRsNOgDHB4hg5pdlDJJ3eM0q.jpg",
+   "s": "Miss Moxy, uma gata doméstica, se perde durante as férias e precisa encontrar o caminho de volta para casa com a ajuda das criaturas mais desprezíveis que um gato pode imaginar: um cachorro bobo e um pássaro velho. Durante a jornada, ela am",
+   "g": [
+    "Aventura",
+    "Animação",
+    "Comédia"
+   ],
+   "n": 7.8,
+   "sc": 0.08,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Família, Animação.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/587357"
+  },
+  {
+   "id": 1405205,
+   "t": "A Margem do Rio",
+   "d": "2027-01-07",
+   "p": "/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
+   "s": "Ambientado no Recife, cidade entrecortada por rios e manguezais, o filme acompanha Izaquiel, um jovem auxiliar de serviços gerais cuja busca noturna por encontros secretos no mangue o leva até Jeremias, um pescador intrigante e magnético. À",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1405205"
+  },
+  {
    "id": 1232569,
    "t": "Pinóquio: Maldição de Madeira",
    "d": "2026-11-12",
@@ -256,140 +360,39 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1379486"
   },
   {
-   "id": 1393615,
-   "t": "Feito Pipa",
-   "d": "2026-10-29",
-   "p": "/r57aBaVsIzaMqUYlX6UwvX5duh2.jpg",
-   "s": "Gugu, um menino de quase 12 anos apaixonado por futebol, vive com a avó Dilma, uma professora aposentada que o criou de forma livre e amorosa, em uma vida com segurança e criatividade. Com a saúde da avó fragilizada, Gugu vive seu primeiro ",
-   "g": [
-    "Drama"
-   ],
-   "n": 8.3,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1393615"
-  },
-  {
-   "id": 1476614,
-   "t": "O Sentido da Vida",
-   "d": "2026-11-04",
-   "p": "/fQ9Ihr6RYRYHpMq4ybA83URwAtN.jpg",
-   "s": "Diretora de uma instituição de cuidados para idosos, Marie-Lou se esforça para introduzir uma filosofia de atendimento baseada na escuta e no respeito à dignidade dos residentes, apesar da resistência de parte de sua equipe. Seu encontro co",
-   "g": [
-    "Drama"
-   ],
-   "n": 7.8,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1476614"
-  },
-  {
-   "id": 1649403,
-   "t": "George Michael: The Faith Tour",
-   "d": "2026-11-04",
-   "p": "/iYhKD5SxhCiRgcFzmjMSW3snRX0.jpg",
-   "s": "Registro das duas apresentações de George Michael na Faith Tour de 1988 no Palais Omnisports de Paris-Bercy, filmado em 35 mm.",
-   "g": [
-    "Música",
-    "Documentário"
-   ],
-   "n": 8.5,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1649403"
-  },
-  {
-   "id": 1753205,
-   "t": "Rammstein: Live in Mexico City",
-   "d": "2026-11-04",
-   "p": "/6M4nPsDpV38qOI62gDmBvJFUx7s.jpg",
-   "s": "Filmado ao longo de três noites lotadas no Foro Sol, com capacidade para 65 mil pessoas, Rammstein - Live in Mexico City registra uma das apresentações mais marcantes da monumental turnê mundial de estádios de cinco anos da banda.",
-   "g": [
-    "Música",
-    "Documentário"
-   ],
-   "n": 9.4,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1753205"
-  },
-  {
-   "id": 1381071,
-   "t": "Godzilla Minus Zero",
-   "d": "2026-11-05",
-   "p": "/s2A0cWaNVhF1K7CWPFrdTasWirH.jpg",
-   "s": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanid",
-   "g": [
-    "Ficção científica",
-    "Terror",
-    "Ação"
-   ],
-   "n": 7.6,
-   "sc": -0.01,
-   "tag": "Já visto",
-   "motivo": "Está nas suas notas do Letterboxd.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1381071"
-  },
-  {
-   "id": 1117898,
-   "t": "O Gatola da Cartola",
-   "d": "2026-11-05",
-   "p": "/sAUr79TPVXMmZrpsqGh6xTH9jy6.jpg",
-   "s": "O Gatola da Cartola assume sua tarefa mais difícil até agora no I.I.I.I. — Instituto para Instituir a Imaginação e a Inspiração: animar e alegrar Gabby e Sebastian, dois irmãos com dificuldade para se adaptar à cidade para a qual acabaram d",
+   "id": 1280405,
+   "t": "Guardiões do Reino",
+   "d": "2026-12-03",
+   "p": "/c1W7gyvpfu92ZkB7oPkRabgu9Uh.jpg",
+   "s": "No Reino de Castília, o jovem entregador Arthur vê seu sonho de ser barbeiro interrompido quando se torna o único capaz de resgatar os sete herdeiros reais sequestrados. Transformado em pai do dia para a noite, ele precisa proteger os bebês",
    "g": [
     "Animação",
-    "Fantasia",
-    "Aventura"
+    "Família",
+    "Fantasia"
    ],
-   "n": 7.3,
-   "sc": 0.1,
-   "tag": "Talvez",
+   "n": 7.8,
+   "sc": 0.14,
+   "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Família, Animação, Fantasia.",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1117898"
+   "u": "https://www.themoviedb.org/movie/1280405"
   },
   {
-   "id": 891621,
-   "t": "Cavalo Selvagem Nove",
-   "d": "2026-11-05",
-   "p": "/xqxE6qkEKuBeXInpfLtp6WYZlZA.jpg",
-   "s": "Pouco antes do golpe de Estado no Chile em 1973, dois agentes da CIA são enviados de Santiago para a Ilha de Páscoa em uma missão de teste de confiança. Entre as famosas estátuas que são o marco da ilha, conhecidas como muais, eles enfrenta",
+   "id": 1664682,
+   "t": "Suzane von Richthofen: O Que o Tempo Não Apaga",
+   "d": "2026-11-11",
+   "p": "/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
+   "s": "Com entrevistas de Suzane von Richthofen, condenada pelo assassinato dos pais, este documentário analisa um dos casos policiais de maior repercussão no Brasil.",
    "g": [
-    "Comédia",
     "Crime",
-    "Thriller"
+    "Documentário"
    ],
-   "n": 7.9,
-   "sc": 0.03,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/891621"
-  },
-  {
-   "id": 1307474,
-   "t": "Vicentina Pede Desculpas",
-   "d": "2026-11-05",
-   "p": "/v6JBUlm6nIYx3ixF38I5ZVpQZgq.jpg",
-   "s": "Uma mulher que, aos 75 anos, tem de encarar a morte (e potencial suicídio) de seu filho motorista de ônibus e todos os passageiros, após o ônibus lotado cair de um viaduto. Vicentina decide embarcar em uma jornada para procurar as famílias ",
-   "g": [
-    "Drama"
-   ],
-   "n": 7.9,
-   "sc": -0.02,
+   "n": 5.2,
+   "sc": 0.02,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1307474"
+   "u": "https://www.themoviedb.org/movie/1664682"
   },
   {
    "id": 1437511,
@@ -514,6 +517,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1511171"
   },
   {
+   "id": 1286656,
+   "t": "Eu Sou o Rocky",
+   "d": "2026-11-19",
+   "p": "/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
+   "s": "Antes de Rocky se tornar uma lenda que atravessa gerações, Stallone precisou lutar para sobreviver. Na pele de um ator fracassado, ele escreve a história definitiva de um perdedor e precisa lutar pela chance de interpretar o papel de sua vi",
+   "g": [
+    "Drama",
+    "História"
+   ],
+   "n": 8.3,
+   "sc": -0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1286656"
+  },
+  {
    "id": 656908,
    "t": "Ramayana: O Nascimento de uma Lenda",
    "d": "2026-11-19",
@@ -532,23 +552,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/656908"
   },
   {
-   "id": 1286656,
-   "t": "Eu Sou o Rocky",
-   "d": "2026-11-19",
-   "p": "/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
-   "s": "Antes de Rocky se tornar uma lenda que atravessa gerações, Stallone precisou lutar para sobreviver. Na pele de um ator fracassado, ele escreve a história definitiva de um perdedor e precisa lutar pela chance de interpretar o papel de sua vi",
-   "g": [
-    "Drama",
-    "História"
-   ],
-   "n": 8.3,
-   "sc": -0.01,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1286656"
-  },
-  {
    "id": 1299329,
    "t": "Josephine: Fragmentos de um Crime",
    "d": "2026-11-19",
@@ -558,7 +561,7 @@ window.TMDB = {
     "Drama",
     "Crime"
    ],
-   "n": 8.5,
+   "n": 8.6,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "",
@@ -581,6 +584,22 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1061798"
+  },
+  {
+   "id": 1277882,
+   "t": "As Crianças Estão Bem",
+   "d": "2026-11-19",
+   "p": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
+   "s": "Numa noite de verão, Suzanne chega inesperadamente à casa da irmã acompanhada dos dois filhos pequenos. A visita é ainda mais perturbadora porque as duas mulheres não se viam há meses. Na manhã seguinte, Suzanne desaparece.",
+   "g": [
+    "Drama"
+   ],
+   "n": 6.9,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1277882"
   },
   {
    "id": 1280738,
@@ -756,6 +775,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1376415"
   },
   {
+   "id": 117404,
+   "t": "ABC África",
+   "d": "2026-12-02",
+   "p": "/mRtbkFt1bXNrlYMC3OJWYX4IYht.jpg",
+   "s": "Em abril do ano 2000, a pedido da associação humanitária Fida (Fundo Internacional de Desenvolvimento Agrícola), financiada pela ONU, Abbas Kiarostami foi convidado a fazer um filme sobre órfãos cujos pais morreram em decorrência da AIDS em",
+   "g": [
+    "Documentário"
+   ],
+   "n": 4.8,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/117404"
+  },
+  {
    "id": 1408207,
    "t": "O Nascimento de Cristo: ZERO D.C.",
    "d": "2026-12-03",
@@ -783,7 +818,7 @@ window.TMDB = {
     "Ficção científica",
     "Crime"
    ],
-   "n": 8.5,
+   "n": 8.0,
    "sc": 0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação, Mistério.",
@@ -800,7 +835,7 @@ window.TMDB = {
     "Música",
     "Drama"
    ],
-   "n": 7.1,
+   "n": 6.9,
    "sc": -0.01,
    "tag": "Talvez",
    "motivo": "",
@@ -861,6 +896,24 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/464305"
   },
   {
+   "id": 1154304,
+   "t": "Búfalo Kids",
+   "d": "2026-12-03",
+   "p": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
+   "s": "Mary e Tom são irmãos irlandeses órfãos que chegam à cidade de Nova York em um navio transatlântico em 1886 e rapidamente se veem em uma jornada selvagem pelo país a bordo de um \"Trem Órfão\" transcontinental, onde conhecem um novo amigo ext",
+   "g": [
+    "Animação",
+    "Aventura",
+    "Comédia"
+   ],
+   "n": 7.1,
+   "sc": 0.08,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Família, Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1154304"
+  },
+  {
    "id": 23446,
    "t": "One Piece: Aventura na Ilha Espiral",
    "d": "2026-12-10",
@@ -895,6 +948,23 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/44725"
+  },
+  {
+   "id": 26606,
+   "t": "Performance",
+   "d": "2026-12-12",
+   "p": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
+   "s": "A primeira de várias incursões de Jagger no cinema, o pôlemico Performance sofreu várias montagens diferentes até seu lançamento. Um gângster (James Fox) jurado de morte por seus pares se refugia na mansão de um rockstar decadente (Mick Jag",
+   "g": [
+    "Crime",
+    "Drama"
+   ],
+   "n": 6.7,
+   "sc": 0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/26606"
   }
  ]
 };
