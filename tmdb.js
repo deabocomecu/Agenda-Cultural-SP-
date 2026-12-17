@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-17",
  "filmes": [
   {
    "id": 1470173,
@@ -53,24 +53,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Terror, Animação.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1861086"
-  },
-  {
-   "id": 36265,
-   "t": "Simão do Deserto",
-   "d": "2026-12-16",
-   "p": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
-   "s": "Simão, é um fanático religioso que passa sua vida no alto de sua coluna, no meio do deserto, rezando, pregando pela salvação, abençoando os peregrinos e ditando regras de conduta. O demônio, disfarçado, tenta seduzi-lo o tempo todo...",
-   "g": [
-    "Comédia",
-    "Drama",
-    "Fantasia"
-   ],
-   "n": 7.6,
-   "sc": 0.02,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/36265"
   },
   {
    "id": 1216052,
@@ -205,6 +187,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1701996"
   },
   {
+   "id": 1881050,
+   "t": "Máquina Abdutora",
+   "d": "2027-01-01",
+   "p": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
+   "s": "Em Brasília, três rapazes desaparecem misteriosamente em uma mesma noite, no mesmo local. Inicia-se, então, uma busca por suas imagens.",
+   "g": [],
+   "n": 0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1881050"
+  },
+  {
    "id": 1381273,
    "t": "Tigre de Papel",
    "d": "2027-01-07",
@@ -274,23 +270,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1454680"
   },
   {
-   "id": 1291712,
-   "t": "As Provadoras de Hitler",
-   "d": "2027-01-07",
-   "p": "/gEZil4ruWKPaZGCoo4uYxn7F0be.jpg",
-   "s": "Outono de 1943, Segunda Guerra Mundial. Rosa, uma jovem forçada a fugir de Berlim por causa dos bombardeios, refugia-se na casa dos sogros enquanto o marido combate. Ela descobre que o vilarejo vizinho esconde a Toca do Lobo, um dos princip",
-   "g": [
-    "Drama",
-    "História"
-   ],
-   "n": 6.7,
-   "sc": -0.01,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1291712"
-  },
-  {
    "id": 587357,
    "t": "Senhorita Moxy",
    "d": "2027-01-07",
@@ -307,6 +286,23 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/587357"
+  },
+  {
+   "id": 1291712,
+   "t": "As Provadoras de Hitler",
+   "d": "2027-01-07",
+   "p": "/gEZil4ruWKPaZGCoo4uYxn7F0be.jpg",
+   "s": "Outono de 1943, Segunda Guerra Mundial. Rosa, uma jovem forçada a fugir de Berlim por causa dos bombardeios, refugia-se na casa dos sogros enquanto o marido combate. Ela descobre que o vilarejo vizinho esconde a Toca do Lobo, um dos princip",
+   "g": [
+    "Drama",
+    "História"
+   ],
+   "n": 6.7,
+   "sc": -0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1291712"
   },
   {
    "id": 1405205,
@@ -352,7 +348,7 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.6,
+   "n": 6.8,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
@@ -493,7 +489,7 @@ window.TMDB = {
     "Thriller",
     "Mistério"
    ],
-   "n": 5.9,
+   "n": 5.8,
    "sc": 0.1,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Mistério, Thriller.",
@@ -526,7 +522,7 @@ window.TMDB = {
     "Drama",
     "História"
    ],
-   "n": 8.3,
+   "n": 8.2,
    "sc": -0.01,
    "tag": "Talvez",
    "motivo": "",
@@ -586,26 +582,10 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1061798"
   },
   {
-   "id": 1277882,
-   "t": "As Crianças Estão Bem",
-   "d": "2026-11-19",
-   "p": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
-   "s": "Numa noite de verão, Suzanne chega inesperadamente à casa da irmã acompanhada dos dois filhos pequenos. A visita é ainda mais perturbadora porque as duas mulheres não se viam há meses. Na manhã seguinte, Suzanne desaparece.",
-   "g": [
-    "Drama"
-   ],
-   "n": 6.9,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1277882"
-  },
-  {
    "id": 1280738,
    "t": "Fúria Incansável",
    "d": "2026-11-20",
-   "p": "/s7hNelWMQCqPTYhZHCtUaSd4hvC.jpg",
+   "p": "/AsDF2DNjEPb3y7T6DRw8LiWN77P.jpg",
    "s": "Após a filha de Wang Wei ser sequestrada por uma rede criminosa e ele não receber ajuda da polícia corrupta, Wei decide encontrá-la por conta própria. Seu único aliado é Navin, um jornalista implacável cuja esposa desapareceu misteriosament",
    "g": [
     "Ação",
@@ -636,6 +616,20 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/848700"
+  },
+  {
+   "id": 1839754,
+   "t": "Madorna",
+   "d": "2026-11-22",
+   "p": "/zzGlKaGLEmdXygSCjgyacvgNg8m.jpg",
+   "s": "Com a fatura do cartão de crédito prestes a vencer, dois irmãos percorrem a cidade tentando vender colchões magnéticos equipados com a assistente virtual Evelyn. Enquanto Thaís acredita no sonho do marketing multinível e na promessa de suce",
+   "g": [],
+   "n": 0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1839754"
   },
   {
    "id": 30017,
@@ -808,6 +802,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1408207"
   },
   {
+   "id": 1452168,
+   "t": "Behemoth! Uma Vida Composta em Peças",
+   "d": "2026-12-03",
+   "p": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
+   "s": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, ele embarca em uma jornada de autoconhecim",
+   "g": [
+    "Música",
+    "Drama"
+   ],
+   "n": 7.0,
+   "sc": -0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1452168"
+  },
+  {
    "id": 940009,
    "t": "Ray Gunn",
    "d": "2026-12-03",
@@ -824,23 +835,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação, Mistério.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/940009"
-  },
-  {
-   "id": 1452168,
-   "t": "Behemoth! Uma Vida Composta em Peças",
-   "d": "2026-12-03",
-   "p": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
-   "s": "Alex Serian é um violoncelista talentoso que retorna a Los Angeles após passar duas décadas viajando pelo mundo. Ao revisitar o passado e redescobrir sua conexão com a arte que o guiou a vida toda, ele embarca em uma jornada de autoconhecim",
-   "g": [
-    "Música",
-    "Drama"
-   ],
-   "n": 6.9,
-   "sc": -0.01,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1452168"
   },
   {
    "id": 1476746,
@@ -959,7 +953,7 @@ window.TMDB = {
     "Crime",
     "Drama"
    ],
-   "n": 6.7,
+   "n": 6.8,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "",

@@ -1,12 +1,28 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.NOTICIAS = {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-17",
  "itens": [
   {
-   "t": "Ajuste fiscal pode atrasar a reforma do Sesc Galeria no Centro de São Paulo",
-   "f": "Estadão",
+   "t": "Exposição inédita de Van Gogh no MASP já tem data confirmada: saiba como garantir acesso à pré-abertura da primeira individual do artista na América do Sul",
+   "f": "São Paulo Secreto",
    "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ1VpWUhlSjRxV2I2d3E0akd6WUIwV3lOUFN4UlZjZ0xjY0s2ZU5DMlZYTEFHYmlmVHJXQmdKNTYyMjlYOXBZdHpFYjlrc0RYNi1GMmdQeEtnQ3ZQTDJIWVJ2ajR6QmhNbWo1VDN2MUtYZGNVbUxXRVNlS3lRei1TblZQWmNOVGg1UFNTbXUtTzhHYThKQ0gyYkJCcDIxYmU0R2xuVHFBZ0pPSU5raHBib254WUFhUkU0UE9IR1VKQjd1UdIBxwFBVV95cUxNT2d0ZlI5TXRMeTVnVll5S09MT01qb0ZmNlhJNW5VSXdlZjhicFdJaDc2WVJpd1o0cWs5RTNNWHNfeG9LXy04WkI0bjlOd2pwNTZESmlaU3dGM3BkMGRqTXduUExaRkRxY0tBZWQ2Rll2YU9USV9GcU5LVEowdTZJQWVlTFcyRGhCYVk1U0pNTDdLRnJxZUZRSEtqV0xmV0l3b2V3OW4wTnpqUHVrdEVwZzhQeTBnZ0tBdktYT1pvSkZmd29kN3ZR?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDVXSHc3bnpzRGlSMHkyRjVoelRINFo2bU1mcXhGb21WblpfY3BGSV9OelVwOXlJRVpoZ29JLWphYV9oU01BcGNzZU5jZ1cxSjNlRnR5Q2ZCMzdqclBVc2FzV2pUbnF2ZURpbjQtdmEyZGNDeEVvanE0SFNNRkVfOWxPUQ?oc=5",
+   "tema": "exposicoes",
+   "r": ""
+  },
+  {
+   "t": "Entre cores, afetos e ancestralidade negra: Zéh Palito apresenta exposição gratuita no Sesc Belenzinho",
+   "f": "Espaço do Povo",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWXNEOXlzcUwydGZxaXdlMldSOU83emo5WlVPM0pNZ05jcGNkUVhVWEJaRHNUN2FmWEYwdjd4OWxnUWt4LWVRT2p5b043TDNMeUVhUlpsU3VJYkFvN0F0YVU3aTBRLTdlXzhBSVI5Zm55NFctUXhRNnpmUHpNRFlJSGc5SmtDZ0tBcC1ETnRtS3VFV1AwVE5na21LT0RFdFpSRVEtYXJjaTJVb2dkMEhtWmNoUkRiNlExUm5VbXVISGpoWHNKWWVydw?oc=5",
+   "tema": "exposicoes",
+   "r": ""
+  },
+  {
+   "t": "Vanessa da Mata e Luedji Luna fazem shows gratuitos na inauguração de novo Sesc em SP",
+   "f": "Espaço do Povo",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGg1WHEyYmcyS20tZ1MzRHBycGlvYVh1d2NmQ3ZnaXI5c0htM0ZZUU5aVG53clRGbUVOUmFTSlhYMjNCbFdzXzZhYkh2MVdhekstRzRlRVVvZ0lRTjc3LXh6RUVXVy1Gb0g5V3pCdmRGNXB6UVB6SGlBUjNDSDUyVFNtQWFEcldId1FaRXo0TUNvbzhzU3EzV3FONnc0cWFxOEpmQzREV28zOExRTE5ZTjMxbmw?oc=5",
    "tema": "exposicoes",
    "r": ""
   },
@@ -27,14 +43,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Com mais de 33 mil m², novo Sesc no centro de São Paulo terá shows gratuitos de Vanessa da Mata e Luedji Luna e mais de 80 atrações para celebrar inauguração",
-   "f": "Gazeta de São Paulo",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNNWhqVDkzV1lRMnM4N2JfOVJ5eXZSejd5bmR1a2QzeWdwZWdtcjk5WTl0N2pneVQ4TlgwVDN0X19lYm5hYWhhSUV1VFhsenpxdVRDR1lqZFpxazFhTHRWREJzQ0ZYUU1Rb2REanFVVWJwc0tWQmt1bVNYOHpTNnFPa3o3R0ZHOTZEVk9SYlhubURPdkNHUkctTG5Mdmo3UGI4TFVuM1oxcjJWeGp5dWw0aUIzd2ZhNGFKNzlDam9WSjhIWHNNdi1qQV9fa2Z1M1FRWXl6dkF1VjVDUzFTWXR0WTE3YXh6ZXdXYlRPR0czazhaeWJoYk1YUXVDQU5SN196YXljMUN2VVBzUzlFZmhtLTBDYW5obnVfeGc2Y1hENTgtZDQ?oc=5",
-   "tema": "exposicoes",
-   "r": ""
-  },
-  {
    "t": "Intervenção Praças (Im)possíveis, no Centro Cultural São Paulo",
    "f": "A Vida no Centro",
    "d": "2026-12-15",
@@ -51,18 +59,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Cinema Bienal apresenta \"A Arte de Documentar\"",
-   "f": "Viva a Cidade",
+   "t": "Com mais de 33 mil m², novo Sesc no centro de São Paulo terá shows gratuitos de Vanessa da Mata e Luedji Luna e mais de 80 atrações para celebrar inauguração",
+   "f": "Gazeta de São Paulo",
    "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2bmRCNklOYWQ4NGVzUEtndXF1YVh6NnFEVnVWMXVIRGFEVEU3aEtMZ3JXeWhkMGJEYkFYZkJhd3FHZ2p2M2RuR3Z5blJzRmRyek53MVY5NkE5a25Fb3pURm5mMVhNLU5zQzhSZURHYXFLYUhEX0hvZEZOcTZ6QQ?oc=5",
-   "tema": "exposicoes",
-   "r": ""
-  },
-  {
-   "t": "MASP terá exposição inédita de Van Gogh e programação especial em 2027",
-   "f": "São Paulo para Crianças",
-   "d": "2026-12-14",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DZDBETkpPTTZBN2tka1FQbFNtZGF4Z21PUUh2NXE3UEtiaElIRXFHdHNKR0V6Q0tTcUhQYjFIdlc4QXRiby1MZlY3YlNxWUNEc3ducG9DNUtSRmJoc202UkhJTk1PdHM?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNNWhqVDkzV1lRMnM4N2JfOVJ5eXZSejd5bmR1a2QzeWdwZWdtcjk5WTl0N2pneVQ4TlgwVDN0X19lYm5hYWhhSUV1VFhsenpxdVRDR1lqZFpxazFhTHRWREJzQ0ZYUU1Rb2REanFVVWJwc0tWQmt1bVNYOHpTNnFPa3o3R0ZHOTZEVk9SYlhubURPdkNHUkctTG5Mdmo3UGI4TFVuM1oxcjJWeGp5dWw0aUIzd2ZhNGFKNzlDam9WSjhIWHNNdi1qQV9fa2Z1M1FRWXl6dkF1VjVDUzFTWXR0WTE3YXh6ZXdXYlRPR0czazhaeWJoYk1YUXVDQU5SN196YXljMUN2VVBzUzlFZmhtLTBDYW5obnVfeGc2Y1hENTgtZDQ?oc=5",
    "tema": "exposicoes",
    "r": ""
   },
@@ -71,6 +71,14 @@ window.NOTICIAS = {
    "f": "Sesc São Paulo",
    "d": "2026-12-14",
    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONXZVUGprUkpnRkxRSkJTS1VRMU9IRVNka2ZNcTdHV0N0YjF2QkttWHFEdkh0QmRKUHVVZG52Vkk1SG5SLTVDek1aR0RKMzlGLXBpVEZuaTdmcDJVS0hxUnQ5VENxb1Ytb1l3RjRqMll2MF85UEk5RS14cERuLUlwQi0zclZ3Wi1BUjJOaUpLUDJ6a0c4RGI4ak9iTU1tek94Z3dEajRSS1dTaGlKZWFxRHVkNG9QUmly?oc=5",
+   "tema": "exposicoes",
+   "r": ""
+  },
+  {
+   "t": "MASP terá exposição inédita de Van Gogh e programação especial em 2027",
+   "f": "São Paulo para Crianças",
+   "d": "2026-12-14",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DZDBETkpPTTZBN2tka1FQbFNtZGF4Z21PUUh2NXE3UEtiaElIRXFHdHNKR0V6Q0tTcUhQYjFIdlc4QXRiby1MZlY3YlNxWUNEc3ducG9DNUtSRmJoc202UkhJTk1PdHM?oc=5",
    "tema": "exposicoes",
    "r": ""
   },
@@ -91,11 +99,59 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Sesc Parque Dom Pedro II inaugura com shows gratuitos em SP",
-   "f": "Viva a Cidade",
-   "d": "2026-12-14",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWY2Tmpmdm9uWDB0bXBsMEdFX21vQUUtSUhGeUE2Vk1rUTlISjVFalR5Unc2S1JlTlB3d2c4U3dLMmFLcW11cjh2cEFLMFVzTGNQeTZzY2VUdGhkVVlqVkFQbXM5ZndrWlBoUWl3Z1FKOVp4aE5NcnlsV1ZzM24tV2hqVlJ6UnlYS19Ub0RPdjc?oc=5",
-   "tema": "exposicoes",
+   "t": "'Duna: parte 3', 'Vingadores: Doutor Destino' e mais: as estreias e os filmes em cartaz",
+   "f": "O GLOBO",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmVyV05NM0h2Y2pncmo4b09iMFg2VVNPWm5FYlU4ZVVoQ2xiMFJPUW1ibHBCOEw3eHIybTF3QzNVOWdueHZmWldkaHgycEliY2w0T1RvdGtaMVc1VzM3VFRtd1g5VF9PTUd1Nk9BYXhadTEtTm50YlVvNExZcmVreW1zeUVGeV9Ld1MxdE9lUjhUVHEtSXpXdkhKUGQ2d3VIcHBuQnpwckJLOHJ1aFZVVHNfRzVBamQxWDVKMjlQbHZEQzN4WWRoX1NR0gHYAUFVX3lxTFBTTHRCeVN6TlR2TjFGLTZRRzlrXzd3aEw2N3d1czV3RE9RVU13UjljWmJWTWF4amRKN3VxbVE2UzBpU2FxV3FNR3VhdmFoZ1pKODEwU0VySnNUTDRqOEY5YTZTQnBUOHo5LUtLU0syT1R4SnBIUDU2STBsMjBOcUF5b01WSkNBNlpZMUVsenlLenFrdVZoUk5hdW0wWm8zTjUxVEpsNFdJNEdqZ1JIT2tjMkh2LURGZHNrd3R1Y1AwVTZZTjNpbkRqMmM4ZHNRZUlSZDV0X1dGcA?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
+   "t": "'Vingadores: Doutor Destino' estreia com 49% de aprovação no Rotten Tomatoes",
+   "f": "Exame",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRk1QX1NVYXY5Z1ExUGdJMjZITWhDWE5iRDNsemhkOXhmSXotOFFJclZDcmxNSEVRbnJWT2FiYUhGbmo1LVc2QXlyc0hTemk5ZHd5QV94QkU0czY0LWtJQkZ5WHZ2SXNhLTU1cENaQUhhLThKUE5tbGR3RXhGZF9MQnhrN3hYb0JlbFNjZ3FSVGVDSHNzN0p4Yk1Obw?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
+   "t": "Cinema Walmir Almeida recebe estreia de 'Duna: Parte Três' e exibe produções brasileiras",
+   "f": "Prefeitura de Aracaju",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRGpkQ0dEOE9tZlQ0WS1PSWxfWk5selJDbGZfS1hkYlNHQTN3ZGZZY3h1V3NubmU0cnZObEl1SVRHU2dQekViN2JsYUdudHBhMlpFS1NpRG41czZjS0FIWmdlS1pZb0tBdFRvOUlZbk9rOFQzSGNJX2NVcHdVRm1Pa1ZzdHB6eEk1Z05vYVlUTzBNN09XTW1iSHRycWN4LVFucW96ZUxFZl94WG9paFZxOHJkTUQzZkI0UnZPcFp0eEhRNXJJVWJfQUtpaw?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
+   "t": "\"Vingadores: Doutor Destino\" estreia no cinema dividindo opiniões da crítica e do público",
+   "f": "Tenho Mais Discos Que Amigos",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHhFYXJIMjdhVGM3U08zZWtNaUxrdndPN1pJZjZNNFR2QmxnUnk2QnhvWGpPT1JPTTJWUFRpeHY2bHpLU3JjYm9aWWNlTi1VV2RNLWowVE1QNHZnNk0xUldmd3dpT2F5cTEyX1JRQ2xNMWxyMjdmVjBRYTlXVmo3QXVwcGl1TXdRUi1oWXc4Zw?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
+   "t": "Cinema do Centro de Aracaju recebe estreia de Duna Parte 3",
+   "f": "Fan F1",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUDd5ZUZyRVJsMGtRS3lKVlRjdU56ejI5UDhhbTc2blNremFabk1LS01LeEZSWTVkRzdGcXFnc0N5aTdLU0ZYeXd6a2xYS3FON3drd3hLeEJtZXJoaDM4YmFuT2JhQmJWcmdEbXVLSTMxRUZFYU1LR3ZxZkh1MVpHRF9yYkJjc0QxcDktRVEtU0Q4ZzI2c3c?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
+   "t": "Estreia de Vingadores: Doutor Destino lota sessões de cinema em Novo Hamburgo",
+   "f": "abc+",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDh4R1QxRzJIek81WF9DNTVTT3Bxakp2dlQ3cFpJVEQ2RmZ2a28xdE9wLVJMNVJYMzY1VjBqNHdpcktQZ3p0RTl5a1BYd2NBX3JnTzZqM1dDLW5aZGV2clFoS2Y5aUVRMmpvcGhVR3VtMU5RVGdZdnlXOU04ZTl4dWZJMzhFcGEtaDZ1bExodjB4WDNJVkh5TXFKUEVtT1c2QVRVZ2RHeF9oN3Mw?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
+   "t": "Cinemateca Paulo Amorim recebe pré-estreias de ‘Covarde’ e ‘Leviticus: Ritual de Sangue’",
+   "f": "Sul 21",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMi1jOFM3c25LUVNVLWNvbE43YzIybHBWZUppZVBxeFhqcHhMbUNXTjgySGtNSFdLNUZac2kzeExJUFowUEhhbUI5QjhzVllwWC1KLU9hcEc3dzhuakVEQnd0dEZoY2ttMXVNRmtjaEY0ZklWUURTMWE2SGRqalBDU3Z5UGdJVUhzeUdNMk9PT2MtRUxsOW1vbjBXNmYtMVVLREJzUXZjbS1TQWZuWTJpYk1MdFlkS0lRTkxMLWJ2UXhfNThXRl95M0Vn?oc=5",
+   "tema": "cinema",
    "r": ""
   },
   {
@@ -103,6 +159,22 @@ window.NOTICIAS = {
    "f": "Exame",
    "d": "2026-12-16",
    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUFXbkszVExVLUtGWGpiS05sQ2QxUTgzVlYtN21VbkFUcDhfRzJWcjhRRFNQbHBHVThNUG1OQURhaW5tVHpBeGEzX3kzaHF1NnFXXzNoTk8tem5EU25fTjFiRlhDM3ZBbVVTWFRxNUdJeVktT1ZaNXh5dElhTnVUa21yTTQtb2JXT3lYQkhXb1E0UVlVYmZUdzRONFpVMnM?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
+   "t": "Festival de Cinema de Berlim vai homenagear diretor americano Gus Van Sant",
+   "f": "UOL Notícias",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmhZUVBXMFFsOGFOem5tcUQ3TWNJVnZGSDNocUZyQ2dNXzAtMFJwU0o0Vzd0ZmxMNVJvVmxnbmlocWdqZkp3d1laVGhBOXUzNUxzSGZIRnlzd0FzcjlyeUZidDNYdGNKUk1WZmRzaFNjYnlkZnBTVUJMd2l1eHFJSWtVZjI4WF9BRm11Z2NZZ2I5Nms2R3lSV3lReGtpa1RxT3R0T3BwQ2xnenoxR1RaX21aVXpZVjdmTnFQMjRUQm9GSmRGNUNTMENCTC0zWUp1VmVsaQ?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
+   "t": "Sessão especial de estreia de Vingadores lota cinema em São Miguel do Oeste",
+   "f": "Rede Peperi",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEU0OFVKWmh0WTFtM0pEWGllM1RqSVd4a0t0X0puVGZLZGdLMFRUU2JMdmVRWGhfTmZ1UU81VWN4elRTUHR6OGxwUDVYa2FDT0VqT29mY3F4ZmpMWkRUbWNibFZ1TURmYklmS05oejhoYzYyTHZ5ZVdiTXFhT2ZJcDFVM1B2cW80UkUtOUoxRXFUMVAyeW44dnB6dkVQZUlrcXR6NnFEVXRVODFyeTRjdHFweTc?oc=5",
    "tema": "cinema",
    "r": ""
   },
@@ -115,98 +187,98 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Jade Picon celebra estreia em filme: 'Pela primeira vez em uma tela de cinema'",
-   "f": "Gshow",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVkNBS1dBWFk5ci1WZFd0SFhsLThVb3hsWFRGLXh1VUdNcmxWcFhTOWtUMHFKTEFtSl8tT3d0TnZsSWpHMzlKQkNTV1NRMDFVSUdPNmk5MWx1UTZER0k1Y3k1elVxRURyNUkwc0RNNUtyVWdVSHBjeDVhQzhrQXp6NDNrNm9lUDMzMUxpY3BmWHNVTzBHYlFmb2pfelZwMHMtOFppd3JidEItMlE2WlBOX0NxQ0NFcHh0c3NEYVdQeXBFRjhBbnE3Q1hqZ3pxc0EyQmJSNmRrVm3SAecBQVVfeXFMTWhxcWhSYkhzc3NLa19SczIwREViNzYyZVp2REJQSWRQd3E4WjBTS0E1RjhrWWZNa25GQTc3a3k5Zm9qT0o4LVpxVEZxVmhMRG8wT29VZmRnajB4SndRT3oxRk5LWUlpUW9DZjRGVzhwWUd6RmxxdlpXenJXTUh2cGhSS05mcTNHVVVDVklqQjhYSENfRnlSNEtHeVNWUGhneHlabWpIZ0IybVI2dmFwa21DbDlXWG5MN2FPTzlBWkd0SEFwSE1ENng4QUVIOEVPZVg2MFhYb0NWX3dtblBhSnBST21LMXpZ?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
-   "t": "Mule e saia lápis Versace: look de R$ 21 mil de Jade Picon em pré-estreia de primeiro filme",
-   "f": "FFW",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWlpnM2tKSjVhSm5LYUhqbHc1OGdMUlNtNmIxLTZBR3V1RDBOTmpKVEc5MVBMd2NPbWxzaWdGZVRvTmU0cXk3Q0IxX2lBQVdiT0xseFF4bmZ6Q0E2Y0l4M2V4NXFUd2RrMlR1WHg2TG55UE1tRmNLekExNmt2V1dPVmUxR2RMNzBaVGs5SVFfcUUwc3czbmszaUVhRjJmdXA3c0JRUjJ0YzZlUm1qdkx5U2NNUDRsTTBxUkJxbHo2WDY?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
-   "t": "Cinco Júlias: Jade Picon em première no cinema",
-   "f": "Portal IN - Pompeu Vasconcelos",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORFIxUEl0SjQ1SExrNWhNeVVqUlVGX3lmRExFVmM1NGQ0S2R0V05kbkpGb2pPNlBxNUZSNG1qOGhyaHJJa01Gd3hVN3N3WlYwSUtyUmlSaGNLQ0lZNC1qV1JCNjk3RXR0QWxyYTFNUUNmRGE2NDh2Nm02V0M3Qnpnc2xJYVFtTDhwY1ppcUtxNXBvSWNLWW5BVU5CY2tnZkdycVFIVldGbFpEMnRmY2xONENLTUFJRWQ4NUJ3Vzc1dXU3MTV3bXR4RFAyUXJ3WXM?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
-   "t": "Uma das superproduções mais aguardadas do ano, “Vingadores: Doutor Destino” tem sessões especiais marcadas para a madrugada desta terça (15) para quarta-feira (16) no Cinemark Cano",
-   "f": "Instagram",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qSWt4LXkxRDh6c3NoeFNNbHZ1X3ptVGNpb2NkYjhDWHRLRGoxRTBpX3gxaTRJUm1WNWRKMHh5ZkJkQmtpN1I5WDVocjdGVkptNVE?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
-   "t": "Após 'Doutor Destino', quando estreia 'Vingadores: Guerras Secretas'?",
-   "f": "Exame",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWdZV3BNMjhFZl9KSjl3OC1jc2JhZUdmZ0xuQnp0UElQUmhvMzBiSmZuRGI1ZU4tSGw2bGZSRDdrMG9Ja0xVYmRJdlZaV1k2WDVyZ0JTc2t3VXFXcDNvVENvV2pmdmFycHYtZTRmc19OcTZMRVVZNUFQVDBlYU5IbEdLWGtoMGZYaURzYW13?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
-   "t": "Jade Picon fala de sua estreia no cinema e como lida com críticas: 'Aprendi a não levar para o pessoal'",
-   "f": "Gshow",
-   "d": "2026-12-14",
-   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMEl0UFVTWFg3N3BfbGJFUmZLRVpHZ0NkU3ZjVS1iOFA3VVY3VDQ1c3dGb3c1aWdlZ29KLTJXZ29XSkxKUjJVZWNTdnRLeXdmanZoZXNUZ3NBT1QxUFJmSXJZNGhBT0hNalFtTk1nMnpSN2hnZGtlY0lCdDFZOXNDbjctTHZVT2NtaWNfTWlMaV85MlFPNk1jQUJDNmxRUGUzcXdlUEV0bWlpc2hmNWNRMmxRUUJrU3o1TnY3blR2UFlhelVuenFma1FtT25qNXczV3pxUEV1eUo1MUhiSVo2SkVfOW0zOHgyWWNJT1dkNUowMDQyclRITTN30gGIAkFVX3lxTE45Qmo3Tm1mR0kxVTFkaHg2MnROajRxWXVfNkxMUi14dmlJVW1TQ3dIay13MVh2ekdLWldlWU5RQ1lORGoxMUwwV2lpUjJSRmV5MmpOMExNWTZvMG9udEpRLXZsbEdpUkxqRmt1S19ldzBGOHFJblZfb2FvYk5FZ0dnaGZiSDM4elBHUkF5NzFpUE14TDBuUVZQc0JiWWxrU3N3dFdXMnUzekpCbnZkMU1GT1FXb1ZZY085b2ZVLVR0Zk1DajJpS2VRTGRnVTR2OXVZQm1uYUE2REJFM1RMR00xNHVtNUhkWmFkSXFRdUhwV2ZFX0dDdWFjNml3X3pTSjdYZUxna2FzNg?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
-   "t": "'Vingadores: Doutor Destino': quais filmes e séries você precisa assistir antes da estreia?",
-   "f": "Exame",
-   "d": "2026-12-14",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVWJhd1JnbXptSDhDNjkyVEVyejNxNHhjT2FNN0Q4TUhGRmlnREtPVHhRX0l2eHlHVG1jZHctTTBWb2dwMktySkpWVHVhWEtpVERzV0czZy1PLXRRNi03RFc3SVFqREtXYml3VWtZejBKVVpmS0pCbWtRWTE5aVh5RmZUaVJNZGk1VEhXbVFhMkZmbEJ6N21NT2wwRVlVY0hVYzNRbGZlZENMNmZSeWc?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
-   "t": "Duna, Vingadores, Carmen: os filmes para conferir nos cinemas esta semana",
-   "f": "Sortir à Paris",
-   "d": "2026-12-14",
-   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWlBnUGFWdURNZFR4TWVaOTQ4RjdLZ2ktai1hY1p3d2FlN01JYnhHWTNjZ0cxSDYzZW9XZW5EaUNNaG5CTUE0QUxIUWxFVEFhVXhBS3cwcThBXzJ0b0plaDFPbnlKdjhzWlJOaFpzd2VSYnc0dVktSElPWnBqUTU2ZHVuOUxfTk1QeU5ob2tUMG9kQ1VlNDRLRmNpTk5KSDQ2YThrQXdzZzFaRDYwUllzOWYtY21taHc1V3RnNjNrOE8zMTlRMm81cFQzVUd6M3RqUVUxOE9rSG9YR1JpV0xhU3BieUpfV1ZCTEJnZFk3T0lCTTQ?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
-   "t": "Cinema tem pré-estreias de Duna e Vingadores nesta semana",
-   "f": "Jornal de Itu",
-   "d": "2026-12-14",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUUhzdXQxU3NpOU9jR3I3cmliRkprNjg3VnZTZkZtRE41VjlEQ3pPNEpZUHRCdGlCX1ZWODJwX0lEWmFGT3ZQRVVXRlVsNmpZTmtfT25RT0pKUzRINnRCeENJWThFbDVZczdxOVdiWXZacWxCcS1KMXZUQlhhWnY2S0pNaGdwNFlTc3NyU0FFalZFQQ?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
-   "t": "\"Talismã\", de Thais Fujinaga, estreia em 24 salas e leva debate sobre maternidade e fama infantil às telas",
-   "f": "Brasil Fora da Caverna",
-   "d": "2026-12-14",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmlVejFic1pObDRRUWlTaU4tSHFqekNlcWZNUXZNblVYdG0xNlZ2WXBpdVM2UnBvTVZ0eFQ2QkFISXVIY3Fhc1N6bFduc2Z0TVR6NG9NZFpCcVp4THdUdXdKY05XQ19iZ2ZHU2stb29GcHFDX1VxVHFOX0c1VVEzMHU2d29oS3A5V21INDJDVXdxUnJYbnZXbHEza0k3MGROSmRhWkdJYkY0NkJ0QV9kb1lJUlIwNmI2REkyWHJpa0QtMWV4cWN1dmItRGZ5ekZEVTRTVA?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
-   "t": "Slayer em SP: horários, ingressos, como chegar e estacionar",
-   "f": "89 A Rádio Rock",
+   "t": "Estreias de cinema da semana: Duna: Parte Três, Malu Tatu e produções nacionais chegam às telonas",
+   "f": "NãoSeiNada",
    "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHF6Y0JGcnpIOGQzUjkzNjNMYkUyMGE0bXpDcEp5dVAzZmJzeGh6Q0JCTU9ULWhLZGthbVdPclcxU0RyTmM2M1ZPakZCRWZOa2x1cmJHQndJc3gxTUpsSGZZUU82bkN2TTJlMHhhYXh0WVAxM29mNXlXM3c5c1NMN2pYdTRfQVhnX3c4bVN3SU5mbHd0MXdEYQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa044cW9PN2RiRVl2bkJkN2FrQ09iakhCN1d2U2Q2bHpISnlJaFBDVEwxRzhsd25rb2xjYjlraUVyVzdlUnhQWnB1RTlhZ3I0OElBWGdCckc2M2QzWVRTUUlQaTc1OGVDNDlFemd6dkZ4Mzl1bW1zWHE4RTAxRGoxaEFvN2FJVHdZN3NRX29IekU3YkkwbVlPdG5WSXcxYmlLa3MzVGgxaXNMalRTZTgzWHRhTXdnVE5hTENJZFRlNllURXhWbmY2dW1laDg?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
+   "t": "Alanis Morissette anuncia show extra para São Paulo após esgotamento de ingressos",
+   "f": "Roque Reverso",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFhhX1Z5YXM3bVZDeVN5VGFjczAzbUdMQ3NLUmdvSVZqb2d1TVVXV1lHSGotMGtKZ2pCaS1BZW9FTUd2b3A4eExCa054ME0xZE9yUDd2OWJ1bnFJc0NvN0UyZ044NWhreE5zX2FZbTBFUnlyWWpMQ3ZRa01LdllnSVg2emxJREJDa3UzblhrYWVVSjlvdFVXdm9JZllrc1Q5cnpsRHFpRlY5NGNoa3ZRR1BwTnA0ZkRQZHc?oc=5",
    "tema": "shows",
    "r": ""
   },
   {
-   "t": "Soul Asylum volta a São Paulo para show único no Cine Joia em junho de 2027",
-   "f": "Rato de Show",
+   "t": "Show de Alanis Morissette em São Paulo tem ingressos de até R$ 995; veja preços e data",
+   "f": "POPLine",
    "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbnNDN1BkSGczblUyZEtiRVB5TUlRa05Pelp4U1VtdHlQcDRTU1ItX3dpQU9sMHRLSTJWOTJ3TU9lNmNqZ2JzenFCb3NXSnNSTi0weF8xTHpTTGlMSlRKaXYyazByd1k3U2JzekZBNE41YnFJRXBxdEI4T3Z3WHpyMFJhM1dWOEZmNmROX2N5SG9PZnRublBPOFoteXlJbk9FWllidWlydE4?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLXlLWEFTZkxjWWloZWNibG5aazJ6aEprLXpLR3NuT0p6VG5OZ2g1ZEN0M1ZSalNGZjZGckwyZ3lhZWlfcHhwQ2Q5czFPU20tRlRyY1FvSWt1Q3lYTXN4RE1NQ29mNTNjckhuTDFYT2M1Vm84bVdqajl3TVhUaER2T2k2Ym1lQQ?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "Thrice abre venda de ingressos para shows em São Paulo e Curitiba em 2027",
+   "f": "rocknbold",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQzRVeTYwNm9RWGk2UXBpN3Q5SHQwbkU1M0liNHVncGlDc2JhZnlFdERJV28yQlBMMF93djE4WG5OMzdLdzVFYUVXNTVuVkpxajFYcTUtWkpOT2x4OGIydjJIaDYzX2RGZ1FGMVU2WWhydzRRc1lUcXJxdjFOaUxUdDRPakVTNTRoSlZCemx5ekNSTmJCTkhwUjlhS055NGFsRmRDLUJrcw?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "Vendas abertas: garanta seu ingresso para o show de Alanis Morissette no Brasil em 2027",
+   "f": "Tenho Mais Discos Que Amigos",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDNWaEF4NjRRQTBBekNzSkVEcXloRkE0TWNjdF9Sa3dBeWJYVThyZkViLWlTdTFpN01URnpiWjVlZllFaWQ1aGRleTd0R3FMMzZNTEpFWHVvUWVjVENRb19JazF3bVBtakkyUW0wN1l5eTJvc2pjcmlmejk0SVpNcDN5bjlvN19adGpRd2NUY1RnekNVSEM0?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "Alanis Morissette anuncia show extra em São Paulo; veja como comprar",
+   "f": "Guia Folha",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaGF6Mllhc0VsYVVaWkczZHVlZDZRTXAwSy1kZDM3cEhuSE5iNS1XczgyN2lDRjRUbmQza000bWFvSWdiOFF1aUZvZWlBVmpFVU9yWEY0c1JnMXU5NlB2U0RoeFl5Wi1KMHAyd2F1ZWFETFcyWi1KOFFyVFFfM19zbkZUbHNRN3U1WU41VEhkM25XUExuRTRPT2lOZXVUZ2ZwcWZCdzZmX1BpYjdTMHVUNURZTzBiNWRY?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "O que esperar do show do Pitbull em São Paulo?",
+   "f": "POPLine",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16bzJBZmZBZ1o1aThTa2RQaHZIakxXdm53OXp2Y3RabS12eU5UMVNfNlVCWmdwcjNtU3ZCeVpMVU4xWE1nTEhZdlpTZnBGd19TQnpnODBwdFotWnJEc0lPdEhn?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "Venda geral de ingressos para show de Alanis Morissette em São Paulo começa nesta quarta",
+   "f": "Goiás 246",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb1BzX0tFZmF0R3pUTzhLTHEydVpyLVNmRW80UDBaMGctYVE2X2p4Um5oT2NmV1d2V3p6U0hwaUd0X1FZOWFRaFJmY3FDTndVdTRiU1B4eXRIaGhIcWQxZXJRRUVVZjk0S3ZtdDhvUmJ2OTdObnJOT0tMbGtCZDFaNjM2Z09vM3BjT3ZrNHZ4OVIxMHZKNjU0cjBaTWpBbldEMm53dWNQN0JhTWZQRUJjUG9MRDRiRTVwcWdaX3l5cUFUc2d0RHBtQl9lc09fWGlfWUF5czA3T3NVbG8?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "Show de Alanis Morissette em São Paulo tem venda geral aberta; saiba como comprar",
+   "f": "Mix FM",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtNVR6MkxDYzVfZlBGTXljZjNNTXBYZVUzTlZ6RkNubmZKS3JGNmZ4OVQtb0c4U3dvUGtqNTh5d094bG9GcmFWNE5TczlzQks5WnpwQVlremFtdTdVRlRGaHQwdHRkaElpZUw2dS1LSzMzTGlo?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "Após esgotar ingressos, Alanis Morissette anuncia segundo show em São Paulo para 2027",
+   "f": "Mix FM",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sTUMyTEs1T2FwV1VlRnlsTmZaV2pGZXlVbnljcVotVmN5eXJFamliakNZb2NGaTZkS2NRdFl5S1RNbVpYZWdzcVNmUXJRaDRGZGtGem9kX05xaklNcTExSU9CT09mdzFOVFUwVUF2SlNieURKN0RMY1FWZDA?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "Após esgotar ingressos, Alanis Morissette anuncia show extra em São Paulo",
+   "f": "Alpha FM 101.7",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3hkQ2N1SjJmeWFuYU5Vd3lvUjJDbmhQTUdHTjV5cXYtbkQ3MENhLUU0ZDZWLXItaW1BZ2wzbDVJZ25ZTlhSejFMS1IzV0RNWEF6ZzYtVGh6Y1FZX1NZV3Z5bVZIa0NRNjdsTmM1UnZIYTlJU3hPWHRLXzh2VEpJbUNIT1pXd09HTFhXY2VUSVp5cHhBWnZIOXE5Z3RscmdCZDBkNVZB?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "Carlos Santana anuncia show em São Paulo em agosto de 2027",
+   "f": "Viva a Cidade",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdC15Uk9HM1BQeXZqXzNRaTJEdXBJQWRGTW1ZMVJhcTR1T2ZJZEFlSzlwemhEOG01YVM5Z3Q5ZUtIX3p6MXQyRW9hYTZySnBrZ3ZaRE9vR1NDZUlFdjZvTEQ5MWVOWnVHTHpjQkN1TzE0WmgzcE9NaHI2UnpvSGIzX21zbGVXQUpRTFE?oc=5",
    "tema": "shows",
    "r": ""
   },
@@ -219,75 +291,19 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Xuxa adiciona novo show em São Paulo para 2027 pela turnê \"O Último Voo da Nave\"",
-   "f": "Alpha FM 101.7",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWl2TU9Za0ZSSkpSZGFha2c5dHhJWC1taXJOVHUzRmlOZmdjTVZrNER1M2RIM2w5T3pCakFXZTlYcTY3X0dncV9MR3NTQkZpMW5HOWZ6TmlkcjV3TTcyREFQX1VPcXd2ZjJMOWlJOWVCMzJSNjJncXlaR2tGcFJybXlGMmRaQmlqTzhRMGpxa25qSmx3eUxZOWJKTkY3bERlMmNLSnIzSW9rb3dZbkE?oc=5",
-   "tema": "shows",
+   "t": "Transtornados conseguem cancelar peça porque o ator não era ‘trans’",
+   "f": "Diário Causa Operária",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS21UQnlQMEt2UjV4d0ZIbGxIc2lIbW91R0libFZFQlFGOWVWYUZ2Zl9nUGEyZElRZHktNjNYclp5enVuNU1IRm1hQUhRcFR6ZzJuLVU3ODJ3R3lGTXVtUWd0c0pLdk5kNXc3TjNINUlFTC1vZXR1S0lHRU4yYnNydHk4LXlYZnBKcmVVcEVfcWotMkhUZ3lYbGFyUEllR1hOdHc?oc=5",
+   "tema": "teatro",
    "r": ""
   },
   {
-   "t": "Wu-Tang Clan anuncia show em São Paulo para turnê de despedida",
-   "f": "Rolling Stone Brasil",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVTcybHFHdUxuTWtzbTRMTjhxTTNwM3J2cTZLU3RiYWZseFI2SHJpT0xzeXBlSGxTMDNlSW9OYkQ2N1dYV1hjUVJsS1VxVHR4YUJGZGN3Mm83MnItUFBhZS1zMHhLUmFURWRmeGNhcFVOMTNKdjRIdUxoZDlua1lDejZuZUVVa3dUaV9TSU1nQkpyOEVhMkhiV1NkNnVmUzA?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Santana volta ao Brasil em 2027 com shows em SP e no Rio",
-   "f": "89 A Rádio Rock",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcFBiUHNCZTczSjhrQU9KWHZVMDhNeHZDS1otaWdXRFI2dHJtSy1GVXNGSHRuODktdGpJOGpJaGNTUFdRTlJaaVk0QmxweTNCQy1tQzBBRHRaRnVOaFh2VnVTU3VJY3ZLUmFZcGdrVzBnaFZLeDNJWExaRHFRd3lQN05pOGVPZWc0QWo3TFpkQUs?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "The Town 2027 abre venda de ingressos; saiba valores e como comprar",
-   "f": "O GLOBO",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcjZ6LTdCcUVDUU1hYUtoeEtpZk9CY1hPcDBpSkE1QmxGeFFvNjFmMjE4d0FYblcwUUNjeE5qZXl2WVVMTElWOExpQms4bERLLWlCTkxDazB6OE5NNXFZRjlvS0VmT2NrZ3Fra1dQQ2pJWHhDMGNKTTJVMW96WTN1eG9iREJfLU1CSnFpZDdOb19wdE4yYVdCX1c3eU9CSXpRYU9UT3hhcmgtbUlnVGZlUGhhNWUzV2pGMWJiU2FkTUY1cEtDMXE5VUlJc9IB2gFBVV95cUxNQl83bzRDZUtTTjctV1lmVFFSRHl1UTQ0bE5EMGU4MmZUZ2IyamlhN05WVEM4aHQ2bG1FTDI5SVJsT1R5Vlo5d3Y2ZzctV05BeW1xd2dNNTRMbzNrcVlINnd3NWR6MlJDaDZrQlRnbnlaR19wQ1I2RXI5azdVMXFjYTUxQ3QxTjFMMnZOMnUwVmpjcUJOLTBEaW1vT1VQbnczWGR0ZnkzeERvZC1lTUMxUE1uM29sU1l6ck14VTJWUllxRXREWUFadjA5UU5IV04xbGtGaUplckliQQ?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Com demanda, Paulo Ricardo adiciona mais um show em São Paulo pela turnê \"Reinventar\"",
-   "f": "Alpha FM 101.7",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uS0ZsSENqNnZUempETzB4LUxsc1A1aUNLOTdfSHFOR3IwZTM5cmpiUkJ1ZzJYdGpleS1FQTREMFVMcW5nOHR5VGRSbUJVWU9ORFRBcTlocw?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Santana anuncia shows em São Paulo e no Rio de Janeiro em 2027; veja preços",
-   "f": "Billboard Brasil",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91TE9JWHRSaS1vYXBOZGZ4c000SVFnY3NRU0hhMEYzem8tODMyRDVNQmx2aEpWN3FDWXdtY0FkMi1iNlJsNUJLbE51bl8xNGkxeE5saGQ4SldkcWxqQU9rR1g0cXl0dDJBOTZIMmJMa1d1T1Ewc0kyZQ?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Nazareth e White Lion fazem show em São Paulo em 2027",
+   "t": "Mulheres em Chamas estreia no Teatro das Artes em janeiro",
    "f": "Viva a Cidade",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONGVDTF9SX2pOY1FYQ3U4YlVoMVNzOVBtWDRvaWZFbnBuajZUdEVzNFI2VURTaDFUTi1uaWI0NXlvNjFIRVZGMVFrVzI3VkRhMmFGYWVXNVIyM2xZaXVIRGlFY0VUeVI2cHJWamhmU2tZdTFSQWdVNHZPQXY4OVJvNVNUZG9zQmRyeGxEOF9jZXh0THVwSkE?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Promoção Slayer: Valendo 01 par de ingressos para show em São Paulo",
-   "f": "Wikimetal",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVjBMMkdMQkVjN3FLQTc5X0FrMUFLVlVBQk9EWGhDS1p6U2NYM1pJMTRuWVlZSGg2RXpsU1BRcWlHemRQcEFaUi13RTVZcTM4QWhsTWRjdVF6M2lvQ1V0VjB0YXYzRnNjY04wQXB0Q0N6em1vVnhQOUJfcUhWV0dybFRJNNIBiAFBVV95cUxOT016TFdyV0pWMmpvQ2t1WUFTaGFPOFdCZVU1TkxIb24yM0l0WGxBeEJ2c2NWSm9EUDMyYTBFcHRmY0JKX3V1RXA3OUhEZmNCVGZKZHZMZkxVV3E4ZFR2QlNhOUlEOW5aX0hzV2ZTdXVYSXdRQUNIZmpycGVBODRCSVpCeTFzRmhj?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "Começa pré-venda para show da Xuxa em São Paulo e Brasília: “O Último Voo da Nave”",
-   "f": "Só Notícia Boa",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSVJuX1F1OGhvam5fcUNhTjhHcm4tZ2hfdzdxcUlfZXJnVFAtVDNhUlFUUnd5NENvOFVucEh6TDFGcldQUG5RZ3lEV0U5ZVNwWUxDcy1GeXc5RW0xV3RZeUhBLTRQUHRibUlLMmZTTjVhYXFlazQ0RzFRa0ZrZlBMaE1iWFZqNnJZ?oc=5",
-   "tema": "shows",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTGZZRjRfMkFsSEw4cW9qaHZBRnNJV2tSdXRweXl2bndCX2ZoNG1UdmhNTHlJaHROa1NHMGs3U3BpVGZWRVpHazFNNDJOT3BnUUJSODUwM0lqTDMzaV9jVVJoR2dHZldrNTAyclB3bG1CaFd1Z1NFWHpZM1p1YkhzNUlkbjRDUQ?oc=5",
+   "tema": "teatro",
    "r": ""
   },
   {
@@ -295,6 +311,38 @@ window.NOTICIAS = {
    "f": "CONCERTO | Home",
    "d": "2026-12-16",
    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONlIwUEV6bUhyOElSNUhmaVBQV1VCNm5rcFRBbXMwYTc1Q19iVkxhMGpmQ09mc3lybExVbUZQMC1NbnF0LXhWNEdYWWI2a1Y1OGxQdDBMakl4LUZhSFdaYmZyR3F1a0pGMXFFdVNkcll2LUJLcU1mWm03YXd4b0NkSnJzWUdVSDB4THhEcWFXQWFDWVRkOEt3S0ZWbGhvU1hMTXMtWWljcG5paGdGZVVtV3NkVVZwRWs?oc=5",
+   "tema": "teatro",
+   "r": ""
+  },
+  {
+   "t": ".: “EU|TELMA” encara a morte pelo olhar de quem acompanha o fim",
+   "f": "Resenhando",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbmxtNERfcFdHWmIxSlpjLXYzazBhdUUteUZqTDU2cVllX21mdlBlWXR5cmNTRkZSaFJtR1Y4YTlvZnNFMkx1ODNtNnVTQzRtQUl6aC1DWWlaUEI4cEd1aGU0T09FcGMtTnQ2UG5nYUkyY3pwQmdEbkFXaHZLbjY1THhMWXBzQQ?oc=5",
+   "tema": "teatro",
+   "r": ""
+  },
+  {
+   "t": "Giselle Itié viverá rainha apaixonada pelo enteado em peça de teatro em São Paulo",
+   "f": "Portal Leo Dias",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb3E5R2JkMmhCUkJJODdTazhtdmI2VDRtem94RVhmVUxBX1l6SWhhdlZpRkdpemZpLU40UHFQdWczWGE2ZTg0WkhKdEt3bzE1b0FCVFplNWdnLWM4WFI2amNEd1NGeWs3dlI5NVNxQjF3bm1RV0FsMWc0cEpIX3R4aFRDcmVxeDJHa0dsbnVEc3pmZjVzZWc3Ulh2SzFYbHN6U3N3ZUFIbHdGY3hxaHJCam1YRGdjZHhFaVNMNm1GWFdxZDZGUEpRUEQxSVJHUdIB0wFBVV95cUxPWC1SM1ZxTnNMWHRsUkdBd2F2UkFpeklrQW9GcEVIclhUbnV6ajBZTHJkWjNXU0syYW5BUFZKRURMUFB2MUZQYUFPUjd2aTZMOWRnRU96WmhlaUQzU3A4QXBneUVsYml3MEJlQ1J6YWFDSXphaW83SGFWSGpOS2ZwOFRLYWlMYzI2dWdPVWVTZkNPVVg4Q1ROLVNxTGJYOGEzLUJUUVU2UGtnWGR5aUtTTVpwRGEzbFl3M1BTTjNWOEVNaXV6ZFJKdXg3VmZsYkxfN3Rn?oc=5",
+   "tema": "teatro",
+   "r": ""
+  },
+  {
+   "t": "A Consulta Estreia Em São Paulo",
+   "f": "RNews",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wR1MxbEdzV1hCdmtSQV9xbGlZRWZyUGJobzhMdFo3eTJXc1ZjNmI3Q2x0Y3Z1c1VHbF9zb3VhR0Q0LVdOWTBGYTg5eHltOG9KdmloWjRsVnNzNXZnTGdYSTBkdw?oc=5",
+   "tema": "teatro",
+   "r": ""
+  },
+  {
+   "t": "Peça com Ana Guasque e Eduardo Mossri chega à última sessão em SP",
+   "f": "Trambicast",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFlKNnJFanplUmhYNEY5ZVhnUlhTU1dOQ05jNzhYb2UxQ3hLUE1JVndlMXdmN0dsV0szcEdqdmpiN3gxSElfa3NNVjh4X0U4a1RwZFdDVGRMbFJDSFRrVWdzV3MtQ3AyUmQwYXVfeU5LN2NBZUd0T1RFQXR4RFQ4Qk5ZMGRzUVlXYUpERlN3Tk9HX25YQjNoQ1p3?oc=5",
    "tema": "teatro",
    "r": ""
   },
@@ -339,82 +387,66 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Porto Verão Alegre cancela peça com Edwin Luisi após críticas à escalação de ator cisgênero para papel trans",
-   "f": "GZH",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSVdTdUZxS0xiQ1NqamtqcmFVQTU5UmVrOEVzVFB3TE5JUTdoUElqank2b0hXclRpS0FKaWZKN1FYVk9MOVZsNDRDdF9NMGY5OS1aWkh2eWJMZS1FNEpUa1JWaDN1U2FkOXdnUVozb1JBRFBOTENhSWw1R2JFbS1jWllnSXl0akhPZHdPZmIzNnlUdXpPbE84NFQ1NDd0blUyU1UyRTdxczdMUWE2ZXVXX1V3RUtCNG52UFpMaGFxdUd2V1JXV3E2LThpUElMdEZDRld3cXFsc2JsXzNUMkI3Ri16b0pyenJzSHFaUm9PMGNKUmNQcnVoN2Q2YUJhdHVpc2ZoWWFfWEtnbktHUk44SWpPV0JaQVJiLUdoWXJXUXV3NXY4X1RSLXZZUUt2MlU2TkNUTU4zZ3NZTDA?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
-   "t": "Forever Young celebra 10 anos com nova temporada no Teatro Sabesp Frei Caneca em 2027",
-   "f": "Cartão de Visita News",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaTlQSzhSU3FlTmJybG1sRXdlc1hWc1FneFY3ZFUtQTlfTmhuQmlDOFBvdkdkTGNTM3N1cTUxeUNnWkZlMGRLSVFUS0N0azVJZ0hMUUtFaE5KREMyUVZlZl9hMnRjMkV6WktZdlpWSEtpcl9taDhReXk3b2NOS3RURXZFaHVuZno5Y29ZcGRJR1l6UzZiYWdESng0MjYySHBMV2JJYXVHS25wUHpyLVhsZUZCeC0xTldZWVJmQUl5ZVpIM3dTVENScVB3?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
-   "t": "Teatro Paiol traz nova montagem da peça ‘Morte em Veneza’",
-   "f": "OFuxico",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2dBUklycDM0ODVXM0V1N20xT1BlTk1lRzBZZ0hZcndNeThmTFZoYk9jakF1TFRHSVh3alNURWhjcW5Tdl8zdUlYeE0xMEpBZkNTa0pxTmVQREJVR3FBR0Z1Vnh2WklIMFQ0U3dUNXFKMEw3TE5FdGlaMVNqMXVQcVVtYW8yTFJXN3NFMWd6ME14TmUzQWhfcUwwbGtxRXZ4VUQ0?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
-   "t": "Jô Soares recebe famosos em lançamento de peça de teatro",
-   "f": "OFuxico",
-   "d": "2026-12-13",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbnZWYXR2OE82TS1UR1ZlZENFQnUzRFRkUmc5UDNpaGxHVVdWQ093Rm93MDlEWU00MjRqV0lkcl9qYWJubm83S3lpZzZqd09LZEZnWWY2anJraGg0UHIyRWluRE5tSFREeVJ5aGtvYnlZc2JzcExpdzVzOXdiS3hTTEIybnp4dFVub3hnV0lMRGw4Rkh4dnYyVHo3ZjBlODJiRU1Ddg?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
-   "t": "NOS PALCOS | No próximo dia 23, Claudia Raia chega aos 60 anos e comemora o aniversário encerrando um dos ciclos profissionais que mais a orgulham, o musical Tarsila, A Brasileira,",
-   "f": "Instagram",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0VXU5SUZnZUE0NXVBYzBTWnNzR0NRMG9FVXo1VlF5U1ItaE1WaWRqRldfd1RGdkpZOWhSNE5xWGlOckdfYnYwLUNyU3dRaEllbFhVVEl3?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
-   "t": "O Quebra-Nozes volta ao Teatro Santander com Ana Botafogo no elenco | Teatro - Por Fabio Codeço",
-   "f": "VEJA SÃO PAULO",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjdJdi1Od2o0UzVIeUp1VE1PUTU3T25rbWM1X3NMWkMxY0E4S1ZTOE5Tbl9PUVRtblppSUo2Y3VSVzNhdzJrNjZJeFEwVHZTRlJOT295RFZNVzNaRjdCaEpoajJTMUlMVWpydERPTkdKRnlCbnBwRnN4T2FaSm9rS1c1QVFsMnV1d2xER1o1WHc?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
-   "t": "Sem recursos de editais, trabalhadores da cultura do DF organizam ato nesta quarta (16)",
+   "t": "Intercâmbio teatral entre Brasil e Rússia pode inspirar novos projetos culturais no Brics",
    "f": "Brasil de Fato",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnJyYjVBWUhsUzZSbWN4Z1dtYjBYSkZhX0Jka2lBVlA1Ui1hWC1lcENjcC05bU1hV09Zc1JpYVhEZXdaTU45R2YyNmtSa3JDdzR0VFJJNHZpMHJ1dlAwZEZGRnZ4TXlveGVsWUNxZWNXdmZjWWRydjJldXJNMnhqUGZ0Y1cyTzdabXNjdDhTOFJPRE1KRnBCM09NT3pObGVKOTNKMjFPWS05T1FONVBQMHhmUldPVEdkZkg5OGVXdzJubkhrYUpj?oc=5",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPemJfYjVpM2s2NU5aX3hXTUpoM2pKWWRlRUZyWVRrRThTOExGcHJBdncwLVN1RkR5bk9jY2diOTZrdmNkamVUTDkyWWdEYWpzUTA4eWQ3NGtXOFZQbWhMd29oY0pjX2xJQ0RyQnRDeHIxZnlnYzFrV1JCZWU3c0FlU043akNGWVl4ZG1tSWlCYnotQ2tCSjRUbkZydGg2UDB3X2Y4QjVqVWxfeHQtbjF5NVJjamhhQWhfT2ROQlNkNGFRS290UWhtdEE5QlRsUQ?oc=5",
    "tema": "popular",
    "r": ""
   },
   {
-   "t": "Indicado para Secretaria de Cultura e Esporte no PR sacou R$ 300 mil a dois dias do primeiro turno",
+   "t": "‘Para as eleições acontecerem, Nicolás e Cilia devem estar aqui’, defende Blanca Eekhout",
    "f": "Brasil de Fato",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU05TQmNxQ09obUV5SkctbVhiQVcyYktyRkhhR3pwWlBDSE5ZcEZ5X2pnOHRqYU5ralhGUF91OEYtZkxRYVlRR09oXzEzRUVXSjlPMnhkS1A5Skk4bnE2dzUyNWdiYVd3dU1OY193TjZNdzBCV3FFWkdtSnE1M2M4U0FnS0pCcHBYbGRTSENYR3dyUjQ5VjI2ci1obGN6bE5IQ0NZczc5SklJYWJ5LTcwY2JzcGlVbVBLZk5zYU5rc0hKMWRJMkV0bklvR1lLVHlQSTZ3aDllNnU?oc=5",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDJKZVJMclpMZ1l6bUJQTzd0NnlTOHAyVzhGdmZxd2F0MkNFVFl2VTFpTnRMc0tiQ0NESXVFZ21XVG51MndTZTljZnVObUt5bkpJUFpWU1paZWVYWEREWUJzenVXYUM3a0p0bUJPbzJCVEEzZF9VQTNqT215cEN3OUlrMktnbnBYMHM3QUtRdmE2bTR5S3BXbDd5MHgwd05BbWJ1aWplZWE0cUp1RW5EeXkyYXlWY0RxcnUzSEllNG5naXFWeGVN?oc=5",
    "tema": "popular",
    "r": ""
   },
   {
-   "t": "Há 130 anos, Machado de Assis assumia a presidência de uma Academia ainda por nascer",
+   "t": "Trabalhadores da cultura cobram governo do DF por atrasos no FAC e suspensão de editais",
+   "f": "Brasil de Fato",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNDRtMHVqUTllMmZ3b0JjZDRRaWNrZzA1MlV1LU5oU1VNbG96UUdZejhNc1NCdGVId3B3MFVDek1DZGxiX2ZaQXB1bzhxaGFxX0JITkhzQjZjMzBBRmZack0xd3pSY0dFNEJHRzljOHBkX1J0XzJOdGRCM1RSX0ZfTGVRSjQyZzNMR2xRQTJNRm1QLS03U1VKOHdETVBQRElINWg1QlVmWDRBemtQTEJtdXRJTlY4cmxFM3FMd3RXa3VPTkVDdHVqRWtZZw?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
+   "t": "Fora do Oscar, “Feito Pipa” conquista cinco prêmios em Havana",
    "f": "Vermelho",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTFpaNW5aa1JOdFRYSS1YVEwwQi1tVlBEVzhFMDJDaVlZMmpqT0RZUFZsS19PNWZhWlExS0ZXWWdmeVFNWE1JdVNmcGpBQnp6c0RvaEJTbk1iTzgtNWZpV1M2VUV0T2hnOTNRVlNRTnZEWU1UZlY2ZlVtMGxNUFM2WnhzdThlSmt3YWJhOG5RSVV2Mmg3dTlxVC1wd05jTGJKQTdsdFFIYy1PQlBzMlBZTnh2YVBmVjh1bDJVNTFVb1VXZ3hpOE1jS1R3?oc=5",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNekNrVkFEOXk2eHBpX2U1bXNMSjJIekxlRUtmVTdBZ1RRc0I1TTk2M1lUNUxJOGhOMkpIWmttRFFZbXZuZzZnQUw4Z3o4aUdnSFpkZ194SDM4REVPNnJhbmc1djZET2dWLXYwV2MwMzVxT0xSUEpIa3pka2taUFhqRW40a3VMS1RlTkRjX1lCZlJaRzZDZ0VRSnF3?oc=5",
    "tema": "popular",
    "r": ""
   },
   {
-   "t": "Maria Luiza Benitez recebe título de Cidadã de Porto Alegre nesta quinta-feira (17)",
-   "f": "Brasil de Fato",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmFyaFNGMlk5TTFsMVdpaGIzWmk3cGtua1M0UmtDcVdZSlBHaWMzVThRWEl3OW9nQWllT09zZlZCZGlfR2Fya25JTzFndnhmbURfbFZCVWVOQUc4ZjFTTGJDeG1zcnc1a040QjlQQ0JUR25ncUVOdFV6VDNaektoMGN0VzVtdkllMkUtTVJRS2c1bzhrUlhJSF9pWnhoYlhIbHcwcFF1ZWNnSXpqRWlfTTZvcmRmdFVjdTRBRDdhSjRFejg?oc=5",
+   "t": "Partilha e resistência encerram a V Feira Estadual da Reforma Agrária e Agroecologia",
+   "f": "mst.org.br",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHhlcXotU29GRVU1T3dJTld4MmdGOHBDMm1KN1lJczRZWHZ3TjVTdURid2lqWnh5bjBKTGRHV3VKTlFXWTNPZ0J1cktpZGVMUWxoM0M0QXBMSFBFejNTM0VyLUNZVDdoX05FTmEzZ3hia0cwdVFHQTlUVWlPc0lzelZMa1NuVFlzcVBBajFiZnotQVdUb3E3SUVQLTdZRWt5QTgyWDBLdlF0bkVtXzB4Z2w2OTBxUQ?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
+   "t": "Potencial econômico e ambiental da palmeira-juçara é tema de audiência na Assembleia Legislativa do PR",
+   "f": "mst.org.br",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcEhMa0k5c0NobEMwLVZwNlJudWdKRkZncHJjMHFmSzRmZlkxcGN2SDNYajhEYjgzanlrYXpzN2g2TmNfYzZfNXBrdjkxNGRRekxJWllsdmh6VzYwRXZoNUZFLVdja1RXYWdINnR2Yk1QeUZsUWlGSmNmOFJZOEVjRk1xYm5RcnJSVndBUEFZc21aYnR3TWxKMFZ6cVdqdXhpcEdSZ2xnZE55NndvcWNnTXdHRklibm1haHJBcDFBTzNXcjY4c2Nnd0NHUUZBZw?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
+   "t": "Escala 6x1 chega ao fim hoje; STF fecha brecha para adiar mudança",
+   "f": "Vermelho",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSUE5cU1NNmR2TlIzbGtrc2JwZGJ3b25ORmk5enR6ekFLVmk3djd4MWlqdk9GT3ZUTmUtZl9qZmtHdlJKbnRxSkdEdkVkWmxUYVRmVG4zZXphY3pFR1FYdDVtVzJFMzNQQldjLVBHOHpPNEpORUdKclB1Ry11ZmVCNHBhQ3JQbjVNOXZqWlVKV0c3a2w0X2poT1VubzZEUmJjWVE?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
+   "t": "Hugo Motta garante apoio de 15 partidos para seguir no comando da Câmara",
+   "f": "Vermelho",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTERPYmJzYVRyOUw5WVJjSGdieFh3MVRrdzhGXzBXa3NIcUhESXY0REtMSTFSS0pKeGRwMFoyeGRxa3BQRHE3Zm1xbTNBS2RCdlFaWGZma1BtY2VJWFVlLWw3cDAtOVdCcUZ5UExxV3doVU5CTWF1YnI5S3ZhWGNTVDJpYWVFLUg2cW1GbF80LUNKOXI5WTY5eWdMME1HN0w3Wm9wZm95a2w2R21X?oc=5",
    "tema": "popular",
    "r": ""
   },
@@ -427,58 +459,26 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Prefeito do Recife, Victor Marques tem 55,5% de aprovação",
-   "f": "Vermelho",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3RicEs0NDJ6V0NzbmdodkdzWUdySHFlRmZ6Sk8yNk5FT2VsRVhzcFcwNlNDRDJjMHpfeWtjeWhqZ2pSTF9hTU5HRlhwdHd3UHIxWWplYnV5NzJFUTc3QTBaeE9BT05vNUdkZS1TUXlCTjhkc3UxVlpELVFEcFpmRzRMR1FhTjRSZGY2RFVSMklpN1Y4dDAzX1RZZktqZHNDanlV?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Brasil tem 5 milhões de alunos expostos a agrotóxicos em 25 mil escolas",
-   "f": "mst.org.br",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObHY3X2wwMHlHQ1NoN1VHLTRrNGxUWE1pUkJGTUpNUHJTcURza1VXLXg3VXNNclpvMEpCd0hCUDRLNEUzal9kbElUdGtINUE2d0p0QkQ3QW5vOFF6Mmp3T2VLNE00LUNfLUZkMkRFalZuWjQwRjdiOVFhSllNYUVXUDJueFdjUzVwRGdZTUxTRTFZS01UWjd2cndVeGdydTVrazM1bA?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "I Mostra de produção da agricultura familiar e Reforma Agrária de Goiás",
-   "f": "mst.org.br",
-   "d": "2026-12-14",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WTzRPX00yVkpYcXFScVhpSEszVkFlTGpiVXB2QlZyNXNjZTVPV2VKUF94VWZiLURwNHlHSUZVSE5LUlB3WTdIYk5La0tGeC1WMmc?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Reduzir a maioridade penal: a velha política de encarcerar o futuro",
-   "f": "Vermelho",
-   "d": "2026-12-09",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOejJWa1M3LVg0TmJ6d0RGVkhQX0I3U1ZpWjkyTGpZWmR5MUV2SzRRbHA2d25GQzNFTEE4RHdFLU9GVUJYNzNhOGF0UDVGSnNOZnB1OWwxMTJ6RVYtUUx5dXhFdlA4UVo4U3RCU19HOFdvZVdVcWxaQjk4WG0zY1laemtpM1EtV283cFYtX3VuRDh6ZTZHZjU2R3dLNjY0cDA?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Marina Silva: ‘Cacique Raoni deixa legado que transborda para além da causa indígena’",
+   "t": "Cenário internacional: quais foram os principais marcos positivos e negativos de 2026",
    "f": "Brasil de Fato",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZjhlajBsSnNna0d3UGprYzRoSVg3ejFMamdkTmVRdEJrNE9WQTBBMGZSYnhjUnoxNTNoUVlOei0zVmVULVhPQW15MWZpQnRLTEhPdWpfRVhGTENnRy0wVmJkdk9Fckx6TVRBUE5NUUFwdkh1elZ0cWUwQ0trQ1dNUmRNQ1N3cWhSMkV0T2g4NjZiYjVXUEhBc2pFR25tVU9PNmhRRmh6b2tEMjlxVGZybVAwV1BMQy05SW1fZmJhZzJaZ212?oc=5",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeGliMzJ1dFlJV3kyTF9NR2lJSmtLaTNkLW1heWZkMnhqVk10ZWtVbWx1ZEkwNkpreTFKZzdjTjI2QWlNdFJIN1g5Yk05TTJsU3ZneXJzLWZiczRQU2dwZ0REeVB1QU4yTWVrWVhVYnVoN2pRZ0ItMnVSZk1xSW12QmRNMnNpdmdJWFBnR2w3SWVzU0FyVEY1VVVPRTR0MWhjdDJOUm9LODA0NzV5OHhLZFRKQmdBbHNvcEV2LUxmcUdRSUVwZHpwQVEtVW9yNXpOak5MSlJvTnhlb3hpX0RxRDNYMEs?oc=5",
    "tema": "popular",
    "r": ""
   },
   {
-   "t": "Trump fez ‘autopromoção nunca vista antes na história do G20’, avalia professor",
+   "t": "Prefeitura de SP quer vender áreas públicas sem compensação para a população, avalia Nabil Bonduki",
    "f": "Brasil de Fato",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajdRS1Fad1o0VEhTSUs0ck9kOUdERlc0Vm1VT0FXZTVoUWpNMTZkNHVEYlBhZndkYzRhWk5MVzEtWUhnd1Z6VHZqanZwcFR0bEFEMW1DRjBuRF9mUlBLV1Z1SHNIVE1WMy1JT0hTOENwSkpKQnhyNUN0bnEzOUN5T0YwRUlCR3UycUFjQUthaDd3Wld6b3VQLWV3YzVKb2lCRFI4WjFZb0lzUk9KclZDVHlpQS1Qb2Rfd25sNw?oc=5",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV20xaE83UkFBNElMVVRLN0FTUlhtZG5TUjZaODBFT0pUd0F3QVZLZ2g0Q2tsTU8xckRHcVNiMzFpMnNIYy10QWIwMWgzdnZKZ2ZFb3dseElrY2pHXzFBNXRGNW96dmRFUmpSNWV1clB2R0g5NF9ZMmtiNGs1YmNJUlB6Q09WYkJQeUlwRGFNRUpaTzJJakEzY3N3NjQwZ0J4V2oxQW4taGdzdWU5MGVuU0VFbF9GMTVQSWN0cDdoMEx2b3B0TVcyamszTWdnRTFhUUdzT0dtbU4?oc=5",
    "tema": "popular",
    "r": ""
   },
   {
-   "t": "Por culpa dos EUA, não tenho água e luz: a vida de jornalista em Cuba",
+   "t": "Escala 5×2 é exemplo de construção de consenso, afirma cientista política",
    "f": "Brasil de Fato",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd1Zaa1B0NS1Kcnd4ZFlvVW1SSm8tcmNqU2lIcnllMnN5YUZqVnB6eklNUXduTFNqeWhINlJpeUtFZzJLc1l3OWNsSU1nMEo1bWVXa285WXJfd2h3a3NXNE5CeGxGTVRNOXV4M3c5YkpLai11bUdHcEhuOFh6WTlvWVZHd3Z1OHo1aE10V09pRlpYZmVDRktjVXFid0MzRjB5ajYwRjZuZVRxN2JOLUphU2V0S2hGRHpuUkItbUxza2VfcFZ5Q3RxSllQVzF6ajh6WnhwQlhqaXpDU0RralE?oc=5",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGd5MjZBXy1LZ21IWWZWc2U5Y1RKTlJ3d3g0azRyTV9IbVpwX09FWlVtS2xndWUtcWgwazRNbUVySV9iQVloZnlBS2pQNUlFbzJidXZlazhYZWJtRHNGVHM3R3BSRC1rR0dtZE84dUNLREMzbS1TVDJ4S0xOeDktZ19Pb0dycFVQU2dkdDRfdFVBMGQ1Nk00ME5pME5ZejNMUXZvVElWVHlFMDZTSUJMeWNhMVNrcVU?oc=5",
    "tema": "popular",
    "r": ""
   },
@@ -571,14 +571,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "50 Best reduz brasileiros em lista estendida com os melhores restaurantes da América Latina",
-   "f": "Seu Dinheiro",
-   "d": "2026-11-23",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWXh5N0JRLWdzaEY5Y2RPaktqSDNMczI4YWZHU2pVVnJCSG5ZdXY1clluM3lmbzViTEFwSlFTQlpEaUNuSE81MGlWVVZfVEI3RU1qaG9nYUJjR0EyY0R2VmNSRG1oWEl6M2E3LWhtZWk1US1pOUV3d1hhSFFJRjZkYlVfZ2lCbW9nSjA5TTdGTWIySG1ScWhmdzdNOU40QjZYQ2tkMktkYWhVbkhIVm05dG0tcnR3RFFaSmZFZnNzaVkwUFNuSmxXT040cG9reG1YUUlUdmRQbw?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
    "t": "Farol Santander inaugura restaurante com vista panorâmica de São Paulo",
    "f": "CBN",
    "d": "2026-11-18",
@@ -615,6 +607,22 @@ window.NOTICIAS = {
    "f": "Globo",
    "d": "2026-10-06",
    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmE0NmdOZkhNS3BHSmw1RjNWZDlSUElKS0UtNE9tMms4eXM5VTFJWTZDYldnMjBpc2s0eW9relVPMDlzdms1VVM1UlRJQzlnaS1DMkdONVpmalFodTlGeG5CVEVxVTNidXROdm5uRnNiN2U5T2w1R3owaUdDYU1OUjlHVVJkS1lHM0w5THNZd2MxZjVPbmE5UWZVM2RCZEIwQXBUdTdXUWxIM0lET2N1WDNZRk1VZmpJOURlSnE5QThCbGFmQV9hZ3h5SW5ZWkHSAd4BQVVfeXFMTXFnd3NjdURfMi1STXRqM2paREFJRlBGTlVMeGd0OGFVMFJORWtTQ2RSVzdudl9oVlZMdkUydGcyRW5OTDlKVm1wcndubHlOZXA2LW1vckVwcnRnU2lvOVdueURhcWEzLV9jemJDUGpHc05tNmczdmp6Wnh6elZ1VFlwLUtKN2pjNF93OVJPR0doSG1xX002T0lxNUktU0tIRWdRby1ETHg0ZjhVaDFJcWpNU2xjWUM0NkpJZEVoZG5qRnctQUJFd1VOXy1LMWFLc3FfZ1B6ZU9qbXBhSWVB?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Mesa brasileira: 29 restaurantes para comer bem em São Paulo",
+   "f": "VEJA SÃO PAULO",
+   "d": "2026-09-28",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHBoc1FIUkxHQ1dOdHhXSFQ0RXJmaGx1VVplRWJhUW9vU05PSkJ0NXI1N1BsRElDWmxjQXZpRFA1eFVaWHpSaHU4VURCbkNlSzRCdDlKd2lxT3ZJTXFLaVZVWWVIZ0haTzdCdlRCVGVhdXdjVUtqeEVrRlhPT2lzWlBFM3ViamRzWmZSUVVDR3dRWHJ3R0lKbnR4Q0dkUlRJWm9v?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Chou, em Pinheiros, une cozinha de excelência e preocupação com o cliente",
+   "f": "Guia Folha",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcmNuYnlLNnZ6NUJ6bGVNMkZXNmNXNUNPVWNud2swUE4yM3g2QlZ3X251Y0FxQ3pjV1FTbGRQN0pUVUkwdTJVY0dHMkM3dW03blFjdFpYVkN3amFBWE9RdEUwYmZabi0tMmJVQmNLR0FtOWZKLTdVTUdJMW9TQ1ppbzFyczZRV0M3VTlPQUZNWmJidXpvRlBydDdfUG1ETEZURG9RMmVGRmFIamZzbUMwMkI1bENZRVROVFVIY0FwQWZMbkxmM2xZ?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -659,18 +667,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Dieta japonesa: conheça o jantar anti-inflamatório associado à longevidade",
+   "t": "Por dentro do Nudo, novo restaurante de Pierre Schrager em Pinheiros",
    "f": "Globo",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXhXT0JfeWhrMU5seDUxek1IUUU1VlF1c2FsbmR5NEN1Z2NxOXFWbEJueWpoNjJIRy1UQUJJM2k0ZmlCdF9VVUFvdm1tVDNDbDdKd3BidUlDbWZvWXg4Z3J4eVhZSlpqLURURjBkaVVVN2s2VnFyOHhnWW5pSWJEMXNUOFRXSVFQb09VeExQWUpESnNyVnFxVXVseVBoTERkYXk3SXV6SEdNWVNPTkZKbGVHd1BFa19kWmxNcTQyQ2V5UkFNMEZj0gHWAUFVX3lxTE1uVXp6dDhUb1JLUEp0WWY2cUZhZHQ4Yk4tczZDQzVEamdxR29JaTYtRkxJVFFXM0hZa2dkN2tUTEczX29razk1X3M4WW00cGs2eEFUUHUwZi1QNmFUTjhsQjM4RWVUNW1zZkZuZjdXaFNQaGpxUGVvdnhTVlRycVZsekxDYnVlWVc4YmowQUplb25UU193X0xuYXl0d01HeVh2aThIOVJiTE50aUxBWHdNbGp3cWZBcjBSVzdNZEstd1l4WFRwM0JIVmYxWEptd09aTkp0YkE?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "Crítica: Mica, em Perdizes, faz cozinha inquieta e criativa, mas exagera no sal",
-   "f": "Guia Folha",
-   "d": "2026-12-09",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHBxaUJYdUFuUTN2ZEwySXdSMUNGQWxibDRuNHRzQ2tWaW1pNGlUaHlIcVRLSGJrRUxfblpPNVVNWXJEeHJDUllGUUFSZUlnSHJWTHAtZXdvLUFNSmF3VzFZdlJYcVdVNmRxZXg0Z1FhWkpwTFpfb0pXeVVtaU9DcllEaHhuRjRwcWRfSlFNVHpENEFSRFhFNmM4RWNBMVNRTTNpRlV2WkRROVNiYW1UVVM0c0hnRE5qY3ZXTHdkbjVRZw?oc=5",
+   "d": "2026-10-06",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcnMzLTRpVGJoS0x6Yk9iNHZGT0tHSXJ4SGtWT2YzeVdfV2dFTmRBcjlURDJhaUNFclJXbEk1M19zR3FCeDdxb0E1anJINlZNNDdBbUZ3UzV0cTd5dmN3Mmtqc2N1cXZaV1d2N0txWjlUX2FFNW50NTZqcE1OTXpDUm1wdjlHRmVDWU1MRTgyS3gwMHB0SUVJVTcwYU03X3hUTjdPTUM4SmQwczlWc3hQN3JQSVBET1pDLTZGNUlDWi1FaFp1QWR5UlFrVXdhTTlv0gHfAUFVX3lxTFBCZy02UDVMbEFZTGN0QVlnY0xwbUNsWUplc3kxdHBVcllFd2hrYmJVdFUtXzR1YVhNdXY3Y0hKWjVYUXQ5NGhjRllQOWhGN0lyZUFGbEgtRWJWaFR0SktjOWp6Ul9QbXhUc0NQNHVBSkFUeWlwajdyY1VYN0NleXNaQ1htM252dGtfVFFnS3JwWE1Rc2U3YVdlVjFwRVJXZWpmUnRxN3p0OEFpZ3I4a0NIcFBCLWlpT2pZbGtMREhZNmhDOWpfTVZudzRLX2lvcVpqTGczMDgyN1pnWjNCS1k?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -691,10 +691,18 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Restaurante F – Portimao – um Restaurante do Guia MICHELIN",
+   "t": "Cala del Tanit – São Paulo – um Restaurante do Guia MICHELIN",
    "f": "MICHELIN Guide",
-   "d": "2025-02-25",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzhXbTFSN25falk0WnJ2X3lyMkhrZGtJcGJjUDdNTXdUUUs2dnpTSTdSMmFGUGJzMlJ3MU5qUGF4dUlfb1hyTWFYV25ONHE4TmVFMzVlclZ3aG54a096dzZVcG1fSVlqRWxNVUl4ZWJwMHNKZEJlVXBWSEZTaE1MSmk2dmd0dFE?oc=5",
+   "d": "2025-05-13",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFVtSlhJSkl5VExCZE1WRWlkN21heUdmX1hGRzg5TjMzY3VHRWVZWlQxRVluSGhXZVpqMWJNaGswbk55YWt0ZzhteHRkRTk1OEtiRHh4V2FUS0c1aDA3X2FSajBZSlZuRl9UbHFmSllUcWhnY1NkLW5FRXQ0VkFmOFZFelpOVElub3BpTkF4MG9VZw?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Restaurantes de hotel em São Paulo: quem são os chefs e o que servem",
+   "f": "3 Talheres",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CMzlMT193NUpPbWtOd0dKQm84TE1uc0FhclI5eWVKZXh3dTQ5TVhoMFlNNEJlanI4bEdIR2hjaDFjZXYxamZaZ09OTkc2R0lCQmZyWHJfejliSVdidy1PbW40bGtTMS1Wd181RnlzQnBQeDVBblFGZ2xjTDZtUQ?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -715,26 +723,50 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Onde jantar na noite de Ano Novo em São Paulo: menus especiais",
-   "f": "MICHELIN Guide",
-   "d": "2026-12-14",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblJLbFJFQ3hKaUdycDZQcW1NazNoTGcyT19FUVhPcEJkNFE3cFc2VlF4XzVfTkxfRURZNjMtYXlMc05RSmdzSnRYaFBBemQ1LWhDV0llZGgzWjVZeS1oSGh2bkdaOWlVY2JXTUtsa0hSSldFektUbjR5UUtveUlVcF9pMVZLQmd1VnJ1ejVNdU1fYUFYanFVcW9iUkFlRGNyenN0WUVVM3F4NmlNRDN2RjRTWjc4UkE?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "Chefs de restaurantes com oito estrelas Michelin embarcam no Four Seasons I",
-   "f": "Robb Report Brasil",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeHFNeTZnX3h1WVI2emwyUlp5cXdaaGc2RzlUV2tkbXhZU3JWdENHd0VEOGpCUndvX3NKMGxyVXpMVExGeUYya2hITGxBcEx4dGNtYW4zTXBJbnAtSFMtaHZJdU1VMk1xZGY2NUtva19oQVlodElhZWx6eUZWNTlMSUZzbG9ONGpYLWhmVFdNOGtIZk5Sbk14R0hqelh2c1pDUF9KRUp3VlhZcVZOZlpQcUlVZHZfamM5bFNleUxiWkxBa3hZejg0TDhJYTJMcEFzWlA2T1RQNHNnZXVWRlJURW1qSHY?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
    "t": "Brasil tem 17 restaurantes entre os mil melhores do mundo no La Liste 2027",
    "f": "CNN Brasil",
    "d": "2026-11-23",
    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUkJycUZ2RnozSUFmSTJobFg2QkpmLVBWN2paZmpGVklpWnFLT3dLdlptZi1Ic3QzbnFjSUdTTE9QTDdrMHJOYkVmbF9WTjNLUDBvdW5YUjNCVDdJdjhSSEs1SzBMZm1BWWRjRXN5OHluQUNqaEtoLVgzYk9WYXMyM1dSYUsyQ0dBalpOZGFxU2lQWm9WYm5zVmdyOEE2cXRtTmlIR2pVLUU3XzdweXBXOTlENDBIR3VuaEwtb09Sc2lvTTBLanVWS2tieEZoaWhn?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Chefs de restaurante em São Paulo, Rio, Porto Alegre e serra",
+   "f": "3 Talheres",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3Y2QxRHliNVBweEd3LUtMSVlxVmprYnBSZmVZZkw1T3RNbDhPNE9mcnJycDlJTVRpS3NleDY5T09GS1JrMlowczNoZDdrTi1XRUtLSWNrOWtDU1JTcjVHdDEtQWxSS0xGb3ItZU85RS1vbkFCNXBEeWxVVEk?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Chefs premiados: estrelas Michelin, Latin America’s 50 Best e cozinhas pelo mundo",
+   "f": "3 Talheres",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lZ0tGblpubjlXR2lHRVlsSHBCOERXZUhjLUtBUGJxNHQxRl9SQWg1Y3Q0dFhJc2VIcnc5NllZREFWRXljaHhVbnc5QXd4S1cxZ2dCMVBXUDdjMGhXR01ObzZKdFYwYlpoQm9lWkowak12XzdpWjJvSA?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Onde os chefs comem? Com Enrico Villela, da Elea Forneria, em São Paulo",
+   "f": "CNN Brasil",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdGVjRzBoeXZnMTE5azJKaUxEVXZfZFNYaXhqRk1uSElySnZLSThmWGVON1dzODk2VzVuUEo4TVVaeU14VEp3U0pueTh3VW5WS29RREdkR2FUZ2JBYngtYnJaVXQtNDB1dVFBdXI4RFFXRmUxZTdlc0M3TnVvVEdpTzVMUDd2ZzhhaXFfTjFUWURQak1Rb3lnV0pZbVA0OVgzM1AyTEhoanVLdjM4S2VlV2RMTnpjdmtPaXlmRldlZzB1U04xa09TdA?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Liberdade recebe festival japonês gratuito na véspera de Ano-Novo",
+   "f": "Vivente Andante",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IQllpRlJlc2RyZHdTV1F4MmFDdDNCdUxFaHlaak1sbWZQb1VoNEdkSkhqVG1FclN6c2VuZUFtSTNDUldpbzRVbzJ4N29NakxKaXZYdkh0Tlg5MTAyTWdzQXhxbXVCeDd3bi1HQlVGVjFuOUVYR0ZqQlBB?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "TRADICIONAL RESTAURANTE CARAVANA ESTÁ DE VOLTA EM NOVO ENDEREÇO NO PLANALTO",
+   "f": "TV São Bernardo",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3dyd1JvTlRBX0plcVdzc2t4Ri1nSm1mdjZpakR2TFkwZzcxanlCa3hJcDNVNDdVYWVWdGg3NTlaU3o2OVN0RFNrTnVJYnQ1SG10LUdSM045ZFhNNXpjamFKaVJFdmw1aEM4M3gtWXYydWVUalVyMTJERU0wYzdwQWZjajJTbkZFLWRHMmhkczVFc01paEZpMTRGQ2h1VVFHczBGbw?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -747,10 +779,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Em restaurante novo, Bela Gil homenageia Preta e cria cozinha contemporânea inspirada em sabores da diáspora africana",
-   "f": "Globo",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNOXBxWnNKa3VBQVprcWZJSV9rRC1IZ1BfY29YQ2NJUGhMcGdMcVl6UFhFb2NBWW1CZmY2Q19QNTVZYWlIR2U4RWRxTHdfNmw4a1F3TmJjV0NLblJsWkNqMTBNX05WRXpfMlpONE5RMG9GbWtBTG9uXzlzNFpuTngzNGdPQmZvYXVZeGNPT2J6d1pCclJSYlhGR3ZoRHZlMUl0aVRvZTlQQWpPUXF0THBscEF3UXNrMWJaQVVsMFV0RVpBaUlmU0NFbWFZMnN3cDN2U0pTVDdpWFVBb1c5TVEyUkJCUzctVkt1bFdMM2c1YkYwZWxvc3pUUVB6cGNCZ1hya2VROFBOU0ExQm5HWGxJLdIBnwJBVV95cUxNaHY5M09fLTVLOC1sSzBUbVdtTzBvZmdDRWhpb2F4b2FwOGN5Wk8zVEp3blVLN3VaUzF5WUJGc1JKT3BwX3c3cnlkUmdiUldjUzhSTEM5QUlTMGQtVzZJY3ZfeFZ1NTAxYk1Nd3BoSF9vbngtWkdPRlVLVlhnQWtsSWtvWWc3Rk9vYUYzRVYybDNpNFFRbVRubXA2WlJEemxXMjFFV2FHTkxOd1ViQ1lzbnpabHhXb0NMSXRlbXJ5b21GXzFjNTg1d1hEYURVX2FlTm0zd3JWMDQ5YmFIUm9mbnpJa2VlOVJnN2VxMVk3MV9QNXI4UHhaVU5IRmZJYzlJWG9lb2lvYzJtUnl6THNSazZxbnkzSHFsQ05uSGtxWQ?oc=5",
+   "t": "Onde jantar na noite de Ano Novo em São Paulo: menus especiais",
+   "f": "MICHELIN Guide",
+   "d": "2026-12-14",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQblJLbFJFQ3hKaUdycDZQcW1NazNoTGcyT19FUVhPcEJkNFE3cFc2VlF4XzVfTkxfRURZNjMtYXlMc05RSmdzSnRYaFBBemQ1LWhDV0llZGgzWjVZeS1oSGh2bkdaOWlVY2JXTUtsa0hSSldFektUbjR5UUtveUlVcF9pMVZLQmd1VnJ1ejVNdU1fYUFYanFVcW9iUkFlRGNyenN0WUVVM3F4NmlNRDN2RjRTWjc4UkE?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -763,26 +795,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Novo bar de Cassia Campos e Daniela Bravin tem como foco a delicadeza",
-   "f": "Estadão",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVFBpNm5GYzk2V0V2cG8yTV95MzE5ZXBvR0xsbnNPUjNJNG5fX2FGYVpucDhjM2JJb0thUm90cUZrTVI0WjYwMXFQcUU3eGxfNENmQkVQNXhVNThkVmRWNzBtckN4cVFsNi05VXlGQXAzRldOVnBIS1paMktpS3NLVXRRSjNuQzJ0ckRUdFV2a09HQjctWWxaWWJrMmYxODQ5MGFGdUtOMkc3QXlYVEliNnFxaXJ1emswcS1KMGh0NnVUQjRCQXFORnd5aE9qVi1wWnfSAdcBQVVfeXFMTmo1ejJjRU94ZlQzTDkybEFpa2V4MHhuNHA3Y3JIWWV2V1RuUG5VQjU3OHpSS1ljcWtaSG5QRXpyZFNjMG5aV1M4bkVPS082LWFmNklkS1JuU0I0MEV1YktxQU5DWHpJa215bEFqdkdWVGdzeno3LTUzOEkzclFfQ3pxcU1URmtIcVA2cl9sQVNneFJOcmRQTzJ6NnkzM0JWRllQLVFlQWc0eldFZjU0cWJYMVJmMzlTWmFsM3ZMQWZldVRGdkVaSkhuZzhkTndPMUdCX1hmYXc?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
    "t": "Confraternização de fim de ano em São Paulo: os melhores bares e restaurantes para celebrar em 2026",
    "f": "São Paulo Secreto",
    "d": "2026-12-10",
    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNC1INmtXWHplSGhvLVdKYnhVbUctM29GTU9keENRb0xGSHpzLVZQdnNJaTRyRFdMdGFQaGZJUGRzSW5KSGxsOTFVc3RnODl1bU0tbDhsMXFobHVKdFFyeS0ySHFZam1vOWZJb0htMHVHd2tacjhpLTl4dDVPbndTNy02ZmdDRVR3cHVvZ0NPcWtaQkU?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "Onde comer nas férias: 27 restaurantes para conhecer em nove destinos brasileiros",
-   "f": "AgitoSP",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHpqODIwYWZqaXhFRm1hZFByc2wwWGtLck1Oa3NXR1FCRzlGNHVWX3gxNElpQ3FYVlJfNi1kQUdlR1lyZDNmZHp3YWlKcmNOX2hnY2JMYW9qWmpkRXZkLUZaYjRaclhXeHVYbGdlRmwwengtc29YNjh5S2R1RG82N092Tm00VGRmaU45QkxEa2NHOUhOOHlfX3F6MGMyZEctOGFPckJMSQ?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -795,34 +811,18 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "13 restaurantes com menus especiais para Natal e Réveillon em São Paulo",
-   "f": "Estadão",
-   "d": "2026-12-08",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOW4wVFBlYmdvNTNSTXNwb1pmMnI4eE1aQ3g3LVA0Mi14SUh2NDV0R2hDZHE5bjlaQ1c2TkdkNG5qT0VTbWl4T1NtYkF4WlZQR0J6M0hZYzgwakhuS3hidlJZYUNvZUdmdkFNWmlSRmZqV1Bxc1kxTEt1OWZJY2pkTmQ1ZkNSaEFGSEpNZEEwZFR3amJrTHR1R05Ub1RLcV9zUkFkZXJYYURfQ3pyWEhoM09WeFNsR1VycGl3dkJQTm1FM1VrMlhv0gHMAUFVX3lxTE5xLWlDaEx1d2h3T3dHbmRfcFMxZ1lDdVVEUHprb09TckZValhEQ0lPbDhUcHJLZDRUVnZJZnZINDJ6VWJsR2dYZG0zLWJXSDREX1E5NnNjeWtXTjRWSmRxT1MtZjdKRG1ET01kQzl2dW9oT3VRMy1VWl90RXRsSUMxTnpuRXlTcmlUU2E1dmFLelM5YnVjOEJRdkVtZU5aanBxd21TX0MxTl9uU01WZUl2dkNlMDlRcEVfVzZWRThYU0pWMFlZWmtwM2pvNw?oc=5",
+   "t": "Pizzaiolos, padeiros e chefs de massa: pizzarias premiadas, cursos e padarias",
+   "f": "3 Talheres",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2NfNnIxTjN6VWhKcWFLWFFyUTVPVUFmbm9nS2t3UXdxVVN4Vkc1X2pXSVNHRmRPczRJUWpGcklIZ3U5VUtEa0pzUC1oRDY5LVNsVG9IaFBISFpCeXROd29NemRjS0s1X0tfUlk5NzBSS1JQcWtfS2dSb2VKZzZUUnYzS2I0RXpO?oc=5",
    "tema": "comer",
    "r": ""
   },
   {
-   "t": "Massa restaurante renova espaço e mantém a qualidade de atendimento em Americana",
-   "f": "TODODIA",
-   "d": "2026-12-06",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVBObS1qQUNudDlteUFiekVYQ3JqYUxSZG5VN0xINU5SQnVrR01sc3YwUTQyb2RqSnlIelYyQkhaZDQ5MHZVLUZjLUY2cmlPSWJVSThiTnRJSUpfZDF1bHo0dklnc01UTU5EdC1IWURpX0ZvQWFOVm8wWXFubjUyYkVYZ0ZDZjZITGZkNVl4OFpxaUhuZW5pTkpEa1lxVkJrVEE2WW8zb1VqZw?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "Piselli é reconhecido pelo Gambero Rosso como um dos melhores restaurantes italianos de 2026",
-   "f": "Blog Glau na Capital",
-   "d": "2026-12-02",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUdIbV9kekhPTFFYYm40RURoQlBkR00taXVmei1fa25WR2p2NlFycDNQWUFlRWdRb1Uydi1ITTFvcVhXQjZ3T3lZLUpFVGZSWjRkaEl0LWhGV1dDaUdGa0RTZVFQck5Yc0JiSWowWjRieEREUG14VUt0bEtsN2FyWWp0dk8zdnZkby0tWXV2UkktVmVJbmtIZVZzcHIxZjNlUVhZUi1sbDlMdl9RQlVCSDUyUUhoS0c5YmNjSGhWT2NzM1FpX3R6NWpB?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "Food Masters dobra agenda de eventos e entra no mercado de hamburguerias",
-   "f": "Giro News",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNzBfSUtpY1A1MkYtdi1nYzR3QVl6aHM2UllMQVlVaFBiRDBBRTlfRDZYMDZ1N3l4OFNabUIwT3pkUGFHbnhuSXNFUnJyUkhrZ1dyVUp4YTRvQnNZb2Y5S09IX25zTElIM1VuTmJyLTNueE9xd2VqT210bkMxbHYyMkdjZXRBY3FfcWxHcHNJOHBwblFRVlhHSktjdWIwMWtNSmlBU0lfdmZublU?oc=5",
+   "t": "Hamburgueria queridinha dos paulistas chega a Praia Grande com hambúrguer de Wagyu e batata trufada",
+   "f": "Diário do Litoral",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX3dkTWFXMVhKcFJ5MVhoTUtkMFphVWdWME9FUDh0S0NNT2QzSU45SF9OZmQ4dzV0bVExTU5CYkZxcUpfVmpMSkE4X2xLVlM5eVdIcU0xeDAtVFQzTHRUckdwejUtUXljMG43elA5S3lrRHRkNldEb0xZSnlXYXQ3Sk1wcnpaWDYwdGt1YXpQVkhxbjl0cmFia1JSanlnQ3U1T09ZZ0loeW9sVHlodklrRXpXakZSc1JWOHNneUtFczdEenJuZk1neFY5elVMOENwRjQ0US1RakRGQmc5YlctQWdn?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -835,34 +835,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Gigante dos supermercados inaugura loja com pizzaria e sushi em cidade que Havan pode fechar megaloja após ação do MP",
-   "f": "ND Mais",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTC1DNF9nT3pFSEdNcDk3SnhNY202LTRGVVdQbmY3LTFobnFhUUdwalJwOUpjZmk5RXppVFJrbHh5dTNyQWF3Y2ljTmJuSkMxSmxEUUl1aXMzX2Y2M1lpcjhvTkc3NUVmWlpJX1lFQ1hxaEJGcGVvYmlSYVhIUnQyUWhhQkZCUjQ3VVhRUTMtVUgtVGcxYnJPd0lhWUE?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
    "t": "Pizzaria Violas completa 10 anos em Santo Antônio da Platina e aposta em eventos para crescer na região",
    "f": "Tá No Site",
    "d": "2026-12-09",
    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUw1djBSLU5qME1qMWtFRk5zV1NubHY2MDE4RWxYTmRRMWJhMG9QR01tYURINzZ0d1NZcTVtM3BUTEVpWGcyRjROVVBPc2RvSHZ4SUQ5SUtlNEQzbV82djZqWVhfTXh5dndsamJxc3VRSDRYcEtLRm1mMlppeEUzZFhpQ1B1cU51UGdZQno3UjVTcTI4QkthaklhUUtzUndPcFhIdmFlbzNBU3lheDlSMHdncVNRZEt2S09XUkcyRzdmUUJLNHM4YWVQWEhPNGEza2hFZmlPaGdTc1JtV0pzNTVFOA?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "Fralda, figurinha da Copa e hambúrguer: veja os produtos mais pedidos no iFood em 2026",
-   "f": "Extra online",
-   "d": "2026-12-09",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOamJBd3R4aUNpTFlPUXlqVzhRUXpqTEdNT1lOT3NRVGlrckZ4bGVhVnVLbE9mTjBzWlBmM0VBR0dJenZSajJHeF8waVhFZml4S3paLVdEYmpVNnN5UFlCQ2U4RlNWU3NoWlQ1dEYzT0xRZm9OZG80akxjN0dIWVB0NU1Jc3NXYkR4RTdobVJwRlNvTngyVUtfeWdaUUl6VDd6VUhMZkdBVkNsRXRqR1ZKcjM3LXBJQnVCUW9KcHNTN1hJRF9qREhMQ1huWlg0Q1VHeFB0NXpn0gHkAUFVX3lxTE9wQmI3V2kyR2ZZOGxISno5WDc0STNJTWo0TlNRb094Ukh1aUJGSnJnNHoyV1BLQUJCMElRWE1hdnk3ZWZ6YmNhMC1zVUpDNWtHVm5jckMzd2pxdW5nYk1vLWFMUjJqRmJmeUMxeWRYYmFPcktsd3dZa0JiNG1sMjlzSXFUVjFGaXZuNmtmMDNFUUxLWjIyT0Vjb3VhSC1YaGJYQ1NWZEhuRXFsRWtDTVUzb1o5WklyTmFJb2FVWVY0R1VvLUl6U2FLQXZIc1FjcmdkelRBMkRqZGduR1pfRVhsSm5obg?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "Geléia Burger aposta em programa de fidelidade próprio que dá direito a opções do cardápio grátis",
-   "f": "Sala da Notícia",
-   "d": "2026-12-09",
-   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMjhVQ1RGOG9BUEdQd1F1b2lNWVNCb2xCNER1SXBwek5KbXlkeVNsUUhVbmM2ZzhscVc0MTZFeDRneUJCYTg3WDl0UGdwOXBoZjBmSHdZTmxwR2ZIaWhEcHRLRW9EdGl3dHBJdEQ1VFpSakpBZUNEMzNJNV9xOTBYRDBKb2c4Wm1fenB2NWxKb3lDa0JfRXh2bUtTMWlDdTdKcG0tY2g2R1UxaFVBazRYWEJWd2UxMk13WEM5bjdmYWhtT3ZPRGlEbG01c1RPbTgwX3VXcEQ2NFRGQU1xaWJVTEdVMVFqdw?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -899,34 +875,66 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Celebração em alta: Gastronomia premiada e clima intimista",
-   "f": "Portal Revista Kdea 360",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZFpodHB0OFNqcmRTUzE2YmJINzFxb0dqZ1lwZ25NbDY0MldnWEhxSzR1X0IxNEhzU3RiZHpvSW9OQ1IyZG5oS2VxZW5NYjVLbFo5ZHh2SVpGckVwOFdiY2dWM3pDOEJLbTJKYXhjRDRVQlNlN254b3VmNGZaQ2ltUVBGUkRJNlpLM0tTbkpDeU1BTHJNaFhOYzFKeWJCVV9zYzU4Uw?oc=5",
+   "t": "Homem 'leva um fora' e mata cearense a tiros em pizzaria de São Paulo | Cidade Alerta CE",
+   "f": "GCMais",
+   "d": "2026-12-07",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sWDJ0bmVyWFJQNTNMUDhST2pkQ2tUNlR6b3lGa29oTVBiZ2tLYy1FdjhQSk95N2Z1WHF1NllzM01mWEhCZ1hjUTd3ZkpMNHY5Wjl6OQ?oc=5",
    "tema": "comer",
    "r": ""
   },
   {
-   "t": "Restaurantes para comer creme de papaia em São Paulo",
-   "f": "Estadão",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHNRTGhkekFOdDIta2lPNjM4MEdoSHFCZnFqWElLajkxLUxza3kzSE9xUlFaMzVscUN3ZEdJTHhVX1ZIZ0Z5UnRTdGtYcVRWZU1KRW5CTXdnelJ3NVNRcFdSMWZXQ0VzY0JMYkRmZGlNY1NYVGdXRFVNTF9uQ2lJZlJyTzEwRlRsaUtUOUNmdHFjRmw1aE5rdU9DS1hWU3lWcWhVTk5JQnB4TzNYMXZzVzBhUFMxakNicUpFMQ?oc=5",
+   "t": "Rede gaúcha de hamburguerias testa robô garçom para chegar aos R$ 25 milhões",
+   "f": "Exame",
+   "d": "2026-12-06",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlJxNGdYSXdCY1NsM05OYVUybTlheXlfNFBtZ0NHX3JyNmxQRkFGSEpISWVicERvbkRUbHU0eGYtLTd4c3d5TG1FSEFxUWZ5VmVDU2RMd0Vkd0VIeWNuYVVNSmFSbWxvam9teXNOMEwwSE1yNDRMM3lQMGlxYlJPeEx6b0NJN1ZjUEhua3JPLWZUem9OeWR0MFYxYnZjc1E2RkZiaGZ3?oc=5",
    "tema": "comer",
    "r": ""
   },
   {
    "t": "Onde provar em São Paulo ingredientes e receitas da culinária amazônica?",
    "f": "Estadão",
-   "d": "2026-12-15",
+   "d": "2026-12-17",
    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMWNQckxTeTh3N3Z0ZnBNMGZZNVlFQ0xyZEI4ekxQY1JVbEFRaE5tMEwySmN3ZGN1UENMcUVRTGhKN2xFNS0wMHFqdmI3QmxFQVJlTkwtTmdVZ0tuaURnVFRsM2VScDdGNERwWDlpMl9FeE9DWXpPT05wQUVNeGFTNzl5Y1VSbU9DWE5GdnR1MEpoWVZSS3BsQ191NS0xNFJKWDkyUnRMb1NnWW8ycmE1V1JLdmM5cUdrMk5wM21QTTVpdHNyXzJUcjBZeG5TYWMtU1E?oc=5",
    "tema": "comer",
    "r": ""
   },
   {
-   "t": "Sal Gastronomia: restaurante de Henrique Fogaça tem menu especial de Natal",
+   "t": "7 restaurantes, cafés e bares para conhecer no centro de São Paulo nas férias",
+   "f": "Exame",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlRDQ091SWNYSjdBNnNkbXppYk9vX3E1c2l5ci01NDhDeVFBTGViZzkxZ0NCUlJXWk5TejJWTDZFVzJ2cXVDSGdmTW1uaXFEREpHQjJzY1A2MnY0cEJEcnduY0hWTTREQUY5c3UzTHR1WUhYcDFZVElkU3d2UWswc3dWZlV3MDREamxpa29vUkpKQlZaZ2V2S2VOcmVXcXBicUwwXw?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Restaurantes para comer creme de papaia em São Paulo",
    "f": "Estadão",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHNRTGhkekFOdDIta2lPNjM4MEdoSHFCZnFqWElLajkxLUxza3kzSE9xUlFaMzVscUN3ZEdJTHhVX1ZIZ0Z5UnRTdGtYcVRWZU1KRW5CTXdnelJ3NVNRcFdSMWZXQ0VzY0JMYkRmZGlNY1NYVGdXRFVNTF9uQ2lJZlJyTzEwRlRsaUtUOUNmdHFjRmw1aE5rdU9DS1hWU3lWcWhVTk5JQnB4TzNYMXZzVzBhUFMxakNicUpFMQ?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Bares e restaurantes entram na nova escala 5x2 'atônitos' e preveem cardápio mais caro, diz Abrasel",
+   "f": "Valor Econômico",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc3d2VThUcmh2NlVZajJBV1RrTG9JcDFzdmxFOU8yNW5RQV9XWndZX0dGRk10TkZYTXk2a3BmU243dWlqZ1V1TEtPclNVUGo5T2o1N1hha0ZuQUtXaEJVbzJVZDJFbUx6MFhTWlBRSmRuYkIzU1lzcVEzRlY5UEdXMXlwdGVfSHVNT3h6RVpGNlp2a0pDay1hUDV4dFZDNnBjRE9uLVBWbzU1cjd2cnM4b2doUzZMUU1OdVRlXzBTZ0tuMllSbThRb1lsWVI1aktJbl8yamgwUERGbmhIRWxoMUdXMHbSAfMBQVVfeXFMTm9Ba0szc0Y5elR6b1V2NlF1X3B0VFRjNWg2V1o0cTNtcTQ5d3YtNnhvLTRoMVJGUnkyVnFIdmVoWTZ3bWx3aFhZcnpXSFpCQzNkT3lKOTZEbmZkcnFndGJEYS10Vk91aDhDUmZNbm5VeUVmbGRrcTFORDZvZzkwQmlzTnpHOXNtUFVhVDZuYzYzSm04MXV1bHh3OG4xdGFMVVZrdDRId2Jaek9CVnNpZF95ZVJSWU1xQXFiMlZzUVZhT2VTckFiVVhSeVpRcDJzNHc5SW15SDJ2M1kxT0h1dDVYbUR0dXlXWi1FRFRWWGZ2Mmlr?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Celebração em alta: Gastronomia premiada e clima intimista",
+   "f": "Gazeta da Semana",
+   "d": "2026-12-15",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOXzFFMGtTTDZ5UjQ1Zjg1SmZmOEJxczBBaEptOG45UElvUjVab0kzaXFxeEZrbzUxLVBUNkdZMVNfNEdiMmtPQ3Zjc1BkaHcxMnhZMlRpVURFWExMVWRRRGVkWm1oQTdYQ3FJRS1JOHZ2WUJqWU1xWElCWG04VjN1a1hROG9YclNOcktsM3JwbWhMR2pRQ05WZFNJZHhVcUtYYVluRQ?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "Vai passar o Natal em São Paulo? 7 restaurantes abertos nos dias 24 e 25 de dezembro",
+   "f": "CLAUDIA - o sentido feminino",
    "d": "2026-12-14",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaHc3SGIzeXhqSHRXcEZxeHFlNWFid2Y2UDY4cDFwVVY1a0VtTVNtMGJ4eFdrRTZUV3paWlg0amlfUEFrX0xKSUM4ZFZsZGotbm9YTnItWktMS2FSZmt5Y2FXbW9GbExUcGMwSk5FVTZfQWxXbEdrZ0x6QmVIc3ZqNmFkc3drZ3AyeTdOTVQtN1VOc2JCMEljc1ZYSmhjcC1JTXdaZFlPdmp5ZEl2VjJqX3lrbjhvSkdvYjZLNDZPdE9XdEhVRHo2bUFFbjJ6cEVLQU1saExkcEd2dw?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbG1wQW51SGpLOThvVC1lWEQtNW5sZkwxWDVsaTFVRnEwTjlQM0pGVVBsb1JyM2FoYl83ODZ2Mzg4ZGpNczBLZ3kwZGkzNzAzX3dCbFVQVDk1SHVVcUlCQkRtcXFEdy13RVh2ci1DM3RPX0NBejJyQ05YOTZLUFFLbWhB?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -947,26 +955,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "CTN: forró, comida nordestina e parquinho no Limão, zona norte",
-   "f": "São Paulo para Crianças",
+   "t": "Renata Vanzetto: do primeiro restaurante aos 10 anos do Grupo Eme",
+   "f": "Estadão",
    "d": "2026-12-11",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSXl4ZmJCZ1FPdGQwRVFpZEsyMEhleXl5WmM1bmFQU1VkRUVZUmFoY2xEOUVnY3o0Q0NmVzRRb1IzR0kxOG02cENGOWlhY3lkeUU3UkMzUG5yOGg1N1d5S09nUTFfRU5kMUpFci02d1A0TzJxLXVVd3k3QnVMVWkxSlFXbDE?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "Restaurante da Hello Kitty na Liberdade: o 2D do Eat Asia em SP",
-   "f": "São Paulo para Crianças",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01ODVtLWMySmRCcGpRYldzUmVLT2lOQU1ERG5fLWF4VFJnT0JYZFUyamx0WXNVVU1VQ2pUX1l0U1NfYVo3Vkg4T25OcjFMSEN2bnVLNlFpRnptVmt5bDFfN2NLcTRmY01vMFl3SFFhYVM?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "MP denuncia homem que ofendeu juiz por não conhecer prato gaúcho",
-   "f": "CNN Brasil",
-   "d": "2026-12-10",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcjEwTmpJeE9aeUtZZHY1R2JMQ0FDWTc2ZktZVGw1Q0doU09RMEtLTTdmZG1xdUZ3VkVGWVp5Y3RVVVd0WUVLMVQyU1RsN3VPdnRiOHdwOThlVHY5M2lfVVJQbVlGSTFRRlNOTUdnSGxsQXltN3FfN3pRLWtKRFN5amFvVDBtYmlzam14VmROYWhCTzhzUmh6R1JHWkRnVUZMMUEtRG90ZHZnWHJjYWt6WmNsaVQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVhBWF9qOFdFdzVRVDdGaHdBaHIwczhnOWYtTldtd0E1aHlzdllEVWVnZ085MngyU0tpQWNWOWpWWFNDUGRNbUxvSEdVaW9JcEY3aWdQWHdHM2h3MnE3bi03MW9jcjYxU3RrYndYSzBpenM4YWdDY3p1RHgzc2JmSF9oVW5kOWg5SUtsWjhoUUhWLVRVeXlsbFQtdkhCRmY5RHfSAacBQVVfeXFMUFN5NnhDYnN6RUo2NVo3dm5ZOF9YOUpYYWo0Vi1lS0FjeDFxZkZoZzVsZnd3UDFuS3k4d2ZZZXhCUktrWHJnaDRJZHJWeG9WZDBNNkFDd1ZHS3NoN3JzQUFoc1R6X1RlX3lKallDVks3OVJkd25uSzJ2YkdJbWdzZko0QndXdmNVdDhnS2VuVlQwdnJBdUxaZTRPQmlVbGxibEIyVVZQaUU?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -976,14 +968,6 @@ window.NOTICIAS = {
    "d": "2026-12-07",
    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeUhVQUtmY1ZZRURVTjFoVVZMU1VVckdFT0xRc3pVbkJYNGlTQ0N2alliaS00dmRzbGZkZzlyZ2hYMXg2eFZzM0R3YUtuNmpUcHFLdzJTUkYwTl9ENlplWkJJOWFkMEhfek00a0VvTUxFaVRVd3EyS0szQ3RzZDZZSmg1alNxUVduZjMwUjVB?oc=5",
    "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "Edital vai selecionar cinco projetos de teatro em São Paulo",
-   "f": "VEJA",
-   "d": "2026-11-30",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXA1SDloZ2xOa0RneXI4TjRnV191YUs5S2gzeTNTYUhUdWFFY09jbllEaUpvQXQ1cVdvdDdhS1dHeWw2SlpwblFnV3RYWHhnNDUtY2wyZFpjYm5yWUx0UDFVTTZaUWZsRnhqX3lQLWwydkpyRTlzQThUTUJSTWZJSzdFdzlla2IzRHZaaVFJeFNNaUktaUNiNlhB?oc=5",
-   "tema": "editais",
    "r": ""
   },
   {
@@ -1019,14 +1003,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Santarém prorroga inscrições para edital de fomento à cultura da Lei Aldir Blanc; veja novo prazo",
-   "f": "G1",
-   "d": "2026-10-30",
-   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRkVIUFJxQ1JSaVI0SXgyYkZ6Nzg4bGJjaGxtTW5tT3BtOWRFbkZrOXozekdnUTFRMkowRVcxemhsekpyOURNNGt1bm1ZNmc0NG52Y3pnakZmZ1pzT2NmWnJFWGRJMm1qQTFWc2VkbzRrbjZScEN0OHlXdGFfMC1HeEM2SWE3ZkpRR1B3bjFMeVVHNmE3M3puVkdodFdXVVdfbmdiWWFKcGJjRFlXVlJQcmVWN2ItZU1sem51QklsTTRqSEVmbVhjUTViWWJkRTBOX0M4WWUyNHMwTGZOazJ2OVpKX0d3MU92QnNGLUJ3U1BnajTSAYICQVVfeXFMTkRhSnB2aEdFbnIwYV9QMmlPR0xUWU4tX3pFVDlrb3JQaEZzTF85U2I4dFJnbF9TQXM1QVZpQzZudzlnWHlDQl9wM1pKNVdPNkJ5V21pNVdRdG9wVUVxdDBBc1VjNXd3MDhFTGp1ZEFMQW5JVjRxUnBSUkVkR2gwdGVUNEdBM3VrT0wyaGtPSTBVTVA1Rk1Uc0ljVGV0aVowMnpxUWQtbEpoVEhIMldpY0VIMjBjcHNDVVh5Q1B3cVNwdWtpUFFGakxRZWNJUXU0Wm1CaXJkSk9rQTlvQlhEVENRdEtRWFQxY1ZJOUYxWXR4ZjBYYkIyMDVIdnRfWFRqRk9R?oc=5",
-   "tema": "editais",
-   "r": ""
-  },
-  {
    "t": "Prefeitura de São Paulo divulga lista de pré-selecionados de edital de Premiação de Pontos e Pontões de Cultura 2026 e abre prazo para recursos",
    "f": "Prefeitura de São Paulo",
    "d": "2026-10-29",
@@ -1043,10 +1019,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Política Aldir Blanc é acionada pelo MinC para instituir programa que criará espaços de fomento à cultura e economia criativa",
-   "f": "Mundo da Música",
-   "d": "2026-10-23",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0o0d19JR3hZeThJS3dmMjItaDNYTWI1U3pMTldtcjBmcm44aVNMM29vZkZUWEhKb0k4VTJCNWtiaVdYOGFTekJVdEcxS1JZVWg0MUV0dzQ5SVVLbnY3MWtNOUcyWUtPZ3FaTzJwMFhKMHZGQ0JVb3hOTDJJckpxSXBaQ1RvSXRfd1E?oc=5",
+   "t": "Spcine e Prefeitura de São Paulo abrem inscrições para edital inédito de apoio a videocasts e podcasts",
+   "f": "Spcine",
+   "d": "2026-10-20",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3VpSHU3WTNwY3VBUnpoYnRkNHBtNElNQnlDaXdfcGFOcmhEVzc0SERIVklWYUdlZGNhdW1JbzA2UVBzTUE2M0NMY0VScmJ6eldCMUZtb09xUVRpUVNQbXEtbi1iYlA4VEt3dGF0bGRnUlBoTl9FZGYwZzRyc20tNnZ2bndhcklYYTd3YVE2djQ3OTFxTlFCelh6SEkzSk84cmNmZkx0ZEhNeDB2c3ZhY1lseXBRV1pKMmFNZ2JqcHdoWWc?oc=5",
    "tema": "editais",
    "r": ""
   },
@@ -1059,10 +1035,42 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Prefeitura divulga resultado final de sete editais da Política Nacional Aldir Blanc",
+   "f": "REDE BRASIL DE TELEVISÃO",
+   "d": "2026-10-06",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ1h5NGUwMUozWmk2V3B0MmVnUERNbUdKNlc1N05ubTVCdjBYNEV1OUJtZU9LVEM0YTFscFFDZi1SMkJ5Nk9fNmVtMzcweDhBMWppX3RFdjRIQ3Y0STRfZmhYb3RMWU1GNThvX09OZWNpX0tuS0JibmJYSjFzZTNNNGJBZlAxSElRaExKZkJCTTFsSDNwQS1UZExSUjNZS3Q2VnBNdUxXZW4tZ1JBRlhFSWM1WjEtWU9w?oc=5",
+   "tema": "editais",
+   "r": ""
+  },
+  {
+   "t": "Como participar dos editais de cultura do Governo de SP; veja o passo a passo para fazer a inscrição",
+   "f": "agenciasp.sp.gov.br",
+   "d": "2026-08-10",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0VWSjczd0ZxbzVnYVBXQlNnOUtTR2dTbThpazBPVjdEd3Z4eFhaRGlhc0JzbVpfSDNmQ01YUGRITGFMUFd5QWhwSkZJTFdzSjVPSWRvSXNPRUZyUzROVDZpaWZwTDBYOHd2NmRNTFk3MERRNUhuc21RbWNnYk9HR2UzUHZ0WV80Y3NpZnBxVWZyRjhRSDlYcHgxWFhaeDJHRWFBMC1VdnR3SEVrSHdwVUZmdldLeHMyb3Mxc3hsdktJV1FNTTJtTFNOQ3NVbmZUYUtsbmNKVQ?oc=5",
+   "tema": "editais",
+   "r": ""
+  },
+  {
    "t": "Micheliny Verunschk e Julia Codo vencem Prêmio São Paulo de Literatura",
    "f": "O GLOBO",
    "d": "2026-12-16",
    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNajV4MDBXbTA3Z2NIM0dxX2VYcUVwUDdXMXoxVGRLenlsNkVXOUo3OFdUeWpkbEdoZHQ4OGRDQ1prb3FVZEQtRGxMYjY0eE1vXy05NjQtekhBcW1zWUF2dThBek13NVExNUpqQzZVc1NQdTd1bTFFckhsNUZHcVJxNnVXSk0ydElXTXZ2LXBCM1UwdU1Nd2Q0TjdGZTU4WGFOSGR4bzA4OGtPckJiOGMxMVk2VVRXT2VYUTlfOVBmcE01U3lpUzRVbmk3NE5vRFNm0gHfAUFVX3lxTE1CeUdDSnB3TTR4QXZQQ0RycEJTb0Q0WVNEYU9aSktMY3BPRUlBSDZVTFhxODBPdWltcmg1cVJqV3NfWW11cDNpeDJPVUN0WmZJM3FvNXdzV2R6M3dOaWxlOUNjQkczY3k5NVdWVTBsWmRKclRPdTM2Sm9OQ1JBcFEwRlVnZlIwanVRSjYwOHpESTN4Wk8zVFkwTU9RNlhqZU5vX295anVRekRFSzU5V0ZlbHZGY0dzWGExc2E5TFVCSS03S2t5RG8tN0dZdXBpZTY4UTBhSF9nem9BZ0sybnc?oc=5",
+   "tema": "editais",
+   "r": ""
+  },
+  {
+   "t": "Micheliny Verunschk e Julia Codo vencem o Prêmio São Paulo de Literatura 2026",
+   "f": "Novabrasil",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3VvZHk0UktucEp0cDlMSy1vbHB2eWJUZ3lveWo4alZfTmJaSk9nOHcxeVRtOHV5bFkxMXU3MHpzdzI5d3dVZUNIMmNlOVpNWDhZaEROSTh1NExtazNWMHVZMjRsbVhSd0JzOU5GaXZOTTdPX0tscGFyU292SHY4MFFiM2EwVS1jTmlKY1h4dlNYV3pFc3N6MWp5VEZnZ0I3b0FQU3pmLVBHaGszRzVCZW80M3l6SWZLVnJrNQ?oc=5",
+   "tema": "editais",
+   "r": ""
+  },
+  {
+   "t": "Conheça os livros de Micheliny Verunschk e Julia Codo que venceram o Prêmio São Paulo de Literatura",
+   "f": "VEJA SÃO PAULO",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVXBRTEVkVjBVZm9PLVBIdUtQUXd1cHF6dFZfYVRLZm9iVG9TbEtvTWpwMEM5aG1ncTNYMWVoMEI4U0lQdlhXX18yeVFtMWFOUUQ1Y1NmanhfZHF0V1lOWFVSbVZHb3I5cEFEeVNfOXJaczVWMFU4WU1DSjN4NWpqZ08wTDNEVkFpT01Tb2gwTHdHODd0am4zNWstMmRlYmRPZmU1blplMFdoYzJLcWNRemViSDZ3bk9MYTFSYzhMZk4yWU0xWDRMMnc2VHJjUm9wdE5mbWlUaWNfQQ?oc=5",
    "tema": "editais",
    "r": ""
   },
@@ -1075,10 +1083,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Micheliny Verunschk e Julia Codo vencem o Prêmio São Paulo de Literatura 2026; conheça os livros",
-   "f": "Estadão",
+   "t": "Dois romances vencem o Prêmio São Paulo de Literatura",
+   "f": "Portal ABC do ABC",
    "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZDVKcUdWRWNJaGFtLUtpQ3JuRmxKTVFJa2FiN3Z6S3lwNDJjYW5NMG41bFV4MWNva3dncElVcFJ6X0t4d19lem0xdkRvUWhHZ01zdTB6d3V2bDRjY3BfWUM2UlJ1dDV4dVVIdGpfZWxwb1VINHdrQ1kxV1dZMzRWQzNEYmozazhvc1c4N01aUlIzU1lzTEJPb1VBOVhOLUNjVXM3dWl3UVZuUTk3bTdWelctN01MODFDakdwUF82QUhrTHdaZ0hKMFlQRjNPYU05aDdDUXdmNHRiUdIB3wFBVV95cUxOSHJaWUN0YkNJVXhYbm5xOHhYVS11SnlnYWNuVS1rYU01QW1yNTdiZlhkMnpVYVBfT1F3Vi1pZ29ISEJ3QXJRU1ZSZm45c0ZrSWJCVFA2cnRPVFNBMl9pc003c29LZWM4MlY1cmxwaDJHMndJUUhacTVQTk85X3pnMUxGcVc5djVxTC1WMEZOZVZJd00tYUlpQlVJdUozbHZIRmwySzJPVk5CWl9DaFdKdm9iQXhfbkU4cWgwUVlUZFNsMHVXZU5GOHBmR2k3YmhPQk1EbjQ2aVdHMG10TGdn?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuYnBXVkhVanh6bW84Y3k1cU11Yi05Rm9qQ1hyWkRCSzQtaG9LeXdtV2c1ZHZFSzR2Qm54X3BWVjM3VTQ3UW1JQmZwWHZyM1RyUDBzRFpLRC1KWnIwdE9vNG9Pd2k5eWFtaXNHQXlKUzh4S3hIVlpabHJhYzQxZw?oc=5",
    "tema": "editais",
    "r": ""
   },
@@ -1087,14 +1095,6 @@ window.NOTICIAS = {
    "f": "Tribuna do Agreste",
    "d": "2026-12-16",
    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWkQ4ckZVbThYOE1yeGVKak9IVDV4YlBPcXV3RXMtOGItY3hwNDJHM2otLWt0ZGxSUURDaHZwN0xuWkdKWGRpLWhpWnlPQnROR0ViUGhaN2Z6WWNjc28zdGNvaUZ1RVpSSmptMXRaZXlpdy1aZGprYklMemUwc3YzSGdOM0RCQXRrRlhDQ09ObXI0MjE4VU9yUkw0d3dIMTd2OXMwdXR4MVNSRzlzQXp3SllueGJiUXZ5OUp6Rm1PRDBGVXJRUS1QQlIwYkhfSXhlZ184N2tWeDVQalVwc3d4SFpHekdzd0JYTzZ0Uk9tdDhXektlQnc?oc=5",
-   "tema": "editais",
-   "r": ""
-  },
-  {
-   "t": "Circuito Amazônico de Quadrinhos conquista prêmio nacional HQMIX",
-   "f": "oobservador.com",
-   "d": "2026-12-12",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aMXI1ajZhM3dUbFhqY0dZMkpOS3RDenAwZXVPRExYZDZEYWZVWjhpNU9QUzFpM1c5aGl2blA3d3poY0xQM3AxZzRTX2dEbDVjNDB3bFhHQU54YlJGN3dOc0dHLUFFdS0tbi0yU2NUbkpnU1puU2kyQkRSTm5OQQ?oc=5",
    "tema": "editais",
    "r": ""
   },
@@ -1123,14 +1123,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Prêmio Multiplica SP reconhece 1.014 professores de São Paulo",
-   "f": "bra1.com.br",
-   "d": "2026-11-24",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDhwVXlaajRBVlNlNEluaGluSHR3aS1VdFB2X21DQ0tPU2NMOC1LTUw3VEpTdGp1X0p2RkZ3cFpYNjBfbEZKTzYtR1FCVmFmd3JtVzQ4aUhRdldFWDVtcTlSMmN4MzJNMmhSZnFFNTE2bl9HNWVzUVFDN1lHekNWTHBpNEpaWkpRYUpfSjNubFg3eWhMcWlheDdVLXRneVoxaS1J?oc=5",
-   "tema": "editais",
-   "r": ""
-  },
-  {
    "t": "Romance sobre luto é finalista do Prêmio São Paulo de Literatura",
    "f": "Gazeta da Semana",
    "d": "2026-11-22",
@@ -1155,34 +1147,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Governo de SP Impulsiona Cinema Nacional: ProAC e Lei Paulo Gustavo Levam Filmes à 50ª Mostra Internacional de Cinema",
-   "f": "jornaldearuja.com",
-   "d": "2026-10-26",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0ZfelpRZkFIUDR6QXFGWS1pNWwzbTdRaDBZSk1MUEY4VmRSRUQyQjN0VVRFbVpKbEpTUnkxallKS2ttRWtPX2NMSWl1RzBiNVlIS1JaMVpneEZyellZRmY3OVIxR0JrMFZYdTA5QlZyRzFJR1J4TEVFOUxxMS03SEdKaUk4RExWNVQyci1xNmVtX0JlLXRudFd6TTBtZkpSbDh0ejFHNjFuOFNuYkYwYVlUeEVpbzVTaldPdTJGdzhGNjRfdzh1SnlZZDNpT09DRC1LYlNCN214em8?oc=5",
-   "tema": "editais",
-   "r": ""
-  },
-  {
-   "t": "Spcine e Prefeitura de São Paulo abrem inscrições para edital inédito de apoio a videocasts e podcasts",
-   "f": "Spcine",
-   "d": "2026-10-20",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3VpSHU3WTNwY3VBUnpoYnRkNHBtNElNQnlDaXdfcGFOcmhEVzc0SERIVklWYUdlZGNhdW1JbzA2UVBzTUE2M0NMY0VScmJ6eldCMUZtb09xUVRpUVNQbXEtbi1iYlA4VEt3dGF0bGRnUlBoTl9FZGYwZzRyc20tNnZ2bndhcklYYTd3YVE2djQ3OTFxTlFCelh6SEkzSk84cmNmZkx0ZEhNeDB2c3ZhY1lseXBRV1pKMmFNZ2JqcHdoWWc?oc=5",
-   "tema": "editais",
-   "r": ""
-  },
-  {
    "t": "Prefeitura de São Paulo informa a prorrogação das inscrições dos Editais 1 e 3 do FSA",
    "f": "TELA VIVA News",
    "d": "2026-10-20",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2s0U1pXZ2hyMXhXME5idDgxOWdHd2lPSzJtUC1RM1B6V0R6NFlxZGVWVjQxVEZjbVJWQ2FFMk1GaHVUZ2ZCT3NLOXpMQktZUzZzTGNna1BfcWF2dktqZk9vWEI3N2xEMnV6UzFnYnhrRkVVTTdQbkRIUmg3ZzNNS3dXNmEtS0J3X2lvMGlJX2xTZEkyc0FuMWRZcWJoRHg2Vnk5XzZyMDdmbmZ3QzlRTDFDQ3ExeVFHSWpNb0RR?oc=5",
-   "tema": "editais",
-   "r": ""
-  },
-  {
-   "t": "Secretaria de Fomento homologa 283 projetos da Lei Rouanet, com captação autorizada de até R$ 326,8 milhões",
-   "f": "atlaspublico.com.br",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3hEejc5cGpuOXFsakNvajVJZUpuWURSZF9ZWFppSVNudnJLZlNCZm8wSUhiZE5odldZVTJpRkp3SnM1ME9fMDB1eVNwTDlzOVhJajlDWDZnbHJUd1BJVTl5TDIySlMzd3RHLWVhaXJQMnBUeU5ENzQ4ZVhmRHI3TTFUVlMzNTY3QkJYNTdfWU5DQ0N3VG14ek9GX2FMLXhWa3ZUUw?oc=5",
    "tema": "editais",
    "r": ""
   },
@@ -1195,10 +1163,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "São Paulo abre novo edital para patrocínio do carnaval",
-   "f": "www.correiodamanha.com.br",
-   "d": "2026-11-26",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUDlDSG8yRnQ1R3BNX1JpamlnTWcyYzZOTVdGaWh0LWhEUWJEc1R0QUhURnJkdVJjTE12cDhIS08tbWEyWGdNellDNlFCVWM1Y0JUc0VTYTh4VFVzZGp6UTlmTGlsRWtwRTNLbkZGTjBZUzl6a21iRS14cks2UTZrOC1MQ1ZpVzA4cmVQY0hSZ3l1bXpEZkswUlBlcVBDV2UwMEdPTUZuSTEwc3FPR3ZlTjdaV0xFUVU?oc=5",
+   "t": "Edital vai selecionar cinco projetos de teatro em São Paulo",
+   "f": "VEJA",
+   "d": "2026-11-30",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXA1SDloZ2xOa0RneXI4TjRnV191YUs5S2gzeTNTYUhUdWFFY09jbllEaUpvQXQ1cVdvdDdhS1dHeWw2SlpwblFnV3RYWHhnNDUtY2wyZFpjYm5yWUx0UDFVTTZaUWZsRnhqX3lQLWwydkpyRTlzQThUTUJSTWZJSzdFdzlla2IzRHZaaVFJeFNNaUktaUNiNlhB?oc=5",
    "tema": "editais",
    "r": ""
   },
@@ -1227,10 +1195,10 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Exposição de Heitor dos Prazeres é eleita a segunda melhor do ano em Nova York",
+   "t": "Escultura Águia, de João Turin, ganha novo espaço no Memorial Paranista, em Curitiba",
    "f": "Dasartes",
    "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOelBvQWF0MVVaOU5QQVJoZkJtUE9hR2Yxb0t1akRHOXBMU0RzZVcyeXRYVkx3OTZkaE9LTHRGOEhFd0lEMG9wZ0hvQ3lRUHdtdXduT25kazhSbDI0UWJTUUZDV1BOTGZQRjlsdDdSc1RJaVZlQTBoNGJURjdpLWx5SDBlZElMajJEaWl2YWktT0NZdWV2NVVTcmVrU1k2eGFUbGY3S3VwTnpxRmljTGxiYUhqSmlSdw?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdEtEYmhxNDVPQ25LTTVoMHVjRF9md2tYb2xPRVNYcl9HNm1adXhTMExoMW9PZ0RzZS1wY3JLbWx2MkNTOFctWmc0UllUNGVwcDJvdmpJNUFnaE05ZmNvbUxCYkR4bU1pQUVxMGNDZWg4MC0xSUZwLXFBaXFUVUtENHA0WEQzZzhRUTVqRmdKUE41WGFqMkxlaXBpSDhRQ3c2REZpWlROSGJhMnNVakUyaW9tQ3g2VUtrMFE?oc=5",
    "tema": "revistas",
    "r": ""
   },
@@ -1263,6 +1231,14 @@ window.NOTICIAS = {
    "f": "ZUM - revista de fotografia",
    "d": "2025-09-11",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFX2xYTTFEcFM1eWlWdmI2YXJmTFNTdmZGY204dFdfYVkxeWg0MzVaT3dOV1Y4TXNNX0hvYVRaRDRPbE9odkQ5dlZXcjYtNTBwLTJQRVdFUFFKcExkaE1CSU1WY2J6SjQ?oc=5",
+   "tema": "revistas",
+   "r": ""
+  },
+  {
+   "t": "Harvard, Columbia e o imperativo da dissidência",
+   "f": "Revista CULT",
+   "d": "2025-05-12",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkd1bWVCMTNnQlFRWUJiRzJsOVI2MUVNSlgyaEVyNWxKTUlxYkVtQm9wTER2bmcwMWlJTFE0dHctRFFHV2NGUENfUDIzNldvOUNEc2pyckJ4QmtrN3RNdlVFSVM3aEljaGpNZXJUZFBKN3ZRei03R2RKRmVFNnZ6RGNXSFdsR1l4X2xF?oc=5",
    "tema": "revistas",
    "r": ""
   },
@@ -1307,11 +1283,27 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Angústia: onde dói?",
-   "f": "Revista CULT",
-   "d": "2022-02-11",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tRmNWN1JIVWlnTnVsbDBXNHlhTW5FbkxvUkNPb29PQUJvT2MxWnhGYnpKQXFFRm1iR3ZfRUFWNThDR29vODR2Y3dRVDQtSmNDT0pzQmFaQm9reVc0a2tPSU5qdnM?oc=5",
-   "tema": "revistas",
+   "t": "Família reunida! 🎂 Kim Kardashian e Kanye West se encontraram para comemorar os 11 anos do filho, Saint. O menino, que completou aniversário no dia 5 deste mês, ganhou uma festa qu",
+   "f": "Instagram",
+   "d": "2026-12-17",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zazUwanRYeDB0amlGd0VfdE1EN3hMZHFIUldISk4xTXBBRGNJRVlveXg0eFFkSUxCU2hQY1o1MEtTNmotZUtwZmpIWjY0bHY0YUhTcS1B?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "Racionais MC's retornam com EP de inéditas após 12 anos; ouça \"terradeninguem.com\"",
+   "f": "Tenho Mais Discos Que Amigos",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWU8tSlQyWmpDNnJRUEVLZUxJd2JWNUVNUnNQZWtmZFVKUVNpNk5hdkhqRHU5QlNJRHVZOGM5QllHaGZIcWVaN2pReGRNOExuZVFHczQ5aTVUQWRTdTBQaWVRaTM4R21LYVJzejJ0cjU0bXdvZFJfVnRZd2o3MHNCamI5d0g4ZXNLS3dON0kxZmFoTUhadU1KNw?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "Racionais MC’s lançam EP “terradeninguem.com”",
+   "f": "Novabrasil",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXRFYUpHSWM0UW9UNGJLeC05b2NnVmxSUW1xNnRUd2pyejVXQ0E1WlB3czhZZE8wVUswN1NhSXNXSk1FQ1E4SjNQdkp3S0ZDTDFwblJfVlFVTTJYVm5RNksxNk8ybF93aFB2bDNWaWRUVG9MaUJYcUtlWFo2eEg0RWI2UQ?oc=5",
+   "tema": "artistas",
    "r": ""
   },
   {
@@ -1323,90 +1315,66 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Racionais MC's lançam EP \"terradeninguem.com\", com Seu Jorge, Rashid e mais",
+   "f": "Vagalume",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSERXS3RibDVSaFE4aUFOUG13SEFtRUZhY1A4ZTBlSmtMNGZXUGp4SXZwQWJxS21PM3I3c2tyczVXVUlOYVBrME5Hd0FDUFBqUzNjMmEwTEhqWl80dEhCamRXdDZ5Ym1jcFVjcHdaMFkyQUxRYzBST3FITVp4YWtYenpIMVQ1UXFzVnd5cllUS3BRSXdKWEg0R0NGdTlVV0IwLTlVSmhDY3VhY1RxUXluSmF6NUY4d1JzQktF?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "Racionais MC’s lançam game gratuito para fãs desbloquearem faixas de novo EP",
+   "f": "Conexão POP",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkgweUdtSC11dEViMEpTZ2V5NzI1QjkySXdXeXhqbGV3cGRDTHBsTWRIOWlyZUMyUXdwd29vSmRWbmFiWlJaUGZmN2NHMVZGZ0ppVzdkQTVLZGRLRW8ya2NWS1c4Z08tVFNpZTZYbG02aFhlTTV0dl9WcmRjeEZocHg4YTMyWlB3bWRHX3BoVVJweTUxdHNsTTlWamdiaXg0czB5RA?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "Racionais MC’s lançam terradeninguem.com , primeiro EP de originais desde 2014",
+   "f": "Rimas e Batidas",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbW4yQzVOb3VoN2FaWVJIMnRmaVk3MzhEbV9mS183a2JSakE5NDQ1R2ZacmdQS2RYZDFhX2FKbFJ0WUExMm9HWWxZMXlUanE2UkIxNWVZV0FvOUZOWWZZbTc0Z1dsT3JqNkkyd216ZnNOMVhBZHVmQ3l5cmdlX3UtdHAycDhIdUJtVFRJU2cyXzJpMVhrV0R1eGlhUWRyczNEMFRKMkdYdHc?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "Do dilema à resposta: 5 músicas que mostram a escrita de BK’",
+   "f": "Moodgate",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSC0zWDZlMnFPbEk0blQ3bm1qdEJLLXhEV3Y4cERYSEFHRHY4YmFnZG0xU2hrcjBNUzMxeTJyLTZCVFIwWTgwT0Zydkk1X0tHbnNlMkZjSFlBYXNtbE92MlJ0d093YTVET0psdWpQQ2RiSGFiWTB6WGhUdk8xUjFlcTRHMms0cUFXa0hreEYzX0plTGZlZDRiZ0xR?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
    "t": "Expo Favela Ceará reúne autoridades e com MV Bill e Djonga em Fortaleza",
    "f": "Portal NE9",
    "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iZDBhTWZKb2xaV21PcmlmOEVOSWZsVXpzUUFRMmdfYnlHZUJUOHNxaDJ0Vkd0NVQ1RVlINzl6cks4V2ltZG5iUWNRZnNKRlE1RTduVHMyaVdiNlAxeHNjaHU4NHBhSWtXYk5Ld0hoeVVsdXJNdUE?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdTZoTzZYdFNLV3BfT2NWR041V2pGQ1VHbUVkR2ZtbFp6UUJQUUNzSUh0TFo4SGVQZU1DdmgwLWR0TG9Yek5LbjZUSmFMSjdtajdtN0VzeUZwM1ZOMUViOWtPZVFqUGZLMGR1cFVSZXpycWxER1NNaFJoZFdpNURVZ2pwNkfSAYQBQVVfeXFMUHU2aE82WHRTS1dwX09jVkdONVdqRkNVR21FZEdmbWxaelFCUFFDc0lIdExaOEhlUGVNQ3ZoMC1kdExvWHpOS242VEphTEo3bWo3bTdFc3lGcDNWTjFFYjlrT2VRalBmSzBkdXBVUmV6cnFsREdTTWhSaGRXaTVEVWdqcDZH?oc=5",
    "tema": "artistas",
    "r": ""
   },
   {
-   "t": "Kanye West renova votos com Bianca Censori para provocar Kim Kardashian: ?Quer mostrar que superou?",
+   "t": "Kanye West ajoelha-se perante robot de IA com três metros feito à imagem de Bianca Censori, a sua mulher",
+   "f": "Expresso",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQc3lYNGF0SXYtV3J6RE1nS0owUnJXaHdkVmZDZzVqYVZhb2pjdnJobU82OFpoTE9VdlJITDl3b1NOV2xNNVhRREVSNmdxX3IzZGR4ZlU1eTVqcWxLV1AyZ1dYRllZMmYxX3dIVkdmRWx4TTJrcnJublJwUGdoYXVFX2twVjFKelE2ekpLaWhwREtKNDZqbGdFT0NjdEtCbXZ0VjlWREctdHZZZ0VNZVNRRUJYSEFqVmhkUXhoanQxSjRBbUVPakU2a1hDRk5WWGJaeTFIQ2J0QVN2ZWh6WTBXNExaSDN4dDNqRkhoTDBkTQ?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "Bianca Censori, namorada de Kanye West, lança boneca robótica que só responde a quem fica de joelhos",
+   "f": "Vagalume",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTVVRbUFPV2t1QUFGTkxYWWJRYUVyWEU4cC1WQkJrTDV5YXN5ZzdvaU5QOWJsbkhkR3EyRWJEOG5aU0JWZW5WZDZ2V3hqTF9McHU1MXVvaDRoVkw5ajNkVFRnMVNqNUtHZTBMbGdJU0pBbDg4M0ZSRk9rbXE4MDFCUWRVT2sxUnlzQ1R5dDljSlR2UXA0RVlmTkhzWDgtbHdhRC0tcEJDaVpEdnZXcEdya3VnTjNRZTEyMy1STzRuWjR2RGlvZmEwd0taTDZyUkRSRGp3aEJPYldhMHk4azEzTw?oc=5",
+   "tema": "artistas",
+   "r": ""
+  },
+  {
+   "t": "Caso Kanye West: o que se sabe até agora",
    "f": "bra1.com.br",
    "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMDFIYXZ0N0tXbGVtWUp0UXZCMTNqZVZ1STJOQl9UbzNuRG5ZUzNIZldNNm55ZnJfTlR1eGtJSW1qRGxqUl9wNkhlWDh3b1JJR2x4UUh3YV9BbDVCUVduWFNKcVV2dGdZaEZEZmo1aDNxSjZQVUZuNklLQ1RKeHk3UHhZN19iNURWWE5PaXRnMGxFanBXYlFmMk43RjV3X0p0OXVnUFlkMTNQSHp2S1B3Y3pWSXhCcF9wREx0WkxERUdueVo3ZGl0SmN5dzgwd1FPay1VV3VLdkxCRVp5cHRFTGVFbTc?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
-   "t": "Edi Rock, dos Racionais MC’s, participa de ação de cultura Hip Hop na Penitenciária Lemos de Brito",
-   "f": "ba.gov.br",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbGxjS1lCRjBnVUtmX2NqRjlSNTlYYjhQSTZRcHBFMUJHcFZwY1NHQ2g2aEs5Nkt0aXB3ZDN6SmI5Z3gyNWo0aW44T0g3QVM2Vi1fZVN6bUR1ZFh1Q3R4bHBMS2FKVVpoeEp5cVVYcnI3Q29tV0ppWGswbzIxOUFiUmF0YmZHMGdWRFIwYzVPUmF3VE5yeUl1Q3RwVVFLZVRLTTRpbVV0SUtaX0tCUGl6QUFwWWQ?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
-   "t": "Racionais MC's lançam EP inédito após 12 anos e preparam álbum para 2027",
-   "f": "SBT News",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWWpDRmRrTjJnWjBmRFZmZ2VVRi1pdm9VTHFqYThKN21lc01ISV9LbHZ2RTNlWWpZNU92dDNQWG9vMnUwcmIwck9FQXJCOHJxU3NmbGl2UjZBNU1hbjROZDVLY1F2TTQ0X1hISXRPVEJ6S0c5eDBESWl0c0RncDNndnJLX1lWYkJmZTZZSWNiQk1qNlQzQ0lTN0s5a29nNDJLdW1nbWtOWUltUS04Nm91RmVCaTY?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
-   "t": "Crítica: Racionais MC's fazem da rua matéria de ficção e realidade em novo EP",
-   "f": "Folha de S.Paulo",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM0N2TFFxU2hTMXRMODUxS3FiemFKS1BETkh1M3A5dHZvWTBONUlLYzgzZTRPMUxhZWxvQmdBU2dwZW9MVTdycXpnX1IySzAtWUhjanZ4UUYyd2MzYWg4bExNekRkU3FrcjFwVFZiMF9ZbWF0RllpUTBhbVktcmxfeVJ0WUZKRnN2RFJ4Smw0UWx5VWRGSkJCSWttcGpaWHlIYzFDQXNtd1NxblVtc0s2ZEJCUDItUlo4ZVNDcGFn?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
-   "t": "O que os Racionais MC’s têm a dizer sobre São Paulo em 2026",
-   "f": "VEJA SÃO PAULO",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaHBIQUhHUm9xel9MeXJabC1DWTBPdElVcEVUYy1uQlVrMWdSaEJxWHZHcDFuUi1TRFlrR3pKY0V3TERhQVYwZEJqd2lTWXYzTWptVEtRVXlveDVxSWJxbk5rVGt1d2NjMGpxclVTVUZJU1c3YjdpUFBTU0ZraVo0cUd1VC1nSXhKQzE3NVNn?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
-   "t": "Expo Favela Ceará 2026 terá participações de MV Bill, Djonga e Esther Dweck",
-   "f": "OpiniãoCE",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUXV5bVptYnRKaG1wWUUzeHhKTVc4UC1pSFpPQ0RFa2Y5SEZpdjc1RWg2aTFCaTBscC1IQmtzVDBMOG95WFY1RDQ3NkVIZEU5SkRWNXJFYlo5M1VvMmlnNmdqOUViS2M5eVVPRTgweTJ0Z1A4ZWNfUzVqTkpDc2YyTTdycERnT0E3cnl0QlZ6LW5nZ0RsQ1pKanVid0M3OWpmc1d1b2RrZ0lVSDd6REhuSnFfVnMzMUl1QWlrdkxpUDQ?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
-   "t": "Racionais MC's lançam game para quem quiser ouvir o novo EP antes de todo mundo",
-   "f": "B9",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ0Z5ZF9rc0l1VVhtQW01eVpCdDNHNnZmT0RFMW9yTlNvNWp4NXVvWkN2UkJUOWkyYkNBM0c0RlBrd25uSHJLX1MtMXBrdkxybFdJRWpxUkZ1ZlFMM19jMzd0azJuX1lpWUFvTGVzU0FRNWxrM0FSQ0JpaHZ2TkZrMTVR?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
-   "t": "Racionais MC’s na universidade: quem realmente está à margem de quem?",
-   "f": "Espaço do Povo",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGxuc3ZuaGF4cE53a2xlQjQ4TjNKSXBoT0dzbVgyWWoyRkwxSlVGMUN5NDZZbDl5bFJUSDVkOUoteWUycndiOU5XeXljaFZLV3RGai1Gbl90NVJrQlREck9NY2pBUGV2R0RKSERHcFgxd3Fnc1NrNVZZZ3JlaDc0c1FzaXhfcG9oeWJDam5rRkptaDhycXhTcHFHbw?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
-   "t": "Racionais MC’s voltam com EP inédito após 12 anos de espera",
-   "f": "Billboard Brasil",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RMzdRMFJEeFVzdFFCOXVZZFZ1ME11WXE0YVdWYVBlc3dYR3NNRGw1QlJjYWhDLV83TEhxVGhlZzlxdElPNVJTZUZUMDBlX3pVWHJEcXItT0k1N1ZkajBsVlZZcy10Qnp1V005MWc5TU9OSXBiZE1z?oc=5",
-   "tema": "artistas",
-   "r": ""
-  },
-  {
-   "t": "Racionais MC’s lançam jogo gratuito ambientado em São Paulo",
-   "f": "VEJA SÃO PAULO",
-   "d": "2026-12-15",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYk50WjRteVhRNW5YLU83akpTLVNzeUUwdnBnMnNTUTh4eDlnUUVpVXdvcHpGYS1HaFBXcnRaWUUxampEWEszSFNGcTNoOEQ4MU9SMmZERFhITkZ5NlV4N05VejRvSzBwMXJORHJXWjIydmlyQnZ3Qjh6cTd6XzhuYy1Uc0dXNG5LQmtvRnN4STdITXJQT29XNlZTbmYzRjRBcG84?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWmN3QWEyWi1zSmxGN0FKUEJUeER1dFpfZWlwWmZBWUdMQ0xOYmZFR1pLR3hMb1hJcDZadU91YVd2d1FHSVkxT2g3eGNJd0xlLWFNSm0tcmNwTFRjRFFrUEI1STl5NVlCQVQwbTZvd0FWLURkNlFWTVU0X0dRd1dUWVpEY1Z0cXBSRk8zY3NR?oc=5",
    "tema": "artistas",
    "r": ""
   }

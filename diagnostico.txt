@@ -1,7 +1,7 @@
-Rodou em 16/12/2026 09:46 (Brasília)
+Rodou em 17/12/2026 06:33 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=13, card(só fim)=1, corpo=7, h1=153, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=14, corpo=7, h1=152, json-ld=2, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -17,18 +17,18 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 137254 caracteres
-Links candidatos: 17 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
-  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+Tamanho: 136329 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
 ## Sympla (home)
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 181558 caracteres
-Links candidatos: 24 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 4
+Tamanho: 187232 caracteres
+Links candidatos: 25 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 4
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
   [lido] 19/12/2026  | Samba da Rosa
@@ -83,21 +83,21 @@ Guardados depois do filtro: 3
 URL: https://mis-sp.org.br/agenda/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 172624 caracteres
+Tamanho: 172785 caracteres
 Links candidatos: 7 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 7
   [lido] 30/11/2026  | Declaração de Interesse Pontos MIS 2027
-  [lido] 16/12/2026  | Vozes em Cena
   [lido] 17/12/2026  | Clube do Filme do Livro
   [lido] 19/12/2026  | Feira das Ideias
   [lido] 19/12/2026  | Exibição + bate-papo
   [lido] 06/01/2027  | Pré-estreia de filme
+  [lido] 08/01/2027  | Show da banda Let's Bowie & Cassiano MusicMan
 Guardados depois do filtro: 0
 
 ## MAM
 URL: https://mam.org.br/exposicoes/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 90503 caracteres
+Tamanho: 91313 caracteres
 Links candidatos: 5 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
 Guardados depois do filtro: 1
   - 2026-09-12 | 39º Panorama da Arte Brasileira: Depois que tudo foi dito | https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/
@@ -106,7 +106,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 552923 caracteres
+Tamanho: 552285 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 5
@@ -130,23 +130,19 @@ Guardados depois do filtro: 3
 
 ## Museu da Língua Portuguesa
 URL: https://www.museudalinguaportuguesa.org.br/programacao/
-Erro HTTP 429
+Erro: URLError: <urlopen error [Errno 101] Network is unreachable>
 Guardados depois do filtro: 0
 
 ## Museu do Futebol (programação)
 URL: https://museudofutebol.org.br/programacao/
-Status: 200
-Tipo: text/html; charset=UTF-8
-Tamanho: 256130 caracteres
-Links candidatos: 9 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 19/12/2026  | Encontro de Colecionadores de Figurinhas
+Erro: URLError: <urlopen error [Errno 101] Network is unreachable>
 Guardados depois do filtro: 0
 
 ## Nubank Parque (antigo Allianz)
 URL: https://allianzparque.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 259773 caracteres
+Tamanho: 259841 caracteres
 Shows achados no texto da agenda: 0
 Título da página: Início - Nubank Parque
 Blocos JSON-LD: 1 | __NEXT_DATA__: não | wp-json: sim
@@ -165,8 +161,8 @@ Guardados depois do filtro: 0
 URL: https://www.casanaturamusical.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 249425 caracteres
-Links candidatos: 19 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 19
+Tamanho: 254337 caracteres
+Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 20
   [lido] 16/01/2027  | Gaby Amarantos
   [lido] 17/01/2027  | Ilú Obá de Min part. MC Tha
   [lido] 22/01/2027  | Explode Coração
@@ -179,7 +175,7 @@ Guardados depois do filtro: 0
 URL: https://www.audiosp.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 40282 caracteres
+Tamanho: 40297 caracteres
 Shows achados no texto da agenda: 5
   [lido] 19/12/2026  | Chico Chico
   [lido] 31/12/2026  | Réveillon Agrada Gregos
@@ -192,7 +188,7 @@ Guardados depois do filtro: 0
 URL: https://museudoipiranga.org.br/exposicoes/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 179752 caracteres
+Tamanho: 180142 caracteres
 Eventos achados no bloco de texto: 1
 Guardados depois do filtro: 1
   - 2026-07-07 | Liberdade: bairro plural | https://museudoipiranga.org.br/exposicoes/
@@ -201,7 +197,7 @@ Guardados depois do filtro: 1
 URL: https://www.sympla.com.br/eventos?s=BK%27
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 75237 caracteres
+Tamanho: 75240 caracteres
 Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 17/12/2026  | AUDIÇÃO 2026
 Guardados depois do filtro: 0
@@ -210,7 +206,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Racionais%20MC%27s
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 70033 caracteres
+Tamanho: 70036 caracteres
 Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -218,7 +214,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Djonga
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 70021 caracteres
+Tamanho: 70024 caracteres
 Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -226,16 +222,17 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Queens%20of%20the%20Stone%20Age
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 133001 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 133182 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
+  [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
 Guardados depois do filtro: 0
 
 ## Sympla busca: Linkin Park
 URL: https://www.sympla.com.br/eventos?s=Linkin%20Park
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 81164 caracteres
+Tamanho: 81167 caracteres
 Links candidatos: 5 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -243,7 +240,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=System%20of%20a%20Down
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 78555 caracteres
+Tamanho: 78558 caracteres
 Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -251,43 +248,47 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Tame%20Impala
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132917 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 133098 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
+  [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
 Guardados depois do filtro: 0
 
 ## Sympla busca: Marcelo D2
 URL: https://www.sympla.com.br/eventos?s=Marcelo%20D2
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132910 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 133091 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
+  [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
 Guardados depois do filtro: 0
 
 ## Sympla busca: Kendrick Lamar
 URL: https://www.sympla.com.br/eventos?s=Kendrick%20Lamar
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132938 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 133119 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
+  [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
 Guardados depois do filtro: 0
 
 ## Sympla busca: Kanye West
 URL: https://www.sympla.com.br/eventos?s=Kanye%20West
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132910 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 133091 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
+  [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
 Guardados depois do filtro: 0
 
 ## Sympla busca: Tyler, The Creator
 URL: https://www.sympla.com.br/eventos?s=Tyler%2C%20The%20Creator
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 70139 caracteres
+Tamanho: 70142 caracteres
 Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -295,18 +296,17 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Sade
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 133078 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
+Tamanho: 132638 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 20/12/2026  | Saidera Club #FESTADAFIRMA
   [lido] 18/12/2026  | SAIDEIRA Coisa de Zé + Part. Nando do Acordeon e Part. Thaís
-  [lido] 13/03/2027  | A Arte de Contar Histórias e do Brincar na Saúde
 Guardados depois do filtro: 0
 
 ## Sympla busca: ROSALÍA
 URL: https://www.sympla.com.br/eventos?s=ROSAL%C3%8DA
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 70033 caracteres
+Tamanho: 70036 caracteres
 Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -314,25 +314,27 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Frank%20Ocean
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132917 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 133098 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
+  [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
 Guardados depois do filtro: 0
 
 ## Sympla busca: Childish Gambino
 URL: https://www.sympla.com.br/eventos?s=Childish%20Gambino
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132952 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 133133 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 18/05/2027  | 7º CONGRESSO/IMERSÃO DE HARMONIZAÇÃO FACIAL
+  [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
 Guardados depois do filtro: 0
 
 ## Sympla busca: Pantera
 URL: https://www.sympla.com.br/eventos?s=Pantera
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 81365 caracteres
+Tamanho: 81368 caracteres
 Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -340,7 +342,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Black%20Sabbath
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 78435 caracteres
+Tamanho: 78438 caracteres
 Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -350,44 +352,44 @@ Filmes candidatos: 79 | guardados: 56
   - 2027-01-01 | Combina com você | Homens mortos não contam histórias
   - 2027-01-01 | Combina com você | A Morte Não Se Farta
   - 2027-01-01 | Combina com você | Mão Humana Diz Olá
-  - 2026-12-16 | Talvez | Simão do Deserto
   - 2026-12-24 | Talvez | Oceânico
+  - 2026-12-24 | Talvez | Cinco Júlias
 
 ## Notícias: Exposições
 Lidas: 100 | guardadas: 12
-  - 2026-12-16 | Estadão | Ajuste fiscal pode atrasar a reforma do Sesc Galeria no Centro de São Paulo
-  - 2026-12-15 | São Paulo Secreto | Exposição gratuita de Zeh Palito no Sesc Belenzinho
-  - 2026-12-15 | Prefeitura de Várzea Paulista | Ponto MIS promove exibição do filme “Chega de Saudade” com participação do CCPI
+  - 2026-12-16 | São Paulo Secreto | Exposição inédita de Van Gogh no MASP já tem data confirmada: saiba como garanti
+  - 2026-12-16 | Espaço do Povo | Entre cores, afetos e ancestralidade negra: Zéh Palito apresenta exposição gratu
+  - 2026-12-16 | Espaço do Povo | Vanessa da Mata e Luedji Luna fazem shows gratuitos na inauguração de novo Sesc 
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
-  - 2026-12-16 | Exame | Quantas cenas pós-créditos tem 'Vingadores: Doutor Destino'? Filme estreia hoje
-  - 2026-12-16 | UOL | Outro Canal: Globo transforma filme 'Antártida' em série para fazer dobradinha c
-  - 2026-12-15 | Gshow | Jade Picon celebra estreia em filme: 'Pela primeira vez em uma tela de cinema'
+  - 2026-12-17 | O GLOBO | 'Duna: parte 3', 'Vingadores: Doutor Destino' e mais: as estreias e os filmes em
+  - 2026-12-17 | Exame | 'Vingadores: Doutor Destino' estreia com 49% de aprovação no Rotten Tomatoes
+  - 2026-12-16 | Prefeitura de Aracaju | Cinema Walmir Almeida recebe estreia de 'Duna: Parte Três' e exibe produções bra
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
-  - 2026-12-16 | 89 A Rádio Rock | Slayer em SP: horários, ingressos, como chegar e estacionar
-  - 2026-12-16 | Rato de Show | Soul Asylum volta a São Paulo para show único no Cine Joia em junho de 2027
-  - 2026-12-15 | Tenho Mais Discos Que Amigos | Thrice volta ao Brasil em 2027 com shows em São Paulo e Curitiba
+  - 2026-12-17 | Roque Reverso | Alanis Morissette anuncia show extra para São Paulo após esgotamento de ingresso
+  - 2026-12-16 | POPLine | Show de Alanis Morissette em São Paulo tem ingressos de até R$ 995; veja preços 
+  - 2026-12-16 | rocknbold | Thrice abre venda de ingressos para shows em São Paulo e Curitiba em 2027
 
 ## Notícias: Teatro
-Lidas: 93 | guardadas: 12
+Lidas: 96 | guardadas: 12
+  - 2026-12-17 | Diário Causa Operária | Transtornados conseguem cancelar peça porque o ator não era ‘trans’
+  - 2026-12-16 | Viva a Cidade | Mulheres em Chamas estreia no Teatro das Artes em janeiro
   - 2026-12-16 | CONCERTO | Home | Orquestra Sinfônica Heliópolis anuncia temporada com doze programas
-  - 2026-12-15 | Rato de Show | Paulo Ricardo volta ao Teatro Bradesco com a turnê Reinventar depois de estreia 
-  - 2026-12-14 | Viva a Cidade | "Drácula – O Musical" estreia no Teatro das Artes
 
 ## Notícias: Imprensa popular
 Lidas: 100 | guardadas: 9
-  - 2026-12-15 | Brasil de Fato | Sem recursos de editais, trabalhadores da cultura do DF organizam ato nesta quar
-  - 2026-12-15 | Brasil de Fato | Indicado para Secretaria de Cultura e Esporte no PR sacou R$ 300 mil a dois dias
-  - 2026-12-15 | Vermelho | Há 130 anos, Machado de Assis assumia a presidência de uma Academia ainda por na
+  - 2026-12-17 | Brasil de Fato | Intercâmbio teatral entre Brasil e Rússia pode inspirar novos projetos culturais
+  - 2026-12-17 | Brasil de Fato | ‘Para as eleições acontecerem, Nicolás e Cilia devem estar aqui’, defende Blanca
+  - 2026-12-16 | Brasil de Fato | Trabalhadores da cultura cobram governo do DF por atrasos no FAC e suspensão de 
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
-  - 2026-12-15 | Brasil de Fato | Marina Silva: ‘Cacique Raoni deixa legado que transborda para além da causa indí
-  - 2026-12-15 | Brasil de Fato | Trump fez ‘autopromoção nunca vista antes na história do G20’, avalia professor
-  - 2026-12-15 | Brasil de Fato | Por culpa dos EUA, não tenho água e luz: a vida de jornalista em Cuba
+  - 2026-12-17 | Brasil de Fato | Cenário internacional: quais foram os principais marcos positivos e negativos de
+  - 2026-12-17 | Brasil de Fato | Prefeitura de SP quer vender áreas públicas sem compensação para a população, av
+  - 2026-12-17 | Brasil de Fato | Escala 5×2 é exemplo de construção de consenso, afirma cientista política
 
 ## Notícias: Restaurantes (crítica)
 Lidas: 100 | guardadas: 10
@@ -397,80 +399,69 @@ Lidas: 100 | guardadas: 10
 
 ## Notícias: Restaurantes (jornais especializados)
 Lidas: 100 | guardadas: 10
+  - 2026-12-17 | Guia Folha | Chou, em Pinheiros, une cozinha de excelência e preocupação com o cliente
   - 2026-12-15 | VEJA SÃO PAULO | 9 rotisserias em São Paulo com caprichadas refeições para levar para casa
   - 2026-12-14 | VEJA SÃO PAULO | Cervejaria Central chega aos 9 anos com novos sócios e pizzas renovadas | Notas 
-  - 2026-12-14 | VEJA SÃO PAULO | Bar Léo faz 86 anos com intercâmbio de bolinhos | Notas Etílicas - Por Saulo Yas
 
 ## Notícias: Restaurantes (Michelin)
-Lidas: 10 | guardadas: 5
+Lidas: 10 | guardadas: 4
+  - 2026-12-17 | 3 Talheres | Restaurantes de hotel em São Paulo: quem são os chefs e o que servem
   - 2026-12-15 | ELLE Brasil | 5 restaurantes estrelados em São Paulo com benefícios Mastercard
   - 2026-12-15 | Portal Business | Iguatemi São Paulo terá terraço gastronômico de R$ 296 milhões com filial de res
-  - 2026-12-14 | MICHELIN Guide | Onde jantar na noite de Ano Novo em São Paulo: menus especiais
 
 ## Notícias: Restaurantes (cozinhas do mundo)
-Lidas: 71 | guardadas: 10
-  - 2026-12-15 | Viva a Cidade | Restaurantes em shopping de SP: 9 casas para conhecer
-  - 2026-12-15 | Globo | Em restaurante novo, Bela Gil homenageia Preta e cria cozinha contemporânea insp
-  - 2026-12-13 | Estadão | Achadinho: restaurante árabe no Brooklin tem pratos bem servidos e executivo a R
+Lidas: 73 | guardadas: 10
+  - 2026-12-17 | 3 Talheres | Chefs de restaurante em São Paulo, Rio, Porto Alegre e serra
+  - 2026-12-17 | 3 Talheres | Chefs premiados: estrelas Michelin, Latin America’s 50 Best e cozinhas pelo mund
+  - 2026-12-16 | CNN Brasil | Onde os chefs comem? Com Enrico Villela, da Elea Forneria, em São Paulo
 
 ## Notícias: Pizzarias e hamburguerias
-Lidas: 73 | guardadas: 10
-  - 2026-12-15 | Giro News | Food Masters dobra agenda de eventos e entra no mercado de hamburguerias
+Lidas: 70 | guardadas: 10
+  - 2026-12-17 | 3 Talheres | Pizzaiolos, padeiros e chefs de massa: pizzarias premiadas, cursos e padarias
+  - 2026-12-16 | Diário do Litoral | Hamburgueria queridinha dos paulistas chega a Praia Grande com hambúrguer de Wag
   - 2026-12-10 | CNN Brasil | Festival de pizza da Bráz reúne chefs do Brasil, Itália, EUA e Japão
-  - 2026-12-10 | ND Mais | Gigante dos supermercados inaugura loja com pizzaria e sushi em cidade que Havan
 
 ## Notícias: Restaurantes em alta
-Lidas: 73 | guardadas: 10
-  - 2026-12-16 | Portal Revista Kdea 360 | Celebração em alta: Gastronomia premiada e clima intimista
-  - 2026-12-15 | Estadão | Restaurantes para comer creme de papaia em São Paulo
-  - 2026-12-15 | Estadão | Onde provar em São Paulo ingredientes e receitas da culinária amazônica?
+Lidas: 70 | guardadas: 10
+  - 2026-12-17 | Estadão | Onde provar em São Paulo ingredientes e receitas da culinária amazônica?
+  - 2026-12-16 | Exame | 7 restaurantes, cafés e bares para conhecer no centro de São Paulo nas férias
+  - 2026-12-16 | Estadão | Restaurantes para comer creme de papaia em São Paulo
 
 ## Notícias: Editais e fomento
 Lidas: 100 | guardadas: 10
-  - 2026-11-30 | VEJA | Edital vai selecionar cinco projetos de teatro em São Paulo
   - 2026-11-27 | Prefeitura de São Paulo | Prefeitura de São Paulo divulga primeira lista parcial de habilitados do edital 
   - 2026-11-27 | Prefeitura de Ubatuba | Fundart faz homologação dos contemplados na Lei Paulo Gustavo
+  - 2026-11-03 | G1 | Inscrições para editais culturais da Lei Aldir Blanc são prorrogadas até 6 de no
 
 ## Notícias: Editais: literatura e quadrinhos
 Lidas: 100 | guardadas: 10
   - 2026-12-16 | O GLOBO | Micheliny Verunschk e Julia Codo vencem Prêmio São Paulo de Literatura
-  - 2026-12-16 | Quatro cinco um | Micheliny Verunschk e Julia Codo vencem o 19º Prêmio São Paulo de Literatura
-  - 2026-12-16 | Estadão | Micheliny Verunschk e Julia Codo vencem o Prêmio São Paulo de Literatura 2026; c
+  - 2026-12-16 | Novabrasil | Micheliny Verunschk e Julia Codo vencem o Prêmio São Paulo de Literatura 2026
+  - 2026-12-16 | VEJA SÃO PAULO | Conheça os livros de Micheliny Verunschk e Julia Codo que venceram o Prêmio São 
 
 ## Notícias: Editais: cinema e audiovisual
-Lidas: 67 | guardadas: 5
+Lidas: 67 | guardadas: 3
   - 2026-12-08 | Tribuna do Sertão | Ambev abre inscrições para edital que beneficiará 250 blocos independentes de Sã
   - 2026-10-28 | Agência Brasil | BNDES anuncia projetos selecionados no Edital de Cinema 2026 | Radioagência Naci
-  - 2026-10-26 | jornaldearuja.com | Governo de SP Impulsiona Cinema Nacional: ProAC e Lei Paulo Gustavo Levam Filmes
+  - 2026-10-20 | TELA VIVA News | Prefeitura de São Paulo informa a prorrogação das inscrições dos Editais 1 e 3 d
 
 ## Notícias: Editais: teatro, música e festivais
-Lidas: 74 | guardadas: 4
-  - 2026-12-15 | atlaspublico.com.br | Secretaria de Fomento homologa 283 projetos da Lei Rouanet, com captação autoriz
+Lidas: 67 | guardadas: 3
   - 2026-12-02 | Prefeitura de São Paulo | Prefeitura de SP recebe indicações para comissões julgadoras do próximo Fomento 
-  - 2026-11-26 | www.correiodamanha.com.br | São Paulo abre novo edital para patrocínio do carnaval
+  - 2026-11-30 | VEJA | Edital vai selecionar cinco projetos de teatro em São Paulo
+  - 2026-11-01 | Poder Goiás | Governo de Goiás lança edital para levar artistas goianos à Mostra Internacional
 
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 13
   - 2026-12-16 | Dasartes | Entre Mundos: Brasil e Suécia, 200 anos de travessias | Fundação Biblioteca Naci
   - 2026-12-16 | Dasartes | Instalação de Lubaina Himid e Magda Stawarska é vandalizada em Paris
-  - 2026-12-15 | Dasartes | Exposição de Heitor dos Prazeres é eleita a segunda melhor do ano em Nova York
+  - 2026-12-15 | Dasartes | Escultura Águia, de João Turin, ganha novo espaço no Memorial Paranista, em Curi
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
-  - 2026-12-16 | 89 A Rádio Rock | Racionais MC's disponibiliza clipes das inéditas “O Chefe I” e “O Chefe II”
-  - 2026-12-16 | Portal NE9 | Expo Favela Ceará reúne autoridades e com MV Bill e Djonga em Fortaleza
-  - 2026-12-16 | bra1.com.br | Kanye West renova votos com Bianca Censori para provocar Kim Kardashian: ?Quer m
+  - 2026-12-17 | Instagram | Família reunida! 🎂 Kim Kardashian e Kanye West se encontraram para comemorar os 
+  - 2026-12-16 | Tenho Mais Discos Que Amigos | Racionais MC's retornam com EP de inéditas após 12 anos; ouça "terradeninguem.co
+  - 2026-12-16 | Novabrasil | Racionais MC’s lançam EP “terradeninguem.com”
 
-## Editais e incentivos (Prefeitura de São Paulo)
-URL: https://prefeitura.sp.gov.br/cultura/editais/
-Status: 200 | links de editais na página: 42
-  (falhou) https://prefeitura.sp.gov.br/web/cultura/w/prefeitura-de-s%C3%A3o-paulo-abre-inscri%C3%A7% | HTTPError 404
-Com prazo aberto: 2 | sem prazo lido: 9 | encerrados (fora da lista): 10 | não eram editais: 20 | falhas: 1
-  - sem data | Praças da Cultura | 
-  - sem data | Prefeitura por meio da Secretaria Municipal de Cultura e Economia Cria | inscrições se iniciam no dia 25 de maio, confira todos os editais na íntegra: Ed
-  - sem data | Secretaria Municipal de Cultura e Economia Criativa abre Edital de Cre | inscrições
-  - 2027-03-04 | Secretaria Municipal de Cultura e Economia Criativa lança a 9ª edição  | inscrições para projetos iniciam no dia 04 de março e finalizam até o fim do dia
-  - sem data | Fomento à Cultura da Periferia | inscrições são realizadas por meio de editais anuais, conforme as disposições da
-  - sem data | Fomento ao Forró: 4ª Edição abre inscrições | inscrições - Secretaria Municipal de Cultura e Economia Criativa - Prefeitura Es
-  - sem data | Fomento de Apoio a Bibliotecas Comunitárias: 1ª Edição abre inscrições | inscrições - Secretaria Municipal de Cultura e Economia Criativa - Prefeitura Es
-  - sem data | Secretaria Municipal de Cultura e Economia Criativa abre credenciament | inscrições entre os dias 17 de fevereiro e 8 de abril, com cadastramento dos pro
+## Editais
+Erro: HTTPError: HTTP Error 403: Forbidden
