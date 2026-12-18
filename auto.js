@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.AUTO = {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "eventos": [
   {
    "id": "auto-02fe9aa6fc",
@@ -265,7 +265,7 @@ window.AUTO = {
    "link": "https://pinacoteca.org.br/programacao/exposicoes/sara-ramo/",
    "fonte": "Pinacoteca",
    "auto": true,
-   "fim": "2027-04-18"
+   "fim": "2027-05-09"
   },
   {
    "id": "auto-6942613bda",

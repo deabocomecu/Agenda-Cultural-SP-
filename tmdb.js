@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "filmes": [
   {
    "id": 1470173,
@@ -53,6 +53,22 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Terror, Animação.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1861086"
+  },
+  {
+   "id": 1881058,
+   "t": "MARTA",
+   "d": "2026-12-23",
+   "p": "/re0EgoLbmKg9pivI6H8YIFopdtd.jpg",
+   "s": "Marta, uma adolescente de 16 anos, vive sob o controle de uma mãe religiosa que a prepara para o convento. Ao se apaixonar por Francisco, o jovem jardineiro da propriedade, desperta em si o desejo de amor e liberdade. Quando a mãe descobre ",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1881058"
   },
   {
    "id": 1216052,
@@ -211,7 +227,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.0,
+   "n": 7.1,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -229,7 +245,7 @@ window.TMDB = {
     "Comédia",
     "Fantasia"
    ],
-   "n": 0,
+   "n": 6.0,
    "sc": -0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
@@ -253,23 +269,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1021848"
   },
   {
-   "id": 1454680,
-   "t": "Victor, como Hugo",
-   "d": "2027-01-07",
-   "p": "/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
-   "s": "Imbuído da essência de Victor Hugo, o ator Robert Zucchini busca seu lugar entre o palco e a vida. Todas as noites, ele lota teatros compartilhando seu amor pelas palavras, até o dia em que sua filha, que ele não viu crescer, reaparece...",
-   "g": [
-    "Drama",
-    "Comédia"
-   ],
-   "n": 6.0,
-   "sc": -0.05,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1454680"
-  },
-  {
    "id": 587357,
    "t": "Senhorita Moxy",
    "d": "2027-01-07",
@@ -286,6 +285,23 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/587357"
+  },
+  {
+   "id": 1454680,
+   "t": "Victor, como Hugo",
+   "d": "2027-01-07",
+   "p": "/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
+   "s": "Imbuído da essência de Victor Hugo, o ator Robert Zucchini busca seu lugar entre o palco e a vida. Todas as noites, ele lota teatros compartilhando seu amor pelas palavras, até o dia em que sua filha, que ele não viu crescer, reaparece...",
+   "g": [
+    "Drama",
+    "Comédia"
+   ],
+   "n": 6.0,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1454680"
   },
   {
    "id": 1291712,
@@ -348,7 +364,7 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.8,
+   "n": 6.4,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
@@ -513,6 +529,24 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1511171"
   },
   {
+   "id": 656908,
+   "t": "Ramayana: O Nascimento de uma Lenda",
+   "d": "2026-11-19",
+   "p": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
+   "s": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
+   "g": [
+    "Ação",
+    "Aventura",
+    "Fantasia"
+   ],
+   "n": 7.3,
+   "sc": -0.04,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Fantasia.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/656908"
+  },
+  {
    "id": 1286656,
    "t": "Eu Sou o Rocky",
    "d": "2026-11-19",
@@ -528,24 +562,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1286656"
-  },
-  {
-   "id": 656908,
-   "t": "Ramayana: O Nascimento de uma Lenda",
-   "d": "2026-11-19",
-   "p": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
-   "s": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
-   "g": [
-    "Ação",
-    "Aventura",
-    "Fantasia"
-   ],
-   "n": 7.4,
-   "sc": -0.04,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/656908"
   },
   {
    "id": 1299329,
@@ -618,20 +634,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/848700"
   },
   {
-   "id": 1839754,
-   "t": "Madorna",
-   "d": "2026-11-22",
-   "p": "/zzGlKaGLEmdXygSCjgyacvgNg8m.jpg",
-   "s": "Com a fatura do cartão de crédito prestes a vencer, dois irmãos percorrem a cidade tentando vender colchões magnéticos equipados com a assistente virtual Evelyn. Enquanto Thaís acredita no sonho do marketing multinível e na promessa de suce",
-   "g": [],
-   "n": 0,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1839754"
-  },
-  {
    "id": 30017,
    "t": "Close-Up",
    "d": "2026-11-24",
@@ -700,6 +702,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1564614"
   },
   {
+   "id": 1074074,
+   "t": "O Ser Querido",
+   "d": "2026-11-26",
+   "p": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
+   "s": "Um aclamado diretor espanhol se reúne com sua filha afastada, uma atriz sem sucesso, para filmar. Os dois precisam lidar com seu relacionamento tenso e problemas do passado que nenhum quer abordar diretamente.",
+   "g": [
+    "Drama"
+   ],
+   "n": 7.1,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1074074"
+  },
+  {
    "id": 1554956,
    "t": "O Intruso",
    "d": "2026-11-26",
@@ -715,22 +733,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1554956"
-  },
-  {
-   "id": 1074074,
-   "t": "O Ser Querido",
-   "d": "2026-11-26",
-   "p": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
-   "s": "Um aclamado diretor espanhol se reúne com sua filha afastada, uma atriz sem sucesso, para filmar. Os dois precisam lidar com seu relacionamento tenso e problemas do passado que nenhum quer abordar diretamente.",
-   "g": [
-    "Drama"
-   ],
-   "n": 7.1,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1074074"
   },
   {
    "id": 1720486,
@@ -769,6 +771,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1376415"
   },
   {
+   "id": 1824086,
+   "t": "NMIXX 1st World Tour Live Viewing",
+   "d": "2026-11-29",
+   "p": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
+   "s": "De Incheon para o mundo e de volta aonde tudo começou. NMIXX encerra sua primeira turnê mundial com um final inesquecível, transmitido nos cinemas do mundo todo para o NSWER experienciar junto.",
+   "g": [
+    "Música"
+   ],
+   "n": 10.0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1824086"
+  },
+  {
    "id": 117404,
    "t": "ABC África",
    "d": "2026-12-02",
@@ -794,7 +812,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.7,
+   "n": 7.5,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
