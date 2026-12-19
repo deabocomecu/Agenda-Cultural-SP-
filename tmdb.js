@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-19",
  "filmes": [
   {
    "id": 1470173,
@@ -105,22 +105,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1324893"
   },
   {
-   "id": 1536433,
-   "t": "Chicas tristes",
-   "d": "2026-12-31",
-   "p": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
-   "s": "",
-   "g": [
-    "Drama"
-   ],
-   "n": 7.0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1536433"
-  },
-  {
    "id": 1443069,
    "t": "3xHelô",
    "d": "2026-12-31",
@@ -135,6 +119,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1443069"
+  },
+  {
+   "id": 1536433,
+   "t": "Chicas tristes",
+   "d": "2026-12-31",
+   "p": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
+   "s": "",
+   "g": [
+    "Drama"
+   ],
+   "n": 7.0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1536433"
   },
   {
    "id": 1591027,
@@ -227,7 +227,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.1,
+   "n": 7.0,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -245,7 +245,7 @@ window.TMDB = {
     "Comédia",
     "Fantasia"
    ],
-   "n": 6.0,
+   "n": 8.0,
    "sc": -0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
@@ -364,30 +364,12 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.4,
+   "n": 6.5,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1379486"
-  },
-  {
-   "id": 1280405,
-   "t": "Guardiões do Reino",
-   "d": "2026-12-03",
-   "p": "/c1W7gyvpfu92ZkB7oPkRabgu9Uh.jpg",
-   "s": "No Reino de Castília, o jovem entregador Arthur vê seu sonho de ser barbeiro interrompido quando se torna o único capaz de resgatar os sete herdeiros reais sequestrados. Transformado em pai do dia para a noite, ele precisa proteger os bebês",
-   "g": [
-    "Animação",
-    "Família",
-    "Fantasia"
-   ],
-   "n": 7.8,
-   "sc": 0.14,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Família, Animação, Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1280405"
   },
   {
    "id": 1664682,
@@ -539,7 +521,7 @@ window.TMDB = {
     "Aventura",
     "Fantasia"
    ],
-   "n": 7.3,
+   "n": 7.4,
    "sc": -0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
@@ -556,12 +538,29 @@ window.TMDB = {
     "Drama",
     "História"
    ],
-   "n": 8.2,
+   "n": 8.1,
    "sc": -0.01,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1286656"
+  },
+  {
+   "id": 1061798,
+   "t": "Jim Queen à la recherche de la Chloroqueer",
+   "d": "2026-11-19",
+   "p": "/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
+   "s": "Jim, ícone sexy da cena queer, vê sua vida virar de cabeça pra baixo quando contrai Heterotopzis, um vírus estranho que transforma homens gays... em héteros. A partir de então, todos viram as costas pra ele, exceto seu último seguidor (e pr",
+   "g": [
+    "Animação",
+    "Comédia"
+   ],
+   "n": 7.8,
+   "sc": 0.06,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1061798"
   },
   {
    "id": 1299329,
@@ -581,21 +580,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1299329"
   },
   {
-   "id": 1061798,
-   "t": "Jim Queen à la recherche de la Chloroqueer",
+   "id": 1277882,
+   "t": "As Crianças Estão Bem",
    "d": "2026-11-19",
-   "p": "/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
-   "s": "Jim, ícone sexy da cena queer, vê sua vida virar de cabeça pra baixo quando contrai Heterotopzis, um vírus estranho que transforma homens gays... em héteros. A partir de então, todos viram as costas pra ele, exceto seu último seguidor (e pr",
+   "p": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
+   "s": "Numa noite de verão, Suzanne chega inesperadamente à casa da irmã acompanhada dos dois filhos pequenos. A visita é ainda mais perturbadora porque as duas mulheres não se viam há meses. Na manhã seguinte, Suzanne desaparece.",
    "g": [
-    "Animação",
-    "Comédia"
+    "Drama"
    ],
-   "n": 7.8,
-   "sc": 0.06,
+   "n": 6.9,
+   "sc": -0.02,
    "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação.",
+   "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1061798"
+   "u": "https://www.themoviedb.org/movie/1277882"
   },
   {
    "id": 1280738,
@@ -702,22 +700,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1564614"
   },
   {
-   "id": 1074074,
-   "t": "O Ser Querido",
-   "d": "2026-11-26",
-   "p": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
-   "s": "Um aclamado diretor espanhol se reúne com sua filha afastada, uma atriz sem sucesso, para filmar. Os dois precisam lidar com seu relacionamento tenso e problemas do passado que nenhum quer abordar diretamente.",
-   "g": [
-    "Drama"
-   ],
-   "n": 7.1,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1074074"
-  },
-  {
    "id": 1554956,
    "t": "O Intruso",
    "d": "2026-11-26",
@@ -733,6 +715,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1554956"
+  },
+  {
+   "id": 1074074,
+   "t": "O Ser Querido",
+   "d": "2026-11-26",
+   "p": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
+   "s": "Um aclamado diretor espanhol se reúne com sua filha afastada, uma atriz sem sucesso, para filmar. Os dois precisam lidar com seu relacionamento tenso e problemas do passado que nenhum quer abordar diretamente.",
+   "g": [
+    "Drama"
+   ],
+   "n": 7.1,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1074074"
   },
   {
    "id": 1720486,
@@ -803,6 +801,24 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/117404"
   },
   {
+   "id": 940009,
+   "t": "Ray Gunn",
+   "d": "2026-12-03",
+   "p": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
+   "s": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
+   "g": [
+    "Animação",
+    "Ficção científica",
+    "Crime"
+   ],
+   "n": 7.9,
+   "sc": 0.04,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação, Mistério.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/940009"
+  },
+  {
    "id": 1408207,
    "t": "O Nascimento de Cristo: ZERO D.C.",
    "d": "2026-12-03",
@@ -835,24 +851,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1452168"
-  },
-  {
-   "id": 940009,
-   "t": "Ray Gunn",
-   "d": "2026-12-03",
-   "p": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
-   "s": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
-   "g": [
-    "Animação",
-    "Ficção científica",
-    "Crime"
-   ],
-   "n": 8.0,
-   "sc": 0.04,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação, Mistério.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/940009"
   },
   {
    "id": 1476746,
@@ -962,21 +960,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/44725"
   },
   {
-   "id": 26606,
-   "t": "Performance",
-   "d": "2026-12-12",
-   "p": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
-   "s": "A primeira de várias incursões de Jagger no cinema, o pôlemico Performance sofreu várias montagens diferentes até seu lançamento. Um gângster (James Fox) jurado de morte por seus pares se refugia na mansão de um rockstar decadente (Mick Jag",
+   "id": 50254,
+   "t": "Edvard Munch",
+   "d": "2026-12-15",
+   "p": "/aXAkJld5UTIa0nijWvDm7DcyBe0.jpg",
+   "s": "A infância de Edvard Munch é ofuscada pela morte: ele sofre a perda da irmã e da mãe, enquanto ele próprio sofre uma doença grave, quase morrendo. Na universidade, Munch descobre seu talento como pintor. Ao mergulhar no mundo da arte, ele s",
    "g": [
-    "Crime",
+    "Cinema TV",
+    "História",
     "Drama"
    ],
-   "n": 6.8,
-   "sc": 0.01,
+   "n": 7.3,
+   "sc": -0.01,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/26606"
+   "u": "https://www.themoviedb.org/movie/50254"
   }
  ]
 };
