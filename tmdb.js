@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-19",
+ "atualizado": "2026-12-20",
  "filmes": [
   {
    "id": 1470173,
@@ -105,22 +105,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1324893"
   },
   {
-   "id": 1443069,
-   "t": "3xHelô",
-   "d": "2026-12-31",
-   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
-   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
-   "g": [
-    "Drama"
-   ],
-   "n": 0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1443069"
-  },
-  {
    "id": 1536433,
    "t": "Chicas tristes",
    "d": "2026-12-31",
@@ -135,6 +119,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1536433"
+  },
+  {
+   "id": 1443069,
+   "t": "3xHelô",
+   "d": "2026-12-31",
+   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
+   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1443069"
   },
   {
    "id": 1591027,
@@ -186,6 +186,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1839262"
   },
   {
+   "id": 1881050,
+   "t": "Máquina Abdutora",
+   "d": "2027-01-01",
+   "p": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
+   "s": "Em Brasília, três rapazes desaparecem misteriosamente em uma mesma noite, no mesmo local. Inicia-se, então, uma busca por suas imagens.",
+   "g": [],
+   "n": 0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1881050"
+  },
+  {
    "id": 1701996,
    "t": "Quando a Noite Brilha",
    "d": "2027-01-01",
@@ -203,20 +217,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1701996"
   },
   {
-   "id": 1881050,
-   "t": "Máquina Abdutora",
-   "d": "2027-01-01",
-   "p": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
-   "s": "Em Brasília, três rapazes desaparecem misteriosamente em uma mesma noite, no mesmo local. Inicia-se, então, uma busca por suas imagens.",
-   "g": [],
-   "n": 0,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1881050"
-  },
-  {
    "id": 1381273,
    "t": "Tigre de Papel",
    "d": "2027-01-07",
@@ -227,7 +227,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.0,
+   "n": 7.1,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -269,24 +269,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1021848"
   },
   {
-   "id": 587357,
-   "t": "Senhorita Moxy",
-   "d": "2027-01-07",
-   "p": "/8YFuRsNOgDHB4hg5pdlDJJ3eM0q.jpg",
-   "s": "Miss Moxy, uma gata doméstica, se perde durante as férias e precisa encontrar o caminho de volta para casa com a ajuda das criaturas mais desprezíveis que um gato pode imaginar: um cachorro bobo e um pássaro velho. Durante a jornada, ela am",
-   "g": [
-    "Aventura",
-    "Animação",
-    "Comédia"
-   ],
-   "n": 7.8,
-   "sc": 0.08,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Família, Animação.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/587357"
-  },
-  {
    "id": 1454680,
    "t": "Victor, como Hugo",
    "d": "2027-01-07",
@@ -302,6 +284,24 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1454680"
+  },
+  {
+   "id": 587357,
+   "t": "Senhorita Moxy",
+   "d": "2027-01-07",
+   "p": "/8YFuRsNOgDHB4hg5pdlDJJ3eM0q.jpg",
+   "s": "Miss Moxy, uma gata doméstica, se perde durante as férias e precisa encontrar o caminho de volta para casa com a ajuda das criaturas mais desprezíveis que um gato pode imaginar: um cachorro bobo e um pássaro velho. Durante a jornada, ela am",
+   "g": [
+    "Aventura",
+    "Animação",
+    "Comédia"
+   ],
+   "n": 7.6,
+   "sc": 0.08,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Família, Animação.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/587357"
   },
   {
    "id": 1291712,
@@ -521,7 +521,7 @@ window.TMDB = {
     "Aventura",
     "Fantasia"
    ],
-   "n": 7.4,
+   "n": 7.3,
    "sc": -0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
@@ -578,22 +578,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1299329"
-  },
-  {
-   "id": 1277882,
-   "t": "As Crianças Estão Bem",
-   "d": "2026-11-19",
-   "p": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
-   "s": "Numa noite de verão, Suzanne chega inesperadamente à casa da irmã acompanhada dos dois filhos pequenos. A visita é ainda mais perturbadora porque as duas mulheres não se viam há meses. Na manhã seguinte, Suzanne desaparece.",
-   "g": [
-    "Drama"
-   ],
-   "n": 6.9,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1277882"
   },
   {
    "id": 1280738,
