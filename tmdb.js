@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-21",
  "filmes": [
   {
    "id": 1470173,
@@ -151,6 +151,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1591027"
   },
   {
+   "id": 1199179,
+   "t": "Uivo de Inverno",
+   "d": "2026-12-31",
+   "p": "/dPzfJqIT8VeTHVjepsZ7Bz5LI6u.jpg",
+   "s": "Na remota Patagônia chilena, Ingrid e Franz, sobreviventes da Colônia Dignidad, tentam viver o presente enquanto enfrentam o medo de que as lembranças do passado desapareçam. Entrelaçando depoimentos documentais e uma narrativa ficcional so",
+   "g": [
+    "Drama",
+    "Documentário"
+   ],
+   "n": 2.0,
+   "sc": -0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1199179"
+  },
+  {
    "id": 1300926,
    "t": "Angry Birds 3: O Filme",
    "d": "2027-01-01",
@@ -161,12 +178,26 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 0,
+   "n": 10.0,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1300926"
+  },
+  {
+   "id": 1881050,
+   "t": "Máquina Abdutora",
+   "d": "2027-01-01",
+   "p": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
+   "s": "Em Brasília, três rapazes desaparecem misteriosamente em uma mesma noite, no mesmo local. Inicia-se, então, uma busca por suas imagens.",
+   "g": [],
+   "n": 0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1881050"
   },
   {
    "id": 1839262,
@@ -184,20 +215,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1839262"
-  },
-  {
-   "id": 1881050,
-   "t": "Máquina Abdutora",
-   "d": "2027-01-01",
-   "p": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
-   "s": "Em Brasília, três rapazes desaparecem misteriosamente em uma mesma noite, no mesmo local. Inicia-se, então, uma busca por suas imagens.",
-   "g": [],
-   "n": 0,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1881050"
   },
   {
    "id": 1701996,
@@ -245,7 +262,7 @@ window.TMDB = {
     "Comédia",
     "Fantasia"
    ],
-   "n": 8.0,
+   "n": 8.5,
    "sc": -0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
@@ -269,23 +286,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1021848"
   },
   {
-   "id": 1454680,
-   "t": "Victor, como Hugo",
-   "d": "2027-01-07",
-   "p": "/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
-   "s": "Imbuído da essência de Victor Hugo, o ator Robert Zucchini busca seu lugar entre o palco e a vida. Todas as noites, ele lota teatros compartilhando seu amor pelas palavras, até o dia em que sua filha, que ele não viu crescer, reaparece...",
-   "g": [
-    "Drama",
-    "Comédia"
-   ],
-   "n": 6.0,
-   "sc": -0.05,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1454680"
-  },
-  {
    "id": 587357,
    "t": "Senhorita Moxy",
    "d": "2027-01-07",
@@ -302,6 +302,23 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/587357"
+  },
+  {
+   "id": 1454680,
+   "t": "Victor, como Hugo",
+   "d": "2027-01-07",
+   "p": "/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
+   "s": "Imbuído da essência de Victor Hugo, o ator Robert Zucchini busca seu lugar entre o palco e a vida. Todas as noites, ele lota teatros compartilhando seu amor pelas palavras, até o dia em que sua filha, que ele não viu crescer, reaparece...",
+   "g": [
+    "Drama",
+    "Comédia"
+   ],
+   "n": 6.0,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1454680"
   },
   {
    "id": 1291712,
@@ -347,7 +364,7 @@ window.TMDB = {
     "Fantasia",
     "Mistério"
    ],
-   "n": 6.2,
+   "n": 6.3,
    "sc": 0.23,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Mistério, Fantasia.",
@@ -364,7 +381,7 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.5,
+   "n": 6.6,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
@@ -389,6 +406,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1664682"
   },
   {
+   "id": 1567605,
+   "t": "Ebenezer e os Fantasmas do Natal",
+   "d": "2026-11-12",
+   "p": "/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
+   "s": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chanc",
+   "g": [
+    "Fantasia",
+    "Comédia"
+   ],
+   "n": 7.5,
+   "sc": 0.05,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Fantasia.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1567605"
+  },
+  {
    "id": 1437511,
    "t": "Como Roubar um Banco",
    "d": "2026-11-12",
@@ -405,23 +439,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1437511"
-  },
-  {
-   "id": 1567605,
-   "t": "Ebenezer e os Fantasmas do Natal",
-   "d": "2026-11-12",
-   "p": "/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
-   "s": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chanc",
-   "g": [
-    "Fantasia",
-    "Comédia"
-   ],
-   "n": 7.5,
-   "sc": 0.05,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1567605"
   },
   {
    "id": 1244523,
@@ -578,6 +595,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1299329"
+  },
+  {
+   "id": 1277882,
+   "t": "As Crianças Estão Bem",
+   "d": "2026-11-19",
+   "p": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
+   "s": "Numa noite de verão, Suzanne chega inesperadamente à casa da irmã acompanhada dos dois filhos pequenos. A visita é ainda mais perturbadora porque as duas mulheres não se viam há meses. Na manhã seguinte, Suzanne desaparece.",
+   "g": [
+    "Drama"
+   ],
+   "n": 6.9,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1277882"
   },
   {
    "id": 1280738,
@@ -812,7 +845,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.5,
+   "n": 7.8,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",

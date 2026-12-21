@@ -1,7 +1,7 @@
-Rodou em 20/12/2026 06:21 (Brasília)
+Rodou em 21/12/2026 06:42 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=2, card=11, corpo=7, h1=143, json-ld=2, palavra-chave=8
+Como as datas foram achadas: a-partir-de=2, card=8, corpo=7, h1=143, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -17,7 +17,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 133853 caracteres
+Tamanho: 132634 caracteres
 Links candidatos: 19 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
@@ -27,8 +27,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 183014 caracteres
-Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Tamanho: 175468 caracteres
+Links candidatos: 14 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 06/02/2027  | CARNAVAL DA GAROA
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -58,9 +58,9 @@ Links candidatos: 9 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achado
   (sem data) https://pinacoteca.org.br/programacao/exposicoes/nos-jovens/ | Nós, Jovens :: DEPOIS DO TÍTULO: Exposições: Nós, Jovens Sobre a exposição “Nós, Jovens” reúne reproduções de vinte obras criadas por adolescentes que cumprem medida socioeducativa em São Paulo e por jovens em uma instituição de custódia em West Yorkshire, na Inglaterra, durante oficinas de e || DATAS NO TEXTO: ..., durante oficinas de experimentação plástica realizadas entre abril e julho de 2026. Ao todo, foram doze oficinas realizadas simultaneamente em... || ...ceria entre o projeto e a University of Warwick, no Reino Unido. E até o fim de 2026, o projeto lança uma publicação digital bilíngue e gratuita... || ...ndations for Change . SERVIÇO Autoclassificação indicativa: Livre Em cartaz:
 Guardados depois do filtro: 7
   - 2026-05-16 | Beatriz Milhazes: gravuras do acervo da Pinacoteca de São Paulo | https://pinacoteca.org.br/programacao/exposicoes/beatriz-milhazes/
+  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
   - 2026-09-05 | Luana Vitra: Bandeira Branca | https://pinacoteca.org.br/programacao/exposicoes/luana-vitra-bandeira-branca/
   - 2026-09-05 | Vídeos do acervo | https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/
-  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
   - 2026-10-17 | Hyundai Translocal Series: Via Satélite | https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/
   - 2026-11-07 | Sara Ramo: a fúria dos restos vivos | https://pinacoteca.org.br/programacao/exposicoes/sara-ramo/
   - 2026-11-28 | Hyundai Translocal Series: Via Satélite | https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/
@@ -81,10 +81,9 @@ Guardados depois do filtro: 3
 URL: https://mis-sp.org.br/agenda/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 169052 caracteres
-Links candidatos: 5 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 5
+Tamanho: 167112 caracteres
+Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 4
   [lido] 30/11/2026  | Declaração de Interesse Pontos MIS 2027
-  [lido] 19/12/2026  | Feira das Ideias
   [lido] 06/01/2027  | Pré-estreia de filme
   [lido] 08/01/2027  | Show da banda Let's Bowie & Cassiano MusicMan
   [lido] 15/01/2027  | Oficina do Educativo
@@ -103,7 +102,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 564667 caracteres
+Tamanho: 564659 caracteres
 Links candidatos: 8 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
 Guardados depois do filtro: 5
@@ -127,19 +126,24 @@ Guardados depois do filtro: 3
 
 ## Museu da Língua Portuguesa
 URL: https://www.museudalinguaportuguesa.org.br/programacao/
-Erro HTTP 403
+Erro HTTP 429
 Guardados depois do filtro: 0
 
 ## Museu do Futebol (programação)
 URL: https://museudofutebol.org.br/programacao/
-Erro HTTP 403
+Status: 200
+Tipo: text/html; charset=UTF-8
+Tamanho: 263044 caracteres
+Links candidatos: 9 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+  [lido] 23/01/2027  | Encontro de Colecionadores de Figurinhas
+  [lido] 31/01/2027  | Encontro de Colecionadores de Figurinhas
 Guardados depois do filtro: 0
 
 ## Nubank Parque (antigo Allianz)
 URL: https://allianzparque.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 260096 caracteres
+Tamanho: 260164 caracteres
 Shows achados no texto da agenda: 0
 Título da página: Início - Nubank Parque
 Blocos JSON-LD: 1 | __NEXT_DATA__: não | wp-json: sim
@@ -158,7 +162,7 @@ Guardados depois do filtro: 0
 URL: https://www.casanaturamusical.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 258974 caracteres
+Tamanho: 259002 caracteres
 Links candidatos: 21 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 21
   [lido] 16/01/2027  | Gaby Amarantos
   [lido] 17/01/2027  | Ilú Obá de Min part. MC Tha
@@ -218,7 +222,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Queens%20of%20the%20Stone%20Age
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132567 caracteres
+Tamanho: 132735 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -253,7 +257,7 @@ Guardados depois do filtro: 1
 URL: https://www.sympla.com.br/eventos?s=Marcelo%20D2
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132476 caracteres
+Tamanho: 132644 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -262,7 +266,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kendrick%20Lamar
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132504 caracteres
+Tamanho: 132672 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -271,7 +275,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kanye%20West
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132476 caracteres
+Tamanho: 132644 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -280,7 +284,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Tyler%2C%20The%20Creator
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132532 caracteres
+Tamanho: 132700 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -289,9 +293,9 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Sade
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132830 caracteres
-Links candidatos: 8 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 20/12/2026  | Saidera Club #FESTADAFIRMA
+Tamanho: 132621 caracteres
+Links candidatos: 7 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 23/12/2026  | Saideira do Pagode do Thiago Bispo e Lançamento do Audiovisu
 Guardados depois do filtro: 0
 
 ## Sympla busca: ROSALÍA
@@ -306,7 +310,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Frank%20Ocean
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132483 caracteres
+Tamanho: 132651 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -315,7 +319,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Childish%20Gambino
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132518 caracteres
+Tamanho: 132686 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
@@ -338,7 +342,7 @@ Guardados depois do filtro: 0
 
 ## TMDB
 Pesos de gênero (maior = você gosta mais): Família=0.42, Terror=0.31, Mistério=0.20, Animação=0.20, Fantasia=0.17, Thriller=0.13
-Filmes candidatos: 80 | guardados: 56
+Filmes candidatos: 81 | guardados: 58
   - 2027-01-01 | Combina com você | Homens mortos não contam histórias
   - 2027-01-01 | Combina com você | A Morte Não Se Farta
   - 2027-01-01 | Combina com você | Mão Humana Diz Olá
@@ -347,39 +351,39 @@ Filmes candidatos: 80 | guardados: 56
 
 ## Notícias: Exposições
 Lidas: 100 | guardadas: 12
+  - 2026-12-20 | VEJA SÃO PAULO | O que fazer na Pinacoteca? Conheça os três prédios do museu
+  - 2026-12-19 | Sesc São Paulo | O Sesc Parque Dom Pedro II abriu suas portas!
   - 2026-12-19 | Espaço do Povo | Sesc São Paulo confirma 7 exposições gratuitas para o 1º semestre de 2027
-  - 2026-12-19 | G1 | Sesc Parque Dom Pedro II é inaugurado com shows de Vanessa da Mata e Luedji Luna
-  - 2026-12-19 | Gazeta de São Paulo | Sesc Parque Dom Pedro II é inaugurado em São Paulo com shows gratuitos, teatro, 
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
-  - 2026-12-20 | Portal Você Online | Cinema: confira as estreias previstas para o fim de ano
+  - 2026-12-20 | Exame | 'Vingadores: Doutor Destino' se torna segunda maior estreia global da história
+  - 2026-12-20 | Omelete | Vingadores: Doutor Destino faz US$ 975M e se torna a segunda maior estreia da hi
   - 2026-12-20 | Rede Atlântida | 20 filmes mais aguardados de 2027: confira os principais lançamentos do cinema
-  - 2026-12-19 | UOL | China cancela pré-estreia de 'Duna: Parte Três' após polêmica envolvendo dalai-l
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
-  - 2026-12-19 | Rato de Show | Thrice abre venda de ingressos para shows em São Paulo e Curitiba em julho de 20
-  - 2026-12-19 | Rato de Show | Wu-Tang Clan retorna ao Brasil com turnê de despedida em show único em São Paulo
-  - 2026-12-19 | Rato de Show | Xuxa anuncia show em Brasília e confirma quinta apresentação da turnê em São Pau
+  - 2026-12-20 | O GLOBO | 'Achei que minha realidade estava longe de lotar um Maracanã', diz Xuxa, que tem
+  - 2026-12-20 | Portal Radar | Summer Beats Festival 2027: datas, local e informações
+  - 2026-12-20 | Estadão | Alanis Morissette anuncia show extra em São Paulo após esgotar ingressos; saiba 
 
 ## Notícias: Teatro
 Lidas: 100 | guardadas: 12
+  - 2026-12-20 | VEJA SÃO PAULO | Romeu & Julieta com canções de Marisa Monte estreia em março em São Paulo | Teat
   - 2026-12-19 | Capricho | Musicais em São Paulo em 2027: veja os espetáculos já confirmados
-  - 2026-12-19 | VEJA SÃO PAULO | Joana D’Arc é tema de peça gratuita no Centro Cultural São Paulo | Teatro - Por 
   - 2026-12-18 | Guia Folha | Giselle Itié e Daniel Passi enfrentam a tragédia feminina em montagem de 'Fedra'
 
 ## Notícias: Imprensa popular
-Lidas: 100 | guardadas: 10
-  - 2026-12-19 | Brasil de Fato | Núcleos comunitários buscam fortalecer a prevenção de desastres e a participação
-  - 2026-12-19 | Brasil de Fato | Moro escolhe ex-consultor econômico do PL para comandar agência de investimentos
-  - 2026-12-19 | Brasil de Fato | ‘É a minha geração em Cuba’, diz Leonardo Padura sobre novo romance que chega ao
+Lidas: 100 | guardadas: 9
+  - 2026-12-20 | Brasil de Fato | Festa Cidadania PopRua reúne serviços, cultura e acolhimento para população em s
+  - 2026-12-20 | Brasil de Fato | Coordenadoras do MLB são agredidas pela PM e presas após ato por cestas básicas 
+  - 2026-12-20 | Brasil de Fato | Lula confirma permanência de Esther Dweck, Luiz Marinho e Margareth Menezes no p
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
-  - 2026-12-19 | Brasil de Fato | Don L: ‘Os artistas são a linha de frente da imaginação política’
+  - 2026-12-19 | Brasil de Fato | ‘É a minha geração em Cuba’, diz Leonardo Padura sobre novo romance que chega ao
   - 2026-12-19 | Brasil de Fato | Putin no G20: qual o peso da participação russa no cenário diplomático entre Mos
-  - 2026-12-19 | Brasil de Fato | Presidente colombiano é ‘subordinado aos EUA de Donald Trump’, afirma analista i
+  - 2026-12-19 | Brasil de Fato | Don L: ‘Os artistas são a linha de frente da imaginação política’
 
 ## Notícias: Restaurantes (crítica)
 Lidas: 100 | guardadas: 10
@@ -400,22 +404,22 @@ Lidas: 12 | guardadas: 6
   - 2026-12-15 | Portal Business | Iguatemi São Paulo terá terraço gastronômico de R$ 296 milhões com filial de res
 
 ## Notícias: Restaurantes (cozinhas do mundo)
-Lidas: 70 | guardadas: 10
+Lidas: 73 | guardadas: 10
   - 2026-12-20 | Estadão | 23 restaurantes que ficam abertos em São Paulo no fim de ano
   - 2026-12-18 | Panrotas | Congonhas ganhará complexo gastronômico com restaurantes, bares e cafeterias
-  - 2026-12-18 | A Tribuna | Restaurante japonês fecha as portas após mais de 10 anos em Santos, no litoral d
+  - 2026-12-18 | CNN Brasil | Conheça novo restaurante Fisga: peixes na brasa, crudos e mesas ao ar livre
 
 ## Notícias: Pizzarias e hamburguerias
-Lidas: 73 | guardadas: 10
-  - 2026-12-18 | www.correiodamanha.com.br | Município de Duque de Caxias entra firme na rota das pizzarias franqueadas
-  - 2026-12-17 | 3 Talheres | Pizzaiolos, padeiros e chefs de massa: pizzarias premiadas, cursos e padarias
-  - 2026-12-16 | Diário do Litoral | Hamburgueria queridinha dos paulistas chega a Praia Grande com hambúrguer de Wag
+Lidas: 71 | guardadas: 10
+  - 2026-12-20 | Exame | Restaurantes e bares abertos entre Natal e Ano Novo
+  - 2026-12-20 | Estadão | ‘Buscamos o queijo da pizza do futuro’, diz autor da melhor casa brasileira no r
+  - 2026-12-20 | Diário do Estado | Pizzaria em Santos lança pizza com sabor de panetone
 
 ## Notícias: Restaurantes em alta
-Lidas: 72 | guardadas: 10
+Lidas: 73 | guardadas: 10
+  - 2026-12-21 | Estadão | Restaurantes que ficam abertos em São Paulo no fim de ano
   - 2026-12-19 | Estadão | Tuju é eleito o terceiro melhor restaurante da América Latina pelo 50 Best; peru
-  - 2026-12-19 | Estadão | Restaurantes que ficam abertos em São Paulo no fim de ano
-  - 2026-12-17 | Correio Braziliense | Soft power gastronômico: como o México transforma a culinária em diplomacia cult
+  - 2026-12-16 | Exame | 7 restaurantes, cafés e bares para conhecer no centro de São Paulo nas férias
 
 ## Notícias: Editais e fomento
 Lidas: 100 | guardadas: 10
@@ -425,33 +429,33 @@ Lidas: 100 | guardadas: 10
 
 ## Notícias: Editais: literatura e quadrinhos
 Lidas: 100 | guardadas: 10
-  - 2026-12-19 | Estadão | Micheliny Verunschk e Julia Codo vencem o Prêmio São Paulo de Literatura 2026
+  - 2026-12-20 | Estadão | Micheliny Verunschk e Julia Codo vencem o Prêmio São Paulo de Literatura 2026
   - 2026-12-17 | Quatro cinco um | Micheliny Verunschk e Julia Codo vencem o 19º Prêmio São Paulo de Literatura
   - 2026-12-17 | agenciasp.sp.gov.br | Confira os romances vencedores da 19ª edição do Prêmio São Paulo de Literatura
 
 ## Notícias: Editais: cinema e audiovisual
-Lidas: 64 | guardadas: 4
+Lidas: 65 | guardadas: 4
   - 2026-12-11 | TELA VIVA News | THEREZA Residência Artística lança edital nacional para programa de roteiro em S
   - 2026-12-08 | Tribuna do Sertão | Ambev abre inscrições para edital que beneficiará 250 blocos independentes de Sã
   - 2026-10-28 | Agência Brasil | BNDES anuncia projetos selecionados no Edital de Cinema 2026 | Radioagência Naci
 
 ## Notícias: Editais: teatro, música e festivais
-Lidas: 67 | guardadas: 5
+Lidas: 71 | guardadas: 4
   - 2026-12-02 | Prefeitura de São Paulo | Prefeitura de SP recebe indicações para comissões julgadoras do próximo Fomento 
   - 2026-11-23 | atlaspublico.com.br | Secretaria de Fomento homologa 218 projetos da Lei Rouanet, com limite de captaç
-  - 2026-11-03 | atlaspublico.com.br | Secretaria de Fomento homologa 57 projetos da Lei Rouanet, com captação autoriza
+  - 2026-11-01 | Poder Goiás | Governo de Goiás lança edital para levar artistas goianos à Mostra Internacional
 
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 13
   - 2026-12-19 | Revista CULT | Consciência em brasil 2
   - 2026-12-18 | Revista CULT | “A palavra é o meu orixá. Eu a recebo em estado de transe”
-  - 2026-12-17 | Dasartes | Sesc Parque Dom Pedro II inaugura com exposição sobre o rio Tamanduateí
+  - 2026-12-18 | Dasartes | Ventres Urbanos | Galeria Alma da Rua
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
   - 2026-12-20 | Estadão | Kanye West pede conselhos sobre álbum para réplica robótica da esposa; veja
-  - 2026-12-19 | Rolling Stone Brasil | Kendrick Lamar e Dave Free deixam produção de filme com criadores de ‘South Park
-  - 2026-12-19 | Hypebeast | Kendrick Lamar e Dave Free deixam filme dos criadores de 'South Park'
+  - 2026-12-20 | Portal Terra da Luz | Nando Reis e BK’ encerram temporada da Arena Fortaleza
+  - 2026-12-20 | Critical Hits | Filme de Trey Parker perde Kendrick Lamar e Dave Free na produção
 
 ## Editais e incentivos (Prefeitura de São Paulo)
 URL: https://prefeitura.sp.gov.br/cultura/editais/

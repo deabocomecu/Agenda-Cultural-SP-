@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.EDITAIS = {
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-21",
  "itens": [
   {
    "id": "ed-31a3d3dd36",
