@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "filmes": [
   {
    "id": 1470173,
@@ -71,6 +71,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1881058"
   },
   {
+   "id": 1454680,
+   "t": "Victor, como Hugo",
+   "d": "2026-12-24",
+   "p": "/n9cEIvxhT5KVIUP8wIRqze08WEc.jpg",
+   "s": "Inspirado por Victor Hugo, o ator Robert Zucchini carrega consigo uma doce melancolia quando não está no palco. Todas as noites, ele lota as salas de espetáculos, transmitindo seu amor pelas palavras. Até o dia em que reaparece sua filha, q",
+   "g": [
+    "Drama",
+    "Comédia"
+   ],
+   "n": 6.0,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1454680"
+  },
+  {
    "id": 1216052,
    "t": "Oceânico",
    "d": "2026-12-24",
@@ -92,7 +109,7 @@ window.TMDB = {
    "t": "Cinco Júlias",
    "d": "2026-12-24",
    "p": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
-   "s": "Cinco jovens mulheres, todas chamadas Júlia, encaram verdades profundas quando suas mensagens mais íntimas se tornam públicas.",
+   "s": "De madrugada, sem o menor aviso, todas as mensagens que todo mundo já enviou por e-mail e pelas redes sociais vazam na internet. E a vida de cinco jovens que têm o mesmo nome — Julia — vira de cabeça para baixo. Uma série de incidentes faz ",
    "g": [
     "Comédia",
     "Drama"
@@ -178,7 +195,7 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 10.0,
+   "n": 6.0,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
@@ -200,23 +217,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1881050"
   },
   {
-   "id": 1839262,
-   "t": "Vinho Seco",
-   "d": "2027-01-01",
-   "p": "/mlFZbvf8oLjHzbfQ2z4F7ZbMXlO.jpg",
-   "s": "Um homem, uma estrela do cinema e um vinho seco para um último brinde.",
-   "g": [
-    "Thriller",
-    "Drama"
-   ],
-   "n": 0,
-   "sc": 0.05,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1839262"
-  },
-  {
    "id": 1701996,
    "t": "Quando a Noite Brilha",
    "d": "2027-01-01",
@@ -234,6 +234,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1701996"
   },
   {
+   "id": 1839262,
+   "t": "Vinho Seco",
+   "d": "2027-01-01",
+   "p": "/mlFZbvf8oLjHzbfQ2z4F7ZbMXlO.jpg",
+   "s": "Um homem, uma estrela do cinema e um vinho seco para um último brinde.",
+   "g": [
+    "Thriller",
+    "Drama"
+   ],
+   "n": 0,
+   "sc": 0.05,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Thriller.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1839262"
+  },
+  {
    "id": 1381273,
    "t": "Tigre de Papel",
    "d": "2027-01-07",
@@ -244,7 +261,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.1,
+   "n": 7.0,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -262,7 +279,7 @@ window.TMDB = {
     "Comédia",
     "Fantasia"
    ],
-   "n": 8.5,
+   "n": 8.7,
    "sc": -0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
@@ -302,23 +319,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/587357"
-  },
-  {
-   "id": 1454680,
-   "t": "Victor, como Hugo",
-   "d": "2027-01-07",
-   "p": "/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
-   "s": "Imbuído da essência de Victor Hugo, o ator Robert Zucchini busca seu lugar entre o palco e a vida. Todas as noites, ele lota teatros compartilhando seu amor pelas palavras, até o dia em que sua filha, que ele não viu crescer, reaparece...",
-   "g": [
-    "Drama",
-    "Comédia"
-   ],
-   "n": 6.0,
-   "sc": -0.05,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1454680"
   },
   {
    "id": 1291712,
@@ -381,7 +381,7 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.6,
+   "n": 6.5,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
@@ -451,7 +451,7 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.0,
+   "n": 6.1,
    "sc": 0.07,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
@@ -526,6 +526,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1511171"
+  },
+  {
+   "id": 1066466,
+   "t": "Peixe Abissal",
+   "d": "2026-11-12",
+   "p": "/pwdUbi1KYluH7Z6Pl8lJAIBO5us.jpg",
+   "s": "Nos anos 1990, o escritor e compositor Luís Capucho descobriu-se soropositivo e com sequelas físicas que se tornaram fonte de sua reinvenção artística. Entre literatura, música e pintura, sua obra, lírica e selvagem, atravessa os personagen",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1066466"
   },
   {
    "id": 656908,
@@ -658,7 +674,7 @@ window.TMDB = {
     "Crime",
     "Drama"
    ],
-   "n": 8.0,
+   "n": 7.9,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "",
@@ -903,42 +919,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação, Fantasia.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/464198"
-  },
-  {
-   "id": 464305,
-   "t": "Mire! O Rei do Beisebol Pirata",
-   "d": "2026-12-03",
-   "p": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
-   "s": "",
-   "g": [
-    "Comédia",
-    "Animação",
-    "Fantasia"
-   ],
-   "n": 6.2,
-   "sc": 0.1,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação, Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/464305"
-  },
-  {
-   "id": 1154304,
-   "t": "Búfalo Kids",
-   "d": "2026-12-03",
-   "p": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
-   "s": "Mary e Tom são irmãos irlandeses órfãos que chegam à cidade de Nova York em um navio transatlântico em 1886 e rapidamente se veem em uma jornada selvagem pelo país a bordo de um \"Trem Órfão\" transcontinental, onde conhecem um novo amigo ext",
-   "g": [
-    "Animação",
-    "Aventura",
-    "Comédia"
-   ],
-   "n": 7.1,
-   "sc": 0.08,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Família, Animação.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1154304"
   },
   {
    "id": 23446,
