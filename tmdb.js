@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "filmes": [
   {
    "id": 1470173,
@@ -55,20 +55,39 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1861086"
   },
   {
-   "id": 1881058,
-   "t": "MARTA",
-   "d": "2026-12-23",
-   "p": "/re0EgoLbmKg9pivI6H8YIFopdtd.jpg",
-   "s": "Marta, uma adolescente de 16 anos, vive sob o controle de uma mãe religiosa que a prepara para o convento. Ao se apaixonar por Francisco, o jovem jardineiro da propriedade, desperta em si o desejo de amor e liberdade. Quando a mãe descobre ",
+   "id": 1520592,
+   "t": "River: Morte Sem Rosto",
+   "d": "2027-01-14",
+   "p": "/1IhVTulFu17zsU0yV7u5b3wmvKs.jpg",
+   "s": "Três irmãos se reencontram para espalhar as cinzas do pai em um rio remoto. Mas quando o barco quebra, longe de qualquer ajuda e sem sinal de celular, eles descobrem que não estão sozinhos. Um assassino mascarado está à espreita, e no meio ",
    "g": [
-    "Drama"
+    "Terror",
+    "Thriller"
    ],
    "n": 0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
+   "sc": 0.22,
+   "tag": "Combina com você",
+   "motivo": "Você costuma gostar de: Terror, Thriller.",
    "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1881058"
+   "u": "https://www.themoviedb.org/movie/1520592"
+  },
+  {
+   "id": 1364953,
+   "t": "Marama: A Herança do Mal",
+   "d": "2027-01-14",
+   "p": "/tD9yi1i2t6cgXDrqaBRzjUy7bEX.jpg",
+   "s": "Em 1859, a jovem maori Mary viaja da Nova Zelândia para North Yorkshire, na Inglaterra, em busca de informações sobre sua família. Ao chegar, é acolhida por um aristocrata e ex-baleeiro admirador de sua cultura e que lhe oferece um emprego ",
+   "g": [
+    "Terror",
+    "Drama",
+    "Mistério"
+   ],
+   "n": 6.3,
+   "sc": 0.16,
+   "tag": "Combina com você",
+   "motivo": "Você costuma gostar de: Terror, Mistério.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1364953"
   },
   {
    "id": 1454680,
@@ -84,7 +103,7 @@ window.TMDB = {
    "sc": -0.05,
    "tag": "Talvez",
    "motivo": "",
-   "grupo": "breve",
+   "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1454680"
   },
   {
@@ -101,41 +120,8 @@ window.TMDB = {
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "breve",
+   "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1216052"
-  },
-  {
-   "id": 1324893,
-   "t": "Cinco Júlias",
-   "d": "2026-12-24",
-   "p": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
-   "s": "De madrugada, sem o menor aviso, todas as mensagens que todo mundo já enviou por e-mail e pelas redes sociais vazam na internet. E a vida de cinco jovens que têm o mesmo nome — Julia — vira de cabeça para baixo. Uma série de incidentes faz ",
-   "g": [
-    "Comédia",
-    "Drama"
-   ],
-   "n": 0,
-   "sc": -0.05,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1324893"
-  },
-  {
-   "id": 1536433,
-   "t": "Chicas tristes",
-   "d": "2026-12-31",
-   "p": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
-   "s": "",
-   "g": [
-    "Drama"
-   ],
-   "n": 7.0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1536433"
   },
   {
    "id": 1443069,
@@ -168,6 +154,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1591027"
   },
   {
+   "id": 1536433,
+   "t": "Chicas tristes",
+   "d": "2026-12-31",
+   "p": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
+   "s": "",
+   "g": [
+    "Drama"
+   ],
+   "n": 7.0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1536433"
+  },
+  {
    "id": 1199179,
    "t": "Uivo de Inverno",
    "d": "2026-12-31",
@@ -195,7 +197,7 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 6.0,
+   "n": 6.4,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
@@ -217,23 +219,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1881050"
   },
   {
-   "id": 1701996,
-   "t": "Quando a Noite Brilha",
-   "d": "2027-01-01",
-   "p": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
-   "s": "",
-   "g": [
-    "Drama",
-    "Thriller"
-   ],
-   "n": 0,
-   "sc": 0.05,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1701996"
-  },
-  {
    "id": 1839262,
    "t": "Vinho Seco",
    "d": "2027-01-01",
@@ -251,6 +236,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1839262"
   },
   {
+   "id": 1701996,
+   "t": "Quando a Noite Brilha",
+   "d": "2027-01-01",
+   "p": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
+   "s": "",
+   "g": [
+    "Drama",
+    "Thriller"
+   ],
+   "n": 0,
+   "sc": 0.05,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Thriller.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1701996"
+  },
+  {
    "id": 1381273,
    "t": "Tigre de Papel",
    "d": "2027-01-07",
@@ -261,30 +263,12 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.0,
+   "n": 7.1,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1381273"
-  },
-  {
-   "id": 1260649,
-   "t": "Jumanji: Mundo Real",
-   "d": "2027-01-07",
-   "p": "/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
-   "s": "Nossos heróis já escaparam das selvas de Jumanji antes, mas desta vez o jogo vem até nós. Jumanji se liberta do console, liberando o caos em nosso mundo.",
-   "g": [
-    "Aventura",
-    "Comédia",
-    "Fantasia"
-   ],
-   "n": 8.7,
-   "sc": -0.04,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Fantasia.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1260649"
   },
   {
    "id": 1021848,
@@ -354,22 +338,89 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1405205"
   },
   {
-   "id": 1232569,
-   "t": "Pinóquio: Maldição de Madeira",
-   "d": "2026-11-12",
-   "p": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
-   "s": "O boneco de madeira Pinóquio é trazido à vida por forças macabras. Distante da inocência original, sua jornada para se tornar um menino de verdade é marcada por violência e vingança. À medida que Pinóquio persegue brutalmente aqueles que cr",
+   "id": 1440769,
+   "t": "Beekeeper 2: Sem Perdão",
+   "d": "2027-01-14",
+   "p": "/6qF4Z9sfP2rDsn8SBdLAiGEaRlQ.jpg",
+   "s": "Agora um homem procurado, o ex-assassino do governo Adam Clay continua sua vingança contra aqueles que o prejudicaram.",
    "g": [
-    "Terror",
-    "Fantasia",
-    "Mistério"
+    "Ação",
+    "Crime",
+    "Thriller"
    ],
-   "n": 6.3,
-   "sc": 0.23,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Terror, Mistério, Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1232569"
+   "n": 0,
+   "sc": 0.03,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Thriller.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1440769"
+  },
+  {
+   "id": 1599230,
+   "t": "Elsinore",
+   "d": "2027-01-14",
+   "p": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+   "s": "",
+   "g": [
+    "Drama"
+   ],
+   "n": 8.0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1599230"
+  },
+  {
+   "id": 621304,
+   "t": "Filhos de Sangue e Osso",
+   "d": "2027-01-14",
+   "p": "/x2oTek9TnFyLSPXwaU5NBjfwZJl.jpg",
+   "s": "No mundo de Orïsha, uma jovem parte em uma missão para recuperar a magia que foi violentamente roubada de seu povo. Ela e seu irmão se aliam à filha e ao filho do rei para lutar contra seu governo brutal.",
+   "g": [
+    "Fantasia",
+    "Ação",
+    "Aventura"
+   ],
+   "n": 0,
+   "sc": -0.04,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Fantasia.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/621304"
+  },
+  {
+   "id": 1684188,
+   "t": "Eu, a Kombi e a Garotinha que Encontrei no Meio do Caminho",
+   "d": "2027-01-16",
+   "p": "/16m5TaWeIwqo61nNnvxVaBceXyM.jpg",
+   "s": "Marcela, uma jovem artista marcada por uma sensação constante de deslocamento, decide pegar a estrada após um encontro com uma cartomante que a impulsiona a sair da inércia. No caminho, ela encontra Lia, uma menina sozinha à beira da estrad",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1684188"
+  },
+  {
+   "id": 1719552,
+   "t": "JLI JIS",
+   "d": "2027-01-19",
+   "p": "/hKTrKAzyxJ1N9JjNZgNRsxQSs1Z.jpg",
+   "s": "JLI JIS é um curta-metragem filmado em áreas do interior da Paraíba.",
+   "g": [
+    "Drama",
+    "Documentário"
+   ],
+   "n": 0,
+   "sc": -0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1719552"
   },
   {
    "id": 1379486,
@@ -381,167 +432,12 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.5,
+   "n": 6.4,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1379486"
-  },
-  {
-   "id": 1664682,
-   "t": "Suzane von Richthofen: O Que o Tempo Não Apaga",
-   "d": "2026-11-11",
-   "p": "/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
-   "s": "Com entrevistas de Suzane von Richthofen, condenada pelo assassinato dos pais, este documentário analisa um dos casos policiais de maior repercussão no Brasil.",
-   "g": [
-    "Crime",
-    "Documentário"
-   ],
-   "n": 5.2,
-   "sc": 0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1664682"
-  },
-  {
-   "id": 1567605,
-   "t": "Ebenezer e os Fantasmas do Natal",
-   "d": "2026-11-12",
-   "p": "/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
-   "s": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chanc",
-   "g": [
-    "Fantasia",
-    "Comédia"
-   ],
-   "n": 7.5,
-   "sc": 0.05,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1567605"
-  },
-  {
-   "id": 1437511,
-   "t": "Como Roubar um Banco",
-   "d": "2026-11-12",
-   "p": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
-   "s": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se ap",
-   "g": [
-    "Ação",
-    "Crime",
-    "Thriller"
-   ],
-   "n": 6.7,
-   "sc": 0.03,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1437511"
-  },
-  {
-   "id": 1244523,
-   "t": "Boiúna - Terror no Amazonas",
-   "d": "2026-11-12",
-   "p": "/r2HKWQ4kCQsEEsCAQGn5qsl4H29.jpg",
-   "s": "Um grupo de jovens médicos embarca em missão humanitária na Amazônia, cada um com seus próprios interesses ocultos. No entanto, nem todos recebem bem a chegada do grupo, e a visita deles desperta um predador ancestral: a Boiúna. A criatura ",
-   "g": [
-    "Aventura",
-    "Terror",
-    "Thriller"
-   ],
-   "n": 6.1,
-   "sc": 0.07,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Terror, Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1244523"
-  },
-  {
-   "id": 1404684,
-   "t": "Apenas uma Ilusão",
-   "d": "2026-11-12",
-   "p": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
-   "s": "Em 1985, Vincent, prestes a completar 13 anos, vive em uma família de classe média na periferia de Paris, entre um irmão mais velho e pais em conflito constante. Nesse universo instável entre a infância e a adolescência, surgem as primeiras",
-   "g": [
-    "Comédia",
-    "Drama"
-   ],
-   "n": 7.2,
-   "sc": -0.05,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1404684"
-  },
-  {
-   "id": 1330421,
-   "t": "Lago dos Ossos",
-   "d": "2026-11-12",
-   "p": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
-   "s": "Um casal de férias tem sua viagem romântica interrompida quando outro casal, atraente e misterioso, aparece dizendo que alugaram acidentalmente a mesma casa de veraneio isolada à beira do Lago dos Ossos. Eles entram num acordo e decidem com",
-   "g": [
-    "Terror",
-    "Mistério",
-    "Thriller"
-   ],
-   "n": 5.9,
-   "sc": 0.21,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Terror, Mistério, Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1330421"
-  },
-  {
-   "id": 1157869,
-   "t": "Contos Paralelos",
-   "d": "2026-11-12",
-   "p": "/vyrIBiX5iD2c5Ru38DljRx9VgEm.jpg",
-   "s": "Em busca de inspiração para seu novo romance, Sylvie, uma escritora francesa em crise criativa, passa os dias observando secretamente os vizinhos do prédio em frente ao seu apartamento em Paris. Tentando recuperar o brilho de seus anos de p",
-   "g": [
-    "Drama",
-    "Thriller",
-    "Mistério"
-   ],
-   "n": 5.8,
-   "sc": 0.1,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Mistério, Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1157869"
-  },
-  {
-   "id": 1511171,
-   "t": "A Virada: Ignição da Alma",
-   "d": "2026-11-12",
-   "p": "/c4MLyvjowk8tCYmukhl1DFotuky.jpg",
-   "s": "Noah Silva é um vendedor de carros usados carismático, cuja vida começa a desmoronar após sua postura “a qualquer custo” cobrar um preço alto em casa e no trabalho. Confrontado por uma série de alertas, ele embarca em uma jornada de reconci",
-   "g": [
-    "Drama"
-   ],
-   "n": 9.3,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1511171"
-  },
-  {
-   "id": 1066466,
-   "t": "Peixe Abissal",
-   "d": "2026-11-12",
-   "p": "/pwdUbi1KYluH7Z6Pl8lJAIBO5us.jpg",
-   "s": "Nos anos 1990, o escritor e compositor Luís Capucho descobriu-se soropositivo e com sequelas físicas que se tornaram fonte de sua reinvenção artística. Entre literatura, música e pintura, sua obra, lírica e selvagem, atravessa os personagen",
-   "g": [
-    "Drama"
-   ],
-   "n": 0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1066466"
   },
   {
    "id": 656908,
@@ -750,6 +646,24 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1554956"
   },
   {
+   "id": 1720486,
+   "t": "Lilo & Scratch",
+   "d": "2026-11-26",
+   "p": "/4dtJOWyqKofHa6cAyv96lk5MkFs.jpg",
+   "s": "",
+   "g": [
+    "Animação",
+    "Comédia",
+    "Família"
+   ],
+   "n": 6.7,
+   "sc": 0.07,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Família, Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1720486"
+  },
+  {
    "id": 1074074,
    "t": "O Ser Querido",
    "d": "2026-11-26",
@@ -764,24 +678,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1074074"
-  },
-  {
-   "id": 1720486,
-   "t": "Lilo & Scratch",
-   "d": "2026-11-26",
-   "p": "/4dtJOWyqKofHa6cAyv96lk5MkFs.jpg",
-   "s": "",
-   "g": [
-    "Animação",
-    "Comédia",
-    "Família"
-   ],
-   "n": 6.9,
-   "sc": 0.07,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Família, Animação.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1720486"
   },
   {
    "id": 1376415,
@@ -800,6 +696,23 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1376415"
+  },
+  {
+   "id": 1541094,
+   "t": "Dona Onete: Meu Coração Neste Pedacinho Aqui",
+   "d": "2026-11-26",
+   "p": "/eEfgJczx8LaA3xwxB5FgaBWIbhc.jpg",
+   "s": "Professora, militante e guardiã de saberes amazônicos, Dona Onete se tornou uma estrela da música aos 72 anos, mas sua história começou muito antes. Neste documentário filmado entre rios e matas do Pará, Onete canta os banzeiros, os botos e",
+   "g": [
+    "Documentário",
+    "Música"
+   ],
+   "n": 0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1541094"
   },
   {
    "id": 1824086,
@@ -838,7 +751,7 @@ window.TMDB = {
    "t": "Ray Gunn",
    "d": "2026-12-03",
    "p": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
-   "s": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
+   "s": "Em Metropia, uma cidade retrofuturista, o detetive particular Raymond Gunn embarca em um caso envolvendo aliens, assassinato e a estrela multimídia Venus Nova.",
    "g": [
     "Animação",
     "Ficção científica",
@@ -921,6 +834,42 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/464198"
   },
   {
+   "id": 1154304,
+   "t": "Búfalo Kids",
+   "d": "2026-12-03",
+   "p": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
+   "s": "Mary e Tom são irmãos irlandeses órfãos que chegam à cidade de Nova York em um navio transatlântico em 1886 e rapidamente se veem em uma jornada selvagem pelo país a bordo de um \"Trem Órfão\" transcontinental, onde conhecem um novo amigo ext",
+   "g": [
+    "Animação",
+    "Aventura",
+    "Comédia"
+   ],
+   "n": 7.1,
+   "sc": 0.08,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Família, Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1154304"
+  },
+  {
+   "id": 464305,
+   "t": "Mire! O Rei do Beisebol Pirata",
+   "d": "2026-12-03",
+   "p": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
+   "s": "",
+   "g": [
+    "Comédia",
+    "Animação",
+    "Fantasia"
+   ],
+   "n": 6.2,
+   "sc": 0.1,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação, Fantasia.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/464305"
+  },
+  {
    "id": 23446,
    "t": "One Piece: Aventura na Ilha Espiral",
    "d": "2026-12-10",
@@ -955,6 +904,23 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/44725"
+  },
+  {
+   "id": 26606,
+   "t": "Performance",
+   "d": "2026-12-12",
+   "p": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
+   "s": "A primeira de várias incursões de Jagger no cinema, o pôlemico Performance sofreu várias montagens diferentes até seu lançamento. Um gângster (James Fox) jurado de morte por seus pares se refugia na mansão de um rockstar decadente (Mick Jag",
+   "g": [
+    "Crime",
+    "Drama"
+   ],
+   "n": 6.8,
+   "sc": 0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/26606"
   },
   {
    "id": 50254,

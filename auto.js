@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.AUTO = {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "eventos": [
   {
    "id": "auto-02fe9aa6fc",
@@ -250,7 +250,7 @@ window.AUTO = {
    "fonte": "Museu Afro Brasil",
    "auto": true,
    "img": "https://museuafrobrasil.org.br/wp-content/uploads/2026/10/Encantario_Ibejis_1254x1254.png",
-   "fim": "2027-03-01"
+   "fim": "2027-02-28"
   },
   {
    "id": "auto-3020448d73",
@@ -392,7 +392,7 @@ window.AUTO = {
    "fonte": "Museu Afro Brasil",
    "auto": true,
    "img": "https://museuafrobrasil.org.br/wp-content/uploads/2026/12/Revista_Raca_1254x1254_sem_desfoque.png",
-   "fim": "2027-05-13"
+   "fim": "2027-03-21"
   },
   {
    "id": "auto-446eb94a13",
