@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "filmes": [
   {
    "id": 1470173,
@@ -124,20 +124,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1216052"
   },
   {
-   "id": 1443069,
-   "t": "3xHelô",
-   "d": "2026-12-31",
-   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
-   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
+   "id": 1381273,
+   "t": "Tigre de Papel",
+   "d": "2026-12-25",
+   "p": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+   "s": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio ",
    "g": [
-    "Drama"
+    "Crime",
+    "Drama",
+    "Thriller"
    ],
-   "n": 0,
-   "sc": -0.02,
+   "n": 7.1,
+   "sc": 0.05,
    "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1443069"
+   "motivo": "Você costuma gostar de: Thriller.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1381273"
   },
   {
    "id": 1591027,
@@ -152,6 +154,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1591027"
+  },
+  {
+   "id": 1443069,
+   "t": "3xHelô",
+   "d": "2026-12-31",
+   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
+   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1443069"
   },
   {
    "id": 1536433,
@@ -253,24 +271,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1701996"
   },
   {
-   "id": 1381273,
-   "t": "Tigre de Papel",
-   "d": "2027-01-07",
-   "p": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
-   "s": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio ",
-   "g": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "n": 7.1,
-   "sc": 0.05,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1381273"
-  },
-  {
    "id": 1021848,
    "t": "Rainha ao Mar",
    "d": "2027-01-07",
@@ -326,7 +326,7 @@ window.TMDB = {
    "t": "A Margem do Rio",
    "d": "2027-01-07",
    "p": "/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
-   "s": "Ambientado no Recife, cidade entrecortada por rios e manguezais, o filme acompanha Izaquiel, um jovem auxiliar de serviços gerais cuja busca noturna por encontros secretos no mangue o leva até Jeremias, um pescador intrigante e magnético. À",
+   "s": "Izaquiel passa os dias trabalhando como auxiliar de limpeza numa igreja evangélica do Recife e as noites no mangue às margens do rio, onde busca encontros clandestinos com outros homens. É nesse território perigoso e sedutor que ele conhece",
    "g": [
     "Drama"
    ],
@@ -336,6 +336,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1405205"
+  },
+  {
+   "id": 1717013,
+   "t": "O Homem do Fraque Verde",
+   "d": "2027-01-07",
+   "p": "/7KxkpiMsufENKpj6MX9TAz6JJND.jpg",
+   "s": "A história e a mística do Homem da Meia-Noite, personagem icônico do Carnaval de Olinda.  Desde 1932, o boneco gigante percorre as ladeiras históricas da cidade, sempre à meia-noite do sábado para o domingo de Carnaval, conduzindo um cortej",
+   "g": [
+    "Documentário"
+   ],
+   "n": 0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1717013"
   },
   {
    "id": 1440769,
@@ -364,7 +380,7 @@ window.TMDB = {
    "g": [
     "Drama"
    ],
-   "n": 8.0,
+   "n": 8.1,
    "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
@@ -432,12 +448,30 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.4,
+   "n": 6.3,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1379486"
+  },
+  {
+   "id": 1280405,
+   "t": "Guardiões do Reino",
+   "d": "2026-12-03",
+   "p": "/c1W7gyvpfu92ZkB7oPkRabgu9Uh.jpg",
+   "s": "No Reino de Castília, o jovem entregador Arthur vê seu sonho de ser barbeiro interrompido quando se torna o único capaz de resgatar os sete herdeiros reais sequestrados. Transformado em pai do dia para a noite, ele precisa proteger os bebês",
+   "g": [
+    "Animação",
+    "Família",
+    "Fantasia"
+   ],
+   "n": 7.8,
+   "sc": 0.14,
+   "tag": "Combina com você",
+   "motivo": "Você costuma gostar de: Família, Animação, Fantasia.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1280405"
   },
   {
    "id": 656908,
@@ -450,7 +484,7 @@ window.TMDB = {
     "Aventura",
     "Fantasia"
    ],
-   "n": 7.3,
+   "n": 7.4,
    "sc": -0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
@@ -509,22 +543,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1299329"
   },
   {
-   "id": 1277882,
-   "t": "As Crianças Estão Bem",
-   "d": "2026-11-19",
-   "p": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
-   "s": "Numa noite de verão, Suzanne chega inesperadamente à casa da irmã acompanhada dos dois filhos pequenos. A visita é ainda mais perturbadora porque as duas mulheres não se viam há meses. Na manhã seguinte, Suzanne desaparece.",
-   "g": [
-    "Drama"
-   ],
-   "n": 6.9,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1277882"
-  },
-  {
    "id": 1280738,
    "t": "Fúria Incansável",
    "d": "2026-11-20",
@@ -576,6 +594,24 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/30017"
+  },
+  {
+   "id": 1457866,
+   "t": "As Novas Desventuras de Cliff Booth",
+   "d": "2026-11-25",
+   "p": "/a4iq22ikbcICABQEvPbbABvI5Rf.jpg",
+   "s": "Oito anos após os eventos de “Era uma vez em… Hollywood”, Cliff Booth navega pelo sistema de estúdio em seu novo papel como um arrumador.",
+   "g": [
+    "Thriller",
+    "Comédia",
+    "Drama"
+   ],
+   "n": 7.4,
+   "sc": 0.01,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Thriller.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1457866"
   },
   {
    "id": 1765072,
@@ -850,24 +886,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1154304"
-  },
-  {
-   "id": 464305,
-   "t": "Mire! O Rei do Beisebol Pirata",
-   "d": "2026-12-03",
-   "p": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
-   "s": "",
-   "g": [
-    "Comédia",
-    "Animação",
-    "Fantasia"
-   ],
-   "n": 6.2,
-   "sc": 0.1,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação, Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/464305"
   },
   {
    "id": 23446,
