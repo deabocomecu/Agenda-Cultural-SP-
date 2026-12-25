@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.AUTO = {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "eventos": [
   {
    "id": "auto-02fe9aa6fc",

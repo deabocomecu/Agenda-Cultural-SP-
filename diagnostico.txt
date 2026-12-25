@@ -1,7 +1,7 @@
-Rodou em 24/12/2026 06:37 (Brasília)
+Rodou em 25/12/2026 06:33 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=2, card=9, corpo=7, h1=148, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=2, card=9, corpo=7, h1=156, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -17,19 +17,19 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 135672 caracteres
-Links candidatos: 21 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
+Tamanho: 136921 caracteres
+Links candidatos: 23 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
-  [lido] 15/08/2027  | MUCHO! apresenta NO TE VA GUSTAR e MAGLORE na Audio
   [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
+  [lido] 09/01/2027  | Samba do POEIRA PURA
 Guardados depois do filtro: 0
 
 ## Sympla (home)
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 182678 caracteres
-Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
+Tamanho: 185543 caracteres
+Links candidatos: 24 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
   [lido] 01/05/2027  | AYRTON SENNA RACING DAY
   [lido] 06/02/2027  | CARNAVAL DA GAROA
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
@@ -104,7 +104,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 565491 caracteres
+Tamanho: 565337 caracteres
 Links candidatos: 9 | páginas sem data: 2 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/benca/ | Bença! O Quilombo do Jaó pelo Olhar das Crianças :: DEPOIS DO TÍTULO: Bença! O Quilombo do Jaó pelo Olhar das Crianças Esta exposição nasce de encontros: entre o Museu Afro Brasil Emanoel Araujo e o Quilombo do Jaó, entre gerações e, sobretudo, entre olhares. Realizada a partir da oficina “Olhares de Dentro – Quilombo do Jaó”, m || DATAS NO TEXTO: ...ns Campos retratada por Emanuele Ana Julia Martins da Silva [Quilombo do Jaó] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...s Oliveira Campos (Itapeva, São Paulo, Brasil, 2010) [Ninho do João de barro] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...pos (Itapeva, São Paulo, Brasil, 2010) 
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
@@ -165,7 +165,7 @@ Guardados depois do filtro: 0
 URL: https://www.casanaturamusical.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 259407 caracteres
+Tamanho: 259283 caracteres
 Links candidatos: 21 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 21
   [lido] 16/01/2027  | Gaby Amarantos
   [lido] 17/01/2027  | Ilú Obá de Min part. MC Tha
@@ -225,9 +225,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Queens%20of%20the%20Stone%20Age
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132162 caracteres
-Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
-  [lido] 01/05/2027  | AYRTON SENNA RACING DAY
+Tamanho: 132186 caracteres
+Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
@@ -261,9 +260,8 @@ Guardados depois do filtro: 1
 URL: https://www.sympla.com.br/eventos?s=Marcelo%20D2
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132071 caracteres
-Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
-  [lido] 01/05/2027  | AYRTON SENNA RACING DAY
+Tamanho: 132095 caracteres
+Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
@@ -271,9 +269,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kendrick%20Lamar
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132099 caracteres
-Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
-  [lido] 01/05/2027  | AYRTON SENNA RACING DAY
+Tamanho: 132123 caracteres
+Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
@@ -281,9 +278,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kanye%20West
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132071 caracteres
-Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
-  [lido] 01/05/2027  | AYRTON SENNA RACING DAY
+Tamanho: 132095 caracteres
+Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
@@ -291,9 +287,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Tyler%2C%20The%20Creator
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132127 caracteres
-Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
-  [lido] 01/05/2027  | AYRTON SENNA RACING DAY
+Tamanho: 132151 caracteres
+Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
@@ -301,8 +296,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Sade
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132994 caracteres
-Links candidatos: 8 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Tamanho: 132618 caracteres
+Links candidatos: 10 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: ROSALÍA
@@ -317,9 +312,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Frank%20Ocean
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132078 caracteres
-Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
-  [lido] 01/05/2027  | AYRTON SENNA RACING DAY
+Tamanho: 132102 caracteres
+Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
@@ -327,9 +321,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Childish%20Gambino
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132113 caracteres
-Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
-  [lido] 01/05/2027  | AYRTON SENNA RACING DAY
+Tamanho: 132137 caracteres
+Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
 Guardados depois do filtro: 0
 
@@ -351,7 +344,7 @@ Guardados depois do filtro: 0
 
 ## TMDB
 Pesos de gênero (maior = você gosta mais): Família=0.42, Terror=0.31, Mistério=0.20, Animação=0.20, Fantasia=0.17, Thriller=0.13
-Filmes candidatos: 85 | guardados: 56
+Filmes candidatos: 87 | guardados: 60
   - 2027-01-01 | Combina com você | Homens mortos não contam histórias
   - 2027-01-01 | Combina com você | A Morte Não Se Farta
   - 2027-01-01 | Combina com você | Mão Humana Diz Olá
@@ -360,39 +353,39 @@ Filmes candidatos: 85 | guardados: 56
 
 ## Notícias: Exposições
 Lidas: 100 | guardadas: 12
-  - 2026-12-23 | Sesc São Paulo | Poéticas de Terreiro: Arte, Ancestralidade e Fundamento
+  - 2026-12-25 | Instagram | Parte dos paulistanos deixa a capital no fim do ano, mas a cidade ainda oferece 
   - 2026-12-23 | Guia Folha | Mostras sobre IA, futebol, fundo do mar e refugiados ficam abertas em São Paulo 
-  - 2026-12-23 | São Paulo Secreto | Após conquistar Beyoncé e Jay-Z, artista de SP ganha exposição no Sesc Belenzinh
+  - 2026-12-23 | Sesc São Paulo | Poéticas de Terreiro: Arte, Ancestralidade e Fundamento
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
   - 2026-12-24 | O GLOBO | Filme com Jade Picon, dramédia francesa e mais: as estreias e os filmes em carta
+  - 2026-12-24 | G1 | 'Cinco Julias', com Jade Picon, estreia nos cinemas da Paraíba
   - 2026-12-24 | Guia Folha | Filme-concerto do BTS e comédia com Jade Picon chegam aos cinemas; veja as estre
-  - 2026-12-23 | Ingresso.com | Sobre o filme Festival Terror no Cinema: Pré-estreia Enterre Seus Mortos + Sessã
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
   - 2026-12-22 | São Paulo para Crianças | Shows nacionais em São Paulo em 2027: veja a agenda para curtir música ao vivo
   - 2026-12-22 | 89 A Rádio Rock | Jelusick no Brasil 2027: datas e ingressos
-  - 2026-12-21 | O GLOBO | 'Achei que minha realidade estava longe de lotar um Maracanã', diz Xuxa, que tem
+  - 2026-12-21 | Wikimetal | Alanis Morissette no Brasil: Ingressos à venda para show extra em São Paulo
 
 ## Notícias: Teatro
-Lidas: 100 | guardadas: 12
+Lidas: 98 | guardadas: 12
+  - 2026-12-24 | Viva a Cidade | Retrospectiva do Teatro em 2026
+  - 2026-12-23 | Sesc São Paulo | Obras de Ilo Krugli abrem a temporada do teatro infantil no Consolação
   - 2026-12-23 | Viva a Cidade | Nós, Ursos volta ao cartaz no Teatro Itália em março de 2027
-  - 2026-12-23 | Viva a Cidade | Musical "Victor ou Victória" ganha temporada no Bradesco
-  - 2026-12-23 | Soda Pop | Vera Fischer estreia novo espetáculo em São Paulo
 
 ## Notícias: Imprensa popular
-Lidas: 100 | guardadas: 10
-  - 2026-12-24 | Brasil de Fato | Poças de garimpo contaminadas por cianeto ameaçam indígenas na Amazônia
-  - 2026-12-24 | Brasil de Fato | Eleições no Brasil, tragédias climáticas e protestos pelo mundo: 15 imagens que 
-  - 2026-12-24 | Brasil de Fato | Brasil repudia ameaças dos EUA contra Cuba e alerta para risco de escalada na re
+Lidas: 100 | guardadas: 8
+  - 2026-12-24 | Brasil de Fato | Amigos mobilizam campanha de apoio à jornalista Rosina Duarte e ao fotógrafo Lui
+  - 2026-12-24 | Brasil de Fato | Projeto ‘O Mundo de Zack’ mostra que a luta contra o racismo começa na escola
+  - 2026-12-24 | Brasil de Fato | 2026, o ano em que vivemos em perigo: análise dos jornalistas do Sul21, Matinal 
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
+  - 2026-12-24 | Brasil de Fato | De patrimônio histórico a fonte de renda: como a Grande Muralha da China impulsi
   - 2026-12-23 | Brasil de Fato | Frei Gustavo Medela cobra papel do Estado pelos mais pobres e critica consumismo
   - 2026-12-23 | Brasil de Fato | ‘Marina Silva é importante para consolidação do Brasil como liderança climática’
-  - 2026-12-22 | Brasil de Fato | Base em Daxing mostra como a China leva robôs e economia digital ao Brasil e à A
 
 ## Notícias: Restaurantes (crítica)
 Lidas: 100 | guardadas: 10
@@ -402,31 +395,31 @@ Lidas: 100 | guardadas: 10
 
 ## Notícias: Restaurantes (jornais especializados)
 Lidas: 100 | guardadas: 10
+  - 2026-12-25 | Guia Folha | Baladas, restaurantes, bares e hotéis da capital paulista têm agenda plural para
+  - 2026-12-24 | Globo | Festas de fim de ano em São Paulo: o menu de Emmanuel Bassoleil é uma boa pedida
   - 2026-12-23 | VEJA SÃO PAULO | As grandes estreias: seleção dos melhores restaurantes abertos em 2026
-  - 2026-12-23 | VEJA SÃO PAULO | Os melhores bares inaugurados em 2026 em São Paulo | Notas Etílicas - Por Saulo 
-  - 2026-12-23 | Globo | Dupla de especialistas: a chef Morena Leite e o sommelier Manoel Beato falam sob
 
 ## Notícias: Restaurantes (Michelin)
-Lidas: 11 | guardadas: 6
+Lidas: 47 | guardadas: 10
+  - 2026-12-23 | GZH | Conheça a trufa gaúcha de R$ 8 mil o quilo que conquistou restaurantes estrelado
   - 2026-12-23 | Folha de S.Paulo | O que está por trás de o Guia Michelin conseguir avaliar milhares de restaurante
-  - 2026-12-15 | ELLE Brasil | 5 restaurantes estrelados em São Paulo com benefícios Mastercard
-  - 2026-12-15 | Portal Business | Iguatemi São Paulo terá terraço gastronômico de R$ 296 milhões com filial de res
+  - 2026-12-20 | Folha de S.Paulo | Saiba como lavar e quando é preciso trocar dez utensílios usados na cozinha
 
 ## Notícias: Restaurantes (cozinhas do mundo)
 Lidas: 72 | guardadas: 10
   - 2026-12-23 | Portal Business | Congonhas terá restaurantes de chefs reconhecidos pelo Guia Michelin em expansão
-  - 2026-12-22 | Estadão | 23 restaurantes que ficam abertos em São Paulo no fim de ano
   - 2026-12-22 | CNN Brasil | Restaurantes abertos entre Natal e Ano-Novo em São Paulo
+  - 2026-12-22 | TRÄMP | Vai ficar em SP? 15 restaurantes abertos entre o Natal e o Ano Novo
 
 ## Notícias: Pizzarias e hamburguerias
-Lidas: 72 | guardadas: 10
+Lidas: 71 | guardadas: 10
   - 2026-12-23 | Brazil Journal | A La Braciera quer escalar sua pizza napolitana. É a receita dessa rodada
+  - 2026-12-23 | sounews.com.br | Bombeiros extinguem princípio de incêndio em pizzaria em Sapezal
   - 2026-12-21 | 3 Talheres | Cabana Burger Botafogo abre na Voluntários da Pátria com hambúrguer de wagyu
-  - 2026-12-21 | 3 Talheres | Cabana Burger: a rede paulista de hambúrgueres
 
 ## Notícias: Restaurantes em alta
-Lidas: 73 | guardadas: 10
-  - 2026-12-23 | Estadão | Depois de triplicar volume de crédito para restaurantes, iFood mira outros setor
+Lidas: 72 | guardadas: 10
+  - 2026-12-24 | Paracatu News | Chef propõe ceia de Natal com ingredientes da culinária mineira
   - 2026-12-22 | O Tempo | Parrachos de Perobas: piscinas naturais no RN e gastronomia com toque mineiro
   - 2026-12-21 | Estadão | Restaurantes que ficam abertos em São Paulo no fim de ano
 
@@ -440,13 +433,13 @@ Lidas: 100 | guardadas: 10
 Lidas: 100 | guardadas: 10
   - 2026-12-17 | Quatro cinco um | Micheliny Verunschk e Julia Codo vencem o 19º Prêmio São Paulo de Literatura
   - 2026-12-17 | agenciasp.sp.gov.br | Confira os romances vencedores da 19ª edição do Prêmio São Paulo de Literatura
-  - 2026-12-16 | O GLOBO | Micheliny Verunschk e Julia Codo vencem Prêmio São Paulo de Literatura
+  - 2026-12-16 | Portal ABC do ABC | Dois romances vencem o Prêmio São Paulo de Literatura
 
 ## Notícias: Editais: cinema e audiovisual
-Lidas: 69 | guardadas: 4
+Lidas: 70 | guardadas: 4
+  - 2026-12-24 | Portal ABC do ABC | Funarte prorroga edital para ocupação gratuita em SP
   - 2026-12-11 | TELA VIVA News | THEREZA Residência Artística lança edital nacional para programa de roteiro em S
   - 2026-12-08 | Tribuna do Sertão | Ambev abre inscrições para edital que beneficiará 250 blocos independentes de Sã
-  - 2026-10-28 | Agência Brasil | BNDES anuncia projetos selecionados no Edital de Cinema 2026 | Radioagência Naci
 
 ## Notícias: Editais: teatro, música e festivais
 Lidas: 75 | guardadas: 3
@@ -457,14 +450,14 @@ Lidas: 75 | guardadas: 3
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 13
   - 2026-12-18 | Dasartes | Descubra as exposições já confirmadas em 2027
-  - 2026-12-17 | Dasartes | Sesc Parque Dom Pedro II inaugura com exposição sobre o rio Tamanduateí
   - 2026-12-17 | Dasartes | Operação Lorca | Instituto Cervantes
+  - 2026-12-13 | Dasartes | Miró: Mestre das Formas | MAB FAAP
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
+  - 2026-12-24 | Band | Kanye West celebra união com Bianca Censori em cerimônia dentro de iglu
+  - 2026-12-24 | Ingresso.com | LINKIN PARK: UNSHATTER
   - 2026-12-24 | O GLOBO | BK e Arlindinho vão participar de show de Natal em Copacabana
-  - 2026-12-24 | 89 A Rádio Rock | Marcelo D2 — RockBase · 89 A Rádio Rock
-  - 2026-12-24 | OFuxico | Kanye West nega renovação de votos e explica: ‘Foi o nosso casamento’
 
 ## Editais e incentivos (Prefeitura de São Paulo)
 URL: https://prefeitura.sp.gov.br/cultura/editais/

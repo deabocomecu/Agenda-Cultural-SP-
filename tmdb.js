@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "filmes": [
   {
    "id": 1470173,
@@ -90,38 +90,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1364953"
   },
   {
-   "id": 1454680,
-   "t": "Victor, como Hugo",
-   "d": "2026-12-24",
-   "p": "/n9cEIvxhT5KVIUP8wIRqze08WEc.jpg",
-   "s": "Inspirado por Victor Hugo, o ator Robert Zucchini carrega consigo uma doce melancolia quando não está no palco. Todas as noites, ele lota as salas de espetáculos, transmitindo seu amor pelas palavras. Até o dia em que reaparece sua filha, q",
+   "id": 1280405,
+   "t": "Guardiões do Reino",
+   "d": "2027-01-14",
+   "p": "/c1W7gyvpfu92ZkB7oPkRabgu9Uh.jpg",
+   "s": "No Reino de Castília, o jovem entregador Arthur vê seu sonho de ser barbeiro interrompido quando se torna o único capaz de resgatar os sete herdeiros reais sequestrados. Transformado em pai do dia para a noite, ele precisa proteger os bebês",
    "g": [
-    "Drama",
-    "Comédia"
+    "Animação",
+    "Família",
+    "Fantasia"
    ],
-   "n": 6.0,
-   "sc": -0.05,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1454680"
-  },
-  {
-   "id": 1216052,
-   "t": "Oceânico",
-   "d": "2026-12-24",
-   "p": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
-   "s": "Adyr, uma brilhante cientista que trabalha em uma universidade pública no Rio de Janeiro, desenvolve pesquisas de ponta com psicodélicos para tratar o alcoolismo, a doença que matou seu marido. Quando ela se torna alvo de um grupo interessa",
-   "g": [
-    "Drama",
-    "Thriller"
-   ],
-   "n": 0,
-   "sc": 0.05,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1216052"
+   "n": 7.8,
+   "sc": 0.14,
+   "tag": "Combina com você",
+   "motivo": "Você costuma gostar de: Família, Animação, Fantasia.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1280405"
   },
   {
    "id": 1381273,
@@ -156,22 +140,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1591027"
   },
   {
-   "id": 1443069,
-   "t": "3xHelô",
-   "d": "2026-12-31",
-   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
-   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
-   "g": [
-    "Drama"
-   ],
-   "n": 0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1443069"
-  },
-  {
    "id": 1536433,
    "t": "Chicas tristes",
    "d": "2026-12-31",
@@ -186,6 +154,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1536433"
+  },
+  {
+   "id": 1443069,
+   "t": "3xHelô",
+   "d": "2026-12-31",
+   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
+   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1443069"
   },
   {
    "id": 1199179,
@@ -215,7 +199,7 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 6.4,
+   "n": 7.0,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
@@ -354,6 +338,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1717013"
   },
   {
+   "id": 1422041,
+   "t": "A Bola Preta",
+   "d": "2027-01-14",
+   "p": "/66Pj7O90qWce4pYZYKriVkFNcOS.jpg",
+   "s": "As histórias de três homens cujas vidas estão intimamente ligadas pelo desejo, pela dor e pela herança, ao longo de três épocas diferentes: 1932, 1937 e 2017.",
+   "g": [
+    "Drama",
+    "Guerra"
+   ],
+   "n": 7.8,
+   "sc": -0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1422041"
+  },
+  {
    "id": 1440769,
    "t": "Beekeeper 2: Sem Perdão",
    "d": "2027-01-14",
@@ -439,6 +440,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1719552"
   },
   {
+   "id": 1858269,
+   "t": "Asfixia",
+   "d": "2026-12-01",
+   "p": "/lSDnXX5UvOaZWwEYorXc5AUAGWH.jpg",
+   "s": "Após começar a ter visões perturbadoras e ouvir vozes inexplicáveis, Amanda vê sua rotina desmoronar entre assombros e pesadelos cada vez mais intensos. Ao passar dos dias, ela mergulha em uma experiência sufocante na qual deverá enfrentar ",
+   "g": [
+    "Drama",
+    "Terror"
+   ],
+   "n": 0,
+   "sc": 0.15,
+   "tag": "Combina com você",
+   "motivo": "Você costuma gostar de: Terror.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1858269"
+  },
+  {
    "id": 1379486,
    "t": "Psicopata Vitoriana",
    "d": "2026-12-03",
@@ -448,30 +466,12 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.3,
+   "n": 6.4,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1379486"
-  },
-  {
-   "id": 1280405,
-   "t": "Guardiões do Reino",
-   "d": "2026-12-03",
-   "p": "/c1W7gyvpfu92ZkB7oPkRabgu9Uh.jpg",
-   "s": "No Reino de Castília, o jovem entregador Arthur vê seu sonho de ser barbeiro interrompido quando se torna o único capaz de resgatar os sete herdeiros reais sequestrados. Transformado em pai do dia para a noite, ele precisa proteger os bebês",
-   "g": [
-    "Animação",
-    "Família",
-    "Fantasia"
-   ],
-   "n": 7.8,
-   "sc": 0.14,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Família, Animação, Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1280405"
   },
   {
    "id": 656908,
@@ -509,6 +509,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1286656"
   },
   {
+   "id": 1299329,
+   "t": "Josephine: Fragmentos de um Crime",
+   "d": "2026-11-19",
+   "p": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
+   "s": "Depois que Josephine, de 8 anos, testemunha acidentalmente um crime no Golden Gate Park, ela age em busca de uma maneira de recuperar o controle de sua segurança, enquanto os adultos não conseguem consolá-la.",
+   "g": [
+    "Drama",
+    "Crime"
+   ],
+   "n": 8.6,
+   "sc": 0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1299329"
+  },
+  {
    "id": 1061798,
    "t": "Jim Queen à la recherche de la Chloroqueer",
    "d": "2026-11-19",
@@ -526,21 +543,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1061798"
   },
   {
-   "id": 1299329,
-   "t": "Josephine: Fragmentos de um Crime",
+   "id": 1598234,
+   "t": "O Projeto",
    "d": "2026-11-19",
-   "p": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
-   "s": "Depois que Josephine, de 8 anos, testemunha acidentalmente um crime no Golden Gate Park, ela age em busca de uma maneira de recuperar o controle de sua segurança, enquanto os adultos não conseguem consolá-la.",
+   "p": "/t3YWqHwTaMKk7JZxBDVUlFNrvvr.jpg",
+   "s": "Investigação de como o privilégio branco ainda molda todos os aspectos das sociedades ao redor do mundo, sobretudo no Brasil. Dois ativistas, uma brasileira e um suíço, conduzem uma jornada repleta de fatos históricos e depoimentos de grand",
    "g": [
-    "Drama",
-    "Crime"
+    "Documentário"
    ],
-   "n": 8.6,
-   "sc": 0.01,
+   "n": 0,
+   "sc": 0.0,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1299329"
+   "u": "https://www.themoviedb.org/movie/1598234"
   },
   {
    "id": 1280738,
@@ -599,17 +615,17 @@ window.TMDB = {
    "id": 1457866,
    "t": "As Novas Desventuras de Cliff Booth",
    "d": "2026-11-25",
-   "p": "/a4iq22ikbcICABQEvPbbABvI5Rf.jpg",
+   "p": "/yVqtzYkxx8EDEZql4JfBUzCcejq.jpg",
    "s": "Oito anos após os eventos de “Era uma vez em… Hollywood”, Cliff Booth navega pelo sistema de estúdio em seu novo papel como um arrumador.",
    "g": [
-    "Thriller",
     "Comédia",
-    "Drama"
+    "Drama",
+    "Crime"
    ],
    "n": 7.4,
-   "sc": 0.01,
+   "sc": -0.02,
    "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
+   "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1457866"
   },
@@ -941,6 +957,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/26606"
   },
   {
+   "id": 87308,
+   "t": "Shirin",
+   "d": "2026-12-13",
+   "p": "/tAGQbQ9Qt5JQMFXuJIvXY6JLf1z.jpg",
+   "s": "Mais de 100 atrizes iranianas de teatro e cinema, além de Juliette Binoche, assistem a um longa-metragem adaptado de uma obra do século XII do grande poeta persa Nezami Ganjavi. Ouvimos o filme, mas vemos apenas sua plateia.",
+   "g": [
+    "Drama"
+   ],
+   "n": 6.2,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/87308"
+  },
+  {
    "id": 50254,
    "t": "Edvard Munch",
    "d": "2026-12-15",
@@ -957,6 +989,40 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/50254"
+  },
+  {
+   "id": 1454680,
+   "t": "Victor, como Hugo",
+   "d": "2026-12-24",
+   "p": "/n9cEIvxhT5KVIUP8wIRqze08WEc.jpg",
+   "s": "Inspirado por Victor Hugo, o ator Robert Zucchini carrega consigo uma doce melancolia quando não está no palco. Todas as noites, ele lota as salas de espetáculos, transmitindo seu amor pelas palavras. Até o dia em que reaparece sua filha, q",
+   "g": [
+    "Drama",
+    "Comédia"
+   ],
+   "n": 6.0,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1454680"
+  },
+  {
+   "id": 1216052,
+   "t": "Oceânico",
+   "d": "2026-12-24",
+   "p": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
+   "s": "Adyr, uma brilhante cientista que trabalha em uma universidade pública no Rio de Janeiro, desenvolve pesquisas de ponta com psicodélicos para tratar o alcoolismo, a doença que matou seu marido. Quando ela se torna alvo de um grupo interessa",
+   "g": [
+    "Drama",
+    "Thriller"
+   ],
+   "n": 0,
+   "sc": 0.05,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Thriller.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1216052"
   }
  ]
 };
