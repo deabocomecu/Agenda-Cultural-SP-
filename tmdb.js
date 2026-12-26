@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "filmes": [
   {
    "id": 1470173,
@@ -108,24 +108,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1280405"
   },
   {
-   "id": 1381273,
-   "t": "Tigre de Papel",
-   "d": "2026-12-25",
-   "p": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
-   "s": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio ",
-   "g": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "n": 7.1,
-   "sc": 0.05,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1381273"
-  },
-  {
    "id": 1591027,
    "t": "Tadaima",
    "d": "2026-12-31",
@@ -199,7 +181,7 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 7.0,
+   "n": 7.5,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
@@ -466,7 +448,7 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.4,
+   "n": 6.3,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
@@ -750,21 +732,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1376415"
   },
   {
-   "id": 1541094,
-   "t": "Dona Onete: Meu Coração Neste Pedacinho Aqui",
+   "id": 1757371,
+   "t": "Alucinação",
    "d": "2026-11-26",
-   "p": "/eEfgJczx8LaA3xwxB5FgaBWIbhc.jpg",
-   "s": "Professora, militante e guardiã de saberes amazônicos, Dona Onete se tornou uma estrela da música aos 72 anos, mas sua história começou muito antes. Neste documentário filmado entre rios e matas do Pará, Onete canta os banzeiros, os botos e",
+   "p": "/yICJ7zarN4elFfIRueWZOSVQsX1.jpg",
+   "s": "O documentário parte do famoso disco de Belchior, lançado em 1976, para construir uma crônica do Brasil dos anos 1970, caracterizado por uma geração que tentou mudar o mundo, mas acabou ceifada por ditaduras ou cooptada pelo dinheiro.",
    "g": [
-    "Documentário",
-    "Música"
+    "Documentário"
    ],
-   "n": 0,
+   "n": 7.0,
    "sc": 0.0,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1541094"
+   "u": "https://www.themoviedb.org/movie/1757371"
   },
   {
    "id": 1824086,
@@ -886,24 +867,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/464198"
   },
   {
-   "id": 1154304,
-   "t": "Búfalo Kids",
-   "d": "2026-12-03",
-   "p": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
-   "s": "Mary e Tom são irmãos irlandeses órfãos que chegam à cidade de Nova York em um navio transatlântico em 1886 e rapidamente se veem em uma jornada selvagem pelo país a bordo de um \"Trem Órfão\" transcontinental, onde conhecem um novo amigo ext",
-   "g": [
-    "Animação",
-    "Aventura",
-    "Comédia"
-   ],
-   "n": 7.1,
-   "sc": 0.08,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Família, Animação.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1154304"
-  },
-  {
    "id": 23446,
    "t": "One Piece: Aventura na Ilha Espiral",
    "d": "2026-12-10",
@@ -973,6 +936,24 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/87308"
   },
   {
+   "id": 1872848,
+   "t": "Espiral",
+   "d": "2026-12-14",
+   "p": "/mzXoDM9vXCtnQXuDlLmICJNLL3S.jpg",
+   "s": "",
+   "g": [
+    "Drama",
+    "Fantasia",
+    "Thriller"
+   ],
+   "n": 0,
+   "sc": 0.09,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Fantasia, Thriller.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1872848"
+  },
+  {
    "id": 50254,
    "t": "Edvard Munch",
    "d": "2026-12-15",
@@ -1023,6 +1004,24 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1216052"
+  },
+  {
+   "id": 1381273,
+   "t": "Tigre de Papel",
+   "d": "2026-12-25",
+   "p": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+   "s": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio ",
+   "g": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "n": 7.1,
+   "sc": 0.05,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Thriller.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1381273"
   }
  ]
 };

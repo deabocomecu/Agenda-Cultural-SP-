@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.AUTO = {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "eventos": [
   {
    "id": "auto-02fe9aa6fc",
@@ -409,23 +409,6 @@ window.AUTO = {
    "auto": true,
    "img": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/21028/file/optimized-3076535b1ca6c4d20fec2cbd7406ef17.jpeg",
    "fim": "2027-04-11"
-  },
-  {
-   "id": "auto-f027bba5c6",
-   "titulo": "Cogumelindie Especial Tame Impala",
-   "artistas": [
-    "Tame Impala"
-   ],
-   "data": "2027-01-23",
-   "local": "Sympla busca: Tame Impala",
-   "bairro": "",
-   "cat": "show",
-   "preco": "",
-   "destaque": "Achado automaticamente em Sympla busca: Tame Impala. Cita: Tame Impala.",
-   "link": "https://www.sympla.com.br/evento/cogumelindie-especial-tame-impala-23-01-cortina/3684939",
-   "fonte": "Sympla busca: Tame Impala",
-   "auto": true,
-   "img": "https://images.sympla.com.br/6b255f5493614-lg.jpg"
   }
  ]
 };
