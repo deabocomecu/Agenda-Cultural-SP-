@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "filmes": [
   {
    "id": 1470173,
@@ -108,6 +108,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1280405"
   },
   {
+   "id": 1443069,
+   "t": "3xHelô",
+   "d": "2026-12-31",
+   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
+   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1443069"
+  },
+  {
    "id": 1591027,
    "t": "Tadaima",
    "d": "2026-12-31",
@@ -138,22 +154,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1536433"
   },
   {
-   "id": 1443069,
-   "t": "3xHelô",
-   "d": "2026-12-31",
-   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
-   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
-   "g": [
-    "Drama"
-   ],
-   "n": 0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1443069"
-  },
-  {
    "id": 1199179,
    "t": "Uivo de Inverno",
    "d": "2026-12-31",
@@ -181,7 +181,7 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 7.5,
+   "n": 7.4,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
@@ -237,22 +237,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1701996"
   },
   {
-   "id": 1021848,
-   "t": "Rainha ao Mar",
-   "d": "2027-01-07",
-   "p": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
-   "s": "Ao ver a mãe idosa sofrendo de demência em estágio avançado, Amanda volta para Londres com a filha adolescente. Amanda e seu padrasto se encontram divididos por um conflito moral: Leslie ainda é capaz de tomar decisões críticas? Se não, que",
-   "g": [
-    "Drama"
-   ],
-   "n": 7.5,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1021848"
-  },
-  {
    "id": 587357,
    "t": "Senhorita Moxy",
    "d": "2027-01-07",
@@ -269,6 +253,22 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/587357"
+  },
+  {
+   "id": 1021848,
+   "t": "Rainha ao Mar",
+   "d": "2027-01-07",
+   "p": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
+   "s": "Ao ver a mãe idosa sofrendo de demência em estágio avançado, Amanda volta para Londres com a filha adolescente. Amanda e seu padrasto se encontram divididos por um conflito moral: Leslie ainda é capaz de tomar decisões críticas? Se não, que",
+   "g": [
+    "Drama"
+   ],
+   "n": 7.5,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1021848"
   },
   {
    "id": 1291712,
@@ -355,22 +355,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1440769"
   },
   {
-   "id": 1599230,
-   "t": "Elsinore",
-   "d": "2027-01-14",
-   "p": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
-   "s": "",
-   "g": [
-    "Drama"
-   ],
-   "n": 8.1,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1599230"
-  },
-  {
    "id": 621304,
    "t": "Filhos de Sangue e Osso",
    "d": "2027-01-14",
@@ -389,6 +373,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/621304"
   },
   {
+   "id": 1599230,
+   "t": "Elsinore",
+   "d": "2027-01-14",
+   "p": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+   "s": "",
+   "g": [
+    "Drama"
+   ],
+   "n": 8.1,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1599230"
+  },
+  {
    "id": 1684188,
    "t": "Eu, a Kombi e a Garotinha que Encontrei no Meio do Caminho",
    "d": "2027-01-16",
@@ -403,23 +403,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1684188"
-  },
-  {
-   "id": 1719552,
-   "t": "JLI JIS",
-   "d": "2027-01-19",
-   "p": "/hKTrKAzyxJ1N9JjNZgNRsxQSs1Z.jpg",
-   "s": "JLI JIS é um curta-metragem filmado em áreas do interior da Paraíba.",
-   "g": [
-    "Drama",
-    "Documentário"
-   ],
-   "n": 0,
-   "sc": -0.01,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1719552"
   },
   {
    "id": 1858269,
@@ -448,7 +431,7 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.3,
+   "n": 6.2,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
@@ -500,7 +483,7 @@ window.TMDB = {
     "Drama",
     "Crime"
    ],
-   "n": 8.6,
+   "n": 8.5,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "",
@@ -523,22 +506,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1061798"
-  },
-  {
-   "id": 1598234,
-   "t": "O Projeto",
-   "d": "2026-11-19",
-   "p": "/t3YWqHwTaMKk7JZxBDVUlFNrvvr.jpg",
-   "s": "Investigação de como o privilégio branco ainda molda todos os aspectos das sociedades ao redor do mundo, sobretudo no Brasil. Dois ativistas, uma brasileira e um suíço, conduzem uma jornada repleta de fatos históricos e depoimentos de grand",
-   "g": [
-    "Documentário"
-   ],
-   "n": 0,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1598234"
   },
   {
    "id": 1280738,
@@ -569,7 +536,7 @@ window.TMDB = {
     "Crime",
     "Thriller"
    ],
-   "n": 7.3,
+   "n": 7.4,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -586,7 +553,7 @@ window.TMDB = {
     "Crime",
     "Drama"
    ],
-   "n": 7.9,
+   "n": 8.0,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "",
@@ -601,7 +568,6 @@ window.TMDB = {
    "s": "Oito anos após os eventos de “Era uma vez em… Hollywood”, Cliff Booth navega pelo sistema de estúdio em seu novo papel como um arrumador.",
    "g": [
     "Comédia",
-    "Drama",
     "Crime"
    ],
    "n": 7.4,
@@ -620,7 +586,7 @@ window.TMDB = {
    "g": [
     "Documentário"
    ],
-   "n": 8.3,
+   "n": 8.2,
    "sc": 0.0,
    "tag": "Na sua watchlist",
    "motivo": "Você marcou no Letterboxd para ver.",
@@ -740,7 +706,7 @@ window.TMDB = {
    "g": [
     "Documentário"
    ],
-   "n": 7.0,
+   "n": 8.5,
    "sc": 0.0,
    "tag": "Talvez",
    "motivo": "",
@@ -867,22 +833,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/464198"
   },
   {
-   "id": 23446,
-   "t": "One Piece: Aventura na Ilha Espiral",
-   "d": "2026-12-10",
-   "p": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
-   "s": "Luffy e sua tripulação têm o Going Merry roubado e acabam envolvidos em uma disputa pelo Relógio de Diamante, cobiçado por diferentes grupos de piratas. Quando Nami é sequestrada e forçada a se casar com o temido Rei Urso, os Chapéus de Pal",
+   "id": 1154304,
+   "t": "Búfalo Kids",
+   "d": "2026-12-03",
+   "p": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
+   "s": "Mary e Tom são irmãos irlandeses órfãos que chegam à cidade de Nova York em um navio transatlântico em 1886 e rapidamente se veem em uma jornada selvagem pelo país a bordo de um \"Trem Órfão\" transcontinental, onde conhecem um novo amigo ext",
    "g": [
-    "Ação",
     "Animação",
-    "Aventura"
+    "Aventura",
+    "Comédia"
    ],
-   "n": 6.8,
-   "sc": -0.03,
+   "n": 7.1,
+   "sc": 0.08,
    "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação.",
+   "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/23446"
+   "u": "https://www.themoviedb.org/movie/1154304"
   },
   {
    "id": 44725,
@@ -901,6 +867,24 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/44725"
+  },
+  {
+   "id": 23446,
+   "t": "One Piece: Aventura na Ilha Espiral",
+   "d": "2026-12-10",
+   "p": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
+   "s": "Luffy e sua tripulação têm o Going Merry roubado e acabam envolvidos em uma disputa pelo Relógio de Diamante, cobiçado por diferentes grupos de piratas. Quando Nami é sequestrada e forçada a se casar com o temido Rei Urso, os Chapéus de Pal",
+   "g": [
+    "Ação",
+    "Animação",
+    "Aventura"
+   ],
+   "n": 6.8,
+   "sc": -0.03,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/23446"
   },
   {
    "id": 26606,
@@ -972,21 +956,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/50254"
   },
   {
-   "id": 1454680,
-   "t": "Victor, como Hugo",
-   "d": "2026-12-24",
-   "p": "/n9cEIvxhT5KVIUP8wIRqze08WEc.jpg",
-   "s": "Inspirado por Victor Hugo, o ator Robert Zucchini carrega consigo uma doce melancolia quando não está no palco. Todas as noites, ele lota as salas de espetáculos, transmitindo seu amor pelas palavras. Até o dia em que reaparece sua filha, q",
+   "id": 1881058,
+   "t": "MARTA",
+   "d": "2026-12-23",
+   "p": "/re0EgoLbmKg9pivI6H8YIFopdtd.jpg",
+   "s": "Marta, uma adolescente de 16 anos, vive sob o controle de uma mãe religiosa que a prepara para o convento. Ao se apaixonar por Francisco, o jovem jardineiro da propriedade, desperta em si o desejo de amor e liberdade. Quando a mãe descobre ",
    "g": [
-    "Drama",
-    "Comédia"
+    "Drama"
    ],
-   "n": 6.0,
-   "sc": -0.05,
+   "n": 0,
+   "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1454680"
+   "u": "https://www.themoviedb.org/movie/1881058"
   },
   {
    "id": 1216052,
@@ -1004,6 +987,23 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1216052"
+  },
+  {
+   "id": 1454680,
+   "t": "Victor, como Hugo",
+   "d": "2026-12-24",
+   "p": "/n9cEIvxhT5KVIUP8wIRqze08WEc.jpg",
+   "s": "Inspirado por Victor Hugo, o ator Robert Zucchini carrega consigo uma doce melancolia quando não está no palco. Todas as noites, ele lota as salas de espetáculos, transmitindo seu amor pelas palavras. Até o dia em que reaparece sua filha, q",
+   "g": [
+    "Drama",
+    "Comédia"
+   ],
+   "n": 6.0,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1454680"
   },
   {
    "id": 1381273,
