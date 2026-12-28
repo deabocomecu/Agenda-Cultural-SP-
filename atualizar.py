@@ -773,7 +773,7 @@ def shows_em_bloco(corpo, url):
 GOSTO_DRILL = ["Vandal", "Leall", "L7NNON", "Papatinho", "Nice Flaco",
                "Orochi", "Cabelinho", "MC Poze do Rodo", "Bielzin", "PL Quest",
                "Kira2k", "Ryzen", "Younggus",
-               "Rameme", "Delcu", "Christopher Luz", "Vita Trindade", "Katy da Voz", "Mahina Starlight", "Rafa Duartt",
+               "Rameme", "Ramemes", "Delcu", "Christopher Luz", "Vita Trindade", "Katy da Voz", "Mahina Starlight", "Rafa Duartt",
                "Baile do Gato", "Kat Klub", "Sadbaile", "Baile do Ramemes", "Club da DZ7"]
 
 
@@ -832,6 +832,7 @@ FILTRO_TEMA["editais"] = re.compile(r"edital|editais|inscri|fomento|pr[eê]mio|c
 OUTRAS_CIDADES = r"Rio de Janeiro|\bRio\b|Copacabana|Nova York|Curitiba|Uberl[aâ]ndia|Belo Horizonte|Salvador|Recife|Bras[ií]lia|Lisboa|Goi[aáâ]s|Tocantins|Bahia|Paran[aáà]|\bDF\b|Campo Grande|\bMS\b|Mato Grosso|Pernambuco|Cear[aá]|Maranh[aã]o|Amazonas|Minas Gerais|Santa Catarina|Rio Grande do Sul|Fortaleza|Natal\\b|Porto Alegre|Manaus|Bel[eé]m|Florian[oó]polis|Goi[aâ]nia|Cuiab[aá]|S[aã]o Lu[ií]s|Vit[oó]ria"
 FILTRO_NEG = {  # sempre corta
     "comer": re.compile(r"morto|morre|tiro\b|assassin|preso\b|pol[ií]cia|MasterChef|Bob Esponja|Tartarugas Ninja", re.I),
+    "drill": re.compile(r"\bPM\b|pol[ií]cia|policial|dispers|recolhe|encerra|apreend|preso\b|presos\b|morto|morre|tiro\b|assassin|crime|B[uú]zios|Piracicaba|futebol|\bjogo\b", re.I),
     "editais": re.compile(r"concurso p[uú]blico|concursos?\b|vagas?\b|professor titular|cargos?\b|cursos? gratuitos?", re.I),
     "artistas": re.compile(r"ao vivo|onde assistir|\bx\b|DAZN|palpite|escala[cç]|futebol|handebol|basquete|v[oô]lei|\bjogo\b(?! gratuito)|McDonald|Burger King|brindes", re.I),
 }
