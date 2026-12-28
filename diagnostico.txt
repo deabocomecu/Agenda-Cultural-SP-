@@ -1,7 +1,7 @@
-Rodou em 27/12/2026 06:23 (Brasília)
+Rodou em 28/12/2026 06:44 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=2, card=10, corpo=7, h1=145, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=2, card=8, corpo=7, h1=148, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -17,16 +17,17 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 134355 caracteres
-Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 132857 caracteres
+Links candidatos: 22 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
 Guardados depois do filtro: 0
 
 ## Sympla (home)
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 158773 caracteres
+Tamanho: 184326 caracteres
 Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
   [lido] 01/05/2027  | AYRTON SENNA RACING DAY
   [lido] 06/02/2027  | CARNAVAL DA GAROA
@@ -58,9 +59,9 @@ Links candidatos: 9 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achado
   (sem data) https://pinacoteca.org.br/programacao/exposicoes/nos-jovens/ | Nós, Jovens :: DEPOIS DO TÍTULO: Exposições: Nós, Jovens Sobre a exposição “Nós, Jovens” reúne reproduções de vinte obras criadas por adolescentes que cumprem medida socioeducativa em São Paulo e por jovens em uma instituição de custódia em West Yorkshire, na Inglaterra, durante oficinas de e || DATAS NO TEXTO: ..., durante oficinas de experimentação plástica realizadas entre abril e julho de 2026. Ao todo, foram doze oficinas realizadas simultaneamente em... || ...ceria entre o projeto e a University of Warwick, no Reino Unido. E até o fim de 2026, o projeto lança uma publicação digital bilíngue e gratuita... || ...ndations for Change . SERVIÇO Autoclassificação indicativa: Livre Em cartaz:
 Guardados depois do filtro: 7
   - 2026-05-16 | Beatriz Milhazes: gravuras do acervo da Pinacoteca de São Paulo | https://pinacoteca.org.br/programacao/exposicoes/beatriz-milhazes/
-  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
   - 2026-09-05 | Luana Vitra: Bandeira Branca | https://pinacoteca.org.br/programacao/exposicoes/luana-vitra-bandeira-branca/
   - 2026-09-05 | Vídeos do acervo | https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/
+  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
   - 2026-10-17 | Hyundai Translocal Series: Via Satélite | https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/
   - 2026-11-07 | Sara Ramo: a fúria dos restos vivos | https://pinacoteca.org.br/programacao/exposicoes/sara-ramo/
   - 2026-11-28 | Hyundai Translocal Series: Via Satélite | https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/
@@ -102,10 +103,10 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 560449 caracteres
+Tamanho: 567402 caracteres
 Links candidatos: 9 | páginas sem data: 2 | falhas ao abrir: 0 | eventos achados: 5
   (sem data) https://museuafrobrasil.org.br/exposicao/benca/ | Bença! O Quilombo do Jaó pelo Olhar das Crianças :: DEPOIS DO TÍTULO: Bença! O Quilombo do Jaó pelo Olhar das Crianças Esta exposição nasce de encontros: entre o Museu Afro Brasil Emanoel Araujo e o Quilombo do Jaó, entre gerações e, sobretudo, entre olhares. Realizada a partir da oficina “Olhares de Dentro – Quilombo do Jaó”, m || DATAS NO TEXTO: ...ns Campos retratada por Emanuele Ana Julia Martins da Silva [Quilombo do Jaó] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...s Oliveira Campos (Itapeva, São Paulo, Brasil, 2010) [Ninho do João de barro] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...pos (Itapeva, São Paulo, Brasil, 2010) 
-  (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: (nenhuma data no texto)
+  (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: ... do mab Planeje sua visita / Visitas agendadas Rede de Acervos Afro-brasileiros 2026 guia Digital Bença! O Quilombo do Jaó pelo Olhar das Crianç...
 Guardados depois do filtro: 5
   - 2026-06-26 | Afríquia: o artista como colecionador | https://museuafrobrasil.org.br/exposicao/afriquia-o-artista-como-colecionador/
   - 2026-09-26 | NZO | https://museuafrobrasil.org.br/exposicao/nzo-memorias-afro-brasileiras-2/
@@ -117,7 +118,7 @@ Guardados depois do filtro: 5
 URL: https://www.itaucultural.org.br/agenda
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 226539 caracteres
+Tamanho: 225823 caracteres
 Links candidatos: 12 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 3
   (sem data) https://www.itaucultural.org.br/secoes/agenda/a-danca-das-cores-une-tradicao-caribenha-e-artes-visuais-no-palco-do-itau-cultural | “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural :: DEPOIS DO TÍTULO: “A dança das cores” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (quinta-feira), o espetáculo A dança das cores , que celebra  || DATAS NO TEXTO: ...” une tradição caribenha e artes visuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural ... || ...isuais no palco do Itaú Cultural Publicado em 18/11/2026 Atualizado às 16:45 de 24/11/2026 O palco do Itaú Cultural (IC) recebe, em 19 de novembro (qu.
 Guardados depois do filtro: 3
@@ -163,7 +164,7 @@ Guardados depois do filtro: 0
 URL: https://www.casanaturamusical.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 259383 caracteres
+Tamanho: 259421 caracteres
 Links candidatos: 21 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 21
   [lido] 16/01/2027  | Gaby Amarantos
   [lido] 17/01/2027  | Ilú Obá de Min part. MC Tha
@@ -190,7 +191,7 @@ Guardados depois do filtro: 0
 URL: https://museudoipiranga.org.br/exposicoes/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 180301 caracteres
+Tamanho: 180298 caracteres
 Eventos achados no bloco de texto: 1
 Guardados depois do filtro: 1
   - 2026-07-07 | Liberdade: bairro plural | https://museudoipiranga.org.br/exposicoes/
@@ -199,7 +200,7 @@ Guardados depois do filtro: 1
 URL: https://www.sympla.com.br/eventos?s=BK%27
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 75344 caracteres
+Tamanho: 75012 caracteres
 Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -215,7 +216,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Djonga
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 70024 caracteres
+Tamanho: 69818 caracteres
 Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -223,16 +224,15 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Queens%20of%20the%20Stone%20Age
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132291 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+Tamanho: 129779 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Linkin Park
 URL: https://www.sympla.com.br/eventos?s=Linkin%20Park
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 75488 caracteres
+Tamanho: 74912 caracteres
 Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -240,7 +240,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=System%20of%20a%20Down
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 81264 caracteres
+Tamanho: 80317 caracteres
 Links candidatos: 5 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -248,7 +248,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Tame%20Impala
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 70164 caracteres
+Tamanho: 69960 caracteres
 Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 23/01/2027  | Cogumelindie Especial Tame Impala
 Guardados depois do filtro: 1
@@ -258,51 +258,47 @@ Guardados depois do filtro: 1
 URL: https://www.sympla.com.br/eventos?s=Marcelo%20D2
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132200 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+Tamanho: 129688 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Kendrick Lamar
 URL: https://www.sympla.com.br/eventos?s=Kendrick%20Lamar
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132228 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+Tamanho: 129716 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Kanye West
 URL: https://www.sympla.com.br/eventos?s=Kanye%20West
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132200 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+Tamanho: 129688 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Tyler, The Creator
 URL: https://www.sympla.com.br/eventos?s=Tyler%2C%20The%20Creator
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132256 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+Tamanho: 129744 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Sade
 URL: https://www.sympla.com.br/eventos?s=Sade
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132985 caracteres
-Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Tamanho: 132128 caracteres
+Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: ROSALÍA
 URL: https://www.sympla.com.br/eventos?s=ROSAL%C3%8DA
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 70042 caracteres
+Tamanho: 69838 caracteres
 Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -310,25 +306,23 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Frank%20Ocean
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132207 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+Tamanho: 129695 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Childish Gambino
 URL: https://www.sympla.com.br/eventos?s=Childish%20Gambino
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132242 caracteres
-Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+Tamanho: 129730 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Pantera
 URL: https://www.sympla.com.br/eventos?s=Pantera
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 76571 caracteres
+Tamanho: 75990 caracteres
 Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -336,7 +330,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Black%20Sabbath
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 70409 caracteres
+Tamanho: 70205 caracteres
 Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -351,9 +345,9 @@ Filmes candidatos: 86 | guardados: 60
 
 ## Notícias: Exposições
 Lidas: 100 | guardadas: 12
+  - 2026-12-28 | Folha de S.Paulo | Artes viveram turbulência em 2026, com renúncia de júri na Bienal de Veneza
+  - 2026-12-27 | Espaço do Povo | Carteirinha do Sesc é gratuita e dá acesso a piscinas, shows e hospedagem; veja 
   - 2026-12-26 | deeparrival.com | Pinacoteca de São Paulo, ingresso e roteiro de sábado
-  - 2026-12-25 | Folha de S.Paulo | Mônica Bergamo: Sesc Pompeia recebe mostra inédita sobre cinco anos do Sertão Ne
-  - 2026-12-24 | Instagram | Parte dos paulistanos deixa a capital no fim do ano, mas a cidade ainda oferece 
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
@@ -363,21 +357,21 @@ Lidas: 100 | guardadas: 12
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
-  - 2026-12-24 | Rap Mídia | Lauryn Hill em São Paulo 2027: ingressos, preços e horários
-  - 2026-12-22 | São Paulo para Crianças | Shows nacionais em São Paulo em 2027: veja a agenda para curtir música ao vivo
-  - 2026-12-22 | VEJA SÃO PAULO | Black Eyed Peas e João Gomes fazem show gratuito em São Paulo em 2027; saiba com
+  - 2026-12-28 | Guia Folha | Marina Sena promove festa de verão em São Paulo; saiba como comprar ingressos
+  - 2026-12-27 | G1 | Réveillon no litoral de SP, com ingressos que chegam a R$ 3 mil, é suspenso pela
+  - 2026-12-25 | onstage.mus.br | Wu-Tang Clan abre venda de ingressos para show único em São Paulo
 
 ## Notícias: Teatro
-Lidas: 98 | guardadas: 12
+Lidas: 97 | guardadas: 12
   - 2026-12-27 | Guia Folha | 'O Quebra-Nozes' da Cisne Negro Cia. de Dança faz últimas sessões em SP
-  - 2026-12-27 | Cartão de Visita News | Sucesso 'Imagina na Adolescência', de Thaís Vilarinho, ganha segunda temporada e
   - 2026-12-26 | Resenhando | .: “Edifício Solar” expõe segredos de família em comédia de Leonardo Cortez
+  - 2026-12-26 | Tô Na Fama! | Gustavo Mendes começa 2027 com humor e irreverência em nova temporada de ‘Mais A
 
 ## Notícias: Imprensa popular
-Lidas: 100 | guardadas: 7
-  - 2026-12-26 | Brasil de Fato | ‘A resiliência precisa deixar de ser uma operação emergencial e tornar-se uma cu
-  - 2026-12-26 | Brasil de Fato | Shows do Réveillon no Recife começam neste sábado (26); confira a programação
-  - 2026-12-26 | Brasil de Fato | Da misoginia à cristofobia
+Lidas: 100 | guardadas: 9
+  - 2026-12-27 | Brasil de Fato | Farmacinha de Maquiné (RS) transforma trajetória de mulheres em audiolivro e exp
+  - 2026-12-27 | Brasil de Fato | Justiça determina que EBC explique transmissão de show de Roger Waters
+  - 2026-12-27 | Brasil de Fato | PF prende advogado que incitou atentado na posse de Lula em vídeo nas redes soci
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
@@ -393,18 +387,18 @@ Lidas: 100 | guardadas: 10
 
 ## Notícias: Restaurantes (jornais especializados)
 Lidas: 100 | guardadas: 10
+  - 2026-12-28 | Globo | Tudo sobre o La Grande Table, novo restaurante do Plaza Athénée
   - 2026-12-26 | Guia Folha | Veja restaurantes e lanchonetes de SP que ficam abertos entre o Natal e o Ano-No
   - 2026-12-26 | Globo | Um casarão de 1928, obras de arte nas paredes e um chef ex-Noma: o que acontece 
-  - 2026-12-25 | VEJA SÃO PAULO | Melhores restaurantes abertos em 2026 em São Paulo: 10 estreias
 
 ## Notícias: Restaurantes (Michelin)
-Lidas: 11 | guardadas: 5
+Lidas: 10 | guardadas: 4
   - 2026-12-24 | São Paulo Secreto | Pela primeira vez na história: dois restaurantes de SP conquistam o nível máximo
   - 2026-12-23 | Folha de S.Paulo | O que está por trás de o Guia Michelin conseguir avaliar milhares de restaurante
   - 2026-12-15 | ELLE Brasil | 5 restaurantes estrelados em São Paulo com benefícios Mastercard
 
 ## Notícias: Restaurantes (cozinhas do mundo)
-Lidas: 73 | guardadas: 10
+Lidas: 74 | guardadas: 10
   - 2026-12-26 | Rádio Itatiaia | Aeroporto de Congonhas terá complexo gastronômico com restaurantes de chefs reno
   - 2026-12-24 | São Paulo Secreto | O maior reduto japonês do mundo fora do Japão fica em SP e tem atrações gratuita
   - 2026-12-23 | Portal Business | Congonhas terá restaurantes de chefs reconhecidos pelo Guia Michelin em expansão
@@ -412,14 +406,14 @@ Lidas: 73 | guardadas: 10
 ## Notícias: Pizzarias e hamburguerias
 Lidas: 65 | guardadas: 10
   - 2026-12-23 | Brazil Journal | A La Braciera quer escalar sua pizza napolitana. É a receita dessa rodada
-  - 2026-12-22 | Terra | Qual é o melhor hambúrguer do McDonald's? Mais barato aparece na última posição 
   - 2026-12-21 | 3 Talheres | Cabana Burger Botafogo abre na Voluntários da Pátria com hambúrguer de wagyu
+  - 2026-12-21 | 3 Talheres | Cabana Burger: a rede paulista de hambúrgueres
 
 ## Notícias: Restaurantes em alta
 Lidas: 73 | guardadas: 10
+  - 2026-12-28 | Forbes Brasil | 12 Restaurantes pelo Brasil Que Abriram em 2026 e Já Merecem a Sua Visita
   - 2026-12-27 | Estadão | Restaurante alemão contrata avós para cozinhar receitas de família
   - 2026-12-26 | Exame | De churros de café a sorvete de matchá: 8 lugares para provar sobremesas inusita
-  - 2026-12-24 | Paracatu News | Chef propõe ceia de Natal com ingredientes da culinária mineira
 
 ## Notícias: Editais e fomento
 Lidas: 100 | guardadas: 10
@@ -428,10 +422,10 @@ Lidas: 100 | guardadas: 10
   - 2026-12-17 | Agência Brasil | EBC e Ancine lançam edital de R$ 70 milhões para audiovisual | Radioagência Naci
 
 ## Notícias: Editais: literatura e quadrinhos
-Lidas: 74 | guardadas: 10
+Lidas: 71 | guardadas: 10
+  - 2026-12-28 | O Cafezinho | Estreantes vencem Jabuti e Prêmio São Paulo com livros sobre aborto e ditadura
   - 2026-12-26 | Revista Bula | Três escritoras brasileiras para ler depois do Jabuti e do Prêmio São Paulo de L
   - 2026-12-18 | MAUÁ AGORA! | Prêmio São Paulo de Literatura revela grandes vencedores da 19ª edição
-  - 2026-12-17 | Quatro cinco um | Micheliny Verunschk e Julia Codo vencem o 19º Prêmio São Paulo de Literatura
 
 ## Notícias: Editais: cinema e audiovisual
 Lidas: 74 | guardadas: 3
@@ -446,16 +440,16 @@ Lidas: 76 | guardadas: 4
   - 2026-11-10 | Agência Brasil | Transpetro lança edital para apoiar projetos culturais e esportivos | Radioagênc
 
 ## Notícias: Revistas culturais
-Lidas: 100 | guardadas: 12
-  - 2026-12-18 | Dasartes | Descubra as exposições já confirmadas em 2027
+Lidas: 100 | guardadas: 13
   - 2026-12-17 | Dasartes | Operação Lorca | Instituto Cervantes
   - 2026-12-13 | Dasartes | Miró: Mestre das Formas | MAB FAAP
+  - 2026-12-09 | Dasartes | IRMÃS GELLI | PAÇO IMPERIAL
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
-  - 2026-12-26 | Pretessências | Kendrick Lamar deixa filme em parceria com criadores de "South Park" por diferen
-  - 2026-12-26 | ABIH-RJ | System of a Down e Faith No More no Maracanã (15/1): como chegar, portões às 16h
-  - 2026-12-26 | Portal da Cidade - Atibaia / SP | Guitarrista de Atibaia assina solo em nova música dos Racionais MC’s
+  - 2026-12-27 | Instagram | Lá vêm os noivos! Kanye West e Bianca Censori seguem compartilhando alguns regis
+  - 2026-12-27 | IMDb | Kanye West Shares Wedding Film From His Ceremony With Bianca Censori (Video)
+  - 2026-12-26 | Valor Econômico | Copacabana recebe show gratuito de samba neste sábado
 
 ## Editais e incentivos (Prefeitura de São Paulo)
 URL: https://prefeitura.sp.gov.br/cultura/editais/

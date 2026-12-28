@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "filmes": [
   {
    "id": 1470173,
@@ -108,6 +108,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1280405"
   },
   {
+   "id": 1591027,
+   "t": "Tadaima",
+   "d": "2026-12-31",
+   "p": "/cjHQIU1UiM6O1bs8ALjOdjDvZwO.jpg",
+   "s": "",
+   "g": [],
+   "n": 0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1591027"
+  },
+  {
    "id": 1443069,
    "t": "3xHelô",
    "d": "2026-12-31",
@@ -122,20 +136,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1443069"
-  },
-  {
-   "id": 1591027,
-   "t": "Tadaima",
-   "d": "2026-12-31",
-   "p": "/cjHQIU1UiM6O1bs8ALjOdjDvZwO.jpg",
-   "s": "",
-   "g": [],
-   "n": 0,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1591027"
   },
   {
    "id": 1536433,
@@ -181,7 +181,7 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 7.4,
+   "n": 6.9,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
@@ -355,6 +355,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1440769"
   },
   {
+   "id": 1599230,
+   "t": "Elsinore",
+   "d": "2027-01-14",
+   "p": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+   "s": "",
+   "g": [
+    "Drama"
+   ],
+   "n": 8.1,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1599230"
+  },
+  {
    "id": 621304,
    "t": "Filhos de Sangue e Osso",
    "d": "2027-01-14",
@@ -371,22 +387,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Fantasia.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/621304"
-  },
-  {
-   "id": 1599230,
-   "t": "Elsinore",
-   "d": "2027-01-14",
-   "p": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
-   "s": "",
-   "g": [
-    "Drama"
-   ],
-   "n": 8.1,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1599230"
   },
   {
    "id": 1684188,
@@ -439,6 +439,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1379486"
   },
   {
+   "id": 1885838,
+   "t": "Aquário Cinza",
+   "d": "2026-12-11",
+   "p": "/1SkgBhObh03npshTp6jCmlbwu8N.jpg",
+   "s": "",
+   "g": [
+    "Drama",
+    "Família"
+   ],
+   "n": 10.0,
+   "sc": 0.2,
+   "tag": "Combina com você",
+   "motivo": "Você costuma gostar de: Família.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1885838"
+  },
+  {
    "id": 656908,
    "t": "Ramayana: O Nascimento de uma Lenda",
    "d": "2026-11-19",
@@ -449,7 +466,7 @@ window.TMDB = {
     "Aventura",
     "Fantasia"
    ],
-   "n": 7.4,
+   "n": 7.5,
    "sc": -0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Fantasia.",
@@ -506,6 +523,22 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1061798"
+  },
+  {
+   "id": 1598234,
+   "t": "O Projeto",
+   "d": "2026-11-19",
+   "p": "/t3YWqHwTaMKk7JZxBDVUlFNrvvr.jpg",
+   "s": "Investigação de como o privilégio branco ainda molda todos os aspectos das sociedades ao redor do mundo, sobretudo no Brasil. Dois ativistas, uma brasileira e um suíço, conduzem uma jornada repleta de fatos históricos e depoimentos de grand",
+   "g": [
+    "Documentário"
+   ],
+   "n": 0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1598234"
   },
   {
    "id": 1280738,
@@ -714,22 +747,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1757371"
   },
   {
-   "id": 1824086,
-   "t": "NMIXX 1st World Tour Live Viewing",
-   "d": "2026-11-29",
-   "p": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
-   "s": "De Incheon para o mundo e de volta aonde tudo começou. NMIXX encerra sua primeira turnê mundial com um final inesquecível, transmitido nos cinemas do mundo todo para o NSWER experienciar junto.",
-   "g": [
-    "Música"
-   ],
-   "n": 10.0,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1824086"
-  },
-  {
    "id": 117404,
    "t": "ABC África",
    "d": "2026-12-02",
@@ -825,7 +842,7 @@ window.TMDB = {
     "Fantasia",
     "Comédia"
    ],
-   "n": 6.5,
+   "n": 6.4,
    "sc": 0.1,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação, Fantasia.",
@@ -851,24 +868,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1154304"
   },
   {
-   "id": 44725,
-   "t": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
-   "d": "2026-12-10",
-   "p": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
-   "s": "Chopper chega a uma ilha habitada por animais extraordinários e é proclamado rei deles, enquanto um grupo de caçadores tenta obter chifres valiosos capazes de conceder um poder imenso. Luffy e seus amigos precisam proteger os habitantes da ",
-   "g": [
-    "Ação",
-    "Animação",
-    "Aventura"
-   ],
-   "n": 6.7,
-   "sc": -0.03,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/44725"
-  },
-  {
    "id": 23446,
    "t": "One Piece: Aventura na Ilha Espiral",
    "d": "2026-12-10",
@@ -885,6 +884,24 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/23446"
+  },
+  {
+   "id": 44725,
+   "t": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
+   "d": "2026-12-10",
+   "p": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
+   "s": "Chopper chega a uma ilha habitada por animais extraordinários e é proclamado rei deles, enquanto um grupo de caçadores tenta obter chifres valiosos capazes de conceder um poder imenso. Luffy e seus amigos precisam proteger os habitantes da ",
+   "g": [
+    "Ação",
+    "Animação",
+    "Aventura"
+   ],
+   "n": 6.7,
+   "sc": -0.03,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/44725"
   },
   {
    "id": 26606,
@@ -954,22 +971,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/50254"
-  },
-  {
-   "id": 1881058,
-   "t": "MARTA",
-   "d": "2026-12-23",
-   "p": "/re0EgoLbmKg9pivI6H8YIFopdtd.jpg",
-   "s": "Marta, uma adolescente de 16 anos, vive sob o controle de uma mãe religiosa que a prepara para o convento. Ao se apaixonar por Francisco, o jovem jardineiro da propriedade, desperta em si o desejo de amor e liberdade. Quando a mãe descobre ",
-   "g": [
-    "Drama"
-   ],
-   "n": 0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1881058"
   },
   {
    "id": 1216052,
