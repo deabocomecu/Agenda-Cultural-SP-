@@ -1,7 +1,7 @@
-Rodou em 28/12/2026 06:44 (Brasília)
+Rodou em 28/12/2026 18:43 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=2, card=8, corpo=7, h1=148, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=14, corpo=7, h1=279, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -17,7 +17,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132857 caracteres
+Tamanho: 132702 caracteres
 Links candidatos: 22 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
@@ -27,7 +27,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 184326 caracteres
+Tamanho: 183336 caracteres
 Links candidatos: 20 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
   [lido] 01/05/2027  | AYRTON SENNA RACING DAY
   [lido] 06/02/2027  | CARNAVAL DA GAROA
@@ -54,14 +54,14 @@ Guardados depois do filtro: 6
 URL: https://pinacoteca.org.br/programacao/tipo/exposicoes/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 212057 caracteres
+Tamanho: 212120 caracteres
 Links candidatos: 9 | páginas sem data: 1 | falhas ao abrir: 0 | eventos achados: 7
   (sem data) https://pinacoteca.org.br/programacao/exposicoes/nos-jovens/ | Nós, Jovens :: DEPOIS DO TÍTULO: Exposições: Nós, Jovens Sobre a exposição “Nós, Jovens” reúne reproduções de vinte obras criadas por adolescentes que cumprem medida socioeducativa em São Paulo e por jovens em uma instituição de custódia em West Yorkshire, na Inglaterra, durante oficinas de e || DATAS NO TEXTO: ..., durante oficinas de experimentação plástica realizadas entre abril e julho de 2026. Ao todo, foram doze oficinas realizadas simultaneamente em... || ...ceria entre o projeto e a University of Warwick, no Reino Unido. E até o fim de 2026, o projeto lança uma publicação digital bilíngue e gratuita... || ...ndations for Change . SERVIÇO Autoclassificação indicativa: Livre Em cartaz:
 Guardados depois do filtro: 7
   - 2026-05-16 | Beatriz Milhazes: gravuras do acervo da Pinacoteca de São Paulo | https://pinacoteca.org.br/programacao/exposicoes/beatriz-milhazes/
+  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
   - 2026-09-05 | Luana Vitra: Bandeira Branca | https://pinacoteca.org.br/programacao/exposicoes/luana-vitra-bandeira-branca/
   - 2026-09-05 | Vídeos do acervo | https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/
-  - 2026-09-05 | Ismael Nery: armadilha moderna | https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/
   - 2026-10-17 | Hyundai Translocal Series: Via Satélite | https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/
   - 2026-11-07 | Sara Ramo: a fúria dos restos vivos | https://pinacoteca.org.br/programacao/exposicoes/sara-ramo/
   - 2026-11-28 | Hyundai Translocal Series: Via Satélite | https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri/
@@ -94,7 +94,7 @@ Guardados depois do filtro: 0
 URL: https://mam.org.br/exposicoes/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 91663 caracteres
+Tamanho: 91511 caracteres
 Links candidatos: 5 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
 Guardados depois do filtro: 1
   - 2026-09-12 | 39º Panorama da Arte Brasileira: Depois que tudo foi dito | https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/
@@ -103,13 +103,14 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 567402 caracteres
-Links candidatos: 9 | páginas sem data: 2 | falhas ao abrir: 0 | eventos achados: 5
+Tamanho: 587435 caracteres
+Links candidatos: 11 | páginas sem data: 2 | falhas ao abrir: 2 | eventos achados: 6
   (sem data) https://museuafrobrasil.org.br/exposicao/benca/ | Bença! O Quilombo do Jaó pelo Olhar das Crianças :: DEPOIS DO TÍTULO: Bença! O Quilombo do Jaó pelo Olhar das Crianças Esta exposição nasce de encontros: entre o Museu Afro Brasil Emanoel Araujo e o Quilombo do Jaó, entre gerações e, sobretudo, entre olhares. Realizada a partir da oficina “Olhares de Dentro – Quilombo do Jaó”, m || DATAS NO TEXTO: ...ns Campos retratada por Emanuele Ana Julia Martins da Silva [Quilombo do Jaó] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...s Oliveira Campos (Itapeva, São Paulo, Brasil, 2010) [Ninho do João de barro] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...pos (Itapeva, São Paulo, Brasil, 2010) 
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: ... do mab Planeje sua visita / Visitas agendadas Rede de Acervos Afro-brasileiros 2026 guia Digital Bença! O Quilombo do Jaó pelo Olhar das Crianç...
-Guardados depois do filtro: 5
+Guardados depois do filtro: 6
   - 2026-06-26 | Afríquia: o artista como colecionador | https://museuafrobrasil.org.br/exposicao/afriquia-o-artista-como-colecionador/
   - 2026-09-26 | NZO | https://museuafrobrasil.org.br/exposicao/nzo-memorias-afro-brasileiras-2/
+  - 2026-10-10 | Afropindorama | https://museuafrobrasil.org.br/exposicao/afropindorama/
   - 2026-10-31 | Encantário Ibeji | https://museuafrobrasil.org.br/exposicao/encantario-ibeji-salve-as-criancas/
   - 2026-11-20 | Emanoel Araujo | https://museuafrobrasil.org.br/exposicao/emanoel-araujo-ventos-do-benin/
   - 2026-12-12 | Exposição Revista Raça Brasil | https://museuafrobrasil.org.br/exposicao/exposicao-revista-raca-brasil-30-anos/
@@ -133,12 +134,7 @@ Guardados depois do filtro: 0
 
 ## Museu do Futebol (programação)
 URL: https://museudofutebol.org.br/programacao/
-Status: 200
-Tipo: text/html; charset=UTF-8
-Tamanho: 247989 caracteres
-Links candidatos: 6 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
-  [lido] 23/01/2027  | Encontro de Colecionadores de Figurinhas
-  [lido] 31/01/2027  | Encontro de Colecionadores de Figurinhas
+Erro HTTP 429
 Guardados depois do filtro: 0
 
 ## Nubank Parque (antigo Allianz)
@@ -164,7 +160,7 @@ Guardados depois do filtro: 0
 URL: https://www.casanaturamusical.com.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 259421 caracteres
+Tamanho: 259383 caracteres
 Links candidatos: 21 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 21
   [lido] 16/01/2027  | Gaby Amarantos
   [lido] 17/01/2027  | Ilú Obá de Min part. MC Tha
@@ -232,17 +228,21 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Linkin%20Park
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 74912 caracteres
-Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
-Guardados depois do filtro: 0
+Tamanho: 77587 caracteres
+Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 08/01/2027  | NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK
+Guardados depois do filtro: 1
+  - 2027-01-08 | NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK | https://www.sympla.com.br/evento/new-metal-system-of-a-down-rammstein-linkin-park-mister-rock-in-sampa-08-01-sexta-feira/3691111
 
 ## Sympla busca: System of a Down
 URL: https://www.sympla.com.br/eventos?s=System%20of%20a%20Down
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 80317 caracteres
-Links candidatos: 5 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Tamanho: 85398 caracteres
+Links candidatos: 7 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 08/01/2027  | NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK
 Guardados depois do filtro: 0
+  - 2027-01-08 | NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK | https://www.sympla.com.br/evento/new-metal-system-of-a-down-rammstein-linkin-park-mister-rock-in-sampa-08-01-sexta-feira/3691111
 
 ## Sympla busca: Tame Impala
 URL: https://www.sympla.com.br/eventos?s=Tame%20Impala
@@ -290,7 +290,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Sade
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132128 caracteres
+Tamanho: 132206 caracteres
 Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -322,7 +322,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Pantera
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 75990 caracteres
+Tamanho: 75949 caracteres
 Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -332,6 +332,215 @@ Status: 200
 Tipo: text/html; charset=utf-8
 Tamanho: 70205 caracteres
 Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Vandal
+URL: https://www.sympla.com.br/eventos?s=Vandal
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 74780 caracteres
+Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+  [lido] 23/01/2027  | 23/01
+  [lido] 24/01/2027  | Corrida vibra run
+Guardados depois do filtro: 0
+
+## Sympla busca: Leall
+URL: https://www.sympla.com.br/eventos?s=Leall
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 103139 caracteres
+Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: L7NNON
+URL: https://www.sympla.com.br/eventos?s=L7NNON
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72591 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+  [lido] 21/03/2027  | DOWNRUN KIDS
+  [lido] 30/12/2026  | Walking Tour pelo Centro Histórico de São Paulo (SOMENTE A R
+Guardados depois do filtro: 0
+
+## Sympla busca: Papatinho
+URL: https://www.sympla.com.br/eventos?s=Papatinho
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69908 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Nice Flaco
+URL: https://www.sympla.com.br/eventos?s=Nice%20Flaco
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129688 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Orochi
+URL: https://www.sympla.com.br/eventos?s=Orochi
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129660 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Cabelinho
+URL: https://www.sympla.com.br/eventos?s=Cabelinho
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 74902 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: MC Poze do Rodo
+URL: https://www.sympla.com.br/eventos?s=MC%20Poze%20do%20Rodo
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129723 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Bielzin
+URL: https://www.sympla.com.br/eventos?s=Bielzin
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129667 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: PL Quest
+URL: https://www.sympla.com.br/eventos?s=PL%20Quest
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129674 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Kira2k
+URL: https://www.sympla.com.br/eventos?s=Kira2k
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129660 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Ryzen
+URL: https://www.sympla.com.br/eventos?s=Ryzen
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 106954 caracteres
+Links candidatos: 15 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Younggus
+URL: https://www.sympla.com.br/eventos?s=Younggus
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70044 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 23/01/2027  | 23/01
+Guardados depois do filtro: 0
+
+## Sympla busca: Rameme
+URL: https://www.sympla.com.br/eventos?s=Rameme
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72451 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 30/01/2027  | Metropolis convida Ramemes e Bronka
+Guardados depois do filtro: 0
+
+## Sympla busca: Delcu
+URL: https://www.sympla.com.br/eventos?s=Delcu
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 115961 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Christopher Luz
+URL: https://www.sympla.com.br/eventos?s=Christopher%20Luz
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129723 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Vita Trindade
+URL: https://www.sympla.com.br/eventos?s=Vita%20Trindade
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129709 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Katy da Voz
+URL: https://www.sympla.com.br/eventos?s=Katy%20da%20Voz
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70141 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Mahina Starlight
+URL: https://www.sympla.com.br/eventos?s=Mahina%20Starlight
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129730 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Rafa Duartt
+URL: https://www.sympla.com.br/eventos?s=Rafa%20Duartt
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129695 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Baile do Gato
+URL: https://www.sympla.com.br/eventos?s=Baile%20do%20Gato
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70057 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Kat Klub
+URL: https://www.sympla.com.br/eventos?s=Kat%20Klub
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72442 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+  [lido] 31/12/2026  | RÉVEILLON OPEN BAR DA KAT KLUB
+  [lido] 07/02/2027  | Carnaval Nostalgias 2000 SÃO PAULO
+Guardados depois do filtro: 1
+  - 2026-12-31 | RÉVEILLON OPEN BAR DA KAT KLUB | https://www.sympla.com.br/evento/reveillon-open-bar-da-kat-klub/3658910
+
+## Sympla busca: Sadbaile
+URL: https://www.sympla.com.br/eventos?s=Sadbaile
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69843 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Baile do Ramemes
+URL: https://www.sympla.com.br/eventos?s=Baile%20do%20Ramemes
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129730 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Club da DZ7
+URL: https://www.sympla.com.br/eventos?s=Club%20da%20DZ7
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129695 caracteres
+Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## TMDB
@@ -345,39 +554,39 @@ Filmes candidatos: 86 | guardados: 60
 
 ## Notícias: Exposições
 Lidas: 100 | guardadas: 12
+  - 2026-12-28 | Espaço do Povo | O que fazer no MIS: horários, ingressos, gratuidades e o que ver em janeiro
   - 2026-12-28 | Folha de S.Paulo | Artes viveram turbulência em 2026, com renúncia de júri na Bienal de Veneza
-  - 2026-12-27 | Espaço do Povo | Carteirinha do Sesc é gratuita e dá acesso a piscinas, shows e hospedagem; veja 
-  - 2026-12-26 | deeparrival.com | Pinacoteca de São Paulo, ingresso e roteiro de sábado
+  - 2026-12-28 | VEJA SÃO PAULO | O que fazer no MIS? Veja como aproveitar o museu no Jardim Europa
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
-  - 2026-12-27 | O GLOBO | Quer ver mais filmes em 2027? Confira a lista de estreias do cinema em janeiro
-  - 2026-12-27 | Forbes Brasil | Cinemateca Brasileira Faz 80 Anos Como Guardiã da Memória Audiovisual do País
-  - 2026-12-27 | Times Brasil | CNBC | Filme independente da A24 supera US$ 1 milhão com estreia em apenas cinco salas
+  - 2026-12-28 | Ingresso.com | Cinema 2027: confira as principais estreias de filmes no mês de janeiro
+  - 2026-12-28 | O POVO | Estreias de cinema em 2027: 10 filmes mais esperados do ano
+  - 2026-12-28 | Exame | Os 10 filmes mais aguardados de 2027 e quando eles chegam aos cinemas
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
   - 2026-12-28 | Guia Folha | Marina Sena promove festa de verão em São Paulo; saiba como comprar ingressos
-  - 2026-12-27 | G1 | Réveillon no litoral de SP, com ingressos que chegam a R$ 3 mil, é suspenso pela
-  - 2026-12-25 | onstage.mus.br | Wu-Tang Clan abre venda de ingressos para show único em São Paulo
+  - 2026-12-28 | Omelete | Foo Fighters, U2 e mais: agenda de shows internacionais no Brasil em 2027
+  - 2026-12-28 | G1 | 1ª noite de festa de réveillon com ingressos de até R$ 3 mil e shows de Matheus 
 
 ## Notícias: Teatro
 Lidas: 97 | guardadas: 12
+  - 2026-12-28 | Instagram | O #ator Vladimir Brichta chega à capital baiana com “O Menor Palco do Mundo” (@o
+  - 2026-12-28 | Resenhando | .: “Um Pássaro Não É Uma Pedra” chega em São Paulo com teatro contra a guerra
   - 2026-12-27 | Guia Folha | 'O Quebra-Nozes' da Cisne Negro Cia. de Dança faz últimas sessões em SP
-  - 2026-12-26 | Resenhando | .: “Edifício Solar” expõe segredos de família em comédia de Leonardo Cortez
-  - 2026-12-26 | Tô Na Fama! | Gustavo Mendes começa 2027 com humor e irreverência em nova temporada de ‘Mais A
 
 ## Notícias: Imprensa popular
-Lidas: 100 | guardadas: 9
-  - 2026-12-27 | Brasil de Fato | Farmacinha de Maquiné (RS) transforma trajetória de mulheres em audiolivro e exp
-  - 2026-12-27 | Brasil de Fato | Justiça determina que EBC explique transmissão de show de Roger Waters
-  - 2026-12-27 | Brasil de Fato | PF prende advogado que incitou atentado na posse de Lula em vídeo nas redes soci
+Lidas: 100 | guardadas: 10
+  - 2026-12-28 | Brasil de Fato | Cultura paraibana se mobiliza, lança campanha e pressiona por permanência de Ped
+  - 2026-12-28 | Brasil de Fato | Washington agride: Havana responde com firmeza e prudência
+  - 2026-12-28 | Brasil de Fato | Pernambucanos realizam ato em solidariedade a Cuba, nesta segunda-feira (28)
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
-  - 2026-12-26 | Brasil de Fato | Carmo Bernardes: o escritor que o Brasil ainda precisa conhecer
-  - 2026-12-24 | Brasil de Fato | De patrimônio histórico a fonte de renda: como a Grande Muralha da China impulsi
-  - 2026-12-24 | Brasil de Fato | 2026, o ano em que vivemos em perigo: análise dos jornalistas do Sul21, Matinal 
+  - 2026-12-28 | Brasil de Fato | Ataque dos EUA a Cuba testa reação do mundo a nova agressão de Trump na América 
+  - 2026-12-28 | Brasil de Fato | Só notas de repúdio não resolvem; Cuba precisa de uma ‘solidariedade ativa’, afi
+  - 2026-12-28 | Brasil de Fato | Lula apostará em alianças estratégicas e postura pragmática no quarto mandato, a
 
 ## Notícias: Restaurantes (crítica)
 Lidas: 100 | guardadas: 10
@@ -389,31 +598,31 @@ Lidas: 100 | guardadas: 10
 Lidas: 100 | guardadas: 10
   - 2026-12-28 | Globo | Tudo sobre o La Grande Table, novo restaurante do Plaza Athénée
   - 2026-12-26 | Guia Folha | Veja restaurantes e lanchonetes de SP que ficam abertos entre o Natal e o Ano-No
-  - 2026-12-26 | Globo | Um casarão de 1928, obras de arte nas paredes e um chef ex-Noma: o que acontece 
+  - 2026-12-25 | VEJA SÃO PAULO | Melhores restaurantes abertos em 2026 em São Paulo: 10 estreias
 
 ## Notícias: Restaurantes (Michelin)
-Lidas: 10 | guardadas: 4
+Lidas: 9 | guardadas: 3
   - 2026-12-24 | São Paulo Secreto | Pela primeira vez na história: dois restaurantes de SP conquistam o nível máximo
-  - 2026-12-23 | Folha de S.Paulo | O que está por trás de o Guia Michelin conseguir avaliar milhares de restaurante
   - 2026-12-15 | ELLE Brasil | 5 restaurantes estrelados em São Paulo com benefícios Mastercard
+  - 2026-12-15 | Portal Business | Iguatemi São Paulo terá terraço gastronômico de R$ 296 milhões com filial de res
 
 ## Notícias: Restaurantes (cozinhas do mundo)
 Lidas: 74 | guardadas: 10
+  - 2026-12-28 | GZH | Restaurante italiano em Portão: conheça a Casa Alberto | Destemperados
+  - 2026-12-28 | Band | Praias, mirantes e restaurantes: veja o que fazer em Caraguatatuba no Ano Novo
   - 2026-12-26 | Rádio Itatiaia | Aeroporto de Congonhas terá complexo gastronômico com restaurantes de chefs reno
-  - 2026-12-24 | São Paulo Secreto | O maior reduto japonês do mundo fora do Japão fica em SP e tem atrações gratuita
-  - 2026-12-23 | Portal Business | Congonhas terá restaurantes de chefs reconhecidos pelo Guia Michelin em expansão
 
 ## Notícias: Pizzarias e hamburguerias
 Lidas: 65 | guardadas: 10
+  - 2026-12-28 | Alpha FM 101.7 | Harry Potter voltou! Conheça 5 restaurantes temáticos para viver um...
   - 2026-12-23 | Brazil Journal | A La Braciera quer escalar sua pizza napolitana. É a receita dessa rodada
   - 2026-12-21 | 3 Talheres | Cabana Burger Botafogo abre na Voluntários da Pátria com hambúrguer de wagyu
-  - 2026-12-21 | 3 Talheres | Cabana Burger: a rede paulista de hambúrgueres
 
 ## Notícias: Restaurantes em alta
-Lidas: 73 | guardadas: 10
+Lidas: 76 | guardadas: 10
   - 2026-12-28 | Forbes Brasil | 12 Restaurantes pelo Brasil Que Abriram em 2026 e Já Merecem a Sua Visita
-  - 2026-12-27 | Estadão | Restaurante alemão contrata avós para cozinhar receitas de família
   - 2026-12-26 | Exame | De churros de café a sorvete de matchá: 8 lugares para provar sobremesas inusita
+  - 2026-12-24 | TVC Brasil | Chef propõe ceia de Natal com ingredientes da culinária mineira
 
 ## Notícias: Editais e fomento
 Lidas: 100 | guardadas: 10
@@ -422,33 +631,57 @@ Lidas: 100 | guardadas: 10
   - 2026-12-17 | Agência Brasil | EBC e Ancine lançam edital de R$ 70 milhões para audiovisual | Radioagência Naci
 
 ## Notícias: Editais: literatura e quadrinhos
-Lidas: 71 | guardadas: 10
+Lidas: 70 | guardadas: 10
   - 2026-12-28 | O Cafezinho | Estreantes vencem Jabuti e Prêmio São Paulo com livros sobre aborto e ditadura
   - 2026-12-26 | Revista Bula | Três escritoras brasileiras para ler depois do Jabuti e do Prêmio São Paulo de L
   - 2026-12-18 | MAUÁ AGORA! | Prêmio São Paulo de Literatura revela grandes vencedores da 19ª edição
 
 ## Notícias: Editais: cinema e audiovisual
-Lidas: 74 | guardadas: 3
+Lidas: 73 | guardadas: 4
   - 2026-12-24 | Portal ABC do ABC | Funarte prorroga edital para ocupação gratuita em SP
   - 2026-12-11 | TELA VIVA News | THEREZA Residência Artística lança edital nacional para programa de roteiro em S
   - 2026-12-08 | Tribuna do Sertão | Ambev abre inscrições para edital que beneficiará 250 blocos independentes de Sã
 
 ## Notícias: Editais: teatro, música e festivais
-Lidas: 76 | guardadas: 4
+Lidas: 75 | guardadas: 5
   - 2026-12-02 | Prefeitura de São Paulo | Prefeitura de SP recebe indicações para comissões julgadoras do próximo Fomento 
+  - 2026-11-26 | Rádio Corredor | Secec convoca habilitação do edital de R$ 23 milhões da PNAB até sexta; não cabe
   - 2026-11-23 | atlaspublico.com.br | Secretaria de Fomento homologa 218 projetos da Lei Rouanet, com limite de captaç
-  - 2026-11-10 | Agência Brasil | Transpetro lança edital para apoiar projetos culturais e esportivos | Radioagênc
+
+## Notícias: Drill e trap brasileiro
+Lidas: 68 | guardadas: 10
+  - 2026-12-24 | Costa Norte | Bertioga recebe shows de Orochi, MC IG, Japa NK, MC Paiva e DJ GBR; veja program
+  - 2026-12-23 | Portal Atibaia News | Guitarrista de Atibaia participa de lançamento inédito dos Racionais MC's
+  - 2026-12-23 | Portal Rap Dab | Racionais MC’s ultrapassam 3 bilhões de visualizações no YouTube
+
+## Notícias: Bailes de São Paulo
+Lidas: 67 | guardadas: 10
+  - 2026-12-27 | PIRANOT | PM recolhe cinco motos após dispersar baile funk no Canta Galo, em Piracicaba
+  - 2026-12-26 | TV São Bernardo | PM ENCERRA BAILE FUNK DE NATAL NA ZONA LESTE DE SÃO PAULO
+  - 2026-12-26 | TV São Bernardo | PM ENCERRA BAILE FUNK NA MADRUGADA DE NATAL NO JARDIM COLOMBO
 
 ## Notícias: Revistas culturais
-Lidas: 100 | guardadas: 13
+Lidas: 100 | guardadas: 12
   - 2026-12-17 | Dasartes | Operação Lorca | Instituto Cervantes
   - 2026-12-13 | Dasartes | Miró: Mestre das Formas | MAB FAAP
   - 2026-12-09 | Dasartes | IRMÃS GELLI | PAÇO IMPERIAL
 
+## Notícias: Artistas e bailes de drill
+Lidas: 91 | guardadas: 10
+  - 2026-12-21 | Rap Mídia | MC Cabelinho: clipe de "Pontas no Cinzeiro"
+  - 2026-12-20 | ABIH-RJ | Búzios: Réveillon 2027 do Go Fish! no Fishbone tem MC Cabelinho, Maz e Dennis de
+  - 2026-12-18 | OFuxico | MC Cabelinho lança Não Sou Santo Mas Não Sou Bandido
+
+## Notícias: Artistas e bailes de drill
+Lidas: 56 | guardadas: 0
+
+## Notícias: Artistas e bailes de drill
+Lidas: 2 | guardadas: 0
+
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
+  - 2026-12-28 | Igor Miranda | Os 20 álbuns de rock mais vendidos nos EUA em 2026
   - 2026-12-27 | Instagram | Lá vêm os noivos! Kanye West e Bianca Censori seguem compartilhando alguns regis
-  - 2026-12-27 | IMDb | Kanye West Shares Wedding Film From His Ceremony With Bianca Censori (Video)
   - 2026-12-26 | Valor Econômico | Copacabana recebe show gratuito de samba neste sábado
 
 ## Editais e incentivos (Prefeitura de São Paulo)

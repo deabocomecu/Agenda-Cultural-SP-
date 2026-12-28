@@ -108,20 +108,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1280405"
   },
   {
-   "id": 1591027,
-   "t": "Tadaima",
-   "d": "2026-12-31",
-   "p": "/cjHQIU1UiM6O1bs8ALjOdjDvZwO.jpg",
-   "s": "",
-   "g": [],
-   "n": 0,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1591027"
-  },
-  {
    "id": 1443069,
    "t": "3xHelô",
    "d": "2026-12-31",
@@ -152,6 +138,20 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1536433"
+  },
+  {
+   "id": 1591027,
+   "t": "Tadaima",
+   "d": "2026-12-31",
+   "p": "/cjHQIU1UiM6O1bs8ALjOdjDvZwO.jpg",
+   "s": "",
+   "g": [],
+   "n": 0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1591027"
   },
   {
    "id": 1199179,
@@ -355,22 +355,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1440769"
   },
   {
-   "id": 1599230,
-   "t": "Elsinore",
-   "d": "2027-01-14",
-   "p": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
-   "s": "",
-   "g": [
-    "Drama"
-   ],
-   "n": 8.1,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1599230"
-  },
-  {
    "id": 621304,
    "t": "Filhos de Sangue e Osso",
    "d": "2027-01-14",
@@ -387,6 +371,22 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Fantasia.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/621304"
+  },
+  {
+   "id": 1599230,
+   "t": "Elsinore",
+   "d": "2027-01-14",
+   "p": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+   "s": "",
+   "g": [
+    "Drama"
+   ],
+   "n": 8.1,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1599230"
   },
   {
    "id": 1684188,
@@ -431,7 +431,7 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.2,
+   "n": 6.1,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
@@ -868,24 +868,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1154304"
   },
   {
-   "id": 23446,
-   "t": "One Piece: Aventura na Ilha Espiral",
-   "d": "2026-12-10",
-   "p": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
-   "s": "Luffy e sua tripulação têm o Going Merry roubado e acabam envolvidos em uma disputa pelo Relógio de Diamante, cobiçado por diferentes grupos de piratas. Quando Nami é sequestrada e forçada a se casar com o temido Rei Urso, os Chapéus de Pal",
-   "g": [
-    "Ação",
-    "Animação",
-    "Aventura"
-   ],
-   "n": 6.8,
-   "sc": -0.03,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/23446"
-  },
-  {
    "id": 44725,
    "t": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
    "d": "2026-12-10",
@@ -902,6 +884,24 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/44725"
+  },
+  {
+   "id": 23446,
+   "t": "One Piece: Aventura na Ilha Espiral",
+   "d": "2026-12-10",
+   "p": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
+   "s": "Luffy e sua tripulação têm o Going Merry roubado e acabam envolvidos em uma disputa pelo Relógio de Diamante, cobiçado por diferentes grupos de piratas. Quando Nami é sequestrada e forçada a se casar com o temido Rei Urso, os Chapéus de Pal",
+   "g": [
+    "Ação",
+    "Animação",
+    "Aventura"
+   ],
+   "n": 6.8,
+   "sc": -0.03,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/23446"
   },
   {
    "id": 26606,

@@ -65,6 +65,21 @@ window.AUTO = {
    "fim": "2027-01-31"
   },
   {
+   "id": "auto-53466210f8",
+   "titulo": "Ismael Nery: armadilha moderna",
+   "artistas": [],
+   "data": "2026-09-05",
+   "local": "Pinacoteca",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Pinacoteca.",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/",
+   "fonte": "Pinacoteca",
+   "auto": true,
+   "fim": "2027-01-31"
+  },
+  {
    "id": "auto-73073d6e77",
    "titulo": "Luana Vitra: Bandeira Branca",
    "artistas": [],
@@ -90,21 +105,6 @@ window.AUTO = {
    "preco": "",
    "destaque": "Achado automaticamente em Pinacoteca.",
    "link": "https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/",
-   "fonte": "Pinacoteca",
-   "auto": true,
-   "fim": "2027-01-31"
-  },
-  {
-   "id": "auto-53466210f8",
-   "titulo": "Ismael Nery: armadilha moderna",
-   "artistas": [],
-   "data": "2026-09-05",
-   "local": "Pinacoteca",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Pinacoteca.",
-   "link": "https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/",
    "fonte": "Pinacoteca",
    "auto": true,
    "fim": "2027-01-31"
@@ -156,6 +156,22 @@ window.AUTO = {
    "auto": true,
    "img": "https://mis-sp.org.br/wp-content/uploads/2026/07/Marilia-Mendonca_Banner_site-scaled.png",
    "fim": "2027-01-25"
+  },
+  {
+   "id": "auto-fb5684fb42",
+   "titulo": "Afropindorama",
+   "artistas": [],
+   "data": "2026-10-10",
+   "local": "Museu Afro Brasil",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Museu Afro Brasil.",
+   "link": "https://museuafrobrasil.org.br/exposicao/afropindorama/",
+   "fonte": "Museu Afro Brasil",
+   "auto": true,
+   "img": "https://museuafrobrasil.org.br/wp-content/uploads/2026/10/Afropindorama_1254x1254.png",
+   "fim": "2027-01-17"
   },
   {
    "id": "auto-824cdfb7c2",
@@ -409,6 +425,41 @@ window.AUTO = {
    "auto": true,
    "img": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/21028/file/optimized-3076535b1ca6c4d20fec2cbd7406ef17.jpeg",
    "fim": "2027-04-11"
+  },
+  {
+   "id": "auto-88028e4496",
+   "titulo": "RÉVEILLON OPEN BAR DA KAT KLUB",
+   "artistas": [
+    "Kat Klub"
+   ],
+   "data": "2026-12-31",
+   "local": "Sympla busca: Kat Klub",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
+   "link": "https://www.sympla.com.br/evento/reveillon-open-bar-da-kat-klub/3658910",
+   "fonte": "Sympla busca: Kat Klub",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6afd3cc7a8d28-lg.png"
+  },
+  {
+   "id": "auto-6a7c91091d",
+   "titulo": "NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK",
+   "artistas": [
+    "Linkin Park",
+    "System of a Down"
+   ],
+   "data": "2027-01-08",
+   "local": "Sympla busca: Linkin Park",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Linkin Park. Cita: Linkin Park, System of a Down.",
+   "link": "https://www.sympla.com.br/evento/new-metal-system-of-a-down-rammstein-linkin-park-mister-rock-in-sampa-08-01-sexta-feira/3691111",
+   "fonte": "Sympla busca: Linkin Park",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b32a2d86d9a2-lg.jpg"
   },
   {
    "id": "auto-f027bba5c6",
