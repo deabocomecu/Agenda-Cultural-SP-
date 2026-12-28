@@ -123,6 +123,14 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Jade Picon beija cunhado em estreia no cinema: “Sensacional”",
+   "f": "Band",
+   "d": "2026-12-28",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTBKUlFVWmRCeTBNRkFCYXYyNWxMZzJYVVROQjhuZ2wwMEVBVW1vaUpqc0pUU1NRdFotZ2d2SmNLYWJSS0JMcDkzdURNU01UQVAySWZOR0NvN25uVDZWam4wSTNwR1JvWGZ6RkFCQ3B0ZzJFM0RGdVc2aklPeXk3RWcyRDZ4aVpidGtFc0phMnk0emcwUk1VaVFwZmg?oc=5",
+   "tema": "cinema",
+   "r": ""
+  },
+  {
    "t": "Quer ver mais filmes em 2027? Confira a lista de estreias do cinema em janeiro",
    "f": "O GLOBO",
    "d": "2026-12-27",
@@ -171,14 +179,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Estreias: 5 filmes novos para assistir no Disney+, Prime Video e Netflix hoje",
-   "f": "UOL",
-   "d": "2026-12-26",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcURsaFRQaTFiVHRMTm9PZkY5LWwzYnZCaElSR0d3QW9WSGF5bnYxV2NTOW5kanNpTWlyMmpaQmpueFluZkdlN0lPMldxWkhhNS1qVnlIV0l6NFVwSzNyODJ1RjRJNV9sZ1RucFVqMUhNNU9YdnJIZ1Q2ZjNya1pfSThTWU8zUEpSRjZveDNtX0VqOFhGNHhWamxkS0xDRnZfQjE4Mmg0dF8xdndSeFkxNnVLb3FLUVVWS2c?oc=5",
-   "tema": "cinema",
-   "r": ""
-  },
-  {
    "t": "Sobre o filme Festival Terror no Cinema: Pré-estreia Enterre Seus Mortos + Sessão-debate",
    "f": "Ingresso.com",
    "d": "2026-12-25",
@@ -207,14 +207,6 @@ window.NOTICIAS = {
    "f": "Omelete",
    "d": "2026-12-28",
    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbV9CLUJ5STB3a21Yd3RsZjRwbXNzaTctRlFpbkNxUEN5bFRmcDBmRUhGYkZOdmF6bDUyWDVjc1BnQmpZaG1yOHlnZGo4S2dJUkFCX2UzUmc5SWtzTlliZUFFdDhXdU1OaV8wYl9JSUlrbFJha3JsNDRocGtKZkdiQw?oc=5",
-   "tema": "shows",
-   "r": ""
-  },
-  {
-   "t": "1ª noite de festa de réveillon com ingressos de até R$ 3 mil e shows de Matheus e Kauan é realizada apesar de suspensão da Justiça, no litoral de SP",
-   "f": "G1",
-   "d": "2026-12-28",
-   "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQUTVEU20xRzRJbnlMeWxvODdRVFVmRTIzU3QzWmJ6RTYtRmp6eWs4Ui1kR2tyT0RKUDZLcTlNNHVzNE5KZ2FSb1VZWGNrS0hpSUVTMkVkdS16WDJUWHVxT3I2czBrb200QmVGVGZFRTRJYUxJTnFfWE5XMDNvdWN1TjZFek1aNjNnNHl1eTBEM3B4Y0E0ZkNZMGpoYlFvdEdDZXFpeHoyNVVmcW04SkJDREFLODdiS01feDRZemhlblBnWUJDSjlqQmRzVjU2LWRGdlp6U2tXbDUzX0RsNU1jc05Fd1l2eGdjR041Q1RFcHlxWW9Jd3FocW80RGtsWWZSb0l4QkhLbnhDcFFqRzVnVEFUbWhhT2JrQ0pjeWJ6bDRncXJQNDFuMHFuWXdOemo4SVNyWkd6ODFVQlp6b1pv0gHOAkFVX3lxTE5TcFVDVmNIVi1vUXJyZGhFMkJ2Nk1ULVdWUHIzX0t1MVZnSFR5a1R1cHhRZ0Vsa29iMmYzRS05Q0IzT2c2YWhFeDlkdFd2S3dPbkFHOTFnOGZieHJVRUFmTzlXbEJ0Zi1EZ014THNaazJ0TGN4eDRuUnoxOFhjSzYyNml0RlBuYXF0TWEyUkRZSHU4RFhodTg0NmEwa3lteE5KOFRMR0I0TVNZWFZIdTc0STBXX25BNk5Rd28yMmM5a0RvUDB3alo1N0N1czJuTkswQk5TNE5oU1lROGJVUTZUdVVtTlN3dUlVTWdiXy1QTHNtamhyemdocXdxMlItVTVWbGxDckU1TVkyN3g1Uk9RbDlwZlpoWk9mS09hclMwcG9iMzg5RG1DcTFiWHRsc19MekhfaThTeHNDcUtXSzhVajVRcjRTZWNHVC1xWmc?oc=5",
    "tema": "shows",
    "r": ""
   },
@@ -283,11 +275,27 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Xuxa fará show da turnê 'O Último Voo da Nave' em Cariacica; veja data e quando começa venda de ingressos",
+   "f": "G1",
+   "d": "2026-12-21",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQmhTYUVYLU9QcHVQSjYxWGotRldiY3p6NmRKcXJJYTdPUnhObnRJM0lHVWduM2ttNWxPaGlneERESWFVcXYtTXpLbnd0VTJ5RnpRazRkSkNvMEpWQUJiSVN4bmh6Q2Y3ajRjckZZRkE4M0E4SFBmVi1UNUdyMVZFN3N4SGpTWHFYdU4yVVdrV1dGWHpLcDFBdE94ZWNTQkRkemM3TjlvbVJrUXdaaHhnYlZZRU16ZG5HRnlUQXRCSk80c1hkanNJNjNrZ2tXUkZBOGEwZmhUMlRlY2dHVmNXejJYNHM1dzh4Y0VvStIB-wFBVV95cUxOYlpocUc0V3pRanVncTZBSzBWc0Z6OS1VcnVaeThmd1pUQl9jRzE2bDZZZFU2d3p4aGVFS2RCd1hEUF9TZk5HUFJabE90ZGxwQndkTDlrS0Q2N2VGQjgxWXVwMjFidEFSMDE0MkdPel8zNE9nT2tzYzFtand0TXYxUzF1UTd3azB5d3Z3UXRYbmlDbG9uTnBaOVYwVEstY2FwVUlLVTFNQkJJTGN6M1Y4M0xaS0VwR2huQU1JSVpJYk9KUGVQa3ZUNGRGbEdGWTljVEZqZnpfekMtS3FPNTVaSmNDOWFXOGVCcWVtYTBPaXhtMnJmZ1k4eU8yRQ?oc=5",
+   "tema": "shows",
+   "r": ""
+  },
+  {
    "t": "Prefeitura de São Paulo apresenta espetáculo gratuito de Natal com orquestra e coro no Theatro Municipal",
    "f": "Prefeitura",
    "d": "2026-12-21",
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdUl6bXVmc2hkb1llR2o2Wlg2TkxNX1RPYUlOUW9Hbnd6bG9vSkp0US1fYmw3QVRSeF9FMUZBT2hqWHQtTlUzLUU1YXBFenhWbUlWeTU0eEJQWU1kdVJ2M2NIRm1aNmVqRXFINFdoNWVqaDN4bFpLaDZjTEZhdXdvQUgxdVdSbXRRVlBHeHp6SzE4VzhHczlIUmRBbXIxTEtlOXBib1N4VzNEMHBVUDJYOFl3ODVpeGNIdDRRUFZKTERLSTZkdlR6dlBWeXlpaGRlcWM4OWtPYkZZV0V2V0Q2ckVKYjBvRXpDTnJ0aHNR?oc=5",
    "tema": "shows",
+   "r": ""
+  },
+  {
+   "t": "São Paulo abre temporada de espetáculos teatrais em 2027",
+   "f": "Revista Continente",
+   "d": "2026-12-28",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVm9CUWZJdDRPN3o3MG9sRmZjaV9GZXFsWUhkREZvMWotSzVKcENCVzE3VkVENlNYZUxjUWN5bmFfaTA4a3o4SUw0dy1pdlpCMmE1RVBvLWhiN2Q3VGZ0aDdoT3RKaTF5QnRlZF9qb1M3bHJ3SENkczMyLUZPa1I1YkpfelB4MUlIRHN4b2JmNWZuczZQd3dZRzB2STZjMGJDUDhpQkFn?oc=5",
+   "tema": "teatro",
    "r": ""
   },
   {
@@ -299,7 +307,7 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": ".: “Um Pássaro Não É Uma Pedra” chega em São Paulo com teatro contra a guerra",
+   "t": ".: “Um Pássaro Não É Uma Pedra” chega a São Paulo com teatro contra a guerra",
    "f": "Resenhando",
    "d": "2026-12-28",
    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRzZVM2ZiTzNJNjZjTTF3dlZfV0NBRHdVTUNEdDRMdVlXbUtVaGtFb1VzakhLM1lyemtlbHpJT05ZVk5DOEk2MDQ2REItdTFhRjNJam1JbG1MQXZuVGROR0dESk81U20wTmVhUEpFanFwc3d5U2NpQkVUeVNLMjEzTg?oc=5",
@@ -379,18 +387,18 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Obras de Ilo Krugli abrem a temporada do teatro infantil no Consolação",
-   "f": "Sesc São Paulo",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWTFxX0xZUGtYdWo5c2pFT2N2TEFXN3YyVW1oTllKVkpMZEFTMzhFd21QWnBGTjVaU3Ntb2VvNGFDWnZJWGpwUjA1NVFLaEVhaVZjMVMzVHVHM2NaMlFvWTM2WUwxT3BMMTBMaXl3SWxEdTNEdk5LVjRIOHdBV2V3alJ0SlNFdmhvV1RxcTJVaks5OElXTjc4Z045LWViNmxiQmhzRlpHcmxHU00?oc=5",
-   "tema": "teatro",
-   "r": ""
-  },
-  {
    "t": "Cultura paraibana se mobiliza, lança campanha e pressiona por permanência de Pedro Santos na Secretaria de Cultura",
    "f": "Brasil de Fato",
    "d": "2026-12-28",
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdklOWXpDMG1HcXF3TEpPdXNCUU9FM1B4SG9DemdjSS1zX014elJZWldJY2ItS09KMzk4eWV0b2J4ckdxQ3p3QUEwWlBZWFFEd0pwRDZRUlc5ejc4MUQ3NmZYbFhGNS1SUWRHNERJQmNOamZhQ1VZalhjS1dkbl8ybXd5M200cDVlaFlLd1hRdnhWa0hCU1l5Tk1hZExSd1ZVQjJrcFY2ZTZMZEtiVWNkVWZUSFZaWkNsOFgzaFpUZ2l1VE4yNUltMUN2LVZJdHhLTmVpMEwySEdHVWNzcHBLSWlmWDZOTE5hb3JFX1BR?oc=5",
+   "tema": "popular",
+   "r": ""
+  },
+  {
+   "t": "Novo filme dos Vingadores e a Disney em tempos de patrulhamento cultural",
+   "f": "vermelho.org.br",
+   "d": "2026-12-28",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSFNiUWx6RkFiODBhWk9fQTNCNy1rOGw1WVhGaFU3NWZ1SEJuTmRBd0t0aDdxNFFaaHBfZUg2WmJUVEFkd09PUlJpdUNrcVBpTW1EUGpqelhZNW9EbUx5bTFaeTFxYmNLREt5bUpjeEVNdkQzRWgxRHA3MlJ1MXgxSzRNMWFEWHFxd2o0U1o2VzdWVVFXU2hKVVZ2Ti04b0h0TnVBRGJwSQ?oc=5",
    "tema": "popular",
    "r": ""
   },
@@ -455,14 +463,6 @@ window.NOTICIAS = {
    "f": "mst.org.br",
    "d": "2026-12-27",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mZDRJVWs5S0NFbnhMT1RlNG5YNUp1MkJ2UGx5d192YnNyaVV2Vy1FUy1qR0x2QnJUOVhDbzVOXzR5SWgyeFVWdmd3eHBlWkRzZVo3VENVZnlUU016N3B0dVg0U1FTUjA0ZEdMNy05T2FUYTRjaFNVTA?oc=5",
-   "tema": "popular",
-   "r": ""
-  },
-  {
-   "t": "Possível Cartão de Natal",
-   "f": "vermelho.org.br",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVb3UzUlRHeGFiRHZDRVoteHZDUFR6UUtvb05hQkltdE1lNUxGN09zalVGaS1JdFJZYlFGTXZqWFY2WEowenRHYWkwMmp2VGF0VDB1NGxiT0gzTllpc2xzNHc5QVJLZ0k?oc=5",
    "tema": "popular",
    "r": ""
   },
@@ -819,6 +819,14 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Assalto a hamburgueria no bairro dos Bancários",
+   "f": "G1",
+   "d": "2026-12-28",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDRFWG9yWHVTekcxanFHUkpzVkxZMEVtU0tSMWQtQ0gtQUtWeVFhVHRadk8xS1FhR2luNGJwQ0prZEpSZlI0bWpKUEN3d251eFR6Z29DbHg2QUVUancwTWlrZzd2eGNKNFdTX05QbTZDM1ZQQXMxcTgxU1RsZDNQaUJFdzYtOXJJcHRUbXBsMHExeE83YTItLUlOeGN0ZVNuLTBTZmNzZm1UNE1uTjlNV9IBvwFBVV95cUxNaE10a3NGVU42RmVYM0diN2cyczFpXzhzOUFXNDlwdmtJdWh5TldqRkFINlc5bk45VVd1MU9QekhqUm5aWVI1b09zcGFhM2dNY0xNWXNrQUlXWjg5MXJrcnVYUzdydW5pVnJoTG0wVmk4dnpENTY0T0V1ZGs4M2xJb0NxNVZMU2lHUnlSTmlFMUNUbHVlREIzOHVJTXM3MHJ5M1MyX1VlY2FkcExxWTRrZGhWMEt6blp0a1JsaVBndw?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
    "t": "A La Braciera quer escalar sua pizza napolitana. É a receita dessa rodada",
    "f": "Brazil Journal",
    "d": "2026-12-23",
@@ -883,14 +891,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Pizzas de pequi, pé de galinha e piaba: pizzaria de Teresina viraliza com cardápio inusita",
-   "f": "G1",
-   "d": "2026-12-16",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTk1va0lDV2xSSHpJazdIMXFxbGhMRXh4NHZmak80TEw3aC1FSm9CbGlDZWtJV0RZZHgzQ2RTTkQ0UUtvVFhJcnhKRDZybXZfQlRYNjhDclY5LUIyWDl4RU9fZDF5bUQtTHc2NW4yWFgwOWJua3BSMzdtQ0h2R1hFSVdYcUhNMDZCTTdnSWJEc0VHYzNSdnF2THo0Nm9RMXVubEtiaUY4Nm9zWmNpdzVYSzIxaG9pUGFqb3dJcXpuWUdVMmpoZWxlWDl3aWRnRGY4MXdPVVV30gHkAUFVX3lxTE9PNkFKNG9SMHE2Z2c3cFkwUUd3OGNhdFg0UGk1ck81V1l3MDl5VUNBdEJLelZUVW9IdHhFWUxrQ1A2RTVkUmxPTlNrM0tkcHZ3TnZwOElGaXIzQUxiQUZCQm5CeTNSRHMzaGVTYWl0U2FwSjZRWjgwa2pEaTBVWTZXTmFZTlhfYnNEZ3lIdEhEVHhHb2M0c1B3c3gwVHQzT3hRcnQ2Tzg3YjZyLXctRm4wYUpBOEE3eS1sMERrUTFGRTNlVWdrOU1LNG55ZFZQWWlLMldNdnpDcUhmRUp0WmRGcTcwbA?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
    "t": "12 Restaurantes pelo Brasil Que Abriram em 2026 e Já Merecem a Sua Visita",
    "f": "Forbes Brasil",
    "d": "2026-12-28",
@@ -919,14 +919,6 @@ window.NOTICIAS = {
    "f": "O Tempo",
    "d": "2026-12-22",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzdzeXBNV1dfaV9qNjJGQmkxbEJYc19aV3N6aUlOd1M3SE4tclFXYmZLU2VfRVljUkJYakx1aEFHekNhcGlVMDdDOFlkdEVGMXVkRFZob2Nya2Q5c3VqYzZ2OXQ4OXdqV1I0Uk9QVTI3OWZnNmpJUkdoNndXanlnMDNxYlVab2RoTUdJYmU1QkVzaEV0M0ZTM2txdmMxV3Frc2JiZEdNUzVKT2k2OWJLeEpTekZlNXZGREhJaE93?oc=5",
-   "tema": "comer",
-   "r": ""
-  },
-  {
-   "t": "Restaurante alemão contrata avós para cozinhar receitas de família",
-   "f": "Estadão",
-   "d": "2026-12-22",
-   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGpKaFRqMmNraHRUNkROUU1uYmxTZmQ5bWpHYW03eEppVEhWRXd0bnp4NG92bTdtdHdQNlotNnhiZ1dNdWluS00wRlVJUElab3ZoUkp2bm5halJfY3owRkJ3bENQWmVxajZVeEFUazVWbXBUMzQwY1dmc2tXWEQwZ2l4SmllLTVmVnhIbWctRTkwRXdLM08tWlRnZXh5UkhsWWJicXlIM1FKMXhJdkxyNU9FRmY2bGNuQ2d5X1d4OTJCeW1iYlZ1cHdLUFVwLUxjTk5YeDFfOENrXzh1UTctak9VSGJzMzZqRFc1bw?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -967,6 +959,14 @@ window.NOTICIAS = {
    "f": "Passeios Kids",
    "d": "2026-12-18",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJWDhYb3FpVzBRSFJtY1FBQks0UFVzVDFwNnVsUmpDN3VhUU1yWldKcWVfU1lkZVl2b0JrYW90VVpiOFFVOE00ZmRCSHY5YWI1QXJrM1o3aWo2cUc1dVh5VXgySWNDYXVPWWZPRkp3MWRZTnlLVEpiLQ?oc=5",
+   "tema": "comer",
+   "r": ""
+  },
+  {
+   "t": "7 restaurantes, cafés e bares para conhecer no centro de São Paulo nas férias",
+   "f": "Exame",
+   "d": "2026-12-16",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlRDQ091SWNYSjdBNnNkbXppYk9vX3E1c2l5ci01NDhDeVFBTGViZzkxZ0NCUlJXWk5TejJWTDZFVzJ2cXVDSGdmTW1uaXFEREpHQjJzY1A2MnY0cEJEcnduY0hWTTREQUY5c3UzTHR1WUhYcDFZVElkU3d2UWswc3dWZlV3MDREamxpa29vUkpKQlZaZ2V2S2VOcmVXcXBicUwwXw?oc=5",
    "tema": "comer",
    "r": ""
   },
@@ -1155,14 +1155,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "Sebrae-SP está com inscrições abertas para missão empresarial em Nova York",
-   "f": "Novo Momento",
-   "d": "2026-11-03",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jYk5lekxfaExkOThIbnFPZ0xpQ0hsUnZrZ3UwUnRsSU1wZlQ1aG9VeEVJanQwQnVoaXRDUjY3SnVjSW1FMWdjbTQzNzA2eVhEMXc4VVFsVjc1ZGFEMWxpdFRyS1Vaak9mTEs2WC1JakFNaDUtTEc2TklPYVI?oc=5",
-   "tema": "editais",
-   "r": ""
-  },
-  {
    "t": "Prefeitura de SP recebe indicações para comissões julgadoras do próximo Fomento ao Teatro e Edital Zé Renato",
    "f": "Prefeitura de São Paulo",
    "d": "2026-12-02",
@@ -1283,30 +1275,6 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "PM recolhe cinco motos após dispersar baile funk no Canta Galo, em Piracicaba",
-   "f": "PIRANOT",
-   "d": "2026-12-27",
-   "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNThIVWN3aGhwYms5dzlnVV9HdmtoN1BoUGZLbUFUYkpLemo4RXM3WGhOdHNRdmhYbHlva0s4WDY5c3NQZ25UUllJdDJQOFJiNmdCa01TZjE3R0xZYk9pTVR6UE5NVnllUjY3UlRIZmE2TmRDVUJnRUxDanktUVpXNU9ld1VzeWhheFJNc2pjdF91MndDQ0dOLWRhOVR3TGxiekQ4TjZRcm16SjRPd1hKVE9mOC1PNk5qWHJvOVRLaW9iZW9CT1M3aTdUX0ZEV2tfUnowR0Jtdmw3UFVUYk9IRzRvdmNMaHNKQ0kxMXJLMU9OcHZOUzB1UGYzOWpKMWs?oc=5",
-   "tema": "drill",
-   "r": ""
-  },
-  {
-   "t": "PM ENCERRA BAILE FUNK DE NATAL NA ZONA LESTE DE SÃO PAULO",
-   "f": "TV São Bernardo",
-   "d": "2026-12-26",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObXF4aU1Ob3Fpck1CWlM2ZU1ZYzQ4LWhScVZVRFpCQUZaMG9jcjhHbnI5RTN4SjAtdWxPXzMwMGFMQ014TDRmM200VkhCMklNbnJLeVo1M3gwTDluYWhQVmFsanN1VTZmT3AyU014Z0RGbWRmZTdSWFEtUk5kcHVRRV82dTd0a3k5VmE5Yw?oc=5",
-   "tema": "drill",
-   "r": ""
-  },
-  {
-   "t": "PM ENCERRA BAILE FUNK NA MADRUGADA DE NATAL NO JARDIM COLOMBO",
-   "f": "TV São Bernardo",
-   "d": "2026-12-26",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmJoUDFldlIyb0M1RlFyNXhya0FHTVM2VUJFQmNUSHpuZklyUTg4Q2xWZlN1bjdKa21MdEc3TW4yTG5oVTQxeTNGMThaY20zb09zSzZ6UGEyekRpMkhQVjg1UDhJZS1QLWdIMzhCbmJXNkZqS3JfMTNDQzhQS0wyWHIwYWdTVS1PNFNuQnZ2MXkyUQ?oc=5",
-   "tema": "drill",
-   "r": ""
-  },
-  {
    "t": "BAILE FUNK CHEGOU A REUNIR 2 MIL PESSOAS NA AVENIDA JERÔNIMO MORATTI NO NATAL",
    "f": "TV São Bernardo",
    "d": "2026-12-26",
@@ -1315,50 +1283,26 @@ window.NOTICIAS = {
    "r": ""
   },
   {
-   "t": "PM lança bombas de gás e encerra baile funk na zona sul de São Paulo no Natal",
-   "f": "Diário do Centro do Mundo",
+   "t": "Moradores denunciam drogas e som alto em baile funk em SP #Shorts #BalançoGeralManhã",
+   "f": "R7",
    "d": "2026-12-25",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMmxXLUZvVjhBV3RrTk5kQk9oalpvN182aU5Qb1JYTmJTdVltdEFPRFlqVXVoV0I5UkR3QlFXdkw5TWU4LUZfeno5dHdsWDVBNkViclRfY0RZd1JBVW1WVmpBQklNRkEyc2Rwc0s1RWN3clRvcXN4TUVjbF91cUlSX1N5NUNIYUdRV3hURmRrN2pXYklv?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS1pScVk3eEVrelJUbnZYaFBKMkRBLXFKSUNaeWhHTXk3NHprQ0VvNERuT0ViV1N2b0dFQkc3d0tlUXRvQ1gxaFlvV1YzZi0zR1Y4NzFEZEc0Y3JyQzdGQU1rT3RGSGREUmdsNlZfR2lVVGV2OW1OSW1UUnlTNHg3OFY4MXZiczYwOWR4cDhRQUtUOWNGYmxlRDVQSkdyMUZ6RGxPYmYwTDFHdDlFc3VwUTJud2VvVjRhRVVRTFR6X1h5dDBhLVBR?oc=5",
    "tema": "drill",
    "r": ""
   },
   {
-   "t": "PM usa bombas de gás para encerrar baile funk em operação de Natal em SP",
-   "f": "UOL Notícias",
-   "d": "2026-12-25",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXZFYkJvUnN4cGc4ZmlvMTRSaVEwcVZmTHhaam1na0R4elhrTEdyeXhpR1NQQUNOWmpYcWdyOHBIS3U1R0tSak9EelVJejVGa0ZfVkQ5amR1RXRObHczWU54a3FnSUZkckRXNmltNmlnZ01pWmVrbDg3T2ZFWm5OelNkVEw1bG9HZFN0NGRndVl2WWlJMkFrNFJ0UmN0RG41SGM4ZnNGTFppTWJrNDZjc2lkNmpBSmNyVlZFZw?oc=5",
+   "t": "Após desentendimento, suspeito voltou a baile funk e matou jovem de 26 anos no interior de SP, diz delegado",
+   "f": "G1",
+   "d": "2026-12-21",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTFUtS05TempSSlVvU1VHYWZ2TDd6dzJhVlNpVDIzTlFGSEw2NnBQb2xXRFo1eU1YR2sxbm9BVFM5NkRzcllrb1FhR3FXbWZfVnNoRDV4MmNSYnlGQVFjMnR5TC1SVVNWczRvcGlZdkN3ZEFHc1U2V3BWdHRuTUgteUpObFFtUnh2U0pTUlZES19kejBRMVVTZld5a0RuaFZ1QS1EZWxKNDVyUnFmUjItU0o5LTFqOUxLRlZBVzFzSUFsSW5OWW5CQUZIYThEckRwVXJERkp0QXZHUWlqajJvdWxDMG5xd9IB9AFBVV95cUxQM3dyblFESUJqVUo2cDVPU3hZVnJLNGZMS2VtNE9xWnVUQ0ZTbldjSUpSYWNkeUZkS3h5RmZmcVo3bGdhNWpzY0FKd2FJYWQydTd4dF9nWm5YQk1md1daS1kwOEFLQUFrcktOWlY1UXNNYTMteWNQMVZWNnJDLW9HX29oZERxU2xkelg4RjFiOHNyalpqcVMtR0JURzJ1R0pNbEhPUnVxbE9TVUZzZUhHUE9TTDRka3VBdnVFdkZjVmNvSzZLZXBkd3VKTGY5cDUydUl4a0ZrQkFYT3hDTGNHSVZ6LUhFallPR0poMmxlaE1kYjg0?oc=5",
    "tema": "drill",
    "r": ""
   },
   {
-   "t": "PM usa bomba de gás para dispersar baile funk na madrugada de Natal em SP",
-   "f": "TV Sim Brasil",
-   "d": "2026-12-25",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHNGSFkxZlJRRFVPMF9YeHV1VnhwVlgyZXM1MVh6WjBnMVNrTUhDR3JndzJSM2dQWVpfRHQ4VWUxSEdBX0dnNE51X1llZWh6b3RYbjlKb200X2RkQUFtRWsybmNuUmlOYzNqN3NKcnlyQ3BhSFNWdzN5V2NieVJzc3pQd1RVZ2x2bEZTQmpRSXlHdmlkSDRWQmI1UDNGemJEaE5OTWNzTlNGQUhxN2h5Y1Z6akhHbVE?oc=5",
-   "tema": "drill",
-   "r": ""
-  },
-  {
-   "t": "Polícia em SP joga bombas de gás para dispersar bailes funk",
-   "f": "Poder360",
-   "d": "2026-12-25",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTN3VlhKQV8teEx1TGFxOEFXYV9GdnFPUEZtazMyNkZ6MkEzeTBwWnE2bGllN3pDOVE0S3RuUmdjbG5aZWVQOWlTV3hOc3ZsU1N1eXA3NVkyUFBlcUR2SW1PT09ReURWNkhqLXJzMXU5Wl93UDl6MWtqOHdSLUprbjh4Z0M0MDNfNG1tMDZjc0RNZ1pZcFhIY3B6MDZFNHJYY2pncEpZd3UzVFc5YmJocWtn?oc=5",
-   "tema": "drill",
-   "r": ""
-  },
-  {
-   "t": "PM encerra baile funk de Natal em SP com bombas e gás",
-   "f": "O Tempo",
-   "d": "2026-12-25",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU25CZElMUGN6MGhPWnYtbzQxdkx0R1ZIT0lULVM2VzNLMnVybFJ1MVRrZDNLbHBaTWZOMFZGb1FscC1mYXhwdzJpWTZHbmxrWUgxb1Vic2JoU2Fta1d3T201NDJ5UTM0eTZ4eHlJWS1RajRUVlc0cGxuRlFPcHR1T3ZhOEtIMUViM3BLWDdMUHU2clYxa1QwNGFMOWswWTQzaUE?oc=5",
-   "tema": "drill",
-   "r": ""
-  },
-  {
-   "t": "PM dispersa baile funk com bombas de gás durante o Natal em São Paulo (vídeo)",
-   "f": "Brasil 247",
-   "d": "2026-12-25",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdHhMVHNtdkI1SEYySFZoWUs0Q1UxVTZvR1g1MjlyeWQ3cExiYy1zRmJNX0VYYXFwOUoyZDNWdWgyc2xTLVF0RGtYeFVxcm5HNGlLVV9kNVR6bzNoeFo1WVptVHF2RGdDUnZDY2UwMVRNdXMwWGRGNlFRbHZQV1ZaSVVxdUg4V0RxTW5sckxjbGdhRW1NTXkwdUlxUjRnYlQ1SE03aXVR?oc=5",
+   "t": "FUNK-ME leva baile funk à Rua Augusta em 19 de dezembro; veja valores",
+   "f": "Espaço do Povo",
+   "d": "2026-12-19",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2M3JzcW1SS1owNF9kam9reFFINnNnY3JNejMtRHNFbHlPbUZNdVlRaFVQZy1CWFJra2JCRU5xQlpSSWhRTlNfd1lJWU9XS0lTR0FBbWFrUHJNZ1lCNkhNV1I3R3ZVRTEzXzRuYkV2WnNhYXBu?oc=5",
    "tema": "drill",
    "r": ""
   },
@@ -1391,14 +1335,6 @@ window.NOTICIAS = {
    "f": "ZUM - revista de fotografia",
    "d": "2026-07-28",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOemVCXzA2elNRUk80dGdISENidngyLWpoTDdTbF9RZ2dlZU8tbFp3ZkFPbDhUMlRKd1lGVDNyYVY0UnJDSUF2M1dUWkdKRFotRTdOUUh5VlBzSVBRcHFCQ1lJRWdtRnVaMmFxMlVIemRYc2xvZGFKWWFLZUM1dw?oc=5",
-   "tema": "revistas",
-   "r": ""
-  },
-  {
-   "t": "Vida (e morte) ilógica dos grandes lógicos",
-   "f": "Revista CULT",
-   "d": "2026-06-25",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRUh3b1RicUJ5M2xCYU1Yd3U1enFzWmc3Zi0ydlNId1NxT1k0MEoxWm12UmJUN2dmNF9ralRiYUVELWlFR3Vmd0VuTFNJUk12d1hKYnB6MUE0RGswR2RWMEdDS2REcHZUN3NfemdFT2h2d2JqWjk0MUhyLVpOV2NKUzY1cw?oc=5",
    "tema": "revistas",
    "r": ""
   },
@@ -1459,18 +1395,18 @@ window.NOTICIAS = {
    "r": ""
   },
   {
+   "t": "Angústia: onde dói?",
+   "f": "Revista CULT",
+   "d": "2022-02-11",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tRmNWN1JIVWlnTnVsbDBXNHlhTW5FbkxvUkNPb29PQUJvT2MxWnhGYnpKQXFFRm1iR3ZfRUFWNThDR29vODR2Y3dRVDQtSmNDT0pzQmFaQm9reVc0a2tPSU5qdnM?oc=5",
+   "tema": "revistas",
+   "r": ""
+  },
+  {
    "t": "MC Cabelinho: clipe de \"Pontas no Cinzeiro\"",
    "f": "Rap Mídia",
    "d": "2026-12-21",
    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZRS1oTjVEM2ZVTWF5a0ZLQWhfdzVvWU9kVktQbmx5WHZZWlRqZ1FqQkR6LWdzY2VRWUNiMlFIRUcybWU1ZTNBekpJZkNPZHM3SC1hWnV5ZlNCYmltcnN0R3E2LXVyTGMtU2xkdjBabw?oc=5",
-   "tema": "drill",
-   "r": ""
-  },
-  {
-   "t": "Búzios: Réveillon 2027 do Go Fish! no Fishbone tem MC Cabelinho, Maz e Dennis de 29/12 a 2/1",
-   "f": "ABIH-RJ",
-   "d": "2026-12-20",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVExGMzNIeHhKbklUYW1ERm9yVzlZNmcwZVFGSGRFTkRmNVlWSXdrM3dKZ1hEM196SGNiLTE2b1VjZVpNckFyTHFFbk9ndXVsdlVobkZHRWtBd3lVWWJuWkdMcTAtZG9Gdmk5dW1ZSkc5T0pVWTc1MHJEc0N0V25ZemUtZ3FvZGtzelBaNlJzTVk0V3JVb2c?oc=5",
    "tema": "drill",
    "r": ""
   },
@@ -1535,6 +1471,22 @@ window.NOTICIAS = {
    "f": "Metrópoles",
    "d": "2026-12-09",
    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTBYb1BnTkVmUVUzZ2VOaDcwdFhBWlg4QmNBdzhYTlhJTXNrdG1nQlA4b3RING5wdUp1TDY5V0VZUHQzR2xFdzdfR0RneklSNUFadjJZQURhaDcwaXh2ZTB5bDczTlZYeThqTkttUk9OV19KS1VLNGdEeGp4a2ZORlQyWENoTFd6dGNfd3pCRURUUkdxVlQ3TDNlU1ZaVF9WSHhkcTJn?oc=5",
+   "tema": "drill",
+   "r": ""
+  },
+  {
+   "t": "G-SHOCK conecta skate e rap nacional com show de L7NNON no SLS Super Crown 2026",
+   "f": "Sala da Notícia",
+   "d": "2026-12-09",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb0NZUE05dTJvWm1RNXFMcm9EeXRlRXlVUktJRDRWcTRqZTlEek1MUnZmaERsTm1pQU1tMHN3WHQ0Y3ZzTEpGTjFyWk84dVBIRFJlUEI0a2dISnV5WHBOZTJ5dl80ZFNXUGl5cjZTaFVQU0tOaXg5NnVaZ2N2c1g2bXB4cnFYaE04cVhoTGdINmYzdExHai1sMmI1U1ZaNC1XdXJrNldfX1ZQQUY2eEFhR2JiTEIxa011eGhHMVlleG53ZGUyalIwNw?oc=5",
+   "tema": "drill",
+   "r": ""
+  },
+  {
+   "t": "Weird Baile encontrou na despretensão uma forma de fazer funk",
+   "f": "Tenho Mais Discos Que Amigos",
+   "d": "2026-12-04",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdWRCM1pIZElLcU1RNlZTQWxWaGhwWVNuVmF2bXpiNkxrNWVteEZHMzhFbmZQcktCTkhtYjdWa3BtUy1sdDVIME9Jdi1Oc08xWHVMWFpGSF92SmQtbXFhbVhqQkVScTVNODVETzBZRXIyUE51a2hBYUUtU3Nyb3M4Mk45OEF1a2lwRWlwZlU5TQ?oc=5",
    "tema": "drill",
    "r": ""
   },

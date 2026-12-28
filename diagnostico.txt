@@ -1,7 +1,7 @@
-Rodou em 28/12/2026 18:43 (Brasília)
+Rodou em 28/12/2026 19:21 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=14, corpo=7, h1=279, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=14, corpo=7, h1=280, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -92,18 +92,14 @@ Guardados depois do filtro: 0
 
 ## MAM
 URL: https://mam.org.br/exposicoes/
-Status: 200
-Tipo: text/html; charset=UTF-8
-Tamanho: 91511 caracteres
-Links candidatos: 5 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
-Guardados depois do filtro: 1
-  - 2026-09-12 | 39º Panorama da Arte Brasileira: Depois que tudo foi dito | https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/
+Erro: URLError: <urlopen error timed out>
+Guardados depois do filtro: 0
 
 ## Museu Afro Brasil
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 587435 caracteres
+Tamanho: 592573 caracteres
 Links candidatos: 11 | páginas sem data: 2 | falhas ao abrir: 2 | eventos achados: 6
   (sem data) https://museuafrobrasil.org.br/exposicao/benca/ | Bença! O Quilombo do Jaó pelo Olhar das Crianças :: DEPOIS DO TÍTULO: Bença! O Quilombo do Jaó pelo Olhar das Crianças Esta exposição nasce de encontros: entre o Museu Afro Brasil Emanoel Araujo e o Quilombo do Jaó, entre gerações e, sobretudo, entre olhares. Realizada a partir da oficina “Olhares de Dentro – Quilombo do Jaó”, m || DATAS NO TEXTO: ...ns Campos retratada por Emanuele Ana Julia Martins da Silva [Quilombo do Jaó] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...s Oliveira Campos (Itapeva, São Paulo, Brasil, 2010) [Ninho do João de barro] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...pos (Itapeva, São Paulo, Brasil, 2010) 
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: ... do mab Planeje sua visita / Visitas agendadas Rede de Acervos Afro-brasileiros 2026 guia Digital Bença! O Quilombo do Jaó pelo Olhar das Crianç...
@@ -450,7 +446,18 @@ Tipo: text/html; charset=utf-8
 Tamanho: 72451 caracteres
 Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 30/01/2027  | Metropolis convida Ramemes e Bronka
+Guardados depois do filtro: 1
+  - 2027-01-30 | Metropolis convida Ramemes e Bronka | https://www.sympla.com.br/evento/metropolis-convida-ramemes-e-bronka/3685438
+
+## Sympla busca: Ramemes
+URL: https://www.sympla.com.br/eventos?s=Ramemes
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72457 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 30/01/2027  | Metropolis convida Ramemes e Bronka
 Guardados depois do filtro: 0
+  - 2027-01-30 | Metropolis convida Ramemes e Bronka | https://www.sympla.com.br/evento/metropolis-convida-ramemes-e-bronka/3685438
 
 ## Sympla busca: Delcu
 URL: https://www.sympla.com.br/eventos?s=Delcu
@@ -568,19 +575,19 @@ Lidas: 100 | guardadas: 12
 Lidas: 100 | guardadas: 12
   - 2026-12-28 | Guia Folha | Marina Sena promove festa de verão em São Paulo; saiba como comprar ingressos
   - 2026-12-28 | Omelete | Foo Fighters, U2 e mais: agenda de shows internacionais no Brasil em 2027
-  - 2026-12-28 | G1 | 1ª noite de festa de réveillon com ingressos de até R$ 3 mil e shows de Matheus 
+  - 2026-12-28 | Rato de Show | Lion's Law, nome do Oi! francês, faz show único em São Paulo no dia 31 de janeir
 
 ## Notícias: Teatro
-Lidas: 97 | guardadas: 12
+Lidas: 98 | guardadas: 12
+  - 2026-12-28 | Revista Continente | São Paulo abre temporada de espetáculos teatrais em 2027
   - 2026-12-28 | Instagram | O #ator Vladimir Brichta chega à capital baiana com “O Menor Palco do Mundo” (@o
-  - 2026-12-28 | Resenhando | .: “Um Pássaro Não É Uma Pedra” chega em São Paulo com teatro contra a guerra
-  - 2026-12-27 | Guia Folha | 'O Quebra-Nozes' da Cisne Negro Cia. de Dança faz últimas sessões em SP
+  - 2026-12-28 | Resenhando | .: “Um Pássaro Não É Uma Pedra” chega a São Paulo com teatro contra a guerra
 
 ## Notícias: Imprensa popular
 Lidas: 100 | guardadas: 10
   - 2026-12-28 | Brasil de Fato | Cultura paraibana se mobiliza, lança campanha e pressiona por permanência de Ped
+  - 2026-12-28 | vermelho.org.br | Novo filme dos Vingadores e a Disney em tempos de patrulhamento cultural
   - 2026-12-28 | Brasil de Fato | Washington agride: Havana responde com firmeza e prudência
-  - 2026-12-28 | Brasil de Fato | Pernambucanos realizam ato em solidariedade a Cuba, nesta segunda-feira (28)
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
@@ -613,13 +620,13 @@ Lidas: 74 | guardadas: 10
   - 2026-12-26 | Rádio Itatiaia | Aeroporto de Congonhas terá complexo gastronômico com restaurantes de chefs reno
 
 ## Notícias: Pizzarias e hamburguerias
-Lidas: 65 | guardadas: 10
+Lidas: 66 | guardadas: 10
   - 2026-12-28 | Alpha FM 101.7 | Harry Potter voltou! Conheça 5 restaurantes temáticos para viver um...
+  - 2026-12-28 | G1 | Assalto a hamburgueria no bairro dos Bancários
   - 2026-12-23 | Brazil Journal | A La Braciera quer escalar sua pizza napolitana. É a receita dessa rodada
-  - 2026-12-21 | 3 Talheres | Cabana Burger Botafogo abre na Voluntários da Pátria com hambúrguer de wagyu
 
 ## Notícias: Restaurantes em alta
-Lidas: 76 | guardadas: 10
+Lidas: 75 | guardadas: 10
   - 2026-12-28 | Forbes Brasil | 12 Restaurantes pelo Brasil Que Abriram em 2026 e Já Merecem a Sua Visita
   - 2026-12-26 | Exame | De churros de café a sorvete de matchá: 8 lugares para provar sobremesas inusita
   - 2026-12-24 | TVC Brasil | Chef propõe ceia de Natal com ingredientes da culinária mineira
@@ -637,13 +644,13 @@ Lidas: 70 | guardadas: 10
   - 2026-12-18 | MAUÁ AGORA! | Prêmio São Paulo de Literatura revela grandes vencedores da 19ª edição
 
 ## Notícias: Editais: cinema e audiovisual
-Lidas: 73 | guardadas: 4
+Lidas: 73 | guardadas: 3
   - 2026-12-24 | Portal ABC do ABC | Funarte prorroga edital para ocupação gratuita em SP
   - 2026-12-11 | TELA VIVA News | THEREZA Residência Artística lança edital nacional para programa de roteiro em S
   - 2026-12-08 | Tribuna do Sertão | Ambev abre inscrições para edital que beneficiará 250 blocos independentes de Sã
 
 ## Notícias: Editais: teatro, música e festivais
-Lidas: 75 | guardadas: 5
+Lidas: 74 | guardadas: 5
   - 2026-12-02 | Prefeitura de São Paulo | Prefeitura de SP recebe indicações para comissões julgadoras do próximo Fomento 
   - 2026-11-26 | Rádio Corredor | Secec convoca habilitação do edital de R$ 23 milhões da PNAB até sexta; não cabe
   - 2026-11-23 | atlaspublico.com.br | Secretaria de Fomento homologa 218 projetos da Lei Rouanet, com limite de captaç
@@ -655,10 +662,10 @@ Lidas: 68 | guardadas: 10
   - 2026-12-23 | Portal Rap Dab | Racionais MC’s ultrapassam 3 bilhões de visualizações no YouTube
 
 ## Notícias: Bailes de São Paulo
-Lidas: 67 | guardadas: 10
-  - 2026-12-27 | PIRANOT | PM recolhe cinco motos após dispersar baile funk no Canta Galo, em Piracicaba
-  - 2026-12-26 | TV São Bernardo | PM ENCERRA BAILE FUNK DE NATAL NA ZONA LESTE DE SÃO PAULO
-  - 2026-12-26 | TV São Bernardo | PM ENCERRA BAILE FUNK NA MADRUGADA DE NATAL NO JARDIM COLOMBO
+Lidas: 68 | guardadas: 4
+  - 2026-12-26 | TV São Bernardo | BAILE FUNK CHEGOU A REUNIR 2 MIL PESSOAS NA AVENIDA JERÔNIMO MORATTI NO NATAL
+  - 2026-12-25 | R7 | Moradores denunciam drogas e som alto em baile funk em SP #Shorts #BalançoGeralM
+  - 2026-12-21 | G1 | Após desentendimento, suspeito voltou a baile funk e matou jovem de 26 anos no i
 
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 12
@@ -667,16 +674,17 @@ Lidas: 100 | guardadas: 12
   - 2026-12-09 | Dasartes | IRMÃS GELLI | PAÇO IMPERIAL
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 91 | guardadas: 10
+Lidas: 90 | guardadas: 10
   - 2026-12-21 | Rap Mídia | MC Cabelinho: clipe de "Pontas no Cinzeiro"
-  - 2026-12-20 | ABIH-RJ | Búzios: Réveillon 2027 do Go Fish! no Fishbone tem MC Cabelinho, Maz e Dennis de
   - 2026-12-18 | OFuxico | MC Cabelinho lança Não Sou Santo Mas Não Sou Bandido
+  - 2026-12-17 | www.purepeople.com.br | Foto: Apesar da frustração, MC Poze do Rodo deixou claro que a decisão levou em 
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 56 | guardadas: 0
+Lidas: 56 | guardadas: 1
+  - 2026-12-04 | Tenho Mais Discos Que Amigos | Weird Baile encontrou na despretensão uma forma de fazer funk
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 2 | guardadas: 0
+Lidas: 9 | guardadas: 0
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
@@ -684,16 +692,5 @@ Lidas: 100 | guardadas: 12
   - 2026-12-27 | Instagram | Lá vêm os noivos! Kanye West e Bianca Censori seguem compartilhando alguns regis
   - 2026-12-26 | Valor Econômico | Copacabana recebe show gratuito de samba neste sábado
 
-## Editais e incentivos (Prefeitura de São Paulo)
-URL: https://prefeitura.sp.gov.br/cultura/editais/
-Status: 200 | links de editais na página: 42
-  (falhou) https://prefeitura.sp.gov.br/web/cultura/w/prefeitura-de-s%C3%A3o-paulo-abre-inscri%C3%A7% | HTTPError 404
-Com prazo aberto: 2 | sem prazo lido: 9 | encerrados (fora da lista): 10 | não eram editais: 20 | falhas: 1
-  - sem data | Praças da Cultura | 
-  - sem data | Prefeitura por meio da Secretaria Municipal de Cultura e Economia Cria | inscrições se iniciam no dia 25 de maio, confira todos os editais na íntegra: Ed
-  - sem data | Secretaria Municipal de Cultura e Economia Criativa abre Edital de Cre | inscrições
-  - 2027-03-04 | Secretaria Municipal de Cultura e Economia Criativa lança a 9ª edição  | inscrições para projetos iniciam no dia 04 de março e finalizam até o fim do dia
-  - sem data | Fomento à Cultura da Periferia | inscrições são realizadas por meio de editais anuais, conforme as disposições da
-  - sem data | Fomento ao Forró: 4ª Edição abre inscrições | inscrições - Secretaria Municipal de Cultura e Economia Criativa - Prefeitura Es
-  - sem data | Fomento de Apoio a Bibliotecas Comunitárias: 1ª Edição abre inscrições | inscrições - Secretaria Municipal de Cultura e Economia Criativa - Prefeitura Es
-  - sem data | Secretaria Municipal de Cultura e Economia Criativa abre credenciament | inscrições entre os dias 17 de fevereiro e 8 de abril, com cadastramento dos pro
+## Editais
+Erro: HTTPError: HTTP Error 403: Forbidden

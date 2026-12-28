@@ -110,22 +110,6 @@ window.AUTO = {
    "fim": "2027-01-31"
   },
   {
-   "id": "auto-631af1feaa",
-   "titulo": "39º Panorama da Arte Brasileira: Depois que tudo foi dito",
-   "artistas": [],
-   "data": "2026-09-12",
-   "local": "MAM",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em MAM.",
-   "link": "https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/",
-   "fonte": "MAM",
-   "auto": true,
-   "img": "https://mam.org.br/wp-content/uploads/2025/11/captura-de-tela-2026-05-19-as-114154.png",
-   "fim": "2027-01-10"
-  },
-  {
    "id": "auto-6c0f40940b",
    "titulo": "NZO",
    "artistas": [],
@@ -477,6 +461,22 @@ window.AUTO = {
    "fonte": "Sympla busca: Tame Impala",
    "auto": true,
    "img": "https://images.sympla.com.br/6b255f5493614-lg.jpg"
+  },
+  {
+   "id": "auto-fb11a52480",
+   "titulo": "Metropolis convida Ramemes e Bronka",
+   "artistas": [
+    "Ramemes"
+   ],
+   "data": "2027-01-30",
+   "local": "Sympla busca: Rameme",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Rameme. Cita: Ramemes.",
+   "link": "https://www.sympla.com.br/evento/metropolis-convida-ramemes-e-bronka/3685438",
+   "fonte": "Sympla busca: Rameme",
+   "auto": true
   }
  ]
 };
