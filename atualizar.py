@@ -769,6 +769,14 @@ def shows_em_bloco(corpo, url):
     return achados
 
 
+# Drill, trap e bailes: nomes confirmados em páginas reais (Metrópoles, Shotgun, Sympla, Last.fm).
+GOSTO_DRILL = ["Vandal", "Leall", "L7NNON", "Papatinho", "Nice Flaco",
+               "Orochi", "Cabelinho", "MC Poze do Rodo", "Bielzin", "PL Quest",
+               "Kira2k", "Ryzen", "Younggus",
+               "Rameme", "Delcu", "Christopher Luz", "Vita Trindade", "Katy da Voz", "Mahina Starlight", "Rafa Duartt",
+               "Baile do Gato", "Kat Klub", "Sadbaile", "Baile do Ramemes", "Club da DZ7"]
+
+
 def ler_gosto():
     try:
         with open("dados.js", encoding="utf-8") as f:
@@ -811,11 +819,14 @@ NOTICIAS_TEMAS = [
     ("editais", "Editais: literatura e quadrinhos", '(edital OR prêmio OR "inscrições abertas" OR bolsa) (literatura OR livro OR livros OR escritores OR escritoras OR quadrinhos OR "histórias em quadrinhos" OR HQ) "São Paulo"'),
     ("editais", "Editais: cinema e audiovisual", '(edital OR "inscrições abertas" OR fomento) (cinema OR audiovisual OR "festival de cinema" OR "curta-metragem" OR roteiro) "São Paulo"'),
     ("editais", "Editais: teatro, música e festivais", '(edital OR "inscrições abertas" OR fomento OR "chamada pública") (teatro OR festival OR música OR dança OR circo) "São Paulo" cultura'),
+    ("drill", "Drill e trap brasileiro", '(drill OR "trap" OR "rap nacional") (show OR festival OR baile OR lançamento OR "cena underground") "São Paulo"'),
+    ("drill", "Bailes de São Paulo", '("Baile do Gato" OR "Kat Klub" OR "baile funk" OR "baile de trap" OR "baile de drill") "São Paulo"'),
     ("revistas", "Revistas culturais", '(site:quatrocincoum.folha.uol.com.br OR site:revistacult.uol.com.br OR site:revistazum.com.br OR site:piseagrama.org OR site:select.art.br OR site:dasartes.com.br OR site:continente.com.br OR site:revistapiaui.folha.uol.com.br OR Serrote IMS OR "Revista Bravo")'),
 ]
 MAX_NOTICIAS_TEMA = 12
 # matérias do tema "comer" precisam falar de comida (o Google traz de tudo dos jornais de guia)
 FILTRO_TEMA = {"comer": re.compile(r"restaurante|\bbar(es)?\b|boteco|cozinha|culin|gastronom|chef|card[aá]pio|rod[ií]zio|l[aá]men|ramen|sushi|japon|pizza|padaria|caf[eé]|rotisseria|a[cç]ougue|emp[oó]rio|prato|menu|degusta|comida|vegan|feijoada|hamb[uú]rguer|bistr[oô]|brasserie|trattoria|churrasc", re.I)}
+FILTRO_TEMA["drill"] = re.compile(r"drill|trap|rap\b|baile|funk|hip.?hop|Kat Klub|MC\b", re.I)
 FILTRO_TEMA["editais"] = re.compile(r"edital|editais|inscri|fomento|pr[eê]mio|chamamento|chamada p[uú]blica|bolsa|ProAC|PROMAC|Aldir|Paulo Gustavo|credenciamento|sele[cç][aã]o|concurso", re.I)
 # palavras que denunciam matéria fora do assunto (esporte, crime, vaga de emprego, outras cidades)
 OUTRAS_CIDADES = r"Rio de Janeiro|\bRio\b|Copacabana|Nova York|Curitiba|Uberl[aâ]ndia|Belo Horizonte|Salvador|Recife|Bras[ií]lia|Lisboa|Goi[aáâ]s|Tocantins|Bahia|Paran[aáà]|\bDF\b|Campo Grande|\bMS\b|Mato Grosso|Pernambuco|Cear[aá]|Maranh[aã]o|Amazonas|Minas Gerais|Santa Catarina|Rio Grande do Sul|Fortaleza|Natal\\b|Porto Alegre|Manaus|Bel[eé]m|Florian[oó]polis|Goi[aâ]nia|Cuiab[aá]|S[aã]o Lu[ií]s|Vit[oó]ria"
@@ -825,12 +836,12 @@ FILTRO_NEG = {  # sempre corta
     "artistas": re.compile(r"ao vivo|onde assistir|\bx\b|DAZN|palpite|escala[cç]|futebol|handebol|basquete|v[oô]lei|\bjogo\b(?! gratuito)|McDonald|Burger King|brindes", re.I),
 }
 FILTRO_CIDADE = {  # corta se cita outra cidade e não cita São Paulo
-    t: re.compile(OUTRAS_CIDADES, re.I) for t in ("comer", "editais", "cinema", "teatro", "exposicoes", "shows")
+    t: re.compile(OUTRAS_CIDADES, re.I) for t in ("comer", "editais", "drill", "cinema", "teatro", "exposicoes", "shows")
 }
 EXIGE_SP = {"editais": re.compile(r"S[aã]o Paulo|\bSP\b|paulist|ProAC|PROMAC|MITsp|Rouanet|Paulo Gustavo|Aldir Blanc|PNAB|federal|nacional", re.I)}
 JANELA_NOTICIAS = {"revistas": "120d", "editais": "60d"}  # revistas saem devagar: olhar mais para trás
-MAX_POR_FONTE = {"popular": 3, "revistas": 3, "comer": 3, "editais": 3, "exposicoes": 4, "cinema": 4, "shows": 4, "teatro": 4}
-MAX_POR_TEMA = {"popular": 10, "revistas": 15, "comer": 10, "editais": 10}  # por busca
+MAX_POR_FONTE = {"popular": 3, "revistas": 3, "comer": 3, "editais": 3, "drill": 3, "exposicoes": 4, "cinema": 4, "shows": 4, "teatro": 4}
+MAX_POR_TEMA = {"popular": 10, "revistas": 15, "comer": 10, "editais": 10, "drill": 10}  # por busca
 
 
 def _limpa_html(t):
@@ -870,6 +881,9 @@ def ler_rss_noticias(xml_texto, tema):
 
 def coletar_noticias(gosto):
     temas = list(NOTICIAS_TEMAS)
+    for i in range(0, len(GOSTO_DRILL), 9):
+        ou_d = " OR ".join('"' + g + '"' for g in GOSTO_DRILL[i:i + 9])
+        temas.append(("drill", "Artistas e bailes de drill", "(" + ou_d + ") (show OR baile OR festa OR lançamento OR música)"))
     if gosto:
         ou = " OR ".join('"' + g + '"' for g in gosto)
         temas.append(("artistas", "Seus artistas", "(" + ou + ") (show OR turnê OR Brasil)"))
@@ -1148,6 +1162,7 @@ def gravar_editais(itens):
 
 def main():
     gosto = ler_gosto()
+    gosto = gosto + [g for g in GOSTO_DRILL if g not in gosto]
     print(f"Artistas do gosto: {len(gosto)}")
     eventos, diag, vistos = [], [], set()
 
@@ -1253,7 +1268,7 @@ def main():
     except Exception as e:  # noqa: BLE001
         diag.append(f"## TMDB\nErro: {type(e).__name__}: {e}")
     try:
-        noticias, diag_n = coletar_noticias(gosto)
+        noticias, diag_n = coletar_noticias(ler_gosto())
         diag += diag_n
         gravar_noticias(noticias)
     except Exception as e:  # noqa: BLE001
