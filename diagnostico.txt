@@ -1,7 +1,7 @@
-Rodou em 29/12/2026 06:38 (Brasília)
+Rodou em 29/12/2026 08:01 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=18, corpo=7, h1=292, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=36, corpo=7, h1=1323, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -27,7 +27,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 181445 caracteres
+Tamanho: 182539 caracteres
 Links candidatos: 25 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
   [lido] 01/05/2027  | AYRTON SENNA RACING DAY
   [lido] 06/02/2027  | CARNAVAL DA GAROA
@@ -103,7 +103,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 599107 caracteres
+Tamanho: 601399 caracteres
 Links candidatos: 9 | páginas sem data: 2 | falhas ao abrir: 0 | eventos achados: 6
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: ... do mab Planeje sua visita / Visitas agendadas Rede de Acervos Afro-brasileiros 2026 guia Digital Bença! O Quilombo do Jaó pelo Olhar das Crianç...
   (sem data) https://museuafrobrasil.org.br/exposicao/benca/ | Bença! O Quilombo do Jaó pelo Olhar das Crianças :: DEPOIS DO TÍTULO: Bença! O Quilombo do Jaó pelo Olhar das Crianças Esta exposição nasce de encontros: entre o Museu Afro Brasil Emanoel Araujo e o Quilombo do Jaó, entre gerações e, sobretudo, entre olhares. Realizada a partir da oficina “Olhares de Dentro – Quilombo do Jaó”, m || DATAS NO TEXTO: ...ns Campos retratada por Emanuele Ana Julia Martins da Silva [Quilombo do Jaó] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...s Oliveira Campos (Itapeva, São Paulo, Brasil, 2010) [Ninho do João de barro] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...pos (Itapeva, São Paulo, Brasil, 2010) 
@@ -177,7 +177,9 @@ Links candidatos: 21 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achad
   [lido] 22/01/2027  | Explode Coração
   [lido] 23/01/2027  | Confraria do Pasmado
   [lido] 24/01/2027  | Ritaleena
-Guardados depois do filtro: 0
+Guardados depois do filtro: 2
+  - 2027-03-04 | LBR apresenta: Los Sebosos Postizos & Trio Mocotó celebram Jorge Ben J | https://casanaturamusical.com.br/eventos/lbr-apresenta-los-sebosos-postizos-trio-mocoto-celebram-jorge-ben-jor/
+  - 2027-03-20 | Bailão da Mart’nália | https://casanaturamusical.com.br/eventos/bailao-da-martnalia/
 
 ## Audio
 URL: https://www.audiosp.com.br/
@@ -520,6 +522,327 @@ Tamanho: 129250 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
+## Sympla busca: MC Igu
+URL: https://www.sympla.com.br/eventos?s=MC%20Igu
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129215 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Recayd Mob
+URL: https://www.sympla.com.br/eventos?s=Recayd%20Mob
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Yung Buda
+URL: https://www.sympla.com.br/eventos?s=Yung%20Buda
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Dfideliz
+URL: https://www.sympla.com.br/eventos?s=Dfideliz
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129229 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Akira Presidente
+URL: https://www.sympla.com.br/eventos?s=Akira%20Presidente
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129285 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Lil Whind
+URL: https://www.sympla.com.br/eventos?s=Lil%20Whind
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Matuê
+URL: https://www.sympla.com.br/eventos?s=Matu%C3%AA
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129652 caracteres
+Links candidatos: 19 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: MC Ryan SP
+URL: https://www.sympla.com.br/eventos?s=MC%20Ryan%20SP
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: MC Hariel
+URL: https://www.sympla.com.br/eventos?s=MC%20Hariel
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Mu540
+URL: https://www.sympla.com.br/eventos?s=Mu540
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69827 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: DJ Dayeh
+URL: https://www.sympla.com.br/eventos?s=DJ%20Dayeh
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129229 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Mac Júlia
+URL: https://www.sympla.com.br/eventos?s=Mac%20J%C3%BAlia
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Heavy Baile
+URL: https://www.sympla.com.br/eventos?s=Heavy%20Baile
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Brasil Grime Show
+URL: https://www.sympla.com.br/eventos?s=Brasil%20Grime%20Show
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129292 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Gloria Groove
+URL: https://www.sympla.com.br/eventos?s=Gloria%20Groove
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129264 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Pabllo Vittar
+URL: https://www.sympla.com.br/eventos?s=Pabllo%20Vittar
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69860 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Lia Clark
+URL: https://www.sympla.com.br/eventos?s=Lia%20Clark
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Tropkillaz
+URL: https://www.sympla.com.br/eventos?s=Tropkillaz
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Rincon Sapiência
+URL: https://www.sympla.com.br/eventos?s=Rincon%20Sapi%C3%AAncia
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129285 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Emicida
+URL: https://www.sympla.com.br/eventos?s=Emicida
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129222 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Criolo
+URL: https://www.sympla.com.br/eventos?s=Criolo
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 84211 caracteres
+Links candidatos: 7 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 16/01/2027  | Terreiro de Crioulo
+Guardados depois do filtro: 0
+
+## Sympla busca: Baco Exu do Blues
+URL: https://www.sympla.com.br/eventos?s=Baco%20Exu%20do%20Blues
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129292 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Mano Brown
+URL: https://www.sympla.com.br/eventos?s=Mano%20Brown
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Facção Central
+URL: https://www.sympla.com.br/eventos?s=Fac%C3%A7%C3%A3o%20Central
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129271 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: RZO
+URL: https://www.sympla.com.br/eventos?s=RZO
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129194 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Black Alien
+URL: https://www.sympla.com.br/eventos?s=Black%20Alien
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Drik Barbosa
+URL: https://www.sympla.com.br/eventos?s=Drik%20Barbosa
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Tassia Reis
+URL: https://www.sympla.com.br/eventos?s=Tassia%20Reis
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Rico Dalasam
+URL: https://www.sympla.com.br/eventos?s=Rico%20Dalasam
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Travis Scott
+URL: https://www.sympla.com.br/eventos?s=Travis%20Scott
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: A$AP Rocky
+URL: https://www.sympla.com.br/eventos?s=A%24AP%20Rocky
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Don Toliver
+URL: https://www.sympla.com.br/eventos?s=Don%20Toliver
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Baby Keem
+URL: https://www.sympla.com.br/eventos?s=Baby%20Keem
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Megan Thee Stallion
+URL: https://www.sympla.com.br/eventos?s=Megan%20Thee%20Stallion
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129306 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Ice Spice
+URL: https://www.sympla.com.br/eventos?s=Ice%20Spice
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Playboi Carti
+URL: https://www.sympla.com.br/eventos?s=Playboi%20Carti
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129264 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Masego
+URL: https://www.sympla.com.br/eventos?s=Masego
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129215 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Erykah Badu
+URL: https://www.sympla.com.br/eventos?s=Erykah%20Badu
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Doechii
+URL: https://www.sympla.com.br/eventos?s=Doechii
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129222 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Gorillaz
+URL: https://www.sympla.com.br/eventos?s=Gorillaz
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72556 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
 ## Sympla busca: Baile do Gato
 URL: https://www.sympla.com.br/eventos?s=Baile%20do%20Gato
 Status: 200
@@ -565,6 +888,1017 @@ Tamanho: 129250 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
+## Sympla busca: Blind Guardian
+URL: https://www.sympla.com.br/eventos?s=Blind%20Guardian
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129271 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Black Label Society
+URL: https://www.sympla.com.br/eventos?s=Black%20Label%20Society
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129306 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Sepultura
+URL: https://www.sympla.com.br/eventos?s=Sepultura
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Slayer
+URL: https://www.sympla.com.br/eventos?s=Slayer
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129215 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Metallica
+URL: https://www.sympla.com.br/eventos?s=Metallica
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72642 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Megadeth
+URL: https://www.sympla.com.br/eventos?s=Megadeth
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69928 caracteres
+Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Rammstein
+URL: https://www.sympla.com.br/eventos?s=Rammstein
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72680 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 08/01/2027  | NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK
+Guardados depois do filtro: 0
+  - 2027-01-08 | NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK | https://www.sympla.com.br/evento/new-metal-system-of-a-down-rammstein-linkin-park-mister-rock-in-sampa-08-01-sexta-feira/3691111
+
+## Sympla busca: Avenged Sevenfold
+URL: https://www.sympla.com.br/eventos?s=Avenged%20Sevenfold
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70197 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Alice In Chains
+URL: https://www.sympla.com.br/eventos?s=Alice%20In%20Chains
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129278 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Deftones
+URL: https://www.sympla.com.br/eventos?s=Deftones
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129229 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Rage Against The Machine
+URL: https://www.sympla.com.br/eventos?s=Rage%20Against%20The%20Machine
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129341 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Audioslave
+URL: https://www.sympla.com.br/eventos?s=Audioslave
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Nervosa
+URL: https://www.sympla.com.br/eventos?s=Nervosa
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72821 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Zakk Wylde
+URL: https://www.sympla.com.br/eventos?s=Zakk%20Wylde
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Danko Jones
+URL: https://www.sympla.com.br/eventos?s=Danko%20Jones
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Wolfmother
+URL: https://www.sympla.com.br/eventos?s=Wolfmother
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Eagles Of Death Metal
+URL: https://www.sympla.com.br/eventos?s=Eagles%20Of%20Death%20Metal
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129320 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Mudvayne
+URL: https://www.sympla.com.br/eventos?s=Mudvayne
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129229 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Turisas
+URL: https://www.sympla.com.br/eventos?s=Turisas
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129222 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Wardruna
+URL: https://www.sympla.com.br/eventos?s=Wardruna
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129229 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Massacration
+URL: https://www.sympla.com.br/eventos?s=Massacration
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Kiko Loureiro
+URL: https://www.sympla.com.br/eventos?s=Kiko%20Loureiro
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129264 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Ratos De Porão
+URL: https://www.sympla.com.br/eventos?s=Ratos%20De%20Por%C3%A3o
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129271 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Raimundos
+URL: https://www.sympla.com.br/eventos?s=Raimundos
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 83593 caracteres
+Links candidatos: 5 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Garotos Podres
+URL: https://www.sympla.com.br/eventos?s=Garotos%20Podres
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129271 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Dead Kennedys
+URL: https://www.sympla.com.br/eventos?s=Dead%20Kennedys
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129264 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Misfits
+URL: https://www.sympla.com.br/eventos?s=Misfits
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129222 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Refused
+URL: https://www.sympla.com.br/eventos?s=Refused
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129222 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Scalene
+URL: https://www.sympla.com.br/eventos?s=Scalene
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129222 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Far From Alaska
+URL: https://www.sympla.com.br/eventos?s=Far%20From%20Alaska
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129278 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Cachorro Grande
+URL: https://www.sympla.com.br/eventos?s=Cachorro%20Grande
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129278 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Titãs
+URL: https://www.sympla.com.br/eventos?s=Tit%C3%A3s
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 82121 caracteres
+Links candidatos: 6 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Los Hermanos
+URL: https://www.sympla.com.br/eventos?s=Los%20Hermanos
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 101064 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Maglore
+URL: https://www.sympla.com.br/eventos?s=Maglore
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 77294 caracteres
+Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 15/08/2027  | MUCHO! apresenta NO TE VA GUSTAR e MAGLORE na Audio
+Guardados depois do filtro: 1
+  - 2027-08-15 | MUCHO! apresenta NO TE VA GUSTAR e MAGLORE na Audio | https://www.sympla.com.br/evento/mucho-apresenta-no-te-va-gustar-e-maglore-na-audio/3686474
+
+## Sympla busca: Boogarins
+URL: https://www.sympla.com.br/eventos?s=Boogarins
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Vespas Mandarinas
+URL: https://www.sympla.com.br/eventos?s=Vespas%20Mandarinas
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129292 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Vivendo do Ócio
+URL: https://www.sympla.com.br/eventos?s=Vivendo%20do%20%C3%93cio
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69962 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Nando Reis
+URL: https://www.sympla.com.br/eventos?s=Nando%20Reis
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 79001 caracteres
+Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Angine de Poitrine
+URL: https://www.sympla.com.br/eventos?s=Angine%20de%20Poitrine
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129299 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Arctic Monkeys
+URL: https://www.sympla.com.br/eventos?s=Arctic%20Monkeys
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72395 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 29/01/2027  | Especial Arctic Monkeys por Pretty Visitors em São Paulo/SP
+Guardados depois do filtro: 1
+  - 2027-01-29 | Especial Arctic Monkeys por Pretty Visitors em São Paulo/SP | https://www.sympla.com.br/evento/especial-arctic-monkeys-por-pretty-visitors-em-sao-paulo-sp/3690848
+
+## Sympla busca: Kings of Leon
+URL: https://www.sympla.com.br/eventos?s=Kings%20of%20Leon
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70197 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 15/01/2027  | STADIUM ANTHEMS NIGHT: COLDPLAY + IMAGINE DRAGONS + KINGS OF
+Guardados depois do filtro: 1
+  - 2027-01-15 | STADIUM ANTHEMS NIGHT: COLDPLAY + IMAGINE DRAGONS + KINGS OF LEON | https://www.sympla.com.br/evento/stadium-anthems-night-coldplay-imagine-dragons-kings-of-leon-mister-rock-in-sampa-15-01-s/3691117
+
+## Sympla busca: The Black Keys
+URL: https://www.sympla.com.br/eventos?s=The%20Black%20Keys
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129271 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Jack White
+URL: https://www.sympla.com.br/eventos?s=Jack%20White
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: The Dead Weather
+URL: https://www.sympla.com.br/eventos?s=The%20Dead%20Weather
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129285 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: The Last Shadow Puppets
+URL: https://www.sympla.com.br/eventos?s=The%20Last%20Shadow%20Puppets
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129334 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Interpol
+URL: https://www.sympla.com.br/eventos?s=Interpol
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 131660 caracteres
+Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 15/01/2027  | TRACK DAY E TIME ATTACK EM INTERLAGOS
+Guardados depois do filtro: 0
+
+## Sympla busca: Kaiser Chiefs
+URL: https://www.sympla.com.br/eventos?s=Kaiser%20Chiefs
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129264 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: The Libertines
+URL: https://www.sympla.com.br/eventos?s=The%20Libertines
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129271 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Arcade Fire
+URL: https://www.sympla.com.br/eventos?s=Arcade%20Fire
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: The Subways
+URL: https://www.sympla.com.br/eventos?s=The%20Subways
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: The Vaccines
+URL: https://www.sympla.com.br/eventos?s=The%20Vaccines
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Franz Ferdinand
+URL: https://www.sympla.com.br/eventos?s=Franz%20Ferdinand
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129278 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Florence + The Machine
+URL: https://www.sympla.com.br/eventos?s=Florence%20%2B%20The%20Machine
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129327 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: The Black Crowes
+URL: https://www.sympla.com.br/eventos?s=The%20Black%20Crowes
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129285 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Nick Cave & The Bad Seeds
+URL: https://www.sympla.com.br/eventos?s=Nick%20Cave%20%26%20The%20Bad%20Seeds
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129379 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Gorillaz
+URL: https://www.sympla.com.br/eventos?s=Gorillaz
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72556 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Tenacious D
+URL: https://www.sympla.com.br/eventos?s=Tenacious%20D
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Eddie Vedder
+URL: https://www.sympla.com.br/eventos?s=Eddie%20Vedder
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Josh Homme
+URL: https://www.sympla.com.br/eventos?s=Josh%20Homme
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Jimmy Page
+URL: https://www.sympla.com.br/eventos?s=Jimmy%20Page
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Bauhaus
+URL: https://www.sympla.com.br/eventos?s=Bauhaus
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129222 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Bob Dylan
+URL: https://www.sympla.com.br/eventos?s=Bob%20Dylan
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Eric Clapton
+URL: https://www.sympla.com.br/eventos?s=Eric%20Clapton
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 73006 caracteres
+Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Caetano Veloso
+URL: https://www.sympla.com.br/eventos?s=Caetano%20Veloso
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70286 caracteres
+Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Gilberto Gil
+URL: https://www.sympla.com.br/eventos?s=Gilberto%20Gil
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 101718 caracteres
+Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+  [lido] 13/01/2027  | Aula aberta de Biodanza com Gilberto Mendes
+Guardados depois do filtro: 0
+
+## Sympla busca: Chico Buarque
+URL: https://www.sympla.com.br/eventos?s=Chico%20Buarque
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69885 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Seu Jorge
+URL: https://www.sympla.com.br/eventos?s=Seu%20Jorge
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Maria Rita
+URL: https://www.sympla.com.br/eventos?s=Maria%20Rita
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 81722 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Jorge Ben Jor
+URL: https://www.sympla.com.br/eventos?s=Jorge%20Ben%20Jor
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70389 caracteres
+Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Diogo Nogueira
+URL: https://www.sympla.com.br/eventos?s=Diogo%20Nogueira
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129271 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Martinho Da Vila
+URL: https://www.sympla.com.br/eventos?s=Martinho%20Da%20Vila
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69926 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 22/01/2027  | Vidas Secas
+Guardados depois do filtro: 0
+
+## Sympla busca: Liniker
+URL: https://www.sympla.com.br/eventos?s=Liniker
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129222 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Mart'nália
+URL: https://www.sympla.com.br/eventos?s=Mart%27n%C3%A1lia
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70223 caracteres
+Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Zeca Baleiro
+URL: https://www.sympla.com.br/eventos?s=Zeca%20Baleiro
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Tom Zé
+URL: https://www.sympla.com.br/eventos?s=Tom%20Z%C3%A9
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 75749 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 10/01/2027  | TRIO DONA ZEFA, TOM SANTANA e DJ XUXA NO REMELEXO BRASIL
+Guardados depois do filtro: 0
+
+## Sympla busca: Marcelo Jeneci
+URL: https://www.sympla.com.br/eventos?s=Marcelo%20Jeneci
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129271 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Moreno Veloso
+URL: https://www.sympla.com.br/eventos?s=Moreno%20Veloso
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69788 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Zeca Veloso
+URL: https://www.sympla.com.br/eventos?s=Zeca%20Veloso
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Arlindo Cruz
+URL: https://www.sympla.com.br/eventos?s=Arlindo%20Cruz
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69836 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Péricles
+URL: https://www.sympla.com.br/eventos?s=P%C3%A9ricles
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 88476 caracteres
+Links candidatos: 6 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
+  [lido] 03/04/2027  | CURSO DE PERÍCIAS EM ACIDENTES AERONÁUTICOS 2027
+  [lido] 31/12/2026  | Réveillon 2027 Terraço Notiê
+  [lido] 30/01/2027  | Encontro de Vinhos São Paulo
+Guardados depois do filtro: 0
+
+## Sympla busca: Alcione
+URL: https://www.sympla.com.br/eventos?s=Alcione
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72701 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Ney Matogrosso
+URL: https://www.sympla.com.br/eventos?s=Ney%20Matogrosso
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72690 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Hermeto Pascoal
+URL: https://www.sympla.com.br/eventos?s=Hermeto%20Pascoal
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 117675 caracteres
+Links candidatos: 0 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: BaianaSystem
+URL: https://www.sympla.com.br/eventos?s=BaianaSystem
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70188 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
+Guardados depois do filtro: 0
+
+## Sympla busca: Nação Zumbi
+URL: https://www.sympla.com.br/eventos?s=Na%C3%A7%C3%A3o%20Zumbi
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Leci Brandão
+URL: https://www.sympla.com.br/eventos?s=Leci%20Brand%C3%A3o
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Clarice Falcão
+URL: https://www.sympla.com.br/eventos?s=Clarice%20Falc%C3%A3o
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129271 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Duda Beat
+URL: https://www.sympla.com.br/eventos?s=Duda%20Beat
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69853 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Os Mutantes
+URL: https://www.sympla.com.br/eventos?s=Os%20Mutantes
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Novos Baianos
+URL: https://www.sympla.com.br/eventos?s=Novos%20Baianos
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129264 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: João Gomes
+URL: https://www.sympla.com.br/eventos?s=Jo%C3%A3o%20Gomes
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69844 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Xand Avião
+URL: https://www.sympla.com.br/eventos?s=Xand%20Avi%C3%A3o
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Leandro & Leonardo
+URL: https://www.sympla.com.br/eventos?s=Leandro%20%26%20Leonardo
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 70077 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Roupa Nova
+URL: https://www.sympla.com.br/eventos?s=Roupa%20Nova
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Matuto S.A.
+URL: https://www.sympla.com.br/eventos?s=Matuto%20S.A.
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72121 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Silva
+URL: https://www.sympla.com.br/eventos?s=Silva
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 128472 caracteres
+Links candidatos: 21 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+  [lido] 15/01/2027  | Kedny Silva
+  [lido] 29/01/2027  | KEDNY SILVA no MOEMA COMEDY
+Guardados depois do filtro: 2
+  - 2027-01-15 | Kedny Silva | https://www.sympla.com.br/evento/kedny-silva-terapia-de-casal-sp-bixiga-comedy/3688271
+  - 2027-01-29 | KEDNY SILVA no MOEMA COMEDY | https://www.sympla.com.br/evento/kedny-silva-no-moema-comedy/3690088
+
+## Sympla busca: Kyan
+URL: https://www.sympla.com.br/eventos?s=Kyan
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 127274 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 03/04/2027  | GRADED FAN FEST
+Guardados depois do filtro: 0
+
+## Sympla busca: Beyoncé
+URL: https://www.sympla.com.br/eventos?s=Beyonc%C3%A9
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129222 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Bad Bunny
+URL: https://www.sympla.com.br/eventos?s=Bad%20Bunny
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 72184 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: SZA
+URL: https://www.sympla.com.br/eventos?s=SZA
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69874 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 14/04/2027  | 9º Encontro de Fornecedores do Einstein
+Guardados depois do filtro: 0
+
+## Sympla busca: Kali Uchis
+URL: https://www.sympla.com.br/eventos?s=Kali%20Uchis
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Doja Cat
+URL: https://www.sympla.com.br/eventos?s=Doja%20Cat
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129229 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Bruno Mars
+URL: https://www.sympla.com.br/eventos?s=Bruno%20Mars
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 103677 caracteres
+Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 13/01/2027  | Baile do Marcelinho
+Guardados depois do filtro: 0
+
+## Sympla busca: Justin Timberlake
+URL: https://www.sympla.com.br/eventos?s=Justin%20Timberlake
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129292 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Snoop Dogg
+URL: https://www.sympla.com.br/eventos?s=Snoop%20Dogg
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: 50 Cent
+URL: https://www.sympla.com.br/eventos?s=50%20Cent
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 80515 caracteres
+Links candidatos: 3 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+  [lido] 25/01/2027  | Festival 50 Anos da Liga Batalha
+Guardados depois do filtro: 0
+
+## Sympla busca: JAŸ-Z
+URL: https://www.sympla.com.br/eventos?s=JA%C5%B8-Z
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129208 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Cardi B
+URL: https://www.sympla.com.br/eventos?s=Cardi%20B
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 69807 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: 21 Savage
+URL: https://www.sympla.com.br/eventos?s=21%20Savage
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: J. Cole
+URL: https://www.sympla.com.br/eventos?s=J.%20Cole
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129222 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Wu-Tang Clan
+URL: https://www.sympla.com.br/eventos?s=Wu-Tang%20Clan
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Beastie Boys
+URL: https://www.sympla.com.br/eventos?s=Beastie%20Boys
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Cypress Hill
+URL: https://www.sympla.com.br/eventos?s=Cypress%20Hill
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Run The Jewels
+URL: https://www.sympla.com.br/eventos?s=Run%20The%20Jewels
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129271 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Ice Cube
+URL: https://www.sympla.com.br/eventos?s=Ice%20Cube
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129229 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Thundercat
+URL: https://www.sympla.com.br/eventos?s=Thundercat
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129243 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Leon Thomas
+URL: https://www.sympla.com.br/eventos?s=Leon%20Thomas
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Metro Boomin
+URL: https://www.sympla.com.br/eventos?s=Metro%20Boomin
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Denzel Curry
+URL: https://www.sympla.com.br/eventos?s=Denzel%20Curry
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129257 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Joey Bada$$
+URL: https://www.sympla.com.br/eventos?s=Joey%20Bada%24%24
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129250 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: A$AP Ferg
+URL: https://www.sympla.com.br/eventos?s=A%24AP%20Ferg
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129236 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Skrillex
+URL: https://www.sympla.com.br/eventos?s=Skrillex
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 129229 caracteres
+Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Guardados depois do filtro: 0
+
+## Sympla busca: Adele
+URL: https://www.sympla.com.br/eventos?s=Adele
+Status: 200
+Tipo: text/html; charset=utf-8
+Tamanho: 130382 caracteres
+Links candidatos: 11 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+  [lido] 26/01/2027 02:00 | Teatro Nas Férias com Livia La Gatto Turma 2: Adolescentes. 
+  [lido] 26/01/2027 01:00 | Teatro nas Férias com Livia La Gatto
+Guardados depois do filtro: 0
+
 ## TMDB
 Pesos de gênero (maior = você gosta mais): Família=0.42, Terror=0.31, Mistério=0.20, Animação=0.20, Fantasia=0.17, Thriller=0.13
 Filmes candidatos: 86 | guardados: 60
@@ -584,7 +1918,7 @@ Lidas: 100 | guardadas: 12
 Lidas: 100 | guardadas: 12
   - 2026-12-28 | Ingresso.com | Cinema 2027: confira as principais estreias de filmes no mês de janeiro
   - 2026-12-28 | O POVO | Estreias de cinema em 2027: 10 filmes mais esperados do ano
-  - 2026-12-28 | Ingresso.com | 'Jumanji: Mundo Real' registra a maior estreia no dia de Natal da história da Am
+  - 2026-12-28 | Band | Jade Picon beija cunhado em estreia no cinema: “Sensacional”
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
@@ -593,16 +1927,16 @@ Lidas: 100 | guardadas: 12
   - 2026-12-28 | Rato de Show | Lion's Law, nome do Oi! francês, faz show único em São Paulo no dia 31 de janeir
 
 ## Notícias: Teatro
-Lidas: 99 | guardadas: 12
-  - 2026-12-28 | Revista Continente | São Paulo abre temporada de espetáculos teatrais em 2027
+Lidas: 100 | guardadas: 12
   - 2026-12-28 | Instagram | O #ator Vladimir Brichta chega à capital baiana com “O Menor Palco do Mundo” (@o
   - 2026-12-28 | Resenhando | .: “Um Pássaro Não É Uma Pedra” chega a São Paulo com teatro contra a guerra
+  - 2026-12-27 | Guia Folha | 'O Quebra-Nozes' da Cisne Negro Cia. de Dança faz últimas sessões em SP
 
 ## Notícias: Imprensa popular
 Lidas: 100 | guardadas: 10
+  - 2026-12-29 | Brasil de Fato | Com poder de veto, EUA podem barrar reação da ONU à agressão militar contra Cuba
+  - 2026-12-29 | Brasil de Fato | Caso Master expõe teia entre mercado e Três Poderes em 2026 e projeta crise para
   - 2026-12-29 | Vermelho | Multidão marcha em Cuba em defesa da Revolução e contra a agressão dos EUA
-  - 2026-12-29 | Brasil de Fato | Trump vai tentar legitimar ataque a Cuba com apoio da ‘criadagem’ do Escudo das 
-  - 2026-12-29 | Brasil de Fato | Lula classifica como “inaceitável” ataque dos EUA a Cuba em carta ao Conselho de
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
@@ -623,10 +1957,10 @@ Lidas: 100 | guardadas: 10
   - 2026-12-25 | VEJA SÃO PAULO | Melhores restaurantes abertos em 2026 em São Paulo: 10 estreias
 
 ## Notícias: Restaurantes (Michelin)
-Lidas: 9 | guardadas: 4
+Lidas: 10 | guardadas: 5
   - 2026-12-24 | São Paulo Secreto | Pela primeira vez na história: dois restaurantes de SP conquistam o nível máximo
+  - 2026-12-23 | Folha de S.Paulo | O que está por trás de o Guia Michelin conseguir avaliar milhares de restaurante
   - 2026-12-15 | ELLE Brasil | 5 restaurantes estrelados em São Paulo com benefícios Mastercard
-  - 2026-12-15 | Portal Business | Iguatemi São Paulo terá terraço gastronômico de R$ 296 milhões com filial de res
 
 ## Notícias: Restaurantes (cozinhas do mundo)
 Lidas: 74 | guardadas: 10
@@ -635,7 +1969,7 @@ Lidas: 74 | guardadas: 10
   - 2026-12-26 | Rádio Itatiaia | Aeroporto de Congonhas terá complexo gastronômico com restaurantes de chefs reno
 
 ## Notícias: Pizzarias e hamburguerias
-Lidas: 63 | guardadas: 10
+Lidas: 64 | guardadas: 10
   - 2026-12-28 | Alpha FM 101.7 | Harry Potter voltou! Conheça 5 restaurantes temáticos para viver um...
   - 2026-12-23 | Brazil Journal | A La Braciera quer escalar sua pizza napolitana. É a receita dessa rodada
   - 2026-12-21 | 3 Talheres | Cabana Burger Botafogo abre na Voluntários da Pátria com hambúrguer de wagyu
@@ -643,23 +1977,23 @@ Lidas: 63 | guardadas: 10
 ## Notícias: Restaurantes em alta
 Lidas: 76 | guardadas: 10
   - 2026-12-28 | Forbes Brasil | 12 Restaurantes pelo Brasil Que Abriram em 2026 e Já Merecem a Sua Visita
+  - 2026-12-28 | Meu Valor Digital | Os 40 melhores restaurantes do mundo em 2026
   - 2026-12-26 | Exame | De churros de café a sorvete de matchá: 8 lugares para provar sobremesas inusita
-  - 2026-12-24 | TVC Brasil | Chef propõe ceia de Natal com ingredientes da culinária mineira
 
 ## Notícias: Editais e fomento
 Lidas: 100 | guardadas: 10
+  - 2026-12-23 | REDE BRASIL DE TELEVISÃO | Prefeitura de Sinop abre quatro editais com mais de R$ 1,58 milhão para a Cultur
   - 2026-12-19 | Prefeitura de Ubatuba | Editais da Lei Paulo Gustavo são prorrogados por mais um dia
   - 2026-12-17 | Agência Brasil | EBC e Ancine lançam edital de R$ 70 milhões para audiovisual | Radioagência Naci
-  - 2026-12-17 | Espaço do Povo | Carnaval 2027: edital oferece apoio financeiro a 125 blocos independentes de São
 
 ## Notícias: Editais: literatura e quadrinhos
-Lidas: 70 | guardadas: 10
+Lidas: 72 | guardadas: 10
   - 2026-12-28 | O Cafezinho | Estreantes vencem Jabuti e Prêmio São Paulo com livros sobre aborto e ditadura
   - 2026-12-26 | Revista Bula | Três escritoras brasileiras para ler depois do Jabuti e do Prêmio São Paulo de L
   - 2026-12-18 | MAUÁ AGORA! | Prêmio São Paulo de Literatura revela grandes vencedores da 19ª edição
 
 ## Notícias: Editais: cinema e audiovisual
-Lidas: 72 | guardadas: 3
+Lidas: 73 | guardadas: 3
   - 2026-12-24 | Portal ABC do ABC | Funarte prorroga edital para ocupação gratuita em SP
   - 2026-12-11 | TELA VIVA News | THEREZA Residência Artística lança edital nacional para programa de roteiro em S
   - 2026-12-08 | Tribuna do Sertão | Ambev abre inscrições para edital que beneficiará 250 blocos independentes de Sã
@@ -671,9 +2005,9 @@ Lidas: 74 | guardadas: 5
   - 2026-11-23 | atlaspublico.com.br | Secretaria de Fomento homologa 218 projetos da Lei Rouanet, com limite de captaç
 
 ## Notícias: Drill e trap brasileiro
-Lidas: 68 | guardadas: 10
+Lidas: 65 | guardadas: 10
   - 2026-12-24 | Costa Norte | Bertioga recebe shows de Orochi, MC IG, Japa NK, MC Paiva e DJ GBR; veja program
-  - 2026-12-23 | Portal Atibaia News | Guitarrista de Atibaia participa de lançamento inédito dos Racionais MC's
+  - 2026-12-23 | Portal Rap Dab | Racionais MC’s ultrapassam 3 bilhões de visualizações no YouTube
   - 2026-12-21 | Rap Mídia | Maiores rappers do Brasil: 16 nomes que mudaram o rap nacional
 
 ## Notícias: Bailes de São Paulo
@@ -689,16 +2023,43 @@ Lidas: 100 | guardadas: 12
   - 2026-12-09 | Dasartes | IRMÃS GELLI | PAÇO IMPERIAL
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 94 | guardadas: 10
+Lidas: 93 | guardadas: 10
   - 2026-12-21 | Rap Mídia | MC Cabelinho: clipe de "Pontas no Cinzeiro"
   - 2026-12-18 | OFuxico | MC Cabelinho lança Não Sou Santo Mas Não Sou Bandido
   - 2026-12-17 | www.purepeople.com.br | Foto: Apesar da frustração, MC Poze do Rodo deixou claro que a decisão levou em 
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 55 | guardadas: 0
+Lidas: 56 | guardadas: 0
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 9 | guardadas: 0
+Lidas: 100 | guardadas: 10
+  - 2026-05-23 | Juicy Santos | Trapworld com Derek e Dfideliz
+  - 2026-01-26 | Agenda Sorocaba | Recayd Mob + Mc Lan + Wellington Perera e mais
+  - 2025-11-13 | Agemt | Quando o terror veste salto e canta funk: Katy da Voz e as Abusadas desafiam o s
+
+## Notícias: Artistas e bailes de drill
+Lidas: 92 | guardadas: 10
+  - 2026-12-28 | Super Rádio Tupi | Pocah rebate provocação sobre sua relevância, e internautas veem indireta a MC R
+  - 2026-12-22 | Jornal do Rap | MC Hariel integra a lista Forbes Under 30 de 2026
+  - 2026-12-22 | Trambicast | MC Hariel chega à Forbes Under 30 após 15 anos de carreira
+
+## Notícias: Artistas e bailes de drill
+Lidas: 100 | guardadas: 10
+  - 2026-12-11 | Fora do Plástico | Hip-Hop vira HQ: Racionais, Sabotage e Emicida inspiram lançamento da Brasa
+  - 2026-12-03 | Rap Mídia | Criolo no Museu da Cultura Hip Hop RS: show grátis em 5/12
+  - 2026-12-03 | Terra | Baile de pré-Carnaval da Rádio Eldorado reúne show inédito de Criolo, Fabiana Co
+
+## Notícias: Artistas e bailes de drill
+Lidas: 100 | guardadas: 3
+  - 2026-12-07 | CartaCapital | ‘Meu olhar da vida vem do hip hop’, diz Drik Barbosa
+  - 2026-11-18 | djsound.com.br | Don Toliver domina indicações do rap ao Grammy 2027
+  - 2026-08-02 | Alma Preta Jornalismo | Clube de leitura do rap reúne Parteum, MC Hariel e Rico Dalasam em SP
+
+## Notícias: Artistas e bailes de drill
+Lidas: 100 | guardadas: 0
+
+## Notícias: Artistas e bailes de drill
+Lidas: 0 | guardadas: 0
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12

@@ -448,18 +448,53 @@ window.AUTO = {
    "titulo": "NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK",
    "artistas": [
     "Linkin Park",
-    "System of a Down"
+    "System of a Down",
+    "Rammstein"
    ],
    "data": "2027-01-08",
    "local": "Sympla busca: Linkin Park",
    "bairro": "",
    "cat": "show",
    "preco": "",
-   "destaque": "Achado automaticamente em Sympla busca: Linkin Park. Cita: Linkin Park, System of a Down.",
+   "destaque": "Achado automaticamente em Sympla busca: Linkin Park. Cita: Linkin Park, System of a Down, Rammstein.",
    "link": "https://www.sympla.com.br/evento/new-metal-system-of-a-down-rammstein-linkin-park-mister-rock-in-sampa-08-01-sexta-feira/3691111",
    "fonte": "Sympla busca: Linkin Park",
    "auto": true,
    "img": "https://images.sympla.com.br/6b32a2d86d9a2-lg.jpg"
+  },
+  {
+   "id": "auto-85587b8aa1",
+   "titulo": "STADIUM ANTHEMS NIGHT: COLDPLAY + IMAGINE DRAGONS + KINGS OF LEON",
+   "artistas": [
+    "Kings of Leon"
+   ],
+   "data": "2027-01-15",
+   "local": "Sympla busca: Kings of Leon",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Kings of Leon. Cita: Kings of Leon.",
+   "link": "https://www.sympla.com.br/evento/stadium-anthems-night-coldplay-imagine-dragons-kings-of-leon-mister-rock-in-sampa-15-01-s/3691117",
+   "fonte": "Sympla busca: Kings of Leon",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b32a51d54b59-lg.jpg"
+  },
+  {
+   "id": "auto-f167f1d07b",
+   "titulo": "Kedny Silva",
+   "artistas": [
+    "Silva"
+   ],
+   "data": "2027-01-15",
+   "local": "Sympla busca: Silva",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Silva. Cita: Silva.",
+   "link": "https://www.sympla.com.br/evento/kedny-silva-terapia-de-casal-sp-bixiga-comedy/3688271",
+   "fonte": "Sympla busca: Silva",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b2a08f334b74-lg.png"
   },
   {
    "id": "auto-f027bba5c6",
@@ -479,6 +514,40 @@ window.AUTO = {
    "img": "https://images.sympla.com.br/6b255f5493614-lg.jpg"
   },
   {
+   "id": "auto-247f1d89af",
+   "titulo": "Especial Arctic Monkeys por Pretty Visitors em São Paulo/SP",
+   "artistas": [
+    "Arctic Monkeys"
+   ],
+   "data": "2027-01-29",
+   "local": "Sympla busca: Arctic Monkeys",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Arctic Monkeys. Cita: Arctic Monkeys.",
+   "link": "https://www.sympla.com.br/evento/especial-arctic-monkeys-por-pretty-visitors-em-sao-paulo-sp/3690848",
+   "fonte": "Sympla busca: Arctic Monkeys",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b324d4165606-lg.jpg"
+  },
+  {
+   "id": "auto-c2ce9cecb4",
+   "titulo": "KEDNY SILVA no MOEMA COMEDY",
+   "artistas": [
+    "Silva"
+   ],
+   "data": "2027-01-29",
+   "local": "Sympla busca: Silva",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Silva. Cita: Silva.",
+   "link": "https://www.sympla.com.br/evento/kedny-silva-no-moema-comedy/3690088",
+   "fonte": "Sympla busca: Silva",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b2e110809e55-lg.jpg"
+  },
+  {
    "id": "auto-fb11a52480",
    "titulo": "Metropolis convida Ramemes e Bronka",
    "artistas": [
@@ -493,6 +562,57 @@ window.AUTO = {
    "link": "https://www.sympla.com.br/evento/metropolis-convida-ramemes-e-bronka/3685438",
    "fonte": "Sympla busca: Rameme",
    "auto": true
+  },
+  {
+   "id": "auto-d51e49d883",
+   "titulo": "LBR apresenta: Los Sebosos Postizos & Trio Mocotó celebram Jorge Ben Jor",
+   "artistas": [
+    "Jorge Ben Jor"
+   ],
+   "data": "2027-03-04",
+   "local": "Casa Natura Musical",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Casa Natura Musical. Cita: Jorge Ben Jor.",
+   "link": "https://casanaturamusical.com.br/eventos/lbr-apresenta-los-sebosos-postizos-trio-mocoto-celebram-jorge-ben-jor/",
+   "fonte": "Casa Natura Musical",
+   "auto": true,
+   "img": "https://casanaturamusical.com.br/wp-content/uploads/2026/12/Site-Miniatura-Homepage-1080x1080-sem-texto-1.png"
+  },
+  {
+   "id": "auto-3393badce7",
+   "titulo": "Bailão da Mart’nália",
+   "artistas": [
+    "Mart'nália"
+   ],
+   "data": "2027-03-20",
+   "local": "Casa Natura Musical",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Casa Natura Musical. Cita: Mart'nália.",
+   "link": "https://casanaturamusical.com.br/eventos/bailao-da-martnalia/",
+   "fonte": "Casa Natura Musical",
+   "auto": true,
+   "img": "https://casanaturamusical.com.br/wp-content/uploads/2026/11/BAILAO-DA-MARTNALIA_site-miniatura.jpg"
+  },
+  {
+   "id": "auto-ca906ec2ef",
+   "titulo": "MUCHO! apresenta NO TE VA GUSTAR e MAGLORE na Audio",
+   "artistas": [
+    "Maglore"
+   ],
+   "data": "2027-08-15",
+   "local": "Sympla busca: Maglore",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Maglore. Cita: Maglore.",
+   "link": "https://www.sympla.com.br/evento/mucho-apresenta-no-te-va-gustar-e-maglore-na-audio/3686474",
+   "fonte": "Sympla busca: Maglore",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b2a962b7cb00-lg.png"
   }
  ]
 };
