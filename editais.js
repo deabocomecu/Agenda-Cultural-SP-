@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.EDITAIS = {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "itens": [
   {
    "id": "ed-31a3d3dd36",
@@ -17,6 +17,14 @@ window.EDITAIS = {
    "prazo": "inscrições no dia 17 de março, às 11h , e estará aberta permanentemente, enquanto o Edital estiver vigente",
    "ini": "2027-03-17",
    "fim": "2027-03-17"
+  },
+  {
+   "id": "ed-f9b9568879",
+   "t": "Secretaria Municipal de Cultura e Economia Criativa abre credenciamento de 232 atividades para a Jornada do Patrimônio 2025",
+   "u": "https://capital.sp.gov.br/web/cultura/w/secretaria-municipal-de-cultura-e-economia-criativa-abre-credenciamento-de-232-atividades-para-a-jornada-do-patrim%C3%B4nio-2025",
+   "prazo": "inscrições entre os dias 17 de fevereiro e 8 de abril, com cadastramento dos projetos pela plataforma Porta de Entrada São Paulo, 17 de fevereiro de 2025 - A Prefeitura d",
+   "ini": "2027-02-17",
+   "fim": "2027-04-08"
   },
   {
    "id": "ed-9f3ce3b8ec",
@@ -63,14 +71,6 @@ window.EDITAIS = {
    "t": "Fomento de Apoio a Bibliotecas Comunitárias: 1ª Edição abre inscrições",
    "u": "https://prefeitura.sp.gov.br/web/cultura/w/noticias/33871",
    "prazo": "inscrições - Secretaria Municipal de Cultura e Economia Criativa - Prefeitura Este site precisa que o seu navegador tenha JAVASCRIPT ativo para funcionar",
-   "ini": "",
-   "fim": ""
-  },
-  {
-   "id": "ed-f9b9568879",
-   "t": "Secretaria Municipal de Cultura e Economia Criativa abre credenciamento de 232 atividades para a Jornada do Patrimônio 2025",
-   "u": "https://capital.sp.gov.br/web/cultura/w/secretaria-municipal-de-cultura-e-economia-criativa-abre-credenciamento-de-232-atividades-para-a-jornada-do-patrim%C3%B4nio-2025",
-   "prazo": "inscrições entre os dias 17 de fevereiro e 8 de abril, com cadastramento dos projetos pela plataforma Porta de Entrada São Paulo, 17 de fevereiro de 2025 - A Prefeitura d",
    "ini": "",
    "fim": ""
   },

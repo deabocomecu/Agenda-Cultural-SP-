@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "filmes": [
   {
    "id": 1470173,
@@ -181,7 +181,7 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 6.9,
+   "n": 6.8,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
@@ -500,7 +500,7 @@ window.TMDB = {
     "Drama",
     "Crime"
    ],
-   "n": 8.5,
+   "n": 8.6,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "",
@@ -619,7 +619,7 @@ window.TMDB = {
    "g": [
     "Documentário"
    ],
-   "n": 8.2,
+   "n": 8.3,
    "sc": 0.0,
    "tag": "Na sua watchlist",
    "motivo": "Você marcou no Letterboxd para ver.",
