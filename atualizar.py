@@ -791,10 +791,14 @@ GOSTO_SPOTIFY = [
     # rock e indie gringo
     "Arctic Monkeys", "Kings of Leon", "The Black Keys", "Jack White", "The Dead Weather", "The Last Shadow Puppets", "Interpol", "Kaiser Chiefs", "The Libertines", "Arcade Fire", "The Subways", "The Vaccines", "Franz Ferdinand", "Florence + The Machine", "The Black Crowes", "Nick Cave & The Bad Seeds", "Gorillaz", "Tenacious D", "Eddie Vedder", "Josh Homme", "Jimmy Page", "Bauhaus", "Bob Dylan", "Eric Clapton",
     # samba, MPB e brasileira
-    "Caetano Veloso", "Gilberto Gil", "Chico Buarque", "Seu Jorge", "Maria Rita", "Jorge Ben Jor", "Diogo Nogueira", "Martinho Da Vila", "Liniker", "Mart'nália", "Zeca Baleiro", "Tom Zé", "Marcelo Jeneci", "Moreno Veloso", "Zeca Veloso", "Arlindo Cruz", "Péricles", "Alcione", "Ney Matogrosso", "Hermeto Pascoal", "BaianaSystem", "Nação Zumbi", "Leci Brandão", "Clarice Falcão", "Duda Beat", "Os Mutantes", "Novos Baianos", "João Gomes", "Xand Avião", "Leandro & Leonardo", "Roupa Nova", "Matuto S.A.", "Silva", "Kyan",
+    "Caetano Veloso", "Gilberto Gil", "Chico Buarque", "Seu Jorge", "Maria Rita", "Jorge Ben Jor", "Diogo Nogueira", "Martinho Da Vila", "Liniker", "Mart'nália", "Zeca Baleiro", "Tom Zé", "Marcelo Jeneci", "Moreno Veloso", "Zeca Veloso", "Arlindo Cruz", "Péricles", "Alcione", "Ney Matogrosso", "Hermeto Pascoal", "BaianaSystem", "Nação Zumbi", "Leci Brandão", "Clarice Falcão", "Duda Beat", "Os Mutantes", "Novos Baianos", "João Gomes", "Xand Avião", "Leandro & Leonardo", "Roupa Nova", "Matuto S.A.", "Kyan",
     # rap, r&b e pop gringo
     "Beyoncé", "Bad Bunny", "SZA", "Kali Uchis", "Doja Cat", "Bruno Mars", "Justin Timberlake", "Snoop Dogg", "50 Cent", "JAŸ-Z", "Cardi B", "21 Savage", "J. Cole", "Wu-Tang Clan", "Beastie Boys", "Cypress Hill", "Run The Jewels", "Ice Cube", "Thundercat", "Leon Thomas", "Metro Boomin", "Denzel Curry", "Joey Bada$$", "A$AP Ferg", "Skrillex", "Adele",
 ]
+
+
+FESTAS_ORGANIZADOR = {"Kat Klub", "Baile do Gato", "Sadbaile", "Baile do Ramemes"}
+RE_TRIBUTO = re.compile(r"especial|tributo|cover|anthems|\bnight\b|noite|\bpor\b|cogumelindie|\bvs\.?\b|\bsó\b", re.I)
 
 
 def ler_gosto():
@@ -1235,6 +1239,8 @@ def main():
         guardados = []
         for ev in achados:
             casados = casar(ev["titulo"] + " " + ev["desc"], gosto)
+            if nome.startswith("Sympla busca: ") and nome[14:] in FESTAS_ORGANIZADOR:
+                casados = casados or [nome[14:]]  # a busca pela própria festa/casa já é o filtro
             if filtro == "gosto" and not casados:
                 continue
             guardados.append((ev, casados))
