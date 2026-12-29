@@ -444,6 +444,40 @@ window.AUTO = {
    "img": "https://images.sympla.com.br/6afd3cc7a8d28-lg.png"
   },
   {
+   "id": "auto-27f3718cd8",
+   "titulo": "MIAU vs. OVER ELETROHITS",
+   "artistas": [
+    "Kat Klub"
+   ],
+   "data": "2027-01-01",
+   "local": "Sympla busca: Kat Klub",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
+   "link": "https://www.sympla.com.br/evento/miau-vs-over-eletrohits/3691497",
+   "fonte": "Sympla busca: Kat Klub",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b3359d45b455-lg.png"
+  },
+  {
+   "id": "auto-af57fba1fe",
+   "titulo": "VERÃO DA MIAU!",
+   "artistas": [
+    "Kat Klub"
+   ],
+   "data": "2027-01-02",
+   "local": "Sympla busca: Kat Klub",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
+   "link": "https://www.sympla.com.br/evento/verao-da-miau/3691499",
+   "fonte": "Sympla busca: Kat Klub",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b335e4085794-lg.png"
+  },
+  {
    "id": "auto-6a7c91091d",
    "titulo": "NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK",
    "artistas": [
@@ -480,23 +514,6 @@ window.AUTO = {
    "img": "https://images.sympla.com.br/6b32a51d54b59-lg.jpg"
   },
   {
-   "id": "auto-f167f1d07b",
-   "titulo": "Kedny Silva",
-   "artistas": [
-    "Silva"
-   ],
-   "data": "2027-01-15",
-   "local": "Sympla busca: Silva",
-   "bairro": "",
-   "cat": "show",
-   "preco": "",
-   "destaque": "Achado automaticamente em Sympla busca: Silva. Cita: Silva.",
-   "link": "https://www.sympla.com.br/evento/kedny-silva-terapia-de-casal-sp-bixiga-comedy/3688271",
-   "fonte": "Sympla busca: Silva",
-   "auto": true,
-   "img": "https://images.sympla.com.br/6b2a08f334b74-lg.png"
-  },
-  {
    "id": "auto-f027bba5c6",
    "titulo": "Cogumelindie Especial Tame Impala",
    "artistas": [
@@ -531,23 +548,6 @@ window.AUTO = {
    "img": "https://images.sympla.com.br/6b324d4165606-lg.jpg"
   },
   {
-   "id": "auto-c2ce9cecb4",
-   "titulo": "KEDNY SILVA no MOEMA COMEDY",
-   "artistas": [
-    "Silva"
-   ],
-   "data": "2027-01-29",
-   "local": "Sympla busca: Silva",
-   "bairro": "",
-   "cat": "show",
-   "preco": "",
-   "destaque": "Achado automaticamente em Sympla busca: Silva. Cita: Silva.",
-   "link": "https://www.sympla.com.br/evento/kedny-silva-no-moema-comedy/3690088",
-   "fonte": "Sympla busca: Silva",
-   "auto": true,
-   "img": "https://images.sympla.com.br/6b2e110809e55-lg.jpg"
-  },
-  {
    "id": "auto-fb11a52480",
    "titulo": "Metropolis convida Ramemes e Bronka",
    "artistas": [
@@ -562,6 +562,23 @@ window.AUTO = {
    "link": "https://www.sympla.com.br/evento/metropolis-convida-ramemes-e-bronka/3685438",
    "fonte": "Sympla busca: Rameme",
    "auto": true
+  },
+  {
+   "id": "auto-a8800c66c0",
+   "titulo": "Carnaval Nostalgias 2000 SÃO PAULO",
+   "artistas": [
+    "Kat Klub"
+   ],
+   "data": "2027-02-07",
+   "local": "Sympla busca: Kat Klub",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
+   "link": "https://www.sympla.com.br/evento/carnaval-nostalgias-2000-sao-paulo-matine-de-domingo-kat-klub-rua-augusta-609/3686843",
+   "fonte": "Sympla busca: Kat Klub",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b2827acf37cf-lg.jpg"
   },
   {
    "id": "auto-d51e49d883",

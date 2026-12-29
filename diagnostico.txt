@@ -1,7 +1,7 @@
-Rodou em 29/12/2026 08:01 (Brasília)
+Rodou em 29/12/2026 15:45 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=36, corpo=7, h1=1323, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=37, corpo=7, h1=1302, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -27,7 +27,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 182539 caracteres
+Tamanho: 181445 caracteres
 Links candidatos: 25 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
   [lido] 01/05/2027  | AYRTON SENNA RACING DAY
   [lido] 06/02/2027  | CARNAVAL DA GAROA
@@ -103,7 +103,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 601399 caracteres
+Tamanho: 597607 caracteres
 Links candidatos: 9 | páginas sem data: 2 | falhas ao abrir: 0 | eventos achados: 6
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: ... do mab Planeje sua visita / Visitas agendadas Rede de Acervos Afro-brasileiros 2026 guia Digital Bença! O Quilombo do Jaó pelo Olhar das Crianç...
   (sem data) https://museuafrobrasil.org.br/exposicao/benca/ | Bença! O Quilombo do Jaó pelo Olhar das Crianças :: DEPOIS DO TÍTULO: Bença! O Quilombo do Jaó pelo Olhar das Crianças Esta exposição nasce de encontros: entre o Museu Afro Brasil Emanoel Araujo e o Quilombo do Jaó, entre gerações e, sobretudo, entre olhares. Realizada a partir da oficina “Olhares de Dentro – Quilombo do Jaó”, m || DATAS NO TEXTO: ...ns Campos retratada por Emanuele Ana Julia Martins da Silva [Quilombo do Jaó] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...s Oliveira Campos (Itapeva, São Paulo, Brasil, 2010) [Ninho do João de barro] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...pos (Itapeva, São Paulo, Brasil, 2010) 
@@ -136,7 +136,7 @@ Guardados depois do filtro: 0
 URL: https://museudofutebol.org.br/programacao/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 247007 caracteres
+Tamanho: 243278 caracteres
 Links candidatos: 6 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 6
   [lido] 09/01/2027  | Reciclando o Jogo com Maravilixo
   [lido] 16/01/2027  | Futebolverso com Gibiteca Balão
@@ -249,8 +249,8 @@ Guardados depois do filtro: 1
 URL: https://www.sympla.com.br/eventos?s=System%20of%20a%20Down
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 85398 caracteres
-Links candidatos: 7 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 87888 caracteres
+Links candidatos: 8 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 08/01/2027  | NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK
 Guardados depois do filtro: 0
   - 2027-01-08 | NEW METAL: SYSTEM OF A DOWN + RAMMSTEIN + LINKIN PARK | https://www.sympla.com.br/evento/new-metal-system-of-a-down-rammstein-linkin-park-mister-rock-in-sampa-08-01-sexta-feira/3691111
@@ -574,7 +574,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Matu%C3%AA
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129652 caracteres
+Tamanho: 129799 caracteres
 Links candidatos: 19 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -686,7 +686,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Criolo
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 84211 caracteres
+Tamanho: 84217 caracteres
 Links candidatos: 7 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 16/01/2027  | Terreiro de Crioulo
 Guardados depois do filtro: 0
@@ -861,8 +861,11 @@ Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achado
   [lido] 07/02/2027  | Carnaval Nostalgias 2000 SÃO PAULO
   [lido] 01/01/2027  | MIAU vs. OVER ELETROHITS
   [lido] 02/01/2027  | VERÃO DA MIAU!
-Guardados depois do filtro: 1
+Guardados depois do filtro: 4
   - 2026-12-31 | RÉVEILLON OPEN BAR DA KAT KLUB | https://www.sympla.com.br/evento/reveillon-open-bar-da-kat-klub/3658910
+  - 2027-01-01 | MIAU vs. OVER ELETROHITS | https://www.sympla.com.br/evento/miau-vs-over-eletrohits/3691497
+  - 2027-01-02 | VERÃO DA MIAU! | https://www.sympla.com.br/evento/verao-da-miau/3691499
+  - 2027-02-07 | Carnaval Nostalgias 2000 SÃO PAULO | https://www.sympla.com.br/evento/carnaval-nostalgias-2000-sao-paulo-matine-de-domingo-kat-klub-rua-augusta-609/3686843
 
 ## Sympla busca: Sadbaile
 URL: https://www.sympla.com.br/eventos?s=Sadbaile
@@ -958,8 +961,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Alice%20In%20Chains
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129278 caracteres
-Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Tamanho: 69987 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Deftones
@@ -982,8 +985,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Audioslave
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129243 caracteres
-Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Tamanho: 69957 caracteres
+Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Nervosa
@@ -1629,8 +1632,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Jo%C3%A3o%20Gomes
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 69844 caracteres
-Links candidatos: 1 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
+Tamanho: 72112 caracteres
+Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
 ## Sympla busca: Xand Avião
@@ -1664,18 +1667,6 @@ Tipo: text/html; charset=utf-8
 Tamanho: 72121 caracteres
 Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
-
-## Sympla busca: Silva
-URL: https://www.sympla.com.br/eventos?s=Silva
-Status: 200
-Tipo: text/html; charset=utf-8
-Tamanho: 128472 caracteres
-Links candidatos: 21 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
-  [lido] 15/01/2027  | Kedny Silva
-  [lido] 29/01/2027  | KEDNY SILVA no MOEMA COMEDY
-Guardados depois do filtro: 2
-  - 2027-01-15 | Kedny Silva | https://www.sympla.com.br/evento/kedny-silva-terapia-de-casal-sp-bixiga-comedy/3688271
-  - 2027-01-29 | KEDNY SILVA no MOEMA COMEDY | https://www.sympla.com.br/evento/kedny-silva-no-moema-comedy/3690088
 
 ## Sympla busca: Kyan
 URL: https://www.sympla.com.br/eventos?s=Kyan
@@ -1731,8 +1722,8 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Bruno%20Mars
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 103677 caracteres
-Links candidatos: 12 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
+Tamanho: 106047 caracteres
+Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 1
   [lido] 13/01/2027  | Baile do Marcelinho
 Guardados depois do filtro: 0
 
@@ -1902,11 +1893,11 @@ Guardados depois do filtro: 0
 ## TMDB
 Pesos de gênero (maior = você gosta mais): Família=0.42, Terror=0.31, Mistério=0.20, Animação=0.20, Fantasia=0.17, Thriller=0.13
 Filmes candidatos: 86 | guardados: 60
-  - 2027-01-01 | Combina com você | Homens mortos não contam histórias
   - 2027-01-01 | Combina com você | A Morte Não Se Farta
   - 2027-01-01 | Combina com você | Mão Humana Diz Olá
   - 2027-01-14 | Combina com você | River: Morte Sem Rosto
   - 2027-01-14 | Combina com você | Marama: A Herança do Mal
+  - 2027-01-14 | Combina com você | Guardiões do Reino
 
 ## Notícias: Exposições
 Lidas: 100 | guardadas: 12
@@ -1916,33 +1907,33 @@ Lidas: 100 | guardadas: 12
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
+  - 2026-12-29 | Revista de Cinema | Dois curtas brasileiros são premiados no festival de cinema de terror de Belgrad
+  - 2026-12-29 | LeiaJá | Documentário sobre o Homem da Meia-Noite estreia no Cinema São Luiz
   - 2026-12-28 | Ingresso.com | Cinema 2027: confira as principais estreias de filmes no mês de janeiro
-  - 2026-12-28 | O POVO | Estreias de cinema em 2027: 10 filmes mais esperados do ano
-  - 2026-12-28 | Band | Jade Picon beija cunhado em estreia no cinema: “Sensacional”
 
 ## Notícias: Shows
 Lidas: 100 | guardadas: 12
+  - 2026-12-29 | Rato de Show | Shows de rock e metal em São Paulo em janeiro de 2027
   - 2026-12-28 | Guia Folha | Marina Sena promove festa de verão em São Paulo; saiba como comprar ingressos
   - 2026-12-28 | Omelete | Foo Fighters, U2 e mais: agenda de shows internacionais no Brasil em 2027
-  - 2026-12-28 | Rato de Show | Lion's Law, nome do Oi! francês, faz show único em São Paulo no dia 31 de janeir
 
 ## Notícias: Teatro
 Lidas: 100 | guardadas: 12
+  - 2026-12-29 | Trambicast | VOLTOU! Bluey Ao Vivo confirma nova temporada em SP!
+  - 2026-12-28 | Revista Continente | São Paulo abre temporada de espetáculos teatrais em 2027
   - 2026-12-28 | Instagram | O #ator Vladimir Brichta chega à capital baiana com “O Menor Palco do Mundo” (@o
-  - 2026-12-28 | Resenhando | .: “Um Pássaro Não É Uma Pedra” chega a São Paulo com teatro contra a guerra
-  - 2026-12-27 | Guia Folha | 'O Quebra-Nozes' da Cisne Negro Cia. de Dança faz últimas sessões em SP
 
 ## Notícias: Imprensa popular
-Lidas: 100 | guardadas: 10
-  - 2026-12-29 | Brasil de Fato | Com poder de veto, EUA podem barrar reação da ONU à agressão militar contra Cuba
-  - 2026-12-29 | Brasil de Fato | Caso Master expõe teia entre mercado e Três Poderes em 2026 e projeta crise para
-  - 2026-12-29 | Vermelho | Multidão marcha em Cuba em defesa da Revolução e contra a agressão dos EUA
+Lidas: 100 | guardadas: 9
+  - 2026-12-29 | Brasil de Fato | Residência artística em Porto Alegre seleciona projetos de música e artes visuai
+  - 2026-12-29 | Brasil de Fato | Falta de energia afeta 38,5 mil clientes no Rio em meio à onda de calor; mais de
+  - 2026-12-29 | Brasil de Fato | TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
+  - 2026-12-29 | Brasil de Fato | Multilateralismo está em crise e soluções não virão do Conselho de Segurança da 
   - 2026-12-28 | A Nova Democracia | URGENTE: EUA bombardeia Havana e Cuba responde: ‘Pátria ou morte, venceremos!’
   - 2026-12-28 | Brasil de Fato | Ataque dos EUA a Cuba testa reação do mundo a nova agressão de Trump na América 
-  - 2026-12-28 | Brasil de Fato | Só notas de repúdio não resolvem; Cuba precisa de uma ‘solidariedade ativa’, afi
 
 ## Notícias: Restaurantes (crítica)
 Lidas: 100 | guardadas: 10
@@ -1957,52 +1948,52 @@ Lidas: 100 | guardadas: 10
   - 2026-12-25 | VEJA SÃO PAULO | Melhores restaurantes abertos em 2026 em São Paulo: 10 estreias
 
 ## Notícias: Restaurantes (Michelin)
-Lidas: 10 | guardadas: 5
+Lidas: 9 | guardadas: 4
   - 2026-12-24 | São Paulo Secreto | Pela primeira vez na história: dois restaurantes de SP conquistam o nível máximo
-  - 2026-12-23 | Folha de S.Paulo | O que está por trás de o Guia Michelin conseguir avaliar milhares de restaurante
   - 2026-12-15 | ELLE Brasil | 5 restaurantes estrelados em São Paulo com benefícios Mastercard
+  - 2026-12-15 | Portal Business | Iguatemi São Paulo terá terraço gastronômico de R$ 296 milhões com filial de res
 
 ## Notícias: Restaurantes (cozinhas do mundo)
 Lidas: 74 | guardadas: 10
   - 2026-12-29 | GZH | Restaurante italiano em Portão: conheça a Casa Alberto | Destemperados
+  - 2026-12-29 | CPG Click Petróleo e Gás | Entre São Paulo e Rio de Janeiro, Porsche inaugura estação de recarga com potênc
   - 2026-12-28 | Band | Praias, mirantes e restaurantes: veja o que fazer em Caraguatatuba no Ano Novo
-  - 2026-12-26 | Rádio Itatiaia | Aeroporto de Congonhas terá complexo gastronômico com restaurantes de chefs reno
 
 ## Notícias: Pizzarias e hamburguerias
-Lidas: 64 | guardadas: 10
+Lidas: 62 | guardadas: 10
   - 2026-12-28 | Alpha FM 101.7 | Harry Potter voltou! Conheça 5 restaurantes temáticos para viver um...
   - 2026-12-23 | Brazil Journal | A La Braciera quer escalar sua pizza napolitana. É a receita dessa rodada
   - 2026-12-21 | 3 Talheres | Cabana Burger Botafogo abre na Voluntários da Pátria com hambúrguer de wagyu
 
 ## Notícias: Restaurantes em alta
-Lidas: 76 | guardadas: 10
+Lidas: 75 | guardadas: 10
   - 2026-12-28 | Forbes Brasil | 12 Restaurantes pelo Brasil Que Abriram em 2026 e Já Merecem a Sua Visita
-  - 2026-12-28 | Meu Valor Digital | Os 40 melhores restaurantes do mundo em 2026
   - 2026-12-26 | Exame | De churros de café a sorvete de matchá: 8 lugares para provar sobremesas inusita
+  - 2026-12-24 | TVC Brasil | Chef propõe ceia de Natal com ingredientes da culinária mineira
 
 ## Notícias: Editais e fomento
 Lidas: 100 | guardadas: 10
-  - 2026-12-23 | REDE BRASIL DE TELEVISÃO | Prefeitura de Sinop abre quatro editais com mais de R$ 1,58 milhão para a Cultur
   - 2026-12-19 | Prefeitura de Ubatuba | Editais da Lei Paulo Gustavo são prorrogados por mais um dia
   - 2026-12-17 | Agência Brasil | EBC e Ancine lançam edital de R$ 70 milhões para audiovisual | Radioagência Naci
+  - 2026-12-17 | Espaço do Povo | Carnaval 2027: edital oferece apoio financeiro a 125 blocos independentes de São
 
 ## Notícias: Editais: literatura e quadrinhos
-Lidas: 72 | guardadas: 10
+Lidas: 71 | guardadas: 10
   - 2026-12-28 | O Cafezinho | Estreantes vencem Jabuti e Prêmio São Paulo com livros sobre aborto e ditadura
   - 2026-12-26 | Revista Bula | Três escritoras brasileiras para ler depois do Jabuti e do Prêmio São Paulo de L
   - 2026-12-18 | MAUÁ AGORA! | Prêmio São Paulo de Literatura revela grandes vencedores da 19ª edição
 
 ## Notícias: Editais: cinema e audiovisual
-Lidas: 73 | guardadas: 3
+Lidas: 74 | guardadas: 5
   - 2026-12-24 | Portal ABC do ABC | Funarte prorroga edital para ocupação gratuita em SP
   - 2026-12-11 | TELA VIVA News | THEREZA Residência Artística lança edital nacional para programa de roteiro em S
   - 2026-12-08 | Tribuna do Sertão | Ambev abre inscrições para edital que beneficiará 250 blocos independentes de Sã
 
 ## Notícias: Editais: teatro, música e festivais
-Lidas: 74 | guardadas: 5
+Lidas: 73 | guardadas: 4
   - 2026-12-02 | Prefeitura de São Paulo | Prefeitura de SP recebe indicações para comissões julgadoras do próximo Fomento 
-  - 2026-11-26 | www.correiodamanha.com.br | São Paulo abre novo edital para patrocínio do carnaval
   - 2026-11-23 | atlaspublico.com.br | Secretaria de Fomento homologa 218 projetos da Lei Rouanet, com limite de captaç
+  - 2026-11-10 | Agência Brasil | Transpetro lança edital para apoiar projetos culturais e esportivos | Radioagênc
 
 ## Notícias: Drill e trap brasileiro
 Lidas: 65 | guardadas: 10
@@ -2018,18 +2009,18 @@ Lidas: 6 | guardadas: 3
 
 ## Notícias: Revistas culturais
 Lidas: 100 | guardadas: 12
+  - 2026-12-28 | Dasartes | Corina Ishikura | MACS
   - 2026-12-17 | Dasartes | Operação Lorca | Instituto Cervantes
   - 2026-12-13 | Dasartes | Miró: Mestre das Formas | MAB FAAP
-  - 2026-12-09 | Dasartes | IRMÃS GELLI | PAÇO IMPERIAL
 
 ## Notícias: Artistas e bailes de drill
 Lidas: 93 | guardadas: 10
-  - 2026-12-21 | Rap Mídia | MC Cabelinho: clipe de "Pontas no Cinzeiro"
   - 2026-12-18 | OFuxico | MC Cabelinho lança Não Sou Santo Mas Não Sou Bandido
   - 2026-12-17 | www.purepeople.com.br | Foto: Apesar da frustração, MC Poze do Rodo deixou claro que a decisão levou em 
+  - 2026-12-17 | www.purepeople.com.br | Foto: Nas redes sociais, MC Poze do Rodo mostrou sua insatisfação por não ter co
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 56 | guardadas: 0
+Lidas: 55 | guardadas: 0
 
 ## Notícias: Artistas e bailes de drill
 Lidas: 100 | guardadas: 10
@@ -2038,10 +2029,10 @@ Lidas: 100 | guardadas: 10
   - 2025-11-13 | Agemt | Quando o terror veste salto e canta funk: Katy da Voz e as Abusadas desafiam o s
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 92 | guardadas: 10
+Lidas: 100 | guardadas: 10
+  - 2026-12-29 | Tribuna do Planalto | O funk tomou o topo e o sertanejo segurou a música do ano em 2026
   - 2026-12-28 | Super Rádio Tupi | Pocah rebate provocação sobre sua relevância, e internautas veem indireta a MC R
   - 2026-12-22 | Jornal do Rap | MC Hariel integra a lista Forbes Under 30 de 2026
-  - 2026-12-22 | Trambicast | MC Hariel chega à Forbes Under 30 após 15 anos de carreira
 
 ## Notícias: Artistas e bailes de drill
 Lidas: 100 | guardadas: 10
@@ -2056,16 +2047,18 @@ Lidas: 100 | guardadas: 3
   - 2026-08-02 | Alma Preta Jornalismo | Clube de leitura do rap reúne Parteum, MC Hariel e Rico Dalasam em SP
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 100 | guardadas: 0
+Lidas: 100 | guardadas: 2
+  - 2026-03-20 | G1 | No Lollapalooza, Doechii rebola ao som de funk e faz show eletrizante sem respir
+  - 2026-03-17 | G1 | Doechii: quem é a nova estrela do rap que promete show especial para o Lollapalo
 
 ## Notícias: Artistas e bailes de drill
 Lidas: 0 | guardadas: 0
 
 ## Notícias: Seus artistas
 Lidas: 100 | guardadas: 12
+  - 2026-12-29 | Rock On Board | System of a Down foi a última grande banda de metal a furar a bolha?
+  - 2026-12-29 | Entretê Spin OFF | Kanye West exibe casamento com Bianca Censori marcado por lasers e 7 véus; assis
   - 2026-12-29 | Alô Alô Bahia | Shakira, System of a Down U2 e mais: veja a agenda de shows internacionais no Br
-  - 2026-12-28 | Igor Miranda | Os 20 álbuns de rock mais vendidos nos EUA em 2026
-  - 2026-12-27 | Instagram | Lá vêm os noivos! Kanye West e Bianca Censori seguem compartilhando alguns regis
 
 ## Editais e incentivos (Prefeitura de São Paulo)
 URL: https://prefeitura.sp.gov.br/cultura/editais/

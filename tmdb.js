@@ -3,22 +3,6 @@ window.TMDB = {
  "atualizado": "2026-12-29",
  "filmes": [
   {
-   "id": 1470173,
-   "t": "Homens mortos não contam histórias",
-   "d": "2027-01-01",
-   "p": "/e2IsRDY2w692MkkP65dCprEE26Q.jpg",
-   "s": "Dois assassinos em série que não se conhecem atacam nos mesmos locais e com o mesmo padrão de vítimas. O Diabo faz um pacto com um deles: ajudá-lo a levar o outro para o inferno em troca de uns anos a mais de matança.",
-   "g": [
-    "Terror"
-   ],
-   "n": 0,
-   "sc": 0.31,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Terror.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1470173"
-  },
-  {
    "id": 1280623,
    "t": "A Morte Não Se Farta",
    "d": "2027-01-01",
@@ -483,7 +467,7 @@ window.TMDB = {
     "Drama",
     "História"
    ],
-   "n": 8.1,
+   "n": 8.2,
    "sc": -0.01,
    "tag": "Talvez",
    "motivo": "",
@@ -517,7 +501,7 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 7.8,
+   "n": 7.7,
    "sc": 0.06,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação.",
@@ -551,7 +535,7 @@ window.TMDB = {
     "Crime",
     "Thriller"
    ],
-   "n": 8.2,
+   "n": 8.1,
    "sc": 0.03,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -619,7 +603,7 @@ window.TMDB = {
    "g": [
     "Documentário"
    ],
-   "n": 8.3,
+   "n": 8.2,
    "sc": 0.0,
    "tag": "Na sua watchlist",
    "motivo": "Você marcou no Letterboxd para ver.",
@@ -781,6 +765,24 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/940009"
   },
   {
+   "id": 1078446,
+   "t": "Noite Ainda Mais Infeliz",
+   "d": "2026-12-03",
+   "p": "/e2olETeXHDasOr30feVU7JCxFJN.jpg",
+   "s": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
+   "g": [
+    "Ação",
+    "Comédia",
+    "Fantasia"
+   ],
+   "n": 7.0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Fantasia.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1078446"
+  },
+  {
    "id": 1408207,
    "t": "O Nascimento de Cristo: ZERO D.C.",
    "d": "2026-12-03",
@@ -790,7 +792,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.8,
+   "n": 7.7,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -904,21 +906,21 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/23446"
   },
   {
-   "id": 26606,
-   "t": "Performance",
-   "d": "2026-12-12",
-   "p": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
-   "s": "A primeira de várias incursões de Jagger no cinema, o pôlemico Performance sofreu várias montagens diferentes até seu lançamento. Um gângster (James Fox) jurado de morte por seus pares se refugia na mansão de um rockstar decadente (Mick Jag",
+   "id": 1472651,
+   "t": "Talismã",
+   "d": "2026-12-10",
+   "p": "/kQVBAFzvQZm2WfXbFQK6DNgGhU6.jpg",
+   "s": "Depois que seu pai sofre um ataque cardíaco, Tereza se muda com a filha Pina, de 6 anos, do Rio de Janeiro para o Rio Grande do Sul. Dançarina talentosa, mas que nunca recebeu reconhecimento, ela entra em crise quando a menina entra numa co",
    "g": [
-    "Crime",
+    "Comédia",
     "Drama"
    ],
-   "n": 6.8,
-   "sc": 0.01,
+   "n": 0,
+   "sc": -0.05,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/26606"
+   "u": "https://www.themoviedb.org/movie/1472651"
   },
   {
    "id": 87308,
@@ -973,6 +975,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/50254"
   },
   {
+   "id": 1324893,
+   "t": "Cinco Júlias",
+   "d": "2026-12-24",
+   "p": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
+   "s": "De madrugada, sem o menor aviso, todas as mensagens que todo mundo já enviou por e-mail e pelas redes sociais vazam na internet. E a vida de cinco jovens que têm o mesmo nome — Julia — vira de cabeça para baixo. Uma série de incidentes faz ",
+   "g": [
+    "Comédia",
+    "Drama"
+   ],
+   "n": 10.0,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1324893"
+  },
+  {
    "id": 1216052,
    "t": "Oceânico",
    "d": "2026-12-24",
@@ -1005,24 +1024,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1454680"
-  },
-  {
-   "id": 1381273,
-   "t": "Tigre de Papel",
-   "d": "2026-12-25",
-   "p": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
-   "s": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio ",
-   "g": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "n": 7.1,
-   "sc": 0.05,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1381273"
   }
  ]
 };
