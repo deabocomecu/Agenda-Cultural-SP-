@@ -181,7 +181,7 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 6.8,
+   "n": 7.0,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
@@ -603,7 +603,7 @@ window.TMDB = {
     "Comédia",
     "Crime"
    ],
-   "n": 7.4,
+   "n": 7.3,
    "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
@@ -824,7 +824,7 @@ window.TMDB = {
     "Ação",
     "Thriller"
    ],
-   "n": 5.6,
+   "n": 5.5,
    "sc": 0.02,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",

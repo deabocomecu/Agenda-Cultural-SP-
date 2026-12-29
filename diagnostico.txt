@@ -1,7 +1,7 @@
-Rodou em 29/12/2026 00:37 (Brasília)
+Rodou em 29/12/2026 06:38 (Brasília)
 Teste do leitor de datas: 29/29 formatos ok
 
-Como as datas foram achadas: a-partir-de=1, card=17, corpo=7, h1=291, json-ld=1, palavra-chave=8
+Como as datas foram achadas: a-partir-de=1, card=18, corpo=7, h1=292, json-ld=1, palavra-chave=8
 
 ## Sesc SP (música)
 URL: https://www.sescsp.org.br/wp-json/wp/v1/atividades/filter?linguagem=musica
@@ -17,7 +17,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?cl=musica-e-balada
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 132572 caracteres
+Tamanho: 132849 caracteres
 Links candidatos: 22 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
   [lido] 24/04/2027  | Nômade Festival 2027 com Anitta
   [lido] 31/12/2026  | Réveillon La Nuit 2027: Chemical Surf, Dre Guazzelli @ Casa 
@@ -27,7 +27,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 181484 caracteres
+Tamanho: 181445 caracteres
 Links candidatos: 25 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 3
   [lido] 01/05/2027  | AYRTON SENNA RACING DAY
   [lido] 06/02/2027  | CARNAVAL DA GAROA
@@ -103,7 +103,7 @@ Guardados depois do filtro: 1
 URL: https://museuafrobrasil.org.br/
 Status: 200
 Tipo: text/html; charset=UTF-8
-Tamanho: 604635 caracteres
+Tamanho: 599107 caracteres
 Links candidatos: 9 | páginas sem data: 2 | falhas ao abrir: 0 | eventos achados: 6
   (sem data) https://museuafrobrasil.org.br/exposicao/exposicao-de-longa-duracao/ | Exposição de Longa duração :: DEPOIS DO TÍTULO: Exposição de Longa duração - Museu Afro Brasil --> Pular para o conteúdo SP + Digital /governosp SP + Digital /governosp Museu Afro Brasil Apoie Fale conosco Acessibilidade Menu Principal Museu Afro Brasil Fechar menu Av. Pedro Álvares Cabral Parque Ibirapuera || DATAS NO TEXTO: ... do mab Planeje sua visita / Visitas agendadas Rede de Acervos Afro-brasileiros 2026 guia Digital Bença! O Quilombo do Jaó pelo Olhar das Crianç...
   (sem data) https://museuafrobrasil.org.br/exposicao/benca/ | Bença! O Quilombo do Jaó pelo Olhar das Crianças :: DEPOIS DO TÍTULO: Bença! O Quilombo do Jaó pelo Olhar das Crianças Esta exposição nasce de encontros: entre o Museu Afro Brasil Emanoel Araujo e o Quilombo do Jaó, entre gerações e, sobretudo, entre olhares. Realizada a partir da oficina “Olhares de Dentro – Quilombo do Jaó”, m || DATAS NO TEXTO: ...ns Campos retratada por Emanuele Ana Julia Martins da Silva [Quilombo do Jaó] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...s Oliveira Campos (Itapeva, São Paulo, Brasil, 2010) [Ninho do João de barro] , 2026 Fotografia Emanuele de Jesus Martins Oliveira Campos (Itape... || ...pos (Itapeva, São Paulo, Brasil, 2010) 
@@ -229,7 +229,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Queens%20of%20the%20Stone%20Age
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129465 caracteres
+Tamanho: 129334 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -267,7 +267,7 @@ Guardados depois do filtro: 1
 URL: https://www.sympla.com.br/eventos?s=Marcelo%20D2
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129374 caracteres
+Tamanho: 129243 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -275,7 +275,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kendrick%20Lamar
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129402 caracteres
+Tamanho: 129271 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -283,7 +283,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kanye%20West
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129374 caracteres
+Tamanho: 129243 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -291,7 +291,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Tyler%2C%20The%20Creator
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129430 caracteres
+Tamanho: 129299 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -315,7 +315,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Frank%20Ocean
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129381 caracteres
+Tamanho: 129250 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -323,7 +323,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Childish%20Gambino
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129416 caracteres
+Tamanho: 129285 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -357,7 +357,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Leall
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 103139 caracteres
+Tamanho: 103017 caracteres
 Links candidatos: 13 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -383,7 +383,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Nice%20Flaco
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129374 caracteres
+Tamanho: 129243 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -391,7 +391,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Orochi
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129346 caracteres
+Tamanho: 129215 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -407,7 +407,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=MC%20Poze%20do%20Rodo
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129409 caracteres
+Tamanho: 129278 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -415,7 +415,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Bielzin
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129353 caracteres
+Tamanho: 129222 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -423,7 +423,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=PL%20Quest
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129360 caracteres
+Tamanho: 129229 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -431,7 +431,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kira2k
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129346 caracteres
+Tamanho: 129215 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -439,7 +439,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Ryzen
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 125315 caracteres
+Tamanho: 125169 caracteres
 Links candidatos: 23 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -476,7 +476,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Delcu
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 115961 caracteres
+Tamanho: 115831 caracteres
 Links candidatos: 16 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -484,7 +484,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Christopher%20Luz
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129409 caracteres
+Tamanho: 129278 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -492,7 +492,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Vita%20Trindade
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129395 caracteres
+Tamanho: 129264 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -508,7 +508,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Mahina%20Starlight
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129416 caracteres
+Tamanho: 129285 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -516,7 +516,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Rafa%20Duartt
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129381 caracteres
+Tamanho: 129250 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -532,10 +532,12 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Kat%20Klub
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 72442 caracteres
-Links candidatos: 2 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 2
+Tamanho: 77000 caracteres
+Links candidatos: 4 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 4
   [lido] 31/12/2026  | RÉVEILLON OPEN BAR DA KAT KLUB
   [lido] 07/02/2027  | Carnaval Nostalgias 2000 SÃO PAULO
+  [lido] 01/01/2027  | MIAU vs. OVER ELETROHITS
+  [lido] 02/01/2027  | VERÃO DA MIAU!
 Guardados depois do filtro: 1
   - 2026-12-31 | RÉVEILLON OPEN BAR DA KAT KLUB | https://www.sympla.com.br/evento/reveillon-open-bar-da-kat-klub/3658910
 
@@ -551,7 +553,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Baile%20do%20Ramemes
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129416 caracteres
+Tamanho: 129285 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -559,7 +561,7 @@ Guardados depois do filtro: 0
 URL: https://www.sympla.com.br/eventos?s=Club%20da%20DZ7
 Status: 200
 Tipo: text/html; charset=utf-8
-Tamanho: 129381 caracteres
+Tamanho: 129250 caracteres
 Links candidatos: 18 | páginas sem data: 0 | falhas ao abrir: 0 | eventos achados: 0
 Guardados depois do filtro: 0
 
@@ -576,7 +578,7 @@ Filmes candidatos: 86 | guardados: 60
 Lidas: 100 | guardadas: 12
   - 2026-12-29 | Resenhando | .: “Flávio de Carvalho: o Espetáculo do Inconsciente” investiga arte e psicanáli
   - 2026-12-28 | Espaço do Povo | O que fazer no MIS: horários, ingressos, gratuidades e o que ver em janeiro
-  - 2026-12-28 | Folha de S.Paulo | Artes viveram turbulência em 2026, com renúncia de júri na Bienal de Veneza
+  - 2026-12-28 | Folha de S.Paulo | Folha escolhe as melhores exposições de 2026, segundo críticos e jornalistas
 
 ## Notícias: Cinema
 Lidas: 100 | guardadas: 12
@@ -591,7 +593,7 @@ Lidas: 100 | guardadas: 12
   - 2026-12-28 | Rato de Show | Lion's Law, nome do Oi! francês, faz show único em São Paulo no dia 31 de janeir
 
 ## Notícias: Teatro
-Lidas: 97 | guardadas: 12
+Lidas: 99 | guardadas: 12
   - 2026-12-28 | Revista Continente | São Paulo abre temporada de espetáculos teatrais em 2027
   - 2026-12-28 | Instagram | O #ator Vladimir Brichta chega à capital baiana com “O Menor Palco do Mundo” (@o
   - 2026-12-28 | Resenhando | .: “Um Pássaro Não É Uma Pedra” chega a São Paulo com teatro contra a guerra
@@ -604,8 +606,8 @@ Lidas: 100 | guardadas: 10
 
 ## Notícias: Imprensa popular (geral)
 Lidas: 100 | guardadas: 10
+  - 2026-12-28 | A Nova Democracia | URGENTE: EUA bombardeia Havana e Cuba responde: ‘Pátria ou morte, venceremos!’
   - 2026-12-28 | Brasil de Fato | Ataque dos EUA a Cuba testa reação do mundo a nova agressão de Trump na América 
-  - 2026-12-28 | Brasil de Fato | Incômodo dos EUA é Cuba ser ‘um dos raríssimos Estados independentes do mundo’, 
   - 2026-12-28 | Brasil de Fato | Só notas de repúdio não resolvem; Cuba precisa de uma ‘solidariedade ativa’, afi
 
 ## Notícias: Restaurantes (crítica)
@@ -621,43 +623,43 @@ Lidas: 100 | guardadas: 10
   - 2026-12-25 | VEJA SÃO PAULO | Melhores restaurantes abertos em 2026 em São Paulo: 10 estreias
 
 ## Notícias: Restaurantes (Michelin)
-Lidas: 10 | guardadas: 4
+Lidas: 9 | guardadas: 4
   - 2026-12-24 | São Paulo Secreto | Pela primeira vez na história: dois restaurantes de SP conquistam o nível máximo
-  - 2026-12-23 | Folha de S.Paulo | O que está por trás de o Guia Michelin conseguir avaliar milhares de restaurante
   - 2026-12-15 | ELLE Brasil | 5 restaurantes estrelados em São Paulo com benefícios Mastercard
+  - 2026-12-15 | Portal Business | Iguatemi São Paulo terá terraço gastronômico de R$ 296 milhões com filial de res
 
 ## Notícias: Restaurantes (cozinhas do mundo)
 Lidas: 74 | guardadas: 10
-  - 2026-12-28 | GZH | Restaurante italiano em Portão: conheça a Casa Alberto | Destemperados
+  - 2026-12-29 | GZH | Restaurante italiano em Portão: conheça a Casa Alberto | Destemperados
   - 2026-12-28 | Band | Praias, mirantes e restaurantes: veja o que fazer em Caraguatatuba no Ano Novo
   - 2026-12-26 | Rádio Itatiaia | Aeroporto de Congonhas terá complexo gastronômico com restaurantes de chefs reno
 
 ## Notícias: Pizzarias e hamburguerias
-Lidas: 66 | guardadas: 10
+Lidas: 63 | guardadas: 10
   - 2026-12-28 | Alpha FM 101.7 | Harry Potter voltou! Conheça 5 restaurantes temáticos para viver um...
   - 2026-12-23 | Brazil Journal | A La Braciera quer escalar sua pizza napolitana. É a receita dessa rodada
   - 2026-12-21 | 3 Talheres | Cabana Burger Botafogo abre na Voluntários da Pátria com hambúrguer de wagyu
 
 ## Notícias: Restaurantes em alta
-Lidas: 73 | guardadas: 10
+Lidas: 76 | guardadas: 10
   - 2026-12-28 | Forbes Brasil | 12 Restaurantes pelo Brasil Que Abriram em 2026 e Já Merecem a Sua Visita
   - 2026-12-26 | Exame | De churros de café a sorvete de matchá: 8 lugares para provar sobremesas inusita
   - 2026-12-24 | TVC Brasil | Chef propõe ceia de Natal com ingredientes da culinária mineira
 
 ## Notícias: Editais e fomento
 Lidas: 100 | guardadas: 10
-  - 2026-12-23 | REDE BRASIL DE TELEVISÃO | Prefeitura de Sinop abre quatro editais com mais de R$ 1,58 milhão para a Cultur
   - 2026-12-19 | Prefeitura de Ubatuba | Editais da Lei Paulo Gustavo são prorrogados por mais um dia
   - 2026-12-17 | Agência Brasil | EBC e Ancine lançam edital de R$ 70 milhões para audiovisual | Radioagência Naci
+  - 2026-12-17 | Espaço do Povo | Carnaval 2027: edital oferece apoio financeiro a 125 blocos independentes de São
 
 ## Notícias: Editais: literatura e quadrinhos
-Lidas: 71 | guardadas: 10
+Lidas: 70 | guardadas: 10
   - 2026-12-28 | O Cafezinho | Estreantes vencem Jabuti e Prêmio São Paulo com livros sobre aborto e ditadura
   - 2026-12-26 | Revista Bula | Três escritoras brasileiras para ler depois do Jabuti e do Prêmio São Paulo de L
   - 2026-12-18 | MAUÁ AGORA! | Prêmio São Paulo de Literatura revela grandes vencedores da 19ª edição
 
 ## Notícias: Editais: cinema e audiovisual
-Lidas: 73 | guardadas: 4
+Lidas: 72 | guardadas: 3
   - 2026-12-24 | Portal ABC do ABC | Funarte prorroga edital para ocupação gratuita em SP
   - 2026-12-11 | TELA VIVA News | THEREZA Residência Artística lança edital nacional para programa de roteiro em S
   - 2026-12-08 | Tribuna do Sertão | Ambev abre inscrições para edital que beneficiará 250 blocos independentes de Sã
@@ -665,11 +667,11 @@ Lidas: 73 | guardadas: 4
 ## Notícias: Editais: teatro, música e festivais
 Lidas: 74 | guardadas: 5
   - 2026-12-02 | Prefeitura de São Paulo | Prefeitura de SP recebe indicações para comissões julgadoras do próximo Fomento 
-  - 2026-11-26 | Rádio Corredor | Secec convoca habilitação do edital de R$ 23 milhões da PNAB até sexta; não cabe
+  - 2026-11-26 | www.correiodamanha.com.br | São Paulo abre novo edital para patrocínio do carnaval
   - 2026-11-23 | atlaspublico.com.br | Secretaria de Fomento homologa 218 projetos da Lei Rouanet, com limite de captaç
 
 ## Notícias: Drill e trap brasileiro
-Lidas: 65 | guardadas: 10
+Lidas: 68 | guardadas: 10
   - 2026-12-24 | Costa Norte | Bertioga recebe shows de Orochi, MC IG, Japa NK, MC Paiva e DJ GBR; veja program
   - 2026-12-23 | Portal Atibaia News | Guitarrista de Atibaia participa de lançamento inédito dos Racionais MC's
   - 2026-12-21 | Rap Mídia | Maiores rappers do Brasil: 16 nomes que mudaram o rap nacional
@@ -687,13 +689,13 @@ Lidas: 100 | guardadas: 12
   - 2026-12-09 | Dasartes | IRMÃS GELLI | PAÇO IMPERIAL
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 92 | guardadas: 10
+Lidas: 94 | guardadas: 10
   - 2026-12-21 | Rap Mídia | MC Cabelinho: clipe de "Pontas no Cinzeiro"
   - 2026-12-18 | OFuxico | MC Cabelinho lança Não Sou Santo Mas Não Sou Bandido
   - 2026-12-17 | www.purepeople.com.br | Foto: Apesar da frustração, MC Poze do Rodo deixou claro que a decisão levou em 
 
 ## Notícias: Artistas e bailes de drill
-Lidas: 56 | guardadas: 0
+Lidas: 55 | guardadas: 0
 
 ## Notícias: Artistas e bailes de drill
 Lidas: 9 | guardadas: 0
