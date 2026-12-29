@@ -820,7 +820,7 @@ NOTICIAS_TEMAS = [
     ("editais", "Editais: cinema e audiovisual", '(edital OR "inscrições abertas" OR fomento) (cinema OR audiovisual OR "festival de cinema" OR "curta-metragem" OR roteiro) "São Paulo"'),
     ("editais", "Editais: teatro, música e festivais", '(edital OR "inscrições abertas" OR fomento OR "chamada pública") (teatro OR festival OR música OR dança OR circo) "São Paulo" cultura'),
     ("drill", "Drill e trap brasileiro", '(drill OR "trap" OR "rap nacional") (show OR festival OR baile OR lançamento OR "cena underground") "São Paulo"'),
-    ("drill", "Bailes de São Paulo", '("Baile do Gato" OR "Kat Klub" OR "baile funk" OR "baile de trap" OR "baile de drill") "São Paulo"'),
+    ("drill", "Bailes de São Paulo", '("Baile do Gato" OR "Kat Klub" OR Sadbaile OR "Baile do Ramemes" OR "Weird Baile" OR "festa de funk") (festa OR line-up OR lineup OR ingressos OR "São Paulo") -PM -polícia'),
     ("revistas", "Revistas culturais", '(site:quatrocincoum.folha.uol.com.br OR site:revistacult.uol.com.br OR site:revistazum.com.br OR site:piseagrama.org OR site:select.art.br OR site:dasartes.com.br OR site:continente.com.br OR site:revistapiaui.folha.uol.com.br OR Serrote IMS OR "Revista Bravo")'),
 ]
 MAX_NOTICIAS_TEMA = 12
@@ -831,8 +831,8 @@ FILTRO_TEMA["editais"] = re.compile(r"edital|editais|inscri|fomento|pr[eê]mio|c
 # palavras que denunciam matéria fora do assunto (esporte, crime, vaga de emprego, outras cidades)
 OUTRAS_CIDADES = r"Rio de Janeiro|\bRio\b|Copacabana|Nova York|Curitiba|Uberl[aâ]ndia|Belo Horizonte|Salvador|Recife|Bras[ií]lia|Lisboa|Goi[aáâ]s|Tocantins|Bahia|Paran[aáà]|\bDF\b|Campo Grande|\bMS\b|Mato Grosso|Pernambuco|Cear[aá]|Maranh[aã]o|Amazonas|Minas Gerais|Santa Catarina|Rio Grande do Sul|Fortaleza|Natal\\b|Porto Alegre|Manaus|Bel[eé]m|Florian[oó]polis|Goi[aâ]nia|Cuiab[aá]|S[aã]o Lu[ií]s|Vit[oó]ria"
 FILTRO_NEG = {  # sempre corta
-    "comer": re.compile(r"morto|morre|tiro\b|assassin|preso\b|pol[ií]cia|MasterChef|Bob Esponja|Tartarugas Ninja", re.I),
-    "drill": re.compile(r"\bPM\b|pol[ií]cia|policial|dispers|recolhe|encerra|apreend|preso\b|presos\b|morto|morre|tiro\b|assassin|crime|B[uú]zios|Piracicaba|futebol|\bjogo\b", re.I),
+    "comer": re.compile(r"assalto|roubo|furto|morto|morre|tiro\b|assassin|preso\b|pol[ií]cia|MasterChef|Bob Esponja|Tartarugas Ninja", re.I),
+    "drill": re.compile(r"matou|mata\b|drogas|denunciam|moradores|suspeito|som alto|reunir|dispers|\bPM\b|pol[ií]cia|policial|dispers|recolhe|encerra|apreend|preso\b|presos\b|morto|morre|tiro\b|assassin|crime|B[uú]zios|Piracicaba|futebol|\bjogo\b", re.I),
     "editais": re.compile(r"concurso p[uú]blico|concursos?\b|vagas?\b|professor titular|cargos?\b|cursos? gratuitos?", re.I),
     "artistas": re.compile(r"ao vivo|onde assistir|\bx\b|DAZN|palpite|escala[cç]|futebol|handebol|basquete|v[oô]lei|\bjogo\b(?! gratuito)|McDonald|Burger King|brindes", re.I),
 }
