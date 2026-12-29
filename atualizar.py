@@ -774,7 +774,27 @@ GOSTO_DRILL = ["Vandal", "Leall", "L7NNON", "Papatinho", "Nice Flaco",
                "Orochi", "Cabelinho", "MC Poze do Rodo", "Bielzin", "PL Quest",
                "Kira2k", "Ryzen", "Younggus",
                "Rameme", "Ramemes", "Delcu", "Christopher Luz", "Vita Trindade", "Katy da Voz", "Mahina Starlight", "Rafa Duartt",
+               # do seu Spotify (artistas seguidos, playlists TRAP BR / Funk e mais ouvidos)
+               "MC Igu", "Recayd Mob", "Yung Buda", "Dfideliz", "Akira Presidente", "Lil Whind", "Matuê", "MC Ryan SP", "MC Hariel",
+               "Mu540", "DJ Dayeh", "Mac Júlia", "Heavy Baile", "Brasil Grime Show", "Gloria Groove", "Pabllo Vittar", "Lia Clark", "Tropkillaz",
+               "Rincon Sapiência", "Emicida", "Criolo", "Baco Exu do Blues", "Mano Brown", "Facção Central", "RZO", "Black Alien", "Drik Barbosa", "Tassia Reis", "Rico Dalasam",
+               "Travis Scott", "A$AP Rocky", "Don Toliver", "Baby Keem", "Megan Thee Stallion", "Ice Spice", "Playboi Carti", "Masego", "Erykah Badu", "Doechii", "Gorillaz",
                "Baile do Gato", "Kat Klub", "Sadbaile", "Baile do Ramemes", "Club da DZ7"]
+
+
+GOSTO_SPOTIFY = [
+    # rock e metal
+    "Blind Guardian", "Black Label Society", "Sepultura", "Slayer", "Pantera", "Metallica", "Megadeth", "Rammstein", "Avenged Sevenfold", "Alice In Chains",
+    "Deftones", "Rage Against The Machine", "Audioslave", "Nervosa", "Zakk Wylde", "Danko Jones", "Wolfmother", "Eagles Of Death Metal", "Mudvayne", "Turisas", "Wardruna", "Massacration", "Kiko Loureiro",
+    # punk e rock nacional
+    "Ratos De Porão", "Raimundos", "Garotos Podres", "Dead Kennedys", "Misfits", "Refused", "Scalene", "Far From Alaska", "Cachorro Grande", "Titãs", "Los Hermanos", "Maglore", "Boogarins", "Vespas Mandarinas", "Vivendo do Ócio", "Nando Reis", "Angine de Poitrine",
+    # rock e indie gringo
+    "Arctic Monkeys", "Kings of Leon", "The Black Keys", "Jack White", "The Dead Weather", "The Last Shadow Puppets", "Interpol", "Kaiser Chiefs", "The Libertines", "Arcade Fire", "The Subways", "The Vaccines", "Franz Ferdinand", "Florence + The Machine", "The Black Crowes", "Nick Cave & The Bad Seeds", "Gorillaz", "Tenacious D", "Eddie Vedder", "Josh Homme", "Jimmy Page", "Bauhaus", "Bob Dylan", "Eric Clapton",
+    # samba, MPB e brasileira
+    "Caetano Veloso", "Gilberto Gil", "Chico Buarque", "Seu Jorge", "Maria Rita", "Jorge Ben Jor", "Diogo Nogueira", "Martinho Da Vila", "Liniker", "Mart'nália", "Zeca Baleiro", "Tom Zé", "Marcelo Jeneci", "Moreno Veloso", "Zeca Veloso", "Arlindo Cruz", "Péricles", "Alcione", "Ney Matogrosso", "Hermeto Pascoal", "BaianaSystem", "Nação Zumbi", "Leci Brandão", "Clarice Falcão", "Duda Beat", "Os Mutantes", "Novos Baianos", "João Gomes", "Xand Avião", "Leandro & Leonardo", "Roupa Nova", "Matuto S.A.", "Silva", "Kyan",
+    # rap, r&b e pop gringo
+    "Beyoncé", "Bad Bunny", "SZA", "Kali Uchis", "Doja Cat", "Bruno Mars", "Justin Timberlake", "Snoop Dogg", "50 Cent", "JAŸ-Z", "Cardi B", "21 Savage", "J. Cole", "Wu-Tang Clan", "Beastie Boys", "Cypress Hill", "Run The Jewels", "Ice Cube", "Thundercat", "Leon Thomas", "Metro Boomin", "Denzel Curry", "Joey Bada$$", "A$AP Ferg", "Skrillex", "Adele",
+]
 
 
 def ler_gosto():
@@ -1163,7 +1183,7 @@ def gravar_editais(itens):
 
 def main():
     gosto = ler_gosto()
-    gosto = gosto + [g for g in GOSTO_DRILL if g not in gosto]
+    gosto = gosto + [g for g in GOSTO_DRILL + GOSTO_SPOTIFY if g not in gosto]
     print(f"Artistas do gosto: {len(gosto)}")
     eventos, diag, vistos = [], [], set()
 
