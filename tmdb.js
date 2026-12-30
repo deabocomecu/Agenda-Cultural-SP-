@@ -1,43 +1,7 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "filmes": [
-  {
-   "id": 1280623,
-   "t": "A Morte Não Se Farta",
-   "d": "2027-01-01",
-   "p": "/oY2YeqBk1eBXOh0peuXxnz51wBL.jpg",
-   "s": "A história segue uma jovem grávida que, ao visitar sua mãe adoecida, se vê presa em um redemoinho de eventos sobrenaturais e segredos sombrios que a ligam ao passado misterioso da antiga residência.",
-   "g": [
-    "Terror",
-    "Thriller",
-    "Mistério"
-   ],
-   "n": 0,
-   "sc": 0.21,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Terror, Mistério, Thriller.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1280623"
-  },
-  {
-   "id": 1861086,
-   "t": "Mão Humana Diz Olá",
-   "d": "2027-01-01",
-   "p": "/j3pBf6l688lXnbkPWZAj4ffiv8a.jpg",
-   "s": "",
-   "g": [
-    "Comédia",
-    "Animação",
-    "Terror"
-   ],
-   "n": 0,
-   "sc": 0.14,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Terror, Animação.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1861086"
-  },
   {
    "id": 1520592,
    "t": "River: Morte Sem Rosto",
@@ -92,6 +56,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1280405"
   },
   {
+   "id": 1421903,
+   "t": "Lobis-Homem",
+   "d": "2027-01-21",
+   "p": "/qAvCgWOCzBGnhHIEkaWBSxhEEEk.jpg",
+   "s": "Na Inglaterra medieval do século XIII, um homem enfrenta uma transformação corporal em lobisomem, lidando com as consequências sobrenaturais e os perigos da época.",
+   "g": [
+    "Terror"
+   ],
+   "n": 7.7,
+   "sc": 0.31,
+   "tag": "Combina com você",
+   "motivo": "Você costuma gostar de: Terror.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1421903"
+  },
+  {
    "id": 1443069,
    "t": "3xHelô",
    "d": "2026-12-31",
@@ -104,7 +84,7 @@ window.TMDB = {
    "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
-   "grupo": "breve",
+   "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1443069"
   },
   {
@@ -120,7 +100,7 @@ window.TMDB = {
    "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
-   "grupo": "breve",
+   "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1536433"
   },
   {
@@ -134,25 +114,8 @@ window.TMDB = {
    "sc": 0.0,
    "tag": "Talvez",
    "motivo": "",
-   "grupo": "breve",
+   "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1591027"
-  },
-  {
-   "id": 1199179,
-   "t": "Uivo de Inverno",
-   "d": "2026-12-31",
-   "p": "/dPzfJqIT8VeTHVjepsZ7Bz5LI6u.jpg",
-   "s": "Na remota Patagônia chilena, Ingrid e Franz, sobreviventes da Colônia Dignidad, tentam viver o presente enquanto enfrentam o medo de que as lembranças do passado desapareçam. Entrelaçando depoimentos documentais e uma narrativa ficcional so",
-   "g": [
-    "Drama",
-    "Documentário"
-   ],
-   "n": 2.0,
-   "sc": -0.01,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1199179"
   },
   {
    "id": 1300926,
@@ -165,11 +128,11 @@ window.TMDB = {
     "Animação",
     "Comédia"
    ],
-   "n": 7.0,
+   "n": 6.9,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
-   "grupo": "breve",
+   "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1300926"
   },
   {
@@ -183,42 +146,24 @@ window.TMDB = {
    "sc": 0.0,
    "tag": "Talvez",
    "motivo": "",
-   "grupo": "breve",
+   "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1881050"
   },
   {
-   "id": 1839262,
-   "t": "Vinho Seco",
-   "d": "2027-01-01",
-   "p": "/mlFZbvf8oLjHzbfQ2z4F7ZbMXlO.jpg",
-   "s": "Um homem, uma estrela do cinema e um vinho seco para um último brinde.",
+   "id": 1021848,
+   "t": "Rainha ao Mar",
+   "d": "2027-01-07",
+   "p": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
+   "s": "Ao ver a mãe idosa sofrendo de demência em estágio avançado, Amanda volta para Londres com a filha adolescente. Amanda e seu padrasto se encontram divididos por um conflito moral: Leslie ainda é capaz de tomar decisões críticas? Se não, que",
    "g": [
-    "Thriller",
     "Drama"
    ],
-   "n": 0,
-   "sc": 0.05,
+   "n": 7.5,
+   "sc": -0.02,
    "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
+   "motivo": "",
    "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1839262"
-  },
-  {
-   "id": 1701996,
-   "t": "Quando a Noite Brilha",
-   "d": "2027-01-01",
-   "p": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
-   "s": "",
-   "g": [
-    "Drama",
-    "Thriller"
-   ],
-   "n": 0,
-   "sc": 0.05,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1701996"
+   "u": "https://www.themoviedb.org/movie/1021848"
   },
   {
    "id": 587357,
@@ -237,22 +182,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/587357"
-  },
-  {
-   "id": 1021848,
-   "t": "Rainha ao Mar",
-   "d": "2027-01-07",
-   "p": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
-   "s": "Ao ver a mãe idosa sofrendo de demência em estágio avançado, Amanda volta para Londres com a filha adolescente. Amanda e seu padrasto se encontram divididos por um conflito moral: Leslie ainda é capaz de tomar decisões críticas? Se não, que",
-   "g": [
-    "Drama"
-   ],
-   "n": 7.5,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1021848"
   },
   {
    "id": 1291712,
@@ -365,7 +294,7 @@ window.TMDB = {
    "g": [
     "Drama"
    ],
-   "n": 8.1,
+   "n": 7.9,
    "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
@@ -387,6 +316,104 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1684188"
+  },
+  {
+   "id": 1492198,
+   "t": "Artificial",
+   "d": "2027-01-21",
+   "p": "/4QmPINfCQiUKnpi2ZJrpQGmMVY4.jpg",
+   "s": "Em novembro de 2023, em meio ao auge do boom global da inteligência artificial, o cofundador da OpenAI, Ilya Sutskever, uniu forças com o conselho administrativo da empresa para tomar uma das decisões mais marcantes que transformaram drasti",
+   "g": [
+    "Drama",
+    "Comédia"
+   ],
+   "n": 7.2,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1492198"
+  },
+  {
+   "id": 1176962,
+   "t": "Rose",
+   "d": "2027-01-21",
+   "p": "/flnb7COkqD4dZNZiCacNkai22vz.jpg",
+   "s": "Em meio ao caos da Guerra dos Trinta Anos, um misterioso soldado chega a um vilarejo isolado afirmando ser o herdeiro de uma antiga propriedade. Mas sua busca por aceitação esconde um segredo perigoso: sob uma identidade falsa e vivendo com",
+   "g": [
+    "Drama"
+   ],
+   "n": 7.8,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1176962"
+  },
+  {
+   "id": 1477152,
+   "t": "Torniquete",
+   "d": "2027-01-21",
+   "p": "/fE9DQ8Y00oG7V497Z0pOroGOa0N.jpg",
+   "s": "Três gerações de mulheres da mesma família, vivendo pela primeira vez sob o mesmo teto, precisam reinventar o significado da palavra lar.",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1477152"
+  },
+  {
+   "id": 1530193,
+   "t": "Um Homem Perdido",
+   "d": "2027-01-21",
+   "p": "/6IL3A66mtC0Xy1eVqxENqAcWgPe.jpg",
+   "s": "A artista Hanne e o pastor aposentado Bernd vivem um casamento feliz que acomodou-se em uma rotina confortável, quando o ex-marido de Hanne, Kurt, surge inesperadamente à sua porta. Devido à demência, Kurt já não se lembra de que ele e Hann",
+   "g": [
+    "Drama"
+   ],
+   "n": 6.2,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1530193"
+  },
+  {
+   "id": 1508855,
+   "t": "Nosso Lar 3: Vida Eterna",
+   "d": "2027-01-21",
+   "p": "/hTFSwqzsLRM0NQemJKShVZX6oFU.jpg",
+   "s": "Zenóbia, líder de uma casa espiritual nas zonas umbralinas, enfrenta os abismos mais sombrios para resgatar espíritos arrependidos e salvar Domênico, sua alma gêmea perdida nas trevas. Entre batalhas espirituais e perdão extremo, ela arrisc",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1508855"
+  },
+  {
+   "id": 1887807,
+   "t": "A Baleia Branca",
+   "d": "2027-01-26",
+   "p": "/iZWAEeZ1eqzUbHVXBevD9kBHME.jpg",
+   "s": "",
+   "g": [
+    "Documentário",
+    "Fantasia"
+   ],
+   "n": 0,
+   "sc": 0.09,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Fantasia.",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1887807"
   },
   {
    "id": 1858269,
@@ -440,107 +467,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1885838"
   },
   {
-   "id": 656908,
-   "t": "Ramayana: O Nascimento de uma Lenda",
-   "d": "2026-11-19",
-   "p": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
-   "s": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
+   "id": 1476614,
+   "t": "O Sentido da Vida",
+   "d": "2026-11-04",
+   "p": "/fQ9Ihr6RYRYHpMq4ybA83URwAtN.jpg",
+   "s": "Diretora de uma instituição de cuidados para idosos, Marie-Lou se esforça para introduzir uma filosofia de atendimento baseada na escuta e no respeito à dignidade dos residentes, apesar da resistência de parte de sua equipe. Seu encontro co",
    "g": [
-    "Ação",
-    "Aventura",
-    "Fantasia"
+    "Drama"
    ],
-   "n": 7.5,
-   "sc": -0.04,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/656908"
-  },
-  {
-   "id": 1286656,
-   "t": "Eu Sou o Rocky",
-   "d": "2026-11-19",
-   "p": "/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
-   "s": "Antes de Rocky se tornar uma lenda que atravessa gerações, Stallone precisou lutar para sobreviver. Na pele de um ator fracassado, ele escreve a história definitiva de um perdedor e precisa lutar pela chance de interpretar o papel de sua vi",
-   "g": [
-    "Drama",
-    "História"
-   ],
-   "n": 8.2,
-   "sc": -0.01,
+   "n": 7.9,
+   "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1286656"
-  },
-  {
-   "id": 1299329,
-   "t": "Josephine: Fragmentos de um Crime",
-   "d": "2026-11-19",
-   "p": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
-   "s": "Depois que Josephine, de 8 anos, testemunha acidentalmente um crime no Golden Gate Park, ela age em busca de uma maneira de recuperar o controle de sua segurança, enquanto os adultos não conseguem consolá-la.",
-   "g": [
-    "Drama",
-    "Crime"
-   ],
-   "n": 8.6,
-   "sc": 0.01,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1299329"
-  },
-  {
-   "id": 1061798,
-   "t": "Jim Queen à la recherche de la Chloroqueer",
-   "d": "2026-11-19",
-   "p": "/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
-   "s": "Jim, ícone sexy da cena queer, vê sua vida virar de cabeça pra baixo quando contrai Heterotopzis, um vírus estranho que transforma homens gays... em héteros. A partir de então, todos viram as costas pra ele, exceto seu último seguidor (e pr",
-   "g": [
-    "Animação",
-    "Comédia"
-   ],
-   "n": 7.7,
-   "sc": 0.06,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1061798"
-  },
-  {
-   "id": 1598234,
-   "t": "O Projeto",
-   "d": "2026-11-19",
-   "p": "/t3YWqHwTaMKk7JZxBDVUlFNrvvr.jpg",
-   "s": "Investigação de como o privilégio branco ainda molda todos os aspectos das sociedades ao redor do mundo, sobretudo no Brasil. Dois ativistas, uma brasileira e um suíço, conduzem uma jornada repleta de fatos históricos e depoimentos de grand",
-   "g": [
-    "Documentário"
-   ],
-   "n": 0,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1598234"
-  },
-  {
-   "id": 1280738,
-   "t": "Fúria Incansável",
-   "d": "2026-11-20",
-   "p": "/AsDF2DNjEPb3y7T6DRw8LiWN77P.jpg",
-   "s": "Após a filha de Wang Wei ser sequestrada por uma rede criminosa e ele não receber ajuda da polícia corrupta, Wei decide encontrá-la por conta própria. Seu único aliado é Navin, um jornalista implacável cuja esposa desapareceu misteriosament",
-   "g": [
-    "Ação",
-    "Crime",
-    "Thriller"
-   ],
-   "n": 8.1,
-   "sc": 0.03,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1280738"
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1476614"
   },
   {
    "id": 848700,
@@ -559,23 +499,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/848700"
-  },
-  {
-   "id": 30017,
-   "t": "Close-Up",
-   "d": "2026-11-24",
-   "p": "/a1qwDiH7bzFEWPiKuQJ0YqDbu3c.jpg",
-   "s": "Abbas Kiarostami segue o rastro de Hossein Sabzian, homem acusado de ter enganado uma família rica de Teerã fazendo-se passar pelo cineasta iraniano Mohsen Makhmalbaf. Até ser descoberto e detido, Sabzian frequentou a casa da família e prop",
-   "g": [
-    "Crime",
-    "Drama"
-   ],
-   "n": 8.0,
-   "sc": 0.01,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/30017"
   },
   {
    "id": 1457866,
@@ -870,24 +793,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1154304"
   },
   {
-   "id": 44725,
-   "t": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
-   "d": "2026-12-10",
-   "p": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
-   "s": "Chopper chega a uma ilha habitada por animais extraordinários e é proclamado rei deles, enquanto um grupo de caçadores tenta obter chifres valiosos capazes de conceder um poder imenso. Luffy e seus amigos precisam proteger os habitantes da ",
-   "g": [
-    "Ação",
-    "Animação",
-    "Aventura"
-   ],
-   "n": 6.7,
-   "sc": -0.03,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/44725"
-  },
-  {
    "id": 23446,
    "t": "One Piece: Aventura na Ilha Espiral",
    "d": "2026-12-10",
@@ -906,6 +811,24 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/23446"
   },
   {
+   "id": 44725,
+   "t": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
+   "d": "2026-12-10",
+   "p": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
+   "s": "Chopper chega a uma ilha habitada por animais extraordinários e é proclamado rei deles, enquanto um grupo de caçadores tenta obter chifres valiosos capazes de conceder um poder imenso. Luffy e seus amigos precisam proteger os habitantes da ",
+   "g": [
+    "Ação",
+    "Animação",
+    "Aventura"
+   ],
+   "n": 6.7,
+   "sc": -0.03,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/44725"
+  },
+  {
    "id": 1472651,
    "t": "Talismã",
    "d": "2026-12-10",
@@ -921,6 +844,23 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1472651"
+  },
+  {
+   "id": 26606,
+   "t": "Performance",
+   "d": "2026-12-12",
+   "p": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
+   "s": "A primeira de várias incursões de Jagger no cinema, o pôlemico Performance sofreu várias montagens diferentes até seu lançamento. Um gângster (James Fox) jurado de morte por seus pares se refugia na mansão de um rockstar decadente (Mick Jag",
+   "g": [
+    "Crime",
+    "Drama"
+   ],
+   "n": 6.8,
+   "sc": 0.01,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/26606"
   },
   {
    "id": 87308,
@@ -1024,6 +964,24 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1454680"
+  },
+  {
+   "id": 1381273,
+   "t": "Tigre de Papel",
+   "d": "2026-12-25",
+   "p": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+   "s": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio ",
+   "g": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "n": 7.1,
+   "sc": 0.05,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Thriller.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1381273"
   }
  ]
 };

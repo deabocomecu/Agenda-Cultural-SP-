@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.AUTO = {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "eventos": [
   {
    "id": "auto-02fe9aa6fc",
@@ -65,21 +65,6 @@ window.AUTO = {
    "fim": "2027-01-31"
   },
   {
-   "id": "auto-53466210f8",
-   "titulo": "Ismael Nery: armadilha moderna",
-   "artistas": [],
-   "data": "2026-09-05",
-   "local": "Pinacoteca",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em Pinacoteca.",
-   "link": "https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/",
-   "fonte": "Pinacoteca",
-   "auto": true,
-   "fim": "2027-01-31"
-  },
-  {
    "id": "auto-73073d6e77",
    "titulo": "Luana Vitra: Bandeira Branca",
    "artistas": [],
@@ -105,6 +90,21 @@ window.AUTO = {
    "preco": "",
    "destaque": "Achado automaticamente em Pinacoteca.",
    "link": "https://pinacoteca.org.br/programacao/exposicoes/luiz-roque-urubu/",
+   "fonte": "Pinacoteca",
+   "auto": true,
+   "fim": "2027-01-31"
+  },
+  {
+   "id": "auto-53466210f8",
+   "titulo": "Ismael Nery: armadilha moderna",
+   "artistas": [],
+   "data": "2026-09-05",
+   "local": "Pinacoteca",
+   "bairro": "",
+   "cat": "exposicao",
+   "preco": "",
+   "destaque": "Achado automaticamente em Pinacoteca.",
+   "link": "https://pinacoteca.org.br/programacao/exposicoes/ismael-nery-armadilha-moderna/",
    "fonte": "Pinacoteca",
    "auto": true,
    "fim": "2027-01-31"
@@ -497,6 +497,23 @@ window.AUTO = {
    "img": "https://images.sympla.com.br/6b32a2d86d9a2-lg.jpg"
   },
   {
+   "id": "auto-25eb8b9768",
+   "titulo": "MIAU!",
+   "artistas": [
+    "Kat Klub"
+   ],
+   "data": "2027-01-09",
+   "local": "Sympla busca: Kat Klub",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
+   "link": "https://www.sympla.com.br/evento/miau/3691956",
+   "fonte": "Sympla busca: Kat Klub",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b34204438919-lg.jpg"
+  },
+  {
    "id": "auto-85587b8aa1",
    "titulo": "STADIUM ANTHEMS NIGHT: COLDPLAY + IMAGINE DRAGONS + KINGS OF LEON",
    "artistas": [
@@ -514,6 +531,23 @@ window.AUTO = {
    "img": "https://images.sympla.com.br/6b32a51d54b59-lg.jpg"
   },
   {
+   "id": "auto-5fff8e9052",
+   "titulo": "MIAU!",
+   "artistas": [
+    "Kat Klub"
+   ],
+   "data": "2027-01-16",
+   "local": "Sympla busca: Kat Klub",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
+   "link": "https://www.sympla.com.br/evento/miau/3691963",
+   "fonte": "Sympla busca: Kat Klub",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b34204438919-lg.jpg"
+  },
+  {
    "id": "auto-f027bba5c6",
    "titulo": "Cogumelindie Especial Tame Impala",
    "artistas": [
@@ -529,6 +563,23 @@ window.AUTO = {
    "fonte": "Sympla busca: Tame Impala",
    "auto": true,
    "img": "https://images.sympla.com.br/6b255f5493614-lg.jpg"
+  },
+  {
+   "id": "auto-0eafe0c85a",
+   "titulo": "MIAU!",
+   "artistas": [
+    "Kat Klub"
+   ],
+   "data": "2027-01-23",
+   "local": "Sympla busca: Kat Klub",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
+   "link": "https://www.sympla.com.br/evento/miau/3692021",
+   "fonte": "Sympla busca: Kat Klub",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b34204438919-lg.jpg"
   },
   {
    "id": "auto-247f1d89af",
@@ -562,6 +613,23 @@ window.AUTO = {
    "link": "https://www.sympla.com.br/evento/metropolis-convida-ramemes-e-bronka/3685438",
    "fonte": "Sympla busca: Rameme",
    "auto": true
+  },
+  {
+   "id": "auto-b11fa4e7f5",
+   "titulo": "MIAU!",
+   "artistas": [
+    "Kat Klub"
+   ],
+   "data": "2027-01-30",
+   "local": "Sympla busca: Kat Klub",
+   "bairro": "",
+   "cat": "show",
+   "preco": "",
+   "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
+   "link": "https://www.sympla.com.br/evento/miau/3692030",
+   "fonte": "Sympla busca: Kat Klub",
+   "auto": true,
+   "img": "https://images.sympla.com.br/6b34204438919-lg.jpg"
   },
   {
    "id": "auto-a8800c66c0",
