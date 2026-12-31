@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "filmes": [
   {
    "id": 1520592,
@@ -64,28 +64,12 @@ window.TMDB = {
    "g": [
     "Terror"
    ],
-   "n": 7.7,
+   "n": 7.6,
    "sc": 0.31,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1421903"
-  },
-  {
-   "id": 1443069,
-   "t": "3xHelô",
-   "d": "2026-12-31",
-   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
-   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
-   "g": [
-    "Drama"
-   ],
-   "n": 0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1443069"
   },
   {
    "id": 1536433,
@@ -104,18 +88,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1536433"
   },
   {
-   "id": 1591027,
-   "t": "Tadaima",
+   "id": 1443069,
+   "t": "3xHelô",
    "d": "2026-12-31",
-   "p": "/cjHQIU1UiM6O1bs8ALjOdjDvZwO.jpg",
-   "s": "",
-   "g": [],
+   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
+   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
+   "g": [
+    "Drama"
+   ],
    "n": 0,
-   "sc": 0.0,
+   "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1591027"
+   "u": "https://www.themoviedb.org/movie/1443069"
   },
   {
    "id": 1300926,
@@ -231,6 +217,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1717013"
+  },
+  {
+   "id": 515924,
+   "t": "O Homem de Ouro",
+   "d": "2027-01-07",
+   "p": "/jLdUwLRIqSp2xwwTcS7waPdMs89.jpg",
+   "s": "Mariel Mariscot, ex-policial do Rio de Janeiro durante as décadas de 1960 e 70, ganhou notoriedade por seu envolvimento com a Scuderie Detetive Le Cocq, que se tornou o mais infame esquadrão da morte do país. A jornada do policial bandido é",
+   "g": [
+    "Crime"
+   ],
+   "n": 0,
+   "sc": 0.04,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/515924"
   },
   {
    "id": 1422041,
@@ -367,22 +369,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1477152"
   },
   {
-   "id": 1530193,
-   "t": "Um Homem Perdido",
-   "d": "2027-01-21",
-   "p": "/6IL3A66mtC0Xy1eVqxENqAcWgPe.jpg",
-   "s": "A artista Hanne e o pastor aposentado Bernd vivem um casamento feliz que acomodou-se em uma rotina confortável, quando o ex-marido de Hanne, Kurt, surge inesperadamente à sua porta. Devido à demência, Kurt já não se lembra de que ele e Hann",
-   "g": [
-    "Drama"
-   ],
-   "n": 6.2,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1530193"
-  },
-  {
    "id": 1508855,
    "t": "Nosso Lar 3: Vida Eterna",
    "d": "2027-01-21",
@@ -397,6 +383,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1508855"
+  },
+  {
+   "id": 1530193,
+   "t": "Um Homem Perdido",
+   "d": "2027-01-21",
+   "p": "/6IL3A66mtC0Xy1eVqxENqAcWgPe.jpg",
+   "s": "A artista Hanne e o pastor aposentado Bernd vivem um casamento feliz que acomodou-se em uma rotina confortável, quando o ex-marido de Hanne, Kurt, surge inesperadamente à sua porta. Devido à demência, Kurt já não se lembra de que ele e Hann",
+   "g": [
+    "Drama"
+   ],
+   "n": 6.2,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1530193"
   },
   {
    "id": 1887807,
@@ -448,6 +450,24 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Terror, Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1379486"
+  },
+  {
+   "id": 1664997,
+   "t": "The Way",
+   "d": "2026-12-04",
+   "p": "/oisA8koQzlqysZjCebgWAs3k6Kz.jpg",
+   "s": "João e sua família deixam a rotina para trás em um passeio de carro em direção a Niterói. O que prometia ser um dia de lazer pelas paisagens fluminenses, no entanto, é rapidamente obscurecido por uma atmosfera de estranheza e tensão. Atravé",
+   "g": [
+    "Drama",
+    "Família",
+    "Terror"
+   ],
+   "n": 0,
+   "sc": 0.24,
+   "tag": "Combina com você",
+   "motivo": "Você costuma gostar de: Família, Terror.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1664997"
   },
   {
    "id": 1885838,
@@ -510,7 +530,7 @@ window.TMDB = {
     "Comédia",
     "Crime"
    ],
-   "n": 7.3,
+   "n": 7.2,
    "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
@@ -526,7 +546,7 @@ window.TMDB = {
    "g": [
     "Documentário"
    ],
-   "n": 8.2,
+   "n": 8.3,
    "sc": 0.0,
    "tag": "Na sua watchlist",
    "motivo": "Você marcou no Letterboxd para ver.",
@@ -680,30 +700,12 @@ window.TMDB = {
     "Ficção científica",
     "Crime"
    ],
-   "n": 7.9,
+   "n": 7.8,
    "sc": 0.04,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Animação, Mistério.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/940009"
-  },
-  {
-   "id": 1078446,
-   "t": "Noite Ainda Mais Infeliz",
-   "d": "2026-12-03",
-   "p": "/e2olETeXHDasOr30feVU7JCxFJN.jpg",
-   "s": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
-   "g": [
-    "Ação",
-    "Comédia",
-    "Fantasia"
-   ],
-   "n": 7.0,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1078446"
   },
   {
    "id": 1408207,
@@ -793,22 +795,39 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1154304"
   },
   {
-   "id": 23446,
-   "t": "One Piece: Aventura na Ilha Espiral",
-   "d": "2026-12-10",
-   "p": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
-   "s": "Luffy e sua tripulação têm o Going Merry roubado e acabam envolvidos em uma disputa pelo Relógio de Diamante, cobiçado por diferentes grupos de piratas. Quando Nami é sequestrada e forçada a se casar com o temido Rei Urso, os Chapéus de Pal",
+   "id": 1587351,
+   "t": "Verão da Lata",
+   "d": "2026-12-03",
+   "p": "/xQV8Rjf0DllRgvZ97QeKlsTCQk5.jpg",
+   "s": "Em 1987, dois policiais que possuem personalidades extremamente opostas precisam se unir no maior caso de suas vidas quando milhares de latas cheias de maconha surgem nas margens das praias brasileiras, prestes a transformar o país em um co",
    "g": [
-    "Ação",
-    "Animação",
-    "Aventura"
+    "Comédia",
+    "Crime"
    ],
-   "n": 6.8,
-   "sc": -0.03,
+   "n": 0,
+   "sc": -0.02,
    "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação.",
+   "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/23446"
+   "u": "https://www.themoviedb.org/movie/1587351"
+  },
+  {
+   "id": 464305,
+   "t": "Mire! O Rei do Beisebol Pirata",
+   "d": "2026-12-03",
+   "p": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
+   "s": "",
+   "g": [
+    "Comédia",
+    "Animação",
+    "Fantasia"
+   ],
+   "n": 6.1,
+   "sc": 0.1,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação, Fantasia.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/464305"
   },
   {
    "id": 44725,
@@ -829,6 +848,24 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/44725"
   },
   {
+   "id": 23446,
+   "t": "One Piece: Aventura na Ilha Espiral",
+   "d": "2026-12-10",
+   "p": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
+   "s": "Luffy e sua tripulação têm o Going Merry roubado e acabam envolvidos em uma disputa pelo Relógio de Diamante, cobiçado por diferentes grupos de piratas. Quando Nami é sequestrada e forçada a se casar com o temido Rei Urso, os Chapéus de Pal",
+   "g": [
+    "Ação",
+    "Animação",
+    "Aventura"
+   ],
+   "n": 6.8,
+   "sc": -0.03,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/23446"
+  },
+  {
    "id": 1472651,
    "t": "Talismã",
    "d": "2026-12-10",
@@ -844,23 +881,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1472651"
-  },
-  {
-   "id": 26606,
-   "t": "Performance",
-   "d": "2026-12-12",
-   "p": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
-   "s": "A primeira de várias incursões de Jagger no cinema, o pôlemico Performance sofreu várias montagens diferentes até seu lançamento. Um gângster (James Fox) jurado de morte por seus pares se refugia na mansão de um rockstar decadente (Mick Jag",
-   "g": [
-    "Crime",
-    "Drama"
-   ],
-   "n": 6.8,
-   "sc": 0.01,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/26606"
   },
   {
    "id": 87308,
@@ -915,21 +935,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/50254"
   },
   {
-   "id": 1324893,
-   "t": "Cinco Júlias",
-   "d": "2026-12-24",
-   "p": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
-   "s": "De madrugada, sem o menor aviso, todas as mensagens que todo mundo já enviou por e-mail e pelas redes sociais vazam na internet. E a vida de cinco jovens que têm o mesmo nome — Julia — vira de cabeça para baixo. Uma série de incidentes faz ",
+   "id": 1881058,
+   "t": "MARTA",
+   "d": "2026-12-23",
+   "p": "/re0EgoLbmKg9pivI6H8YIFopdtd.jpg",
+   "s": "Marta, uma adolescente de 16 anos, vive sob o controle de uma mãe religiosa que a prepara para o convento. Ao se apaixonar por Francisco, o jovem jardineiro da propriedade, desperta em si o desejo de amor e liberdade. Quando a mãe descobre ",
    "g": [
-    "Comédia",
     "Drama"
    ],
-   "n": 10.0,
-   "sc": -0.05,
+   "n": 0,
+   "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1324893"
+   "u": "https://www.themoviedb.org/movie/1881058"
   },
   {
    "id": 1216052,
@@ -947,6 +966,23 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1216052"
+  },
+  {
+   "id": 1324893,
+   "t": "Cinco Júlias",
+   "d": "2026-12-24",
+   "p": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
+   "s": "De madrugada, sem o menor aviso, todas as mensagens que todo mundo já enviou por e-mail e pelas redes sociais vazam na internet. E a vida de cinco jovens que têm o mesmo nome — Julia — vira de cabeça para baixo. Uma série de incidentes faz ",
+   "g": [
+    "Comédia",
+    "Drama"
+   ],
+   "n": 10.0,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1324893"
   },
   {
    "id": 1454680,
@@ -976,7 +1012,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.1,
+   "n": 7.0,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
