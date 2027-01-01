@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.AUTO = {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "eventos": [
   {
    "id": "auto-02fe9aa6fc",
@@ -425,23 +425,6 @@ window.AUTO = {
    "auto": true,
    "img": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/21028/file/optimized-3076535b1ca6c4d20fec2cbd7406ef17.jpeg",
    "fim": "2027-04-11"
-  },
-  {
-   "id": "auto-88028e4496",
-   "titulo": "RÉVEILLON OPEN BAR DA KAT KLUB",
-   "artistas": [
-    "Kat Klub"
-   ],
-   "data": "2026-12-31",
-   "local": "Sympla busca: Kat Klub",
-   "bairro": "",
-   "cat": "show",
-   "preco": "",
-   "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
-   "link": "https://www.sympla.com.br/evento/reveillon-open-bar-da-kat-klub/3658910",
-   "fonte": "Sympla busca: Kat Klub",
-   "auto": true,
-   "img": "https://images.sympla.com.br/6afd3cc7a8d28-lg.png"
   },
   {
    "id": "auto-27f3718cd8",

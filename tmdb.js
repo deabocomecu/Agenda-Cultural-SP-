@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "filmes": [
   {
    "id": 1520592,
@@ -64,44 +64,12 @@ window.TMDB = {
    "g": [
     "Terror"
    ],
-   "n": 7.6,
+   "n": 7.5,
    "sc": 0.31,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1421903"
-  },
-  {
-   "id": 1536433,
-   "t": "Chicas tristes",
-   "d": "2026-12-31",
-   "p": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
-   "s": "",
-   "g": [
-    "Drama"
-   ],
-   "n": 7.0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1536433"
-  },
-  {
-   "id": 1443069,
-   "t": "3xHelô",
-   "d": "2026-12-31",
-   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
-   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
-   "g": [
-    "Drama"
-   ],
-   "n": 0,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1443069"
   },
   {
    "id": 1300926,
@@ -110,11 +78,11 @@ window.TMDB = {
    "p": "/xiDH4CAZoyQTEjiCXdb5XYtLAGx.jpg",
    "s": "Acompanhe Red em uma aventura inédita que se tornará a mais importante de sua vida. O pássaro mais irritado do mundo terá que lidar com a paternidade ao mesmo tempo em que faz de tudo para salvar o mundo.",
    "g": [
-    "Aventura",
     "Animação",
+    "Aventura",
     "Comédia"
    ],
-   "n": 6.9,
+   "n": 7.2,
    "sc": 0.01,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
@@ -329,7 +297,7 @@ window.TMDB = {
     "Drama",
     "Comédia"
    ],
-   "n": 7.2,
+   "n": 7.3,
    "sc": -0.05,
    "tag": "Talvez",
    "motivo": "",
@@ -351,6 +319,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1176962"
+  },
+  {
+   "id": 1530193,
+   "t": "Um Homem Perdido",
+   "d": "2027-01-21",
+   "p": "/6IL3A66mtC0Xy1eVqxENqAcWgPe.jpg",
+   "s": "A artista Hanne e o pastor aposentado Bernd vivem um casamento feliz que acomodou-se em uma rotina confortável, quando o ex-marido de Hanne, Kurt, surge inesperadamente à sua porta. Devido à demência, Kurt já não se lembra de que ele e Hann",
+   "g": [
+    "Drama"
+   ],
+   "n": 6.2,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1530193"
   },
   {
    "id": 1477152,
@@ -383,22 +367,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1508855"
-  },
-  {
-   "id": 1530193,
-   "t": "Um Homem Perdido",
-   "d": "2027-01-21",
-   "p": "/6IL3A66mtC0Xy1eVqxENqAcWgPe.jpg",
-   "s": "A artista Hanne e o pastor aposentado Bernd vivem um casamento feliz que acomodou-se em uma rotina confortável, quando o ex-marido de Hanne, Kurt, surge inesperadamente à sua porta. Devido à demência, Kurt já não se lembra de que ele e Hann",
-   "g": [
-    "Drama"
-   ],
-   "n": 6.2,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1530193"
   },
   {
    "id": 1887807,
@@ -444,7 +412,7 @@ window.TMDB = {
     "Terror",
     "Thriller"
    ],
-   "n": 6.1,
+   "n": 6.2,
    "sc": 0.22,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror, Thriller.",
@@ -530,7 +498,7 @@ window.TMDB = {
     "Comédia",
     "Crime"
    ],
-   "n": 7.2,
+   "n": 7.3,
    "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
@@ -606,6 +574,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1554956"
   },
   {
+   "id": 1074074,
+   "t": "O Ser Querido",
+   "d": "2026-11-26",
+   "p": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
+   "s": "Um aclamado diretor espanhol se reúne com sua filha afastada, uma atriz sem sucesso, para filmar. Os dois precisam lidar com seu relacionamento tenso e problemas do passado que nenhum quer abordar diretamente.",
+   "g": [
+    "Drama"
+   ],
+   "n": 7.1,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1074074"
+  },
+  {
    "id": 1720486,
    "t": "Lilo & Scratch",
    "d": "2026-11-26",
@@ -622,22 +606,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Família, Animação.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1720486"
-  },
-  {
-   "id": 1074074,
-   "t": "O Ser Querido",
-   "d": "2026-11-26",
-   "p": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
-   "s": "Um aclamado diretor espanhol se reúne com sua filha afastada, uma atriz sem sucesso, para filmar. Os dois precisam lidar com seu relacionamento tenso e problemas do passado que nenhum quer abordar diretamente.",
-   "g": [
-    "Drama"
-   ],
-   "n": 7.1,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1074074"
   },
   {
    "id": 1376415,
@@ -734,7 +702,7 @@ window.TMDB = {
     "Música",
     "Drama"
    ],
-   "n": 7.0,
+   "n": 7.1,
    "sc": -0.01,
    "tag": "Talvez",
    "motivo": "",
@@ -777,6 +745,23 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/464198"
   },
   {
+   "id": 1587351,
+   "t": "Verão da Lata",
+   "d": "2026-12-03",
+   "p": "/xQV8Rjf0DllRgvZ97QeKlsTCQk5.jpg",
+   "s": "Em 1987, dois policiais que possuem personalidades extremamente opostas precisam se unir no maior caso de suas vidas quando milhares de latas cheias de maconha surgem nas margens das praias brasileiras, prestes a transformar o país em um co",
+   "g": [
+    "Comédia",
+    "Crime"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1587351"
+  },
+  {
    "id": 1154304,
    "t": "Búfalo Kids",
    "d": "2026-12-03",
@@ -795,39 +780,21 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1154304"
   },
   {
-   "id": 1587351,
-   "t": "Verão da Lata",
+   "id": 47011,
+   "t": "Tarkovsky: Tempo de Viagem",
    "d": "2026-12-03",
-   "p": "/xQV8Rjf0DllRgvZ97QeKlsTCQk5.jpg",
-   "s": "Em 1987, dois policiais que possuem personalidades extremamente opostas precisam se unir no maior caso de suas vidas quando milhares de latas cheias de maconha surgem nas margens das praias brasileiras, prestes a transformar o país em um co",
+   "p": "/xmp2XTTBVT4bkiLs67QrW74hmxX.jpg",
+   "s": "Em busca das paisagens ideais para um longa-metragem, Andrei Tarkovsky percorre a Itália ao lado do roteirista Tonino Guerra. Entre vilarejos históricos, construções antigas e cenários naturais, os dois conversam sobre cinema, arte e o pape",
    "g": [
-    "Comédia",
-    "Crime"
+    "Cinema TV",
+    "Documentário"
    ],
-   "n": 0,
-   "sc": -0.02,
+   "n": 6.8,
+   "sc": 0.0,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1587351"
-  },
-  {
-   "id": 464305,
-   "t": "Mire! O Rei do Beisebol Pirata",
-   "d": "2026-12-03",
-   "p": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
-   "s": "",
-   "g": [
-    "Comédia",
-    "Animação",
-    "Fantasia"
-   ],
-   "n": 6.1,
-   "sc": 0.1,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação, Fantasia.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/464305"
+   "u": "https://www.themoviedb.org/movie/47011"
   },
   {
    "id": 44725,
@@ -951,40 +918,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1881058"
   },
   {
-   "id": 1216052,
-   "t": "Oceânico",
-   "d": "2026-12-24",
-   "p": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
-   "s": "Adyr, uma brilhante cientista que trabalha em uma universidade pública no Rio de Janeiro, desenvolve pesquisas de ponta com psicodélicos para tratar o alcoolismo, a doença que matou seu marido. Quando ela se torna alvo de um grupo interessa",
-   "g": [
-    "Drama",
-    "Thriller"
-   ],
-   "n": 0,
-   "sc": 0.05,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Thriller.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1216052"
-  },
-  {
-   "id": 1324893,
-   "t": "Cinco Júlias",
-   "d": "2026-12-24",
-   "p": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
-   "s": "De madrugada, sem o menor aviso, todas as mensagens que todo mundo já enviou por e-mail e pelas redes sociais vazam na internet. E a vida de cinco jovens que têm o mesmo nome — Julia — vira de cabeça para baixo. Uma série de incidentes faz ",
-   "g": [
-    "Comédia",
-    "Drama"
-   ],
-   "n": 10.0,
-   "sc": -0.05,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1324893"
-  },
-  {
    "id": 1454680,
    "t": "Victor, como Hugo",
    "d": "2026-12-24",
@@ -1000,6 +933,23 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1454680"
+  },
+  {
+   "id": 1216052,
+   "t": "Oceânico",
+   "d": "2026-12-24",
+   "p": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
+   "s": "Adyr, uma brilhante cientista que trabalha em uma universidade pública no Rio de Janeiro, desenvolve pesquisas de ponta com psicodélicos para tratar o alcoolismo, a doença que matou seu marido. Quando ela se torna alvo de um grupo interessa",
+   "g": [
+    "Drama",
+    "Thriller"
+   ],
+   "n": 0,
+   "sc": 0.05,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Thriller.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1216052"
   },
   {
    "id": 1381273,
@@ -1018,6 +968,38 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1381273"
+  },
+  {
+   "id": 1536433,
+   "t": "Chicas tristes",
+   "d": "2026-12-31",
+   "p": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
+   "s": "",
+   "g": [
+    "Drama"
+   ],
+   "n": 7.0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1536433"
+  },
+  {
+   "id": 1443069,
+   "t": "3xHelô",
+   "d": "2026-12-31",
+   "p": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
+   "s": "Uma garota acabou de terminar o namoro e precisa desabafar.",
+   "g": [
+    "Drama"
+   ],
+   "n": 0,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1443069"
   }
  ]
 };

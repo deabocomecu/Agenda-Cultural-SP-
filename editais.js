@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.EDITAIS = {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "itens": [
   {
    "id": "ed-31a3d3dd36",
@@ -25,6 +25,30 @@ window.EDITAIS = {
    "prazo": "inscrições entre os dias 17 de fevereiro e 8 de abril, com cadastramento dos projetos pela plataforma Porta de Entrada São Paulo, 17 de fevereiro de 2025 - A Prefeitura d",
    "ini": "2027-02-17",
    "fim": "2027-04-08"
+  },
+  {
+   "id": "ed-ca62389c33",
+   "t": "Prefeitura de São Paulo abre edital para reconhecer 130 Pontos e Pontões de Cultura",
+   "u": "https://prefeitura.sp.gov.br/web/cultura/w/prefeitura-de-s%C3%A3o-paulo-abre-edital-para-reconhecer-130-pontos-e-pont%C3%B5es-de-cultura",
+   "prazo": "inscrições abrem em 7 de novembro São Paulo, 5 de novembro de 2025 — A Prefeitura de São Paulo, por meio da Secretaria Municipal de Cultura e Economia Criativa, lança na",
+   "ini": "2027-11-07",
+   "fim": "2027-11-07"
+  },
+  {
+   "id": "ed-bb665433af",
+   "t": "Lançamento do 39º Edital de Fomento à Dança",
+   "u": "https://capital.sp.gov.br/web/cultura/w/secretaria-municipal-de-cultura-e-economia-criativa-abre-edital-de-fomento-%C3%A0-dan%C3%A7a",
+   "prazo": "inscrições estarão abertas de 15 de outubro a 17 de novembro São Paulo, 30 de setembro de 2025 - A Prefeitura de São Paulo, por meio da Secretaria Municipal de Cultura e",
+   "ini": "2027-10-15",
+   "fim": "2027-11-17"
+  },
+  {
+   "id": "ed-e60acf2071",
+   "t": "Lançamento da 46ª Edição do Programa Municipal de Fomento ao Teatro",
+   "u": "https://capital.sp.gov.br/web/cultura/w/secretaria-municipal-de-cultura-e-economia-criativa-abre-inscri%C3%A7%C3%B5es-do-edital-de-fomento-ao-teatro-para-a-pr%C3%B3xima-semana",
+   "prazo": "inscrições estarão abertas de 15 de outubro a 17 de novembro São Paulo, 30 de setembro de 2025 - A Prefeitura de São Paulo, por meio da Secretaria Municipal de Cultura e",
+   "ini": "2027-10-15",
+   "fim": "2027-11-17"
   },
   {
    "id": "ed-9f3ce3b8ec",
