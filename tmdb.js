@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.TMDB = {
- "atualizado": "2027-01-01",
+ "atualizado": "2027-01-02",
  "filmes": [
   {
    "id": 1520592,
@@ -18,24 +18,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Terror, Thriller.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1520592"
-  },
-  {
-   "id": 1364953,
-   "t": "Marama: A Herança do Mal",
-   "d": "2027-01-14",
-   "p": "/tD9yi1i2t6cgXDrqaBRzjUy7bEX.jpg",
-   "s": "Em 1859, a jovem maori Mary viaja da Nova Zelândia para North Yorkshire, na Inglaterra, em busca de informações sobre sua família. Ao chegar, é acolhida por um aristocrata e ex-baleeiro admirador de sua cultura e que lhe oferece um emprego ",
-   "g": [
-    "Terror",
-    "Drama",
-    "Mistério"
-   ],
-   "n": 6.3,
-   "sc": 0.16,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Terror, Mistério.",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1364953"
   },
   {
    "id": 1280405,
@@ -64,44 +46,12 @@ window.TMDB = {
    "g": [
     "Terror"
    ],
-   "n": 7.5,
+   "n": 7.4,
    "sc": 0.31,
    "tag": "Combina com você",
    "motivo": "Você costuma gostar de: Terror.",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1421903"
-  },
-  {
-   "id": 1300926,
-   "t": "Angry Birds 3: O Filme",
-   "d": "2027-01-01",
-   "p": "/xiDH4CAZoyQTEjiCXdb5XYtLAGx.jpg",
-   "s": "Acompanhe Red em uma aventura inédita que se tornará a mais importante de sua vida. O pássaro mais irritado do mundo terá que lidar com a paternidade ao mesmo tempo em que faz de tudo para salvar o mundo.",
-   "g": [
-    "Animação",
-    "Aventura",
-    "Comédia"
-   ],
-   "n": 7.2,
-   "sc": 0.01,
-   "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Família, Animação.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1300926"
-  },
-  {
-   "id": 1881050,
-   "t": "Máquina Abdutora",
-   "d": "2027-01-01",
-   "p": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
-   "s": "Em Brasília, três rapazes desaparecem misteriosamente em uma mesma noite, no mesmo local. Inicia-se, então, uma busca por suas imagens.",
-   "g": [],
-   "n": 0,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1881050"
   },
   {
    "id": 1021848,
@@ -112,7 +62,7 @@ window.TMDB = {
    "g": [
     "Drama"
    ],
-   "n": 7.5,
+   "n": 7.4,
    "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
@@ -126,8 +76,8 @@ window.TMDB = {
    "p": "/8YFuRsNOgDHB4hg5pdlDJJ3eM0q.jpg",
    "s": "Miss Moxy, uma gata doméstica, se perde durante as férias e precisa encontrar o caminho de volta para casa com a ajuda das criaturas mais desprezíveis que um gato pode imaginar: um cachorro bobo e um pássaro velho. Durante a jornada, ela am",
    "g": [
-    "Aventura",
     "Animação",
+    "Aventura",
     "Comédia"
    ],
    "n": 7.6,
@@ -321,22 +271,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1176962"
   },
   {
-   "id": 1530193,
-   "t": "Um Homem Perdido",
-   "d": "2027-01-21",
-   "p": "/6IL3A66mtC0Xy1eVqxENqAcWgPe.jpg",
-   "s": "A artista Hanne e o pastor aposentado Bernd vivem um casamento feliz que acomodou-se em uma rotina confortável, quando o ex-marido de Hanne, Kurt, surge inesperadamente à sua porta. Devido à demência, Kurt já não se lembra de que ele e Hann",
-   "g": [
-    "Drama"
-   ],
-   "n": 6.2,
-   "sc": -0.02,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "breve",
-   "u": "https://www.themoviedb.org/movie/1530193"
-  },
-  {
    "id": 1477152,
    "t": "Torniquete",
    "d": "2027-01-21",
@@ -367,6 +301,22 @@ window.TMDB = {
    "motivo": "",
    "grupo": "breve",
    "u": "https://www.themoviedb.org/movie/1508855"
+  },
+  {
+   "id": 1530193,
+   "t": "Um Homem Perdido",
+   "d": "2027-01-21",
+   "p": "/6IL3A66mtC0Xy1eVqxENqAcWgPe.jpg",
+   "s": "A artista Hanne e o pastor aposentado Bernd vivem um casamento feliz que acomodou-se em uma rotina confortável, quando o ex-marido de Hanne, Kurt, surge inesperadamente à sua porta. Devido à demência, Kurt já não se lembra de que ele e Hann",
+   "g": [
+    "Drama"
+   ],
+   "n": 6.2,
+   "sc": -0.02,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "breve",
+   "u": "https://www.themoviedb.org/movie/1530193"
   },
   {
    "id": 1887807,
@@ -418,24 +368,6 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Terror, Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1379486"
-  },
-  {
-   "id": 1664997,
-   "t": "The Way",
-   "d": "2026-12-04",
-   "p": "/oisA8koQzlqysZjCebgWAs3k6Kz.jpg",
-   "s": "João e sua família deixam a rotina para trás em um passeio de carro em direção a Niterói. O que prometia ser um dia de lazer pelas paisagens fluminenses, no entanto, é rapidamente obscurecido por uma atmosfera de estranheza e tensão. Atravé",
-   "g": [
-    "Drama",
-    "Família",
-    "Terror"
-   ],
-   "n": 0,
-   "sc": 0.24,
-   "tag": "Combina com você",
-   "motivo": "Você costuma gostar de: Família, Terror.",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1664997"
   },
   {
    "id": 1885838,
@@ -498,12 +430,26 @@ window.TMDB = {
     "Comédia",
     "Crime"
    ],
-   "n": 7.3,
+   "n": 7.2,
    "sc": -0.02,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1457866"
+  },
+  {
+   "id": 1850047,
+   "t": "BENJA",
+   "d": "2026-11-25",
+   "p": "/9zBTWmPXUDj6c8IYyzDppyWxZ2f.jpg",
+   "s": "No Distrito Federal, em 1994, o jovem Benjamim experiência o seu primeiro relacionamento com um amigo de faculdade, Uriel. Sob pressão de seu pai, um homem religioso, Benja fica entre a fé e o desejo.",
+   "g": [],
+   "n": 10.0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1850047"
   },
   {
    "id": 1765072,
@@ -514,7 +460,7 @@ window.TMDB = {
    "g": [
     "Documentário"
    ],
-   "n": 8.3,
+   "n": 8.2,
    "sc": 0.0,
    "tag": "Na sua watchlist",
    "motivo": "Você marcou no Letterboxd para ver.",
@@ -600,7 +546,7 @@ window.TMDB = {
     "Comédia",
     "Família"
    ],
-   "n": 6.7,
+   "n": 6.8,
    "sc": 0.07,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Família, Animação.",
@@ -642,20 +588,20 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1757371"
   },
   {
-   "id": 117404,
-   "t": "ABC África",
-   "d": "2026-12-02",
-   "p": "/mRtbkFt1bXNrlYMC3OJWYX4IYht.jpg",
-   "s": "Em abril do ano 2000, a pedido da associação humanitária Fida (Fundo Internacional de Desenvolvimento Agrícola), financiada pela ONU, Abbas Kiarostami foi convidado a fazer um filme sobre órfãos cujos pais morreram em decorrência da AIDS em",
+   "id": 1849976,
+   "t": "Memórias Engarrafadas",
+   "d": "2026-12-01",
+   "p": "/cTayM4xMbmeiVSrp8EU4v8O68xv.jpg",
+   "s": "Que São Paulo é uma cidade completamente urbana e modernizada, isso todos já sabem, o que nem todos percebem, é que dentro dessa poluição visual existem histórias que marcam cada pessoa individualmente. A partir de imagens de locais que mar",
    "g": [
     "Documentário"
    ],
-   "n": 4.8,
+   "n": 0,
    "sc": 0.0,
    "tag": "Talvez",
    "motivo": "",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/117404"
+   "u": "https://www.themoviedb.org/movie/1849976"
   },
   {
    "id": 940009,
@@ -685,7 +631,7 @@ window.TMDB = {
     "Drama",
     "Thriller"
    ],
-   "n": 7.7,
+   "n": 7.8,
    "sc": 0.05,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -713,13 +659,13 @@ window.TMDB = {
    "id": 1476746,
    "t": "A Última Entrega",
    "d": "2026-12-03",
-   "p": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
+   "p": "/2LX6pR3k44wXu2j2FgaTDB1Ulrz.jpg",
    "s": "Um horticultor discreto, que secretamente é um assassino profissional, vê sua identidade ameaçada ao criar uma amizade inesperada com uma testemunha de corrupção policial.",
    "g": [
     "Ação",
     "Thriller"
    ],
-   "n": 5.5,
+   "n": 5.4,
    "sc": 0.02,
    "tag": "Talvez",
    "motivo": "Você costuma gostar de: Thriller.",
@@ -780,39 +726,22 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1154304"
   },
   {
-   "id": 47011,
-   "t": "Tarkovsky: Tempo de Viagem",
+   "id": 464305,
+   "t": "Mire! O Rei do Beisebol Pirata",
    "d": "2026-12-03",
-   "p": "/xmp2XTTBVT4bkiLs67QrW74hmxX.jpg",
-   "s": "Em busca das paisagens ideais para um longa-metragem, Andrei Tarkovsky percorre a Itália ao lado do roteirista Tonino Guerra. Entre vilarejos históricos, construções antigas e cenários naturais, os dois conversam sobre cinema, arte e o pape",
+   "p": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
+   "s": "",
    "g": [
-    "Cinema TV",
-    "Documentário"
-   ],
-   "n": 6.8,
-   "sc": 0.0,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/47011"
-  },
-  {
-   "id": 44725,
-   "t": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
-   "d": "2026-12-10",
-   "p": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
-   "s": "Chopper chega a uma ilha habitada por animais extraordinários e é proclamado rei deles, enquanto um grupo de caçadores tenta obter chifres valiosos capazes de conceder um poder imenso. Luffy e seus amigos precisam proteger os habitantes da ",
-   "g": [
-    "Ação",
+    "Comédia",
     "Animação",
-    "Aventura"
+    "Fantasia"
    ],
-   "n": 6.7,
-   "sc": -0.03,
+   "n": 6.1,
+   "sc": 0.1,
    "tag": "Talvez",
-   "motivo": "Você costuma gostar de: Animação.",
+   "motivo": "Você costuma gostar de: Animação, Fantasia.",
    "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/44725"
+   "u": "https://www.themoviedb.org/movie/464305"
   },
   {
    "id": 23446,
@@ -833,6 +762,24 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/23446"
   },
   {
+   "id": 44725,
+   "t": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
+   "d": "2026-12-10",
+   "p": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
+   "s": "Chopper chega a uma ilha habitada por animais extraordinários e é proclamado rei deles, enquanto um grupo de caçadores tenta obter chifres valiosos capazes de conceder um poder imenso. Luffy e seus amigos precisam proteger os habitantes da ",
+   "g": [
+    "Ação",
+    "Animação",
+    "Aventura"
+   ],
+   "n": 6.7,
+   "sc": -0.03,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/44725"
+  },
+  {
    "id": 1472651,
    "t": "Talismã",
    "d": "2026-12-10",
@@ -848,6 +795,24 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1472651"
+  },
+  {
+   "id": 1882092,
+   "t": "Ponto Riscado",
+   "d": "2026-12-11",
+   "p": "/dUYCk7MNYAmWpQdjpZJVliFA9b5.jpg",
+   "s": "Em noite de carnaval, o cortejo de um maracatu alagoano é interrompido por policiais e jovens da elite local. Dandara, a dama-do-paço da comunidade, se revolta, reage e acaba presa. Sequestrada e violentada por Fernandes, um major miliciano",
+   "g": [
+    "Drama",
+    "Fantasia",
+    "Thriller"
+   ],
+   "n": 0,
+   "sc": 0.09,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Fantasia, Thriller.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1882092"
   },
   {
    "id": 87308,
@@ -884,24 +849,6 @@ window.TMDB = {
    "u": "https://www.themoviedb.org/movie/1872848"
   },
   {
-   "id": 50254,
-   "t": "Edvard Munch",
-   "d": "2026-12-15",
-   "p": "/aXAkJld5UTIa0nijWvDm7DcyBe0.jpg",
-   "s": "A infância de Edvard Munch é ofuscada pela morte: ele sofre a perda da irmã e da mãe, enquanto ele próprio sofre uma doença grave, quase morrendo. Na universidade, Munch descobre seu talento como pintor. Ao mergulhar no mundo da arte, ele s",
-   "g": [
-    "Cinema TV",
-    "História",
-    "Drama"
-   ],
-   "n": 7.3,
-   "sc": -0.01,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/50254"
-  },
-  {
    "id": 1881058,
    "t": "MARTA",
    "d": "2026-12-23",
@@ -916,23 +863,6 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1881058"
-  },
-  {
-   "id": 1454680,
-   "t": "Victor, como Hugo",
-   "d": "2026-12-24",
-   "p": "/n9cEIvxhT5KVIUP8wIRqze08WEc.jpg",
-   "s": "Inspirado por Victor Hugo, o ator Robert Zucchini carrega consigo uma doce melancolia quando não está no palco. Todas as noites, ele lota as salas de espetáculos, transmitindo seu amor pelas palavras. Até o dia em que reaparece sua filha, q",
-   "g": [
-    "Drama",
-    "Comédia"
-   ],
-   "n": 6.0,
-   "sc": -0.05,
-   "tag": "Talvez",
-   "motivo": "",
-   "grupo": "cartaz",
-   "u": "https://www.themoviedb.org/movie/1454680"
   },
   {
    "id": 1216052,
@@ -950,6 +880,23 @@ window.TMDB = {
    "motivo": "Você costuma gostar de: Thriller.",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1216052"
+  },
+  {
+   "id": 1454680,
+   "t": "Victor, como Hugo",
+   "d": "2026-12-24",
+   "p": "/n9cEIvxhT5KVIUP8wIRqze08WEc.jpg",
+   "s": "Inspirado por Victor Hugo, o ator Robert Zucchini carrega consigo uma doce melancolia quando não está no palco. Todas as noites, ele lota as salas de espetáculos, transmitindo seu amor pelas palavras. Até o dia em que reaparece sua filha, q",
+   "g": [
+    "Drama",
+    "Comédia"
+   ],
+   "n": 6.0,
+   "sc": -0.05,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1454680"
   },
   {
    "id": 1381273,
@@ -1000,6 +947,38 @@ window.TMDB = {
    "motivo": "",
    "grupo": "cartaz",
    "u": "https://www.themoviedb.org/movie/1443069"
+  },
+  {
+   "id": 1300926,
+   "t": "Angry Birds 3: O Filme",
+   "d": "2027-01-01",
+   "p": "/xiDH4CAZoyQTEjiCXdb5XYtLAGx.jpg",
+   "s": "Acompanhe Red em uma aventura inédita que se tornará a mais importante de sua vida. O pássaro mais irritado do mundo terá que lidar com a paternidade ao mesmo tempo em que faz de tudo para salvar o mundo.",
+   "g": [
+    "Animação",
+    "Aventura",
+    "Comédia"
+   ],
+   "n": 6.8,
+   "sc": 0.01,
+   "tag": "Talvez",
+   "motivo": "Você costuma gostar de: Família, Animação.",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1300926"
+  },
+  {
+   "id": 1881050,
+   "t": "Máquina Abdutora",
+   "d": "2027-01-01",
+   "p": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
+   "s": "Em Brasília, três rapazes desaparecem misteriosamente em uma mesma noite, no mesmo local. Inicia-se, então, uma busca por suas imagens.",
+   "g": [],
+   "n": 0,
+   "sc": 0.0,
+   "tag": "Talvez",
+   "motivo": "",
+   "grupo": "cartaz",
+   "u": "https://www.themoviedb.org/movie/1881050"
   }
  ]
 };

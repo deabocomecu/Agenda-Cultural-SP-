@@ -1,6 +1,6 @@
 // Gerado automaticamente por atualizar.py. Não edite à mão.
 window.AUTO = {
- "atualizado": "2027-01-01",
+ "atualizado": "2027-01-02",
  "eventos": [
   {
    "id": "auto-02fe9aa6fc",
@@ -108,22 +108,6 @@ window.AUTO = {
    "fonte": "Pinacoteca",
    "auto": true,
    "fim": "2027-01-31"
-  },
-  {
-   "id": "auto-631af1feaa",
-   "titulo": "39º Panorama da Arte Brasileira: Depois que tudo foi dito",
-   "artistas": [],
-   "data": "2026-09-12",
-   "local": "MAM",
-   "bairro": "",
-   "cat": "exposicao",
-   "preco": "",
-   "destaque": "Achado automaticamente em MAM.",
-   "link": "https://mam.org.br/exposicao/39o-panorama-da-arte-brasileira-depois-que-tudo-foi-dito/",
-   "fonte": "MAM",
-   "auto": true,
-   "img": "https://mam.org.br/wp-content/uploads/2025/11/captura-de-tela-2026-05-19-as-114154.png",
-   "fim": "2027-01-10"
   },
   {
    "id": "auto-6c0f40940b",
@@ -427,23 +411,6 @@ window.AUTO = {
    "fim": "2027-04-11"
   },
   {
-   "id": "auto-27f3718cd8",
-   "titulo": "MIAU vs. OVER ELETROHITS",
-   "artistas": [
-    "Kat Klub"
-   ],
-   "data": "2027-01-01",
-   "local": "Sympla busca: Kat Klub",
-   "bairro": "",
-   "cat": "show",
-   "preco": "",
-   "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
-   "link": "https://www.sympla.com.br/evento/miau-vs-over-eletrohits/3691497",
-   "fonte": "Sympla busca: Kat Klub",
-   "auto": true,
-   "img": "https://images.sympla.com.br/6b3359d45b455-lg.png"
-  },
-  {
    "id": "auto-af57fba1fe",
    "titulo": "VERÃO DA MIAU!",
    "artistas": [
@@ -480,8 +447,8 @@ window.AUTO = {
    "img": "https://images.sympla.com.br/6b32a2d86d9a2-lg.jpg"
   },
   {
-   "id": "auto-25eb8b9768",
-   "titulo": "MIAU!",
+   "id": "auto-74bfb15b0c",
+   "titulo": "MIAU! BACK TO 2010s",
    "artistas": [
     "Kat Klub"
    ],
@@ -491,10 +458,10 @@ window.AUTO = {
    "cat": "show",
    "preco": "",
    "destaque": "Achado automaticamente em Sympla busca: Kat Klub. Cita: Kat Klub.",
-   "link": "https://www.sympla.com.br/evento/miau/3691956",
+   "link": "https://www.sympla.com.br/evento/miau-back-to-2010s/3691956",
    "fonte": "Sympla busca: Kat Klub",
    "auto": true,
-   "img": "https://images.sympla.com.br/6b34204438919-lg.jpg"
+   "img": "https://images.sympla.com.br/6b36d48dd5a03-lg.png"
   },
   {
    "id": "auto-85587b8aa1",
